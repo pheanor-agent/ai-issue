@@ -81,6 +81,14 @@ footer a{margin-right:14px}
 .find input{flex:1 1 280px;font:inherit;min-height:44px;padding:0 12px;border:1.5px solid var(--line-strong);border-radius:8px;background:var(--surface);color:var(--ink)}
 .find button{font:inherit;min-height:44px;padding:0 18px;border-radius:8px;border:0;background:var(--ink);color:#fff;cursor:pointer}
 #find-out{margin-top:10px;font-size:15px}
+.fr-head{margin-bottom:8px}.fr{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px;margin-top:8px}
+.fr-col h2{font-size:21px;margin:2px 0 14px}.fr-col h2 a{color:var(--ink);text-decoration:none}.fr-col h2 a:hover{text-decoration:underline}
+.fr-k{font-size:13px;font-weight:700;color:var(--rust);margin:0}.fr-col:last-child .fr-k{color:var(--link)}
+.fr-hots{grid-template-columns:1fr;margin-top:0}.fr-list{list-style:none;margin:0;padding:0}
+.fr-list li{border-top:1px solid var(--rule)}.fr-list a{display:block;padding:12px 0;text-decoration:none;color:var(--ink)}
+.fr-list b{display:block;font-size:16.5px;line-height:1.45}.fr-list span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.fr-list a:hover b{text-decoration:underline}.fr-more{margin-top:12px;font-weight:650}
+@media (max-width:900px){.fr{grid-template-columns:1fr}}
 .hots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:-8px}
 .hot{display:block;background:var(--surface);border:1px solid var(--rule);border-top:4px solid var(--rust);border-radius:12px;padding:16px 18px;text-decoration:none;color:var(--ink)}
 .hot:hover h3{text-decoration:underline}.hot h3{font-size:17px;line-height:1.4;margin:8px 0 6px;letter-spacing:-.02em}
