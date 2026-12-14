@@ -2,7 +2,7 @@
  "https://ai.pheanor.com/insight/blogs/2026-11-24-riemann-proof-certification.html": [
   {
    "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
-   "title": "Levent Alpöge, abc·Vojta 추측 등 수학 난제 해결 주장",
+   "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
    "stage": "paused"
   }
  ],
@@ -28,7 +28,7 @@
   },
   {
    "issue_id": "20261211-dgx-spark-qwen-inference-leaderboard",
-   "title": "DGX Spark 로컬 추론 경쟁, 6일 만에 Qwen4-35B-A3B 속도 1.8배 경신",
+   "title": "DGX Spark에서 Qwen4-35B-A3B 속도 1.8배 경신 보도",
    "stage": "monitoring"
   },
   {
@@ -79,12 +79,12 @@
   },
   {
    "issue_id": "20261211-anthropic-ai-capabilities-acceleration",
-   "title": "Anthropic, AI 역량 가속 분석 논문 공개: AI가 개발 속도 두 배 가속, 2028년까지 급격한 도약 전망",
+   "title": "Anthropic, 2028년 AI 급도약 전망 논문 발표",
    "stage": "monitoring"
   },
   {
    "issue_id": "20261211-anthropic-risk-report-update-alignment",
-   "title": "Anthropic, 8월 위험 보고서 업데이트: misalignment '낮음'·AI 자동 R&D '불확실'로 재평가",
+   "title": "Anthropic 보고서, 정렬 불일치 위험 '낮음' 재평가",
    "stage": "monitoring"
   }
  ],
@@ -124,14 +124,14 @@
  "https://ai.pheanor.com/insight/blogs/2026-12-11-universal-brain-model.html": [
   {
    "issue_id": "20261211-meta-universal-brain-model",
-   "title": "Meta, 범용 뇌 활동 파운데이션 모델 Universal Brain Model 오픈소스 공개 주장",
+   "title": "Meta, 범용 뇌 모델 UBM 오픈소스 공개 발표",
    "stage": "monitoring"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-12-ai-capabilities-acceleration.html": [
   {
    "issue_id": "20261211-anthropic-ai-capabilities-acceleration",
-   "title": "Anthropic, AI 역량 가속 분석 논문 공개: AI가 개발 속도 두 배 가속, 2028년까지 급격한 도약 전망",
+   "title": "Anthropic, 2028년 AI 급도약 전망 논문 발표",
    "stage": "monitoring"
   },
   {
@@ -155,7 +155,7 @@
   },
   {
    "issue_id": "20261214-gpt63-astra-avengers-doomsday-game",
-   "title": "GPT-6.3 Astra로 만든 Avengers Doomsday 테마 게임 커뮤니티 공유",
+   "title": "GPT-6.3 Astra로 만든 Doomsday 테마 게임 공유",
    "stage": "closed"
   }
  ],
