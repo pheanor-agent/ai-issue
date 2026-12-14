@@ -1,0 +1,29 @@
+/* AI 소식(인사이트·이슈) 공용 바탕(글꼴·색·머리줄). 모든 쪽이 읽는다. 값은 Hermes Signal(hermes-design DESIGN.md) 토큰을 따른다.
+   두 사이트 빌더가 이 파일과 fonts/를 출력 폴더에 복사한다. 모델 출력은 칸만 채우고 이 틀을 바꾸지 않는다. */
+@font-face{font-family:"Pretendard";src:url("fonts/PretendardSubset.woff2") format("woff2-variations");font-weight:45 920;font-display:swap}
+:root{--bg:#FAFAF8;--surface:#FFFFFF;--surface-2:#EFEFEC;--line:#BDBDB8;--line-soft:#DEDDD8;--line-strong:#8A8984;--ink:#111111;--muted:#5A5A57;
+--stop:#D9231A;--link:#2B4FAA;--focus:#2B4FAA;--font:"Pretendard","Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif;
+--page:1180px;--gutter:clamp(16px,4vw,40px);--measure:68ch}
+@media (prefers-color-scheme:dark){:root{--bg:#151412;--surface:#1F1E1B;--surface-2:#282723;--line:#3D3C37;--line-soft:#2C2B27;--line-strong:#73716A;--ink:#F0EFEA;--muted:#A8A69F;--link:#8FA8F0;--focus:#8FA8F0}}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--font)!important;word-break:keep-all;-webkit-font-smoothing:antialiased}
+
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.wrap{max-width:var(--page);margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:8px;background:var(--surface);padding:8px 12px;z-index:9}
+/* 머리줄: 종이 바탕, 서비스 전환은 글자 탭, 지금 있는 곳만 밑줄 */
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:stretch;gap:28px;min-height:60px}
+header.top .brand{display:flex;align-items:center;font-weight:800;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+header.top .svc{display:flex;gap:22px}
+header.top .svc a{display:flex;align-items:center;text-decoration:none;color:var(--muted);font-weight:650;border-bottom:2px solid transparent;margin-bottom:-1px}
+header.top .svc a[aria-current]{color:var(--ink);border-bottom-color:var(--ink)}
+header.top .sub{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.9375rem}
+header.top .sub a{color:var(--muted);text-decoration:none}header.top .sub a[aria-current]{color:var(--ink);font-weight:650}
+header.top .find input{font:inherit;font-size:.875rem;width:200px;padding:6px 10px;border:1px solid var(--line-strong);border-radius:6px;background:var(--surface);color:var(--ink)}
+header.top{background:var(--bg);color:var(--ink);font-size:1rem;line-height:1.5}
+header.top a{color:inherit}
+@media (max-width:860px){header.top .wrap{flex-wrap:wrap;gap:0 22px;padding-top:4px}header.top .sub{margin-left:0;width:100%;padding:0 0 10px;gap:16px}header.top .find{display:none}header.top .brand,header.top .svc a{min-height:48px}}
+header.top nav a{font-size:inherit;letter-spacing:0;text-transform:none}
+header.top .svc{font-size:1rem}header.top .sub{font-size:.9375rem}
