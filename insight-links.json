@@ -38,7 +38,7 @@
   },
   {
    "issue_id": "20261214-qwen4-finetune-vs-qfn-rumor",
-   "title": "Qwen4 파인튜닝으로 QFN 능가 시도 계획 소문, 모델 약점 분석 논의(검증 대기)",
+   "title": "Qwen4 파인튜닝으로 QFN 능가 시도 계획 소문, 모델 약점 분석 논의",
    "stage": "monitoring"
   }
  ],
@@ -165,7 +165,7 @@
  "https://ai.pheanor.com/insight/blogs/2026-12-12-gpt-6-3-astra.html": [
   {
    "issue_id": "20261212-openai-gpt-6-3-astra-announcement",
-   "title": "OpenAI GPT-6.3 Astra 공개 주장, 원문 검증 대기",
+   "title": "OpenAI GPT-6.3 Astra 공개 주장",
    "stage": "monitoring"
   },
   {
