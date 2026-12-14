@@ -1,11 +1,6 @@
 {
  "https://ai.pheanor.com/insight/blogs/2026-11-24-riemann-proof-certification.html": [
   {
-   "issue_id": "20261204-riemann-hypothesis-humans-paper",
-   "title": "올가 홀츠, 리만 가설 증명 경로 6페이지 논문 공개 주장",
-   "stage": "monitoring"
-  },
-  {
    "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
    "title": "Levent Alpöge, abc·Vojta 추측 등 수학 난제 해결 주장",
    "stage": "paused"
@@ -44,11 +39,6 @@
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-06-openai-poincare-claim.html": [
   {
-   "issue_id": "20261204-riemann-hypothesis-humans-paper",
-   "title": "올가 홀츠, 리만 가설 증명 경로 6페이지 논문 공개 주장",
-   "stage": "monitoring"
-  },
-  {
    "issue_id": "20261213-openai-abc-riemann-tensor-geometry",
    "title": "OpenAI, 산술 텐서 기하로 abc·리만 가설 등 수학 난제 증명 주장(12월 12일 드롭)",
    "stage": "monitoring"
@@ -64,11 +54,6 @@
    "issue_id": "20261203-post-quantum-crypto-joint-statement",
    "title": "아마존·앤스로픽 등 빅테크, 포스트양자 암호 전환 공동성명",
    "stage": "closed"
-  },
-  {
-   "issue_id": "20261206-yale-nyu-quantum-resistant-bitcoin",
-   "title": "예일·뉴욕대, 기존 비트코인 블록체인에서 양자내성 거래 시연",
-   "stage": "paused"
   },
   {
    "issue_id": "20261207-bitcoin-quantum-transition-pqc",
