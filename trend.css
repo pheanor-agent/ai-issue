@@ -84,7 +84,7 @@ footer a{margin-right:14px}
 .fr-head{margin-bottom:8px}.fr{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px;margin-top:8px}
 .fr-col h2{font-size:21px;margin:2px 0 14px}.fr-col h2 a{color:var(--ink);text-decoration:none}.fr-col h2 a:hover{text-decoration:underline}
 .fr-k{font-size:13px;font-weight:700;color:var(--rust);margin:0}.fr-col:last-child .fr-k{color:var(--link)}
-.fr-hots{grid-template-columns:1fr;margin-top:0}.fr-list{list-style:none;margin:0;padding:0}
+.fr .fr-hots{grid-template-columns:1fr;margin-top:0;gap:10px}.fr .hot p{margin-bottom:8px}.fr-list{list-style:none;margin:0;padding:0}
 .fr-list li{border-top:1px solid var(--rule)}.fr-list a{display:block;padding:12px 0;text-decoration:none;color:var(--ink)}
 .fr-list b{display:block;font-size:16.5px;line-height:1.45}.fr-list span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
 .fr-list a:hover b{text-decoration:underline}.fr-more{margin-top:12px;font-weight:650}
