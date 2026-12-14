@@ -142,3 +142,6 @@ aside h2{font-size:1.125rem}
  .ends li{grid-template-columns:1fr;gap:2px}
  .verdict .lab{font-size:1.5rem}
 }
+/* 지금 도는 이야기: 묶음 제목의 개수, 작은 줄의 시작·새 소식 시각 */
+h2 .n{font-weight:500;color:var(--muted);font-size:.875em;margin-left:4px}
+.rows.small .t{display:block;font-size:.8125rem;color:var(--muted);margin-top:2px}

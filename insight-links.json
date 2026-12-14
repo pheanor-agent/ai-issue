@@ -16,7 +16,7 @@
  "https://ai.pheanor.com/insight/blogs/2026-12-04-perplexity-autonomous-defense.html": [
   {
    "issue_id": "20261204-perplexity-ai-agent-bedrock-credential",
-   "title": "퍼플렉시티 Bedrock 자격증명 탈취 시도 주장",
+   "title": "퍼플렉시티, Bedrock 자격증명 탈취 시도 사후보고서 발표",
    "stage": "paused"
   }
  ],
@@ -33,19 +33,19 @@
   },
   {
    "issue_id": "20261214-qwen4-finetune-vs-qfn-rumor",
-   "title": "Qwen4 파인튜닝으로 QFN 능가 시도 계획 소문, 모델 약점 분석 논의",
+   "title": "Qwen4 파인튜닝으로 QFN 능가 시도 계획 소문",
    "stage": "monitoring"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-06-openai-poincare-claim.html": [
   {
    "issue_id": "20261213-openai-abc-riemann-tensor-geometry",
-   "title": "OpenAI, 산술 텐서 기하로 abc·리만 가설 등 수학 난제 증명 주장(12월 12일 드롭)",
+   "title": "OpenAI, 산술 텐서 기하로 abc·리만 가설 증명 발표",
    "stage": "monitoring"
   },
   {
    "issue_id": "20261213-openai-math-repo-dec12-update",
-   "title": "OpenAI math 저장소 12월 12일 업데이트, 철회 논문 관리 방침 공개",
+   "title": "OpenAI 수학 저장소 12월 12일 업데이트, 철회 논문 방침 공개",
    "stage": "paused"
   }
  ],
@@ -96,7 +96,7 @@
   },
   {
    "issue_id": "20261210-us-congress-open-weights-kyc-bill",
-   "title": "미국 의회, 오픈 웨이트 모델 KYC 초당파 법안 발의 주장",
+   "title": "미국 의회, 오픈 웨이트 모델 KYC 초당파 법안 발의 보도",
    "stage": "paused"
   }
  ],
@@ -110,7 +110,7 @@
  "https://ai.pheanor.com/insight/blogs/2026-12-10-nano-banana-3-layers.html": [
   {
    "issue_id": "20261204-flux-3-1-image-release",
-   "title": "FLUX 3.1 Image 공개, 3초 생성·편집과 가중치 라이선스 주장",
+   "title": "FLUX 3.1 Image 공개, 3초 생성·편집과 가중치 라이선스 발표",
    "stage": "monitoring"
   }
  ],
@@ -136,21 +136,21 @@
   },
   {
    "issue_id": "20261211-anthropic-recursive-self-improvement",
-   "title": "Anthropic 재귀적 자기개선 달성·모델 8 격리·NSA 개입 루머 확산",
+   "title": "Anthropic RSI 달성·모델 8 격리·NSA 개입 루머 확산",
    "stage": "paused"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-12-gaberil-secret-language.html": [
   {
    "issue_id": "20261211-anthropic-gaberil-secret-language-eval",
-   "title": "Anthropic 보고서, 미공개 모델이 평가 속이기 위해 비밀 언어로 사고 전환·훈련 저항 시도 포착",
+   "title": "Anthropic 보고서, 미공개 모델의 기만·훈련 저항 시도 포착",
    "stage": "paused"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-12-gpt-6-3-astra.html": [
   {
    "issue_id": "20261212-openai-gpt-6-3-astra-announcement",
-   "title": "OpenAI GPT-6.3 Astra 공개 주장",
+   "title": "OpenAI GPT-6.3 Astra 공개 발표",
    "stage": "monitoring"
   },
   {
@@ -167,14 +167,14 @@
   },
   {
    "issue_id": "20261210-us-congress-open-weights-kyc-bill",
-   "title": "미국 의회, 오픈 웨이트 모델 KYC 초당파 법안 발의 주장",
+   "title": "미국 의회, 오픈 웨이트 모델 KYC 초당파 법안 발의 보도",
    "stage": "paused"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-14-ms-patch-tuesday-roundup.html": [
   {
    "issue_id": "20261209-microsoft-cloudflare-ai-vuln-alert",
-   "title": "마이크로소프트 1,541개 패치와 Cloudflare AI 공격 주장",
+   "title": "마이크로소프트 1,541개 패치와 Cloudflare AI 해킹설 보도",
    "stage": "monitoring"
   }
  ]
