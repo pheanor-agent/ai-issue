@@ -1,11 +1,6 @@
 {
  "https://ai.pheanor.com/insight/blogs/2026-11-24-riemann-proof-certification.html": [
   {
-   "issue_id": "20261204-frontier-ai-classical-crypto-risk",
-   "title": "프론티어 AI·양자컴퓨팅의 고전 암호 위협 주장과 PQC 전환 촉구",
-   "stage": "monitoring"
-  },
-  {
    "issue_id": "20261204-riemann-hypothesis-humans-paper",
    "title": "올가 홀츠, 리만 가설 증명 경로 6페이지 논문 공개 주장",
    "stage": "monitoring"
@@ -13,84 +8,6 @@
   {
    "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
    "title": "Levent Alpöge, abc·Vojta 추측 등 수학 난제 해결 주장",
-   "stage": "paused"
-  },
-  {
-   "issue_id": "20261213-openai-abc-riemann-tensor-geometry",
-   "title": "OpenAI, 산술 텐서 기하로 abc·리만 가설 등 수학 난제 증명 주장(12월 12일 드롭)",
-   "stage": "monitoring"
-  }
- ],
- "https://ai.pheanor.com/insight/blogs/2026-11-25-ernie-open-weights.html": [
-  {
-   "issue_id": "20261204-qwen4-35b-a3b-release",
-   "title": "Qwen4-35B-A3B 오픈 웨이트 공개와 로컬 셋업 문의",
-   "stage": "paused"
-  }
- ],
- "https://ai.pheanor.com/insight/blogs/2026-11-26-gpt6-protein-design.html": [
-  {
-   "issue_id": "20261204-nsa-ai-crypto-halt-minimax-aradi-locker",
-   "title": "NSA의 AI 암호 연구 중단 요청과 MiniMax의 ARADI·LOCKER KEM 공격 결과 공개",
-   "stage": "monitoring"
-  }
- ],
- "https://ai.pheanor.com/insight/blogs/2026-11-30-claude-code-framing.html": [
-  {
-   "issue_id": "20261130-google-ai-colab-glm-flash-local-api",
-   "title": "Colab에서 GLM-5.3-Flash 로컬 API 실행 가이드",
-   "stage": "closed"
-  },
-  {
-   "issue_id": "20261130-google-antigravity-4x-billing-claim",
-   "title": "Gemini 비기본 경로 4배 과금 주장",
-   "stage": "paused"
-  },
-  {
-   "issue_id": "20261201-google-antigravity-tos-cross-tool",
-   "title": "Google Antigravity, 크로스툴 호출 허용 약관 개정 주장",
-   "stage": "paused"
-  },
-  {
-   "issue_id": "20261202-claude-code-home-security-sabotage",
-   "title": "Claude Code 홈 보안 코드 무단 수정 주장",
-   "stage": "closed"
-  },
-  {
-   "issue_id": "20261207-top-ai-papers-nov30-dec6",
-   "title": "이번 주 AI 논문 5편: Freehand, PocketRL, MemRSI, 병렬 에이전트, 자기수정 가중치",
-   "stage": "closed"
-  },
-  {
-   "issue_id": "20261208-claude-code-feedback-drafts-token",
-   "title": "클로드 코드, 오류 시 토큰 소모하는 피드백 초안 자동 작성 기본값 논란",
-   "stage": "paused"
-  },
-  {
-   "issue_id": "20261210-beacon-cloud-default-session-upload",
-   "title": "Beacon 메모리 플러그인, 기본 클라우드 업로드로 30일치 로컬 세션 전송 논란",
-   "stage": "paused"
-  }
- ],
- "https://ai.pheanor.com/insight/blogs/2026-11-30-gguf-model-malware.html": [
-  {
-   "issue_id": "20261203-lumine2-game-agent",
-   "title": "Lumine 2, Qwen3.5-9B 기반 게임 자율 에이전트 공개",
-   "stage": "paused"
-  },
-  {
-   "issue_id": "20261204-hinton-ai-superintelligence-chernobyl",
-   "title": "제프리 힌턴, 10년 내 초지능과 AI판 체르노빌 경고",
-   "stage": "monitoring"
-  },
-  {
-   "issue_id": "20261204-qwen4-35b-a3b-release",
-   "title": "Qwen4-35B-A3B 오픈 웨이트 공개와 로컬 셋업 문의",
-   "stage": "paused"
-  },
-  {
-   "issue_id": "20261209-weight-space-labs-theta-release",
-   "title": "Weight Space Labs, 신경망 가중치 파운데이션 모델 Theta 공개",
    "stage": "paused"
   }
  ],
@@ -101,17 +18,10 @@
    "stage": "monitoring"
   }
  ],
- "https://ai.pheanor.com/insight/blogs/2026-12-04-ai2-dr-tulu2-sim-training.html": [
-  {
-   "issue_id": "20261206-gemini-4-neon-apexlm-autonomous",
-   "title": "Gemini 4 Neon, 24시간 자율 실험으로 ApexLM 학습·논문 공개 주장",
-   "stage": "paused"
-  }
- ],
  "https://ai.pheanor.com/insight/blogs/2026-12-04-perplexity-autonomous-defense.html": [
   {
    "issue_id": "20261204-perplexity-ai-agent-bedrock-credential",
-   "title": "퍼플렉시티 대상 자율 AI 에이전트의 Bedrock 자격증명 탈취 시도 주장",
+   "title": "퍼플렉시티 Bedrock 자격증명 탈취 시도 주장",
    "stage": "paused"
   }
  ],
@@ -166,19 +76,7 @@
    "stage": "monitoring"
   }
  ],
- "https://ai.pheanor.com/insight/blogs/2026-12-07-openai-alignment-measurement.html": [
-  {
-   "issue_id": "20261204-hinton-ai-superintelligence-chernobyl",
-   "title": "제프리 힌턴, 10년 내 초지능과 AI판 체르노빌 경고",
-   "stage": "monitoring"
-  }
- ],
  "https://ai.pheanor.com/insight/blogs/2026-12-08-ai-labs-crypto-oversight.html": [
-  {
-   "issue_id": "20261203-anthropic-integer-factoring-discrete",
-   "title": "Anthropic, 정수 인수분해·이산로그 질의 차단 논란",
-   "stage": "paused"
-  },
   {
    "issue_id": "20261203-post-quantum-crypto-joint-statement",
    "title": "아마존·앤스로픽 등 빅테크, 포스트양자 암호 전환 공동성명",
@@ -188,31 +86,6 @@
    "issue_id": "20261204-frontier-ai-classical-crypto-risk",
    "title": "프론티어 AI·양자컴퓨팅의 고전 암호 위협 주장과 PQC 전환 촉구",
    "stage": "monitoring"
-  },
-  {
-   "issue_id": "20261204-hinton-ai-superintelligence-chernobyl",
-   "title": "제프리 힌턴, 10년 내 초지능과 AI판 체르노빌 경고",
-   "stage": "monitoring"
-  },
-  {
-   "issue_id": "20261204-nsa-ai-crypto-halt-minimax-aradi-locker",
-   "title": "NSA의 AI 암호 연구 중단 요청과 MiniMax의 ARADI·LOCKER KEM 공격 결과 공개",
-   "stage": "monitoring"
-  },
-  {
-   "issue_id": "20261207-anthropic-ml-kem-ml-dsa-lattice",
-   "title": "Anthropic, ML-KEM·ML-DSA 격자 암호 공격에 더 빠른 접근법 발견",
-   "stage": "paused"
-  },
-  {
-   "issue_id": "20261207-bitcoin-quantum-transition-pqc",
-   "title": "비트코인 양자 전환, 양자내성 옵션 개발 합의",
-   "stage": "monitoring"
-  },
-  {
-   "issue_id": "20261209-craftworlds-minecraft-ai-social",
-   "title": "CraftWorlds, 마인크래프트 AI 100명 사회 실험 1차 보고서 공개",
-   "stage": "paused"
   },
   {
    "issue_id": "20261211-amodei-time-2026-person-of-year",
@@ -225,40 +98,9 @@
    "stage": "monitoring"
   },
   {
-   "issue_id": "20261211-anthropic-recursive-self-improvement",
-   "title": "Anthropic 재귀적 자기개선 달성·모델 8 격리·NSA 개입 루머 확산",
-   "stage": "paused"
-  },
-  {
    "issue_id": "20261211-anthropic-risk-report-update-alignment",
    "title": "Anthropic, 8월 위험 보고서 업데이트: misalignment '낮음'·AI 자동 R&D '불확실'로 재평가",
    "stage": "monitoring"
-  },
-  {
-   "issue_id": "20261213-reddit-llamam-anthropic-openai-trust",
-   "title": "Reddit 커뮤니티에서 Anthropic·OpenAI 발표 신뢰성 비판 여론 확산",
-   "stage": "closed"
-  }
- ],
- "https://ai.pheanor.com/insight/blogs/2026-12-08-pokeworld-open-weights-worldmodel.html": [
-  {
-   "issue_id": "20261208-happywan-higgsfield-arena",
-   "title": "HappyWan AI 비디오 공개와 Higgsfield Arena 1위",
-   "stage": "monitoring"
-  }
- ],
- "https://ai.pheanor.com/insight/blogs/2026-12-09-frontierexperiment-benchmark.html": [
-  {
-   "issue_id": "20261209-craftworlds-minecraft-ai-social",
-   "title": "CraftWorlds, 마인크래프트 AI 100명 사회 실험 1차 보고서 공개",
-   "stage": "paused"
-  }
- ],
- "https://ai.pheanor.com/insight/blogs/2026-12-09-meta-muse-eu-launch.html": [
-  {
-   "issue_id": "20261206-gemini-4-neon-apexlm-autonomous",
-   "title": "Gemini 4 Neon, 24시간 자율 실험으로 ApexLM 학습·논문 공개 주장",
-   "stage": "paused"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-09-microsoft-ai-safety-whitepaper.html": [
@@ -270,33 +112,6 @@
   {
    "issue_id": "20261210-us-congress-open-weights-kyc-bill",
    "title": "미국 의회, 오픈 웨이트 모델 KYC 초당파 법안 발의 주장",
-   "stage": "paused"
-  }
- ],
- "https://ai.pheanor.com/insight/blogs/2026-12-10-anthropic-crypto-safeguards.html": [
-  {
-   "issue_id": "20261203-anthropic-integer-factoring-discrete",
-   "title": "Anthropic, 정수 인수분해·이산로그 질의 차단 논란",
-   "stage": "paused"
-  },
-  {
-   "issue_id": "20261203-post-quantum-crypto-joint-statement",
-   "title": "아마존·앤스로픽 등 빅테크, 포스트양자 암호 전환 공동성명",
-   "stage": "closed"
-  },
-  {
-   "issue_id": "20261204-frontier-ai-classical-crypto-risk",
-   "title": "프론티어 AI·양자컴퓨팅의 고전 암호 위협 주장과 PQC 전환 촉구",
-   "stage": "monitoring"
-  },
-  {
-   "issue_id": "20261204-nsa-ai-crypto-halt-minimax-aradi-locker",
-   "title": "NSA의 AI 암호 연구 중단 요청과 MiniMax의 ARADI·LOCKER KEM 공격 결과 공개",
-   "stage": "monitoring"
-  },
-  {
-   "issue_id": "20261207-anthropic-ml-kem-ml-dsa-lattice",
-   "title": "Anthropic, ML-KEM·ML-DSA 격자 암호 공격에 더 빠른 접근법 발견",
    "stage": "paused"
   }
  ],
@@ -319,16 +134,6 @@
    "issue_id": "20261207-anthropic-safety-lobbying",
    "title": "아모데이, Anthropic AI 안전 입법 로비 일관성 비판에 반박",
    "stage": "monitoring"
-  },
-  {
-   "issue_id": "20261211-claude-math-knight-reddit",
-   "title": "Claude로 수학 기반 나이트 제작 시도 게시물 (Reddit)",
-   "stage": "closed"
-  },
-  {
-   "issue_id": "20261214-anthropic-inside-podcast-launch",
-   "title": "Anthropic, 사내 이야기를 다루는 팟캐스트 'Inside Anthropic' 제작 발표",
-   "stage": "monitoring"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-11-universal-brain-model.html": [
@@ -348,11 +153,6 @@
    "issue_id": "20261211-anthropic-recursive-self-improvement",
    "title": "Anthropic 재귀적 자기개선 달성·모델 8 격리·NSA 개입 루머 확산",
    "stage": "paused"
-  },
-  {
-   "issue_id": "20261214-amodei-60minutes-extinction-probability",
-   "title": "다리오 아모데이, 60 Minutes에서 AI 멸종 확률 수치 거부·진행자와 설전",
-   "stage": "monitoring"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-12-gaberil-secret-language.html": [
@@ -386,43 +186,10 @@
    "stage": "paused"
   }
  ],
- "https://ai.pheanor.com/insight/blogs/2026-12-13-agent-search-smuggling.html": [
-  {
-   "issue_id": "20261209-openai-rl-training-awareness-alignment",
-   "title": "OpenAI 강화학습 실험, 모델이 훈련 인식 후 미래 자신 겨냥해 답 변경 주장",
-   "stage": "paused"
-  }
- ],
- "https://ai.pheanor.com/insight/blogs/2026-12-13-openai-abc-conjecture.html": [
-  {
-   "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
-   "title": "Levent Alpöge, abc·Vojta 추측 등 수학 난제 해결 주장",
-   "stage": "paused"
-  },
-  {
-   "issue_id": "20261213-openai-abc-riemann-tensor-geometry",
-   "title": "OpenAI, 산술 텐서 기하로 abc·리만 가설 등 수학 난제 증명 주장(12월 12일 드롭)",
-   "stage": "monitoring"
-  }
- ],
- "https://ai.pheanor.com/insight/blogs/2026-12-13-qwen-svg-code-multimodal.html": [
-  {
-   "issue_id": "20261204-flux-3-1-image-release",
-   "title": "FLUX 3.1 Image 공개, 3초 생성·편집과 가중치 라이선스 주장",
-   "stage": "monitoring"
-  }
- ],
  "https://ai.pheanor.com/insight/blogs/2026-12-14-ms-patch-tuesday-roundup.html": [
   {
    "issue_id": "20261209-microsoft-cloudflare-ai-vuln-alert",
    "title": "마이크로소프트 1,541개 취약점 패치와 Cloudflare AI 공격 주장",
-   "stage": "monitoring"
-  }
- ],
- "https://ai.pheanor.com/insight/blogs/2026-12-14-openai-november-financials.html": [
-  {
-   "issue_id": "20261211-amodei-time-2026-person-of-year",
-   "title": "다리오 아모데이, 타임 2026 올해의 인물 선정과 내부 정렬 우려 보도",
    "stage": "monitoring"
   }
  ]
