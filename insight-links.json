@@ -106,7 +106,7 @@
  "https://ai.pheanor.com/insight/blogs/2026-12-09-microsoft-ai-safety-whitepaper.html": [
   {
    "issue_id": "20261209-microsoft-brad-smith-ai-regulation-kyc",
-   "title": "마이크로소프트 브래드 스미스, 프론티어 AI 출시 중단 권한과 컴퓨트 KYC 입법 촉구 주장",
+   "title": "브래드 스미스, AI 출시 중단 권한과 컴퓨트 KYC 입법 촉구",
    "stage": "monitoring"
   },
   {
@@ -177,7 +177,7 @@
  "https://ai.pheanor.com/insight/blogs/2026-12-12-trace-act-open-weights.html": [
   {
    "issue_id": "20261209-microsoft-brad-smith-ai-regulation-kyc",
-   "title": "마이크로소프트 브래드 스미스, 프론티어 AI 출시 중단 권한과 컴퓨트 KYC 입법 촉구 주장",
+   "title": "브래드 스미스, AI 출시 중단 권한과 컴퓨트 KYC 입법 촉구",
    "stage": "monitoring"
   },
   {
@@ -189,7 +189,7 @@
  "https://ai.pheanor.com/insight/blogs/2026-12-14-ms-patch-tuesday-roundup.html": [
   {
    "issue_id": "20261209-microsoft-cloudflare-ai-vuln-alert",
-   "title": "마이크로소프트 1,541개 취약점 패치와 Cloudflare AI 공격 주장",
+   "title": "마이크로소프트 1,541개 패치와 Cloudflare AI 공격 주장",
    "stage": "monitoring"
   }
  ]
