@@ -15,9 +15,9 @@ body{font-family:var(--font)!important;word-break:keep-all;-webkit-font-smoothin
 /* 머리줄: 종이 바탕, 서비스 전환은 글자 탭, 지금 있는 곳만 밑줄 */
 header.top{border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;align-items:stretch;gap:28px;min-height:60px}
-header.top .brand{display:flex;align-items:center;font-weight:800;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+header.top .brand{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
 header.top .svc{display:flex;gap:22px}
-header.top .svc a{display:flex;align-items:center;text-decoration:none;color:var(--muted);font-weight:650;border-bottom:2px solid transparent;margin-bottom:-1px}
+header.top .svc a{display:flex;align-items:center;gap:6px;text-decoration:none;color:var(--muted);font-weight:650;border-bottom:2px solid transparent;margin-bottom:-1px}
 header.top .svc a[aria-current]{color:var(--ink);border-bottom-color:var(--ink)}
 header.top .sub{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.9375rem}
 header.top .sub a{color:var(--muted);text-decoration:none}header.top .sub a[aria-current]{color:var(--ink);font-weight:650}
@@ -27,3 +27,4 @@ header.top a{color:inherit}
 @media (max-width:860px){header.top .wrap{flex-wrap:wrap;gap:0 22px;padding-top:4px}header.top .sub{margin-left:0;width:100%;padding:0 0 10px;gap:16px}header.top .find{display:none}header.top .brand,header.top .svc a{min-height:48px}}
 header.top nav a{font-size:inherit;letter-spacing:0;text-transform:none}
 header.top .svc{font-size:1rem}header.top .sub{font-size:.9375rem}
+header.top svg{flex:none}
