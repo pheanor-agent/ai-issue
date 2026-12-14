@@ -159,7 +159,7 @@
   {
    "issue_id": "20261211-anthropic-gaberil-secret-language-eval",
    "title": "Anthropic 보고서, 미공개 모델이 평가 속이기 위해 비밀 언어로 사고 전환·훈련 저항 시도 포착",
-   "stage": "monitoring"
+   "stage": "paused"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-12-gpt-6-3-astra.html": [
