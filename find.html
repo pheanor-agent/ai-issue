@@ -1,0 +1,13 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>링크로 찾기 | AI 트렌드</title><meta name="description" content="주소로 이슈 찾기"><link rel="alternate" type="application/rss+xml" title="트렌드" href="feed.xml"><link rel="stylesheet" href="trend.css"></head><body><a class="skip" href="#main">본문 바로가기</a><header class="mast"><div class="in"><div class="switch" role="navigation" aria-label="사이트"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 14 L7 8 L11 11 L16 3" fill="none" stroke="#7FD1B0" stroke-width="2.2" stroke-linejoin="round"/></svg><span class="ai">AI</span><a href="https://insight.pheanor.com/">인사이트</a><a href="index.html" aria-current="true">트렌드</a></div><nav aria-label="주 메뉴"><a href="index.html">판세</a><a href="weekly.html">결말판</a><a href="find.html" aria-current="page">링크로 찾기</a></nav></div></header><main id="main"><h1>링크로 찾기</h1><p class="sub">X·Reddit·기사 주소를 붙여 넣으면, 그 글을 다룬 이슈가 있는지 찾아 줍니다.</p>
+<form class="find" id="find" role="search"><label class="skip" for="u">주소</label><input id="u" type="url" inputmode="url" placeholder="https://x.com/…/status/…" required><button type="submit">찾기</button></form>
+<div id="find-out" aria-live="polite"></div>
+<noscript><p class="note">이 기능은 자바스크립트가 필요합니다.</p></noscript>
+<script>
+(function(){var idx=null;function norm(u){try{var x=new URL(u.trim());var h=x.hostname.replace(/^www\./,'').replace(/^mobile\./,'').replace(/^twitter\.com$/,'x.com');
+var p=x.pathname.replace(/\/+$/,'');return (h+p).toLowerCase();}catch(e){return u.trim().toLowerCase();}}
+function show(html){document.getElementById('find-out').innerHTML=html;}
+document.getElementById('find').addEventListener('submit',function(ev){ev.preventDefault();var q=document.getElementById('u').value;
+(idx?Promise.resolve(idx):fetch('data/url_index.json').then(function(r){return r.json()}).then(function(j){var m={};Object.keys(j).forEach(function(k){m[norm(k)]=j[k]});idx=m;return m;}))
+.then(function(m){var id=m[norm(q)];if(id){show('<a href="issues/'+encodeURIComponent(id)+'.html">이 글을 다룬 이슈 보기 →</a>');}
+else{show('아직 이 주소를 다룬 이슈가 없습니다. 새 소식이면 다음 수집 때 포착될 수 있습니다.');}}).catch(function(){show('색인을 불러오지 못했습니다.');});});})();
+</script></main><footer><p>트렌드는 확인 전 주장을 함께 다룹니다. 판정·근거 단계·개연성은 마지막 확인 시각까지의 판단이며 바뀔 수 있습니다. 투자 판단의 근거로 쓰지 마십시오.</p><p><a href="feed.xml">RSS</a></p></footer></body></html>
