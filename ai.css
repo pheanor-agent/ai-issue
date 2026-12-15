@@ -145,3 +145,48 @@ aside h2{font-size:1.125rem}
 /* 지금 도는 이야기: 묶음 제목의 개수, 작은 줄의 시작·새 소식 시각 */
 h2 .n{font-weight:500;color:var(--muted);font-size:.875em;margin-left:4px}
 .rows.small .t{display:block;font-size:.8125rem;color:var(--muted);margin-top:2px}
+/* 이슈 첫 화면: 단계 띠와 카드 시간 띠(JOB-6269). 점 하나 = 소식 하나, 모양으로 단계(공식 채움 · 보도 회색 · 정황/소문 빈 고리). */
+.band{padding-top:28px}
+.band>h2{display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin:0}
+.band>h2 small{font-size:.875rem;font-weight:500;color:var(--muted)}
+.cards{list-style:none;margin:0;padding:0}
+.card{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:8px 32px;padding:18px 0;border-bottom:1px solid var(--line-soft)}
+.card h3{font-size:1.125rem;font-weight:700;line-height:1.45;margin:0}
+.card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline}
+.card .new{margin:6px 0 0;font-size:.9375rem;line-height:1.6}
+.card .new b{font-weight:650;margin-right:6px;font-variant-numeric:tabular-nums}
+.card .sub{margin:6px 0 0;font-size:.8125rem;color:var(--muted)}
+.card .sub a{color:inherit}
+.card .vd{font-size:.8125rem;font-weight:650;margin-left:8px}
+.strip{position:relative;height:44px;align-self:start;margin-top:4px}
+.strip .ax{position:absolute;left:0;right:0;top:14px;border-top:1px solid var(--line)}
+.strip i{position:absolute;top:9px;width:10px;height:10px;margin-left:-5px;border-radius:50%;box-sizing:border-box}
+.strip i.A{background:var(--ink)}
+.strip i.B{background:var(--line-strong)}
+.strip i.C{background:var(--bg);border:2px solid var(--line-strong)}
+.strip i.last{width:14px;height:14px;top:7px;margin-left:-7px;outline:2px solid var(--bg)}
+.strip i.x{background:var(--stop);border:0}
+.strip span{position:absolute;top:26px;font-size:.75rem;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.strip span.r{right:0}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.8125rem;color:var(--muted);margin:10px 0 0}
+.key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px;box-sizing:border-box}
+.key i.A{background:var(--ink)}.key i.B{background:var(--line-strong)}.key i.C{border:2px solid var(--line-strong)}
+.fold{margin:0;padding:0 0 4px}
+.fold summary{cursor:pointer;padding:12px 0;font-size:.9375rem;font-weight:650;color:var(--link)}
+/* 이슈 화면: 같은 줄기, 인사이트가 정리한 구간 */
+.thread{margin:16px 0 0;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:.9375rem}
+.thread b{font-weight:700;margin-right:8px}
+.thread a{margin-right:14px}
+.node{display:block;margin:0;padding:14px 16px;border-left:4px solid var(--ink);background:var(--surface-2);text-decoration:none}
+.node small{display:block;font-size:.8125rem;color:var(--muted)}
+.node strong{display:block;font-weight:700;line-height:1.5;margin-top:2px}
+.node:hover strong{text-decoration:underline}
+.tl li.nd{display:block;padding:12px 0}
+.tl .bas{color:var(--muted);font-size:.75rem;margin-left:4px}
+.tl .ex{font-size:.8125rem;margin-left:6px;white-space:nowrap}
+.expl{list-style:none;margin:0 0 12px;padding:0}
+.expl li{padding:6px 0;font-size:.9375rem}.expl small{color:var(--muted);margin-right:8px}
+@media (max-width:860px){
+ .card{grid-template-columns:1fr}
+ .strip{order:-1;margin:0}
+}
