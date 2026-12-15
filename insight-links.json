@@ -34,7 +34,7 @@
   {
    "issue_id": "20261211-dgx-spark-qwen-inference-leaderboard",
    "title": "DGX Spark에서 Qwen4-35B-A3B 속도 1.8배 경신 보도",
-   "stage": "monitoring"
+   "stage": "paused"
   },
   {
    "issue_id": "20261214-qwen4-finetune-vs-qfn-rumor",
@@ -145,7 +145,7 @@
   {
    "issue_id": "20261211-meta-universal-brain-model",
    "title": "Meta, 범용 뇌 모델 UBM 오픈소스 공개 발표",
-   "stage": "monitoring"
+   "stage": "paused"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-12-ai-capabilities-acceleration.html": [
