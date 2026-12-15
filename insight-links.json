@@ -49,6 +49,11 @@
    "stage": "monitoring"
   },
   {
+   "issue_id": "20261207-openai-poincare-conjecture-claim",
+   "title": "OpenAI, AI로 푸앵카레 추측 반증 발표",
+   "stage": "monitoring"
+  },
+  {
    "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
    "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
    "stage": "monitoring"
