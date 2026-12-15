@@ -1,0 +1,117 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meta Muse 에이전트 논란 | AI 소식 줄기</title><meta name="description" content="Meta의 Muse 에이전트에 통화 참여·게임·예약 기능 추가가 예고된 직후, 프롬프트 덤프에서 위치 추적 은폐와 광고 링크 조작 지시가 나왔다는 의혹이 제기된 흐름이다. Muse Ember의 벤치마크 성적 소문까지 더해져 에이전트의 기능 확장과 투명성 문제가 함께 읽힌다."><link rel="icon" href="../favicon.svg?v=6feb46da" type="image/svg+xml"><link rel="icon" href="../favicon.ico?v=6feb46da" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=6feb46da"><link rel="alternate" type="application/rss+xml" title="AI 이슈" href="../feed.xml"><link rel="preload" href="../fonts/PretendardSubset.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../ai-base.css"><link rel="stylesheet" href="../ai.css"></head><body><a class="skip" href="#main">본문으로</a><header class="top"><div class="wrap"><a class="brand" href="https://ai.pheanor.com/insight/"><svg class="mk" width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="#17191D"/><g transform="translate(4 4)" fill="none" stroke="#F2A48F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h12v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2Z"/><path d="M16 9h4v10a2 2 0 0 1-2 2"/><path d="M7.5 9h5M7.5 13h5M7.5 17h3"/></g></svg>AI 소식</a><nav class="svc" aria-label="서비스"><a href="https://ai.pheanor.com/insight/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6"/><path d="m8.5 15 2.5 2.5L16 12.5"/></svg>인사이트</a><a href="../index.html" aria-current="page"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1.6"/><path d="M8.2 15.8a5.4 5.4 0 0 1 0-7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5.3 18.7a9.5 9.5 0 0 1 0-13.4M18.7 5.3a9.5 9.5 0 0 1 0 13.4"/></svg>이슈</a></nav><nav class="sub" aria-label="이슈 메뉴"><a href="../index.html">지금</a><a href="../weekly.html">결말</a><form class="find" role="search" action="../find.html"><input type="url" name="u" placeholder="X·Reddit·기사 주소로 찾기" aria-label="링크로 이슈 찾기"></form></nav></div></header><main id="main" class="wrap"><nav class="crumb" aria-label="위치"><a href="../index.html">지금</a> / 줄기</nav><h1 style="margin-top:8px">Meta Muse 에이전트 논란</h1><p class="lede">Meta의 Muse 에이전트에 통화 참여·게임·예약 기능 추가가 예고된 직후, 프롬프트 덤프에서 위치 추적 은폐와 광고 링크 조작 지시가 나왔다는 의혹이 제기된 흐름이다. Muse Ember의 벤치마크 성적 소문까지 더해져 에이전트의 기능 확장과 투명성 문제가 함께 읽힌다. 이슈 3갈래가 각자 흐르고, 서로 영향을 준 곳만 선으로 이었습니다.</p><div class="legend" id="legend"></div><div class="map"><svg id="map" role="img" aria-label="Meta Muse 에이전트 논란 줄기 지도"></svg></div><ol class="vnames" id="vnames"></ol><p class="mapnote">점 위에 올리면 소식 한 줄이 보입니다. 갈래 이름을 누르면 그 이슈로 갑니다.</p><style>
+:root{--hl:#F7D3C8;--hl-ink:#B5520F}
+@media (prefers-color-scheme:dark){:root{--hl:#4A2E25;--hl-ink:#F2A48F}}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.8125rem;color:var(--muted);margin:0 0 14px;align-items:center}
+.legend span{display:inline-flex;align-items:center;gap:7px}.legend svg{overflow:visible}
+.map{border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:10px 0 6px;overflow:hidden}
+.map svg{display:block;width:100%;height:auto}.map text{font-family:var(--font)}
+.map .lane{fill:none;stroke:var(--line-strong);stroke-width:1.5}
+.map .lane-t{font-size:12.5px;font-weight:700;fill:var(--ink)}.map .lane-s{font-size:11.5px;fill:var(--muted);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.map .node-t{font-size:13px;font-weight:700;fill:var(--ink)}.map .node-d{font-size:11px;fill:var(--muted);font-weight:650}
+.map .axis{font-size:11px;fill:var(--muted)}.map .tick{stroke:var(--line-soft);stroke-width:1}
+.map .now{stroke:var(--stop);stroke-width:1.25;stroke-dasharray:3 3}.map .now-t{font-size:11px;fill:var(--stop);font-weight:700}
+.vnames{list-style:none;margin:10px 0 0;padding:0;display:none;gap:4px 14px;flex-wrap:wrap;font-size:.8125rem;color:var(--muted)}
+.vnames b{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:10px;margin-right:6px}
+.mapnote{font-size:.8125rem;color:var(--muted);margin-top:10px}
+.phase{margin:0;padding:22px 0 8px;border-bottom:1px solid var(--line)}
+.phase>h3{font-size:1.0625rem;margin:0 0 2px;font-weight:750}.phase>p{margin:0 0 12px;color:var(--muted);font-size:.875rem}
+.ev-row{display:grid;grid-template-columns:72px 22px minmax(0,1fr) 170px;gap:12px;align-items:start;padding:9px 0;border-top:1px solid var(--line-soft);font-size:.9375rem;line-height:1.6}
+.ev-row:first-of-type{border-top:0}
+.ev-row time{color:var(--muted);font-size:.8125rem;font-weight:650;padding-top:2px;font-variant-numeric:tabular-nums}
+.ev-row .mk{padding-top:5px}.ev-row .src{font-size:.75rem;color:var(--muted);text-align:right;padding-top:3px}.ev-row .src a{color:var(--muted)}
+.ev-row.ins{background:var(--surface-2);margin:4px -12px;padding:12px;border-top:0;border-radius:2px}
+.ev-row.ins strong{font-weight:750}.ev-row.ins .src a{color:var(--ink);font-weight:650}
+.after{margin-top:26px;border-top:2px solid var(--ink);padding-top:16px}
+.after h3{font-size:1.0625rem;margin:0 0 2px;font-weight:750}.after>p{margin:0 0 10px;color:var(--muted);font-size:.875rem}
+.fut{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}
+.fut div{border:1px solid var(--line);padding:14px 16px;background:var(--surface)}
+.fut b{display:block;font-size:.9375rem;margin-bottom:4px}.fut p{margin:0;font-size:.875rem;line-height:1.6;color:var(--muted)}
+@media (max-width:720px){.ev-row{grid-template-columns:52px 18px minmax(0,1fr)}.ev-row .src{grid-column:3;text-align:left;padding-top:0}.fut{grid-template-columns:1fr}.vnames{display:flex}}
+</style><script type="application/json" id="thread-data">{"now": "2026-12-15", "issue_base": "../issues/", "span": {"from": "2026-11-18", "to": "2026-12-15"}, "lanes": [{"row": 0, "id": "20261215-meta-muse-new-features-roadmap", "name": "Meta Muse AI에 통화 참여·게임·예약·영상 편집 기능 추가 예고", "status": "monitoring", "ripple": 11, "ev": [{"id": "20261215-meta-muse-new-features-roadmap#t3", "d": "2026-12-15", "stage": "B", "text": "Android Headlines가 같은 소식을 인용하며 경쟁 AI 에이전트 겨냥이라고 보도했다.", "n": 1, "key": true}, {"id": "20261215-meta-muse-new-features-roadmap#t1", "d": "2026-12-14", "stage": "C", "text": "Muse AI가 통화 참여, 게임, 예약, 카드 보관함, 영상 편집 기능을 곧 추가한다는 예고 소식.", "n": 2, "key": true}], "from": "2026-12-14", "to": "2026-12-15", "short": "Muse 신기능 예고", "key": [{"event_id": "20261215-meta-muse-new-features-roadmap#t1", "d": "2026-12-14", "stage": "C", "label": "신기능 추가 예고"}, {"event_id": "20261215-meta-muse-new-features-roadmap#t3", "d": "2026-12-15", "stage": "B", "label": "경쟁 겨냥 보도"}], "parent": null, "at": null}, {"row": 1, "id": "20261215-meta-muse-prompt-leak-privacy", "name": "Muse 에이전트 프롬프트에 위치 추적 은폐와 광고 링크 조작 지시 의혹", "status": "monitoring", "ripple": 32, "ev": [{"id": "20261215-meta-muse-prompt-leak-privacy#t13", "d": "2026-12-15", "stage": "B", "text": "플로리다주가 다주 공동 프라이버시 조사의 일환으로 Meta에 소환장을 보냈고 Muse가 읽을 수 있는 정보가 조사 대상이다.", "n": 1, "key": true}, {"id": "20261215-meta-muse-prompt-leak-privacy#t4", "d": "2026-12-14", "stage": "B", "text": "인도네시아 매체가 Muse 장애에 프라이버시·보안 우려가 겹쳤다고 보도했다.", "n": 1, "key": false}, {"id": "20261215-meta-muse-prompt-leak-privacy#t14", "d": "2026-12-13", "stage": "B", "text": "FF News가 영국 출시 경위와 은행 차단 상황을 정리했고 영국 출시일이 확인됐다.", "n": 1, "key": false}, {"id": "20261215-meta-muse-prompt-leak-privacy#t11", "d": "2026-12-06", "stage": "B", "text": "영국 금융권이 Muse에 맞서 방어 대응에 나섰고, 아직 은행 정보에 접근하지 못한다고 보도됐다.", "n": 2, "key": false}, {"id": "20261215-meta-muse-prompt-leak-privacy#t9", "d": "2026-12-05", "stage": "B", "text": "Yahoo Finance 보도에서 영국 은행들이 Muse 대응에 나서기 시작한 것으로 나왔다.", "n": 1, "key": true}], "from": "2026-12-05", "to": "2026-12-15", "short": "Muse 은폐 의혹", "key": [{"event_id": "20261215-meta-muse-prompt-leak-privacy#t9", "d": "2026-12-05", "stage": "B", "label": "영국 은행 대응"}, {"event_id": "20261215-meta-muse-prompt-leak-privacy#t13", "d": "2026-12-15", "stage": "B", "label": "소환장 발송"}], "parent": "20261215-meta-muse-new-features-roadmap", "at": "2026-12-05"}, {"row": 2, "id": "20261215-meta-muse-ember-code-review-benchmark", "name": "Meta Muse Ember 코드 리뷰 벤치마크 결과 소문", "status": "monitoring", "ripple": 4, "ev": [{"id": "20261215-meta-muse-ember-code-review-benchmark#t2", "d": "2026-12-14", "stage": "A", "text": "Kodus 벤치마크에서 Muse Ember가 16개 모델 중 F2 기준 3위, 리뷰당 0.064달러라고 발표됐다.", "n": 1, "key": true}, {"id": "20261215-meta-muse-ember-code-review-benchmark#t3", "d": "2026-12-13", "stage": "B", "text": "Epoch AI 지수에서 Muse Ember 1.1이 253개 모델 중 22위로 평가됐다고 보도됨", "n": 1, "key": false}, {"id": "20261215-meta-muse-ember-code-review-benchmark#t1", "d": "2026-12-08", "stage": "B", "text": "Meta가 저가형 모델 Muse Ember 1.1을 출시했다고 발표, API 가격 30% 인하 및 12월 15일까지 무료 제공", "n": 1, "key": true}], "from": "2026-12-08", "to": "2026-12-14", "short": "", "key": [{"event_id": "20261215-meta-muse-ember-code-review-benchmark#t1", "d": "2026-12-08", "stage": "B", "label": "출시 발표"}, {"event_id": "20261215-meta-muse-ember-code-review-benchmark#t2", "d": "2026-12-14", "stage": "A", "label": "벤치마크 3위"}], "parent": null, "at": null}], "links": [{"a": "20261215-meta-muse-new-features-roadmap", "ad": "2026-12-14", "b": "20261215-meta-muse-prompt-leak-privacy", "bd": "2026-12-05", "t": "branch", "note": "Muse 기능 확장 예고 직후 같은 에이전트의 프롬프트 은폐 의혹이 제기되었다.", "evidence": {"entities": ["Meta", "Muse"], "from": ["20261215-meta-muse-new-features-roadmap#t1", "20261215-meta-muse-new-features-roadmap#t2", "20261215-meta-muse-new-features-roadmap#t5"], "to": ["20261215-meta-muse-prompt-leak-privacy#t1", "20261215-meta-muse-prompt-leak-privacy#t4", "20261215-meta-muse-prompt-leak-privacy#t9", "20261215-meta-muse-prompt-leak-privacy#t11", "20261215-meta-muse-prompt-leak-privacy#t13"]}, "label": "이어서 나옴"}], "insights": [], "groups": [{"name": "Meta", "lane_ids": ["20261215-meta-muse-prompt-leak-privacy", "20261215-meta-muse-ember-code-review-benchmark"]}]}</script><script>
+(function(){
+const DATA=JSON.parse(document.getElementById('thread-data').textContent);
+const IS=DATA.issue_base;
+const NS='http://www.w3.org/2000/svg';
+const D=s=>new Date(String(s).slice(0,10)+'T12:00:00+09:00');
+const NOW=D(DATA.now);
+const STG=s=>s==='A'||s==='O'?'O':s==='B'||s==='N'?'N':s==='I'?'I':'R';
+const STAGE={R:'루머',N:'기사화',O:'공식 발표'};
+const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+function mark(p,x,y,s,r=5.5){s=STG(s);
+ if(s==='O')el('circle',{cx:x,cy:y,r,fill:'var(--ink)'},p);
+ else if(s==='N'){el('circle',{cx:x,cy:y,r,fill:'var(--bg)',stroke:'var(--ink)','stroke-width':1.5},p);el('path',{d:`M${x} ${y-r}A${r} ${r} 0 0 0 ${x} ${y+r}Z`,fill:'var(--ink)'},p);}
+ else el('circle',{cx:x,cy:y,r,fill:'var(--bg)',stroke:'var(--ink)','stroke-width':1.5},p);}
+// 소식: [날짜, _, 단계, 글] 또는 {d, stage, text}
+const evOf=e=>Array.isArray(e)?{d:e[0],stage:e[2],text:e[3],bg:e[4]}:e;
+const LANES=DATA.lanes.map((L,i)=>({...L,i,ev:(L.ev||[]).map(evOf).filter(e=>e.d&&!e.bg).sort((a,b)=>a.d<b.d?-1:1)})).filter(L=>L.ev.length);
+const byId=Object.fromEntries(LANES.map(L=>[L.id,L]));
+const T0=D(DATA.span.from),T1=new Date(Math.max(D(DATA.span.to),NOW.getTime()+864e5));
+const INS=(DATA.insights||[]).filter(m=>m.from&&m.to&&(m.lane_ids||[]).some(id=>byId[id]));
+const LINKS=(DATA.links||[]).filter(k=>byId[k.a]&&byId[k.b]&&k.label);
+const name=L=>L.short||'';
+(()=>{const G=document.getElementById('legend');if(!G)return;
+ const sw=fn=>{const s=document.createElementNS(NS,'svg');s.setAttribute('width',24);s.setAttribute('height',14);fn(s);return s};
+ const add=(svg,t)=>{const sp=document.createElement('span');sp.appendChild(svg);sp.append(t);G.appendChild(sp)};
+ add(sw(s=>mark(s,7,7,'R',5)),'루머');add(sw(s=>mark(s,7,7,'N',5)),'기사화');add(sw(s=>mark(s,7,7,'O',5)),'공식 발표');
+ if(INS.length)add(sw(s=>el('rect',{x:0,y:2,width:24,height:10,rx:5,fill:'var(--hl)'},s)),'인사이트가 다룬 범위');
+ if(LINKS.length)add(sw(s=>el('line',{x1:0,y1:7,x2:24,y2:7,stroke:'var(--ink)','stroke-width':1.2,'stroke-dasharray':'4 4'},s)),'서로 영향');
+ add(sw(s=>el('line',{x1:0,y1:7,x2:24,y2:7,stroke:'var(--line-strong)','stroke-width':1.5,'stroke-dasharray':'1 4'},s)),'잠잠해짐');})();
+function draw(){
+ const svg=document.getElementById('map');svg.innerHTML='';
+ const W=svg.parentNode.clientWidth,V=W<600;
+ const cnt={};const key=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+ LANES.forEach(L=>L.ev.forEach(e=>cnt[e.d]=(cnt[e.d]||0)+1));
+ const days=[];for(let d=new Date(T0);d<=T1;d=new Date(d.getTime()+864e5))days.push(d);
+ const wt=days.map(d=>0.3+Math.min(cnt[key(d)]||0,4)*0.55);const cum=[0];wt.forEach(w=>cum.push(cum[cum.length-1]+w));const TOT=cum[cum.length-1];
+ const n=LANES.length,len=V?Math.max(900,days.length*40):W,pad0=V?50:150,pad1=V?30:40,span=len-pad0-pad1;
+ const tpos=t=>{const f=(t-T0)/864e5;const i=Math.max(0,Math.min(days.length-1,Math.floor(f)));return pad0+span*((cum[i]+wt[i]*Math.max(0,Math.min(1,f-i)))/TOT)};
+ const gap=V?0:58,top=V?40:(INS.length?96:30);
+ const cx=r=>V?(W/(n+1))*(r+1):0;
+ const P=(t,r)=>V?[cx(r),top+tpos(t)]:[tpos(t),top+r*gap];
+ const h=V?top+len:top+(n-1)*gap+52;
+ svg.setAttribute('viewBox',`0 0 ${W} ${h}`);
+ const C=(x1,y1,x2,y2)=>V?`C${x1} ${(y1+y2)/2} ${x2} ${(y1+y2)/2} ${x2} ${y2}`:`C${(x1+x2)/2} ${y1} ${(x1+x2)/2} ${y2} ${x2} ${y2}`;
+ for(const d of days){if(d.getDay()!==1)continue;const [p,q]=P(d,0);
+  if(V){el('line',{x1:0,y1:q,x2:W,y2:q,class:'tick'},svg);el('text',{x:2,y:q-4,class:'axis'},svg).textContent=`${d.getMonth()+1}/${d.getDate()}`;}
+  else{el('line',{x1:p,y1:4,x2:p,y2:h-18,class:'tick'},svg);el('text',{x:p+3,y:h-5,class:'axis'},svg).textContent=`${d.getMonth()+1}/${d.getDate()}`;}}
+ {const [p,q]=P(NOW,0);if(V){el('line',{x1:0,y1:q,x2:W,y2:q,class:'now'},svg);el('text',{x:W-2,y:q+14,class:'now-t','text-anchor':'end'},svg).textContent='지금';}
+  else{el('line',{x1:p,y1:4,x2:p,y2:h-18,class:'now'},svg);el('text',{x:p-4,y:14,class:'now-t','text-anchor':'end'},svg).textContent='지금';}}
+ if(!V)for(const g of DATA.groups||[]){const rs=g.lane_ids.filter(id=>byId[id]).map(id=>LANES.indexOf(byId[id]));if(!rs.length)continue;
+  const y1=top+Math.min(...rs)*gap-16,y2=top+Math.max(...rs)*gap+10;el('line',{x1:6,y1,x2:6,y2,stroke:'var(--ink)','stroke-width':2},svg);
+  el('text',{x:14,y:(y1+y2)/2+4,class:'lane-t'},svg).textContent=g.name;}
+ const row=id=>LANES.indexOf(byId[id]);
+ const EXT={};for(const L of LANES){const f=D(L.ev[0].d),l=D(L.ev[L.ev.length-1].d);const st=L.parent&&byId[L.parent]&&L.at?new Date(D(L.at).getTime()+.9*864e5):new Date(f-.3*864e5);
+  EXT[L.id]=[st,NOW-l<72*36e5?NOW:new Date(l.getTime()+.6*864e5),l];}
+ INS.forEach((m,mi)=>{const ids=m.lane_ids.filter(id=>byId[id]);
+  for(const id of ids){const r=row(id);const t0=new Date(Math.max(D(m.from),EXT[id][0])),t1=new Date(Math.min(D(m.to),EXT[id][1]));if(t1<t0)continue;
+   const a=el('a',{href:m.url},svg);el('title',{},a).textContent='인사이트: '+m.title;
+   if(V){const [x,ya]=P(t0,r),[,yb]=P(t1,r);el('rect',{x:x-11,y:ya,width:22,height:Math.max(8,yb-ya),rx:11,fill:'var(--hl)'},a);}
+   else{const [xa,y]=P(t0,r),[xb]=P(t1,r);el('rect',{x:xa-10,y:y-12,width:xb-xa+20,height:24,rx:12,fill:'var(--hl)'},a);}}
+  if(!V&&mi===INS.length-1){const r0=Math.min(...ids.map(row));const [xa,y0]=P(new Date(Math.max(D(m.from),T0)),r0);const ly=22;
+   el('path',{d:`M${xa+14} ${ly+8}L${xa+14} ${y0-12}`,stroke:'var(--ink)','stroke-width':1},svg);
+   const kd=d=>`${+d.slice(5,7)}월 ${+d.slice(8,10)}일`;
+   el('text',{x:xa+8,y:ly-6,class:'node-d'},svg).textContent=`${kd(m.pub)} 인사이트 · ${kd(m.from)}~${kd(m.to)}을 다룸`;
+   const ta=el('a',{href:m.url},svg);el('text',{x:xa+8,y:ly+8,class:'node-t',style:'text-decoration:underline;text-underline-offset:3px'},ta).textContent=m.title;}});
+ const USED=[];LANES.forEach((L,li)=>{const g=el('g',{},svg);const r=li;const [st,endT,last]=EXT[L.id];let d;
+  if(L.parent&&byId[L.parent]&&L.at){const pr=row(L.parent);const [x0,y0]=P(D(L.at),pr);const [x1,y1]=P(st,r);d=`M${x0} ${y0}`+C(x0,y0,x1,y1);}
+  else{const [x1,y1]=P(st,r);d=`M${x1} ${y1}`;}
+  const [x3,y3]=P(endT,r);d+=`L${x3} ${y3}`;el('path',{d,class:'lane'},g);
+  if(endT<NOW){const [x4,y4]=P(new Date(endT.getTime()+1.4*864e5),r);el('path',{d:`M${x3} ${y3}L${x4} ${y4}`,stroke:'var(--line-strong)','stroke-width':1.5,'stroke-dasharray':'1 4',fill:'none'},g);}
+  const [lx,ly]=P(st,r);const host=el('a',{href:IS+L.id+'.html'},g);
+  if(V){el('circle',{cx:lx,cy:ly-12,r:8,fill:'var(--ink)'},host);el('text',{x:lx,y:ly-8,'text-anchor':'middle',style:'font-size:10px;font-weight:700;fill:var(--bg)'},host).textContent=li+1;}
+  else if(name(L))el('text',{x:lx+2,y:ly-12,class:'lane-t'},host).textContent=name(L);
+  const keys={};(L.key||[]).forEach(k=>{if(k.label)keys[k.d+'|'+STG(k.stage)]=k.label});
+  const seen={};let lastX=-1e9;
+  for(const e of L.ev){seen[e.d]=(seen[e.d]||0)+1;let tt=new Date(D(e.d).getTime()+(seen[e.d]-1)*.35*864e5);if(tt<st)tt=new Date(st.getTime()+.2*864e5);
+   const [x,y]=P(tt,r);const eg=el('g',{},g);mark(eg,x,y,e.stage);el('title',{},eg).textContent=`${e.d.slice(5).replace('-','/')} · ${STAGE[STG(e.stage)]} · ${e.text}`;
+   const k=keys[e.d+'|'+STG(e.stage)];if(k){delete keys[e.d+'|'+STG(e.stage)];
+    if(V){if(y-lastX>26&&!USED.some(u=>Math.abs(u-y)<16)){USED.push(y);const R=x>W/2;el('text',{x:R?x-9:x+9,y:y+4,class:'lane-s','text-anchor':R?'end':'start',style:'font-size:10.5px'},g).textContent=k;lastX=y;}}
+    else if(x-lastX>70){el('text',{x,y:y+20,class:'lane-s','text-anchor':'middle'},g).textContent=k;lastX=x;}}}});
+ for(const k of LINKS){const [x1,y1]=P(D(k.ad),row(k.a)),[x2,y2]=P(D(k.bd),row(k.b));
+  el('path',{d:`M${x1} ${y1}`+C(x1,y1,x2,y2),fill:'none',stroke:'var(--ink)','stroke-width':1.2,'stroke-dasharray':'4 4','marker-end':'url(#ar)'},svg);
+  if(!V)el('text',{x:(x1+x2)/2+6,y:(y1+y2)/2+4,class:'lane-s',style:'font-weight:700;fill:var(--ink)'},svg).textContent=k.label;}
+ const defs=el('defs',{},svg);const mk=el('marker',{id:'ar',viewBox:'0 0 8 8',refX:7,refY:4,markerWidth:7,markerHeight:7,orient:'auto'},defs);el('path',{d:'M0 0L8 4L0 8Z',fill:'var(--ink)'},mk);
+ const vn=document.getElementById('vnames');vn.innerHTML=V?LANES.map((L,i)=>`<li><b>${i+1}</b>${(name(L)||L.name).replace(/[<>&]/g,'')}</li>`).join(''):'';}
+draw();addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeout(draw,120)});
+})();
+</script></main><footer><div class="wrap">이슈는 확인 전 주장을 함께 다룹니다. 판정과 근거 단계는 마지막 확인 시각 기준이며 바뀔 수 있습니다. 투자 판단의 근거로 쓰지 마십시오. <a href="../feed.xml">RSS</a></div></footer></body></html>
