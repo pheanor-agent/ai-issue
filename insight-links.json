@@ -204,5 +204,12 @@
    "title": "DeepSeek, MIT 라이선스 V4.1-Flash-1214 공개 보도",
    "stage": "monitoring"
   }
+ ],
+ "https://ai.pheanor.com/insight/blogs/2026-12-15-gemini-agent-rollout.html": [
+  {
+   "issue_id": "20261215-google-gemini-personal-proactive-agent",
+   "title": "구글, 개인화·능동형 새 Gemini 에이전트 출시 및 순차 배포 시작",
+   "stage": "monitoring"
+  }
  ]
 }
