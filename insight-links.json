@@ -1,6 +1,11 @@
 {
  "https://ai.pheanor.com/insight/blogs/2026-11-24-riemann-proof-certification.html": [
   {
+   "issue_id": "20261204-riemann-hypothesis-humans-paper",
+   "title": "올가 홀츠, 리만 가설 증명 경로 6페이지 논문 공개",
+   "stage": "monitoring"
+  },
+  {
    "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
    "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
    "stage": "monitoring"
@@ -38,6 +43,11 @@
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-06-openai-poincare-claim.html": [
+  {
+   "issue_id": "20261204-riemann-hypothesis-humans-paper",
+   "title": "올가 홀츠, 리만 가설 증명 경로 6페이지 논문 공개",
+   "stage": "monitoring"
+  },
   {
    "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
    "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
