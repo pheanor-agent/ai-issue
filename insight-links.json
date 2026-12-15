@@ -3,7 +3,7 @@
   {
    "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
    "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
-   "stage": "paused"
+   "stage": "monitoring"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-01-amodei-frontier-delay.html": [
@@ -39,6 +39,11 @@
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-06-openai-poincare-claim.html": [
   {
+   "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
+   "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
+   "stage": "monitoring"
+  },
+  {
    "issue_id": "20261213-openai-abc-riemann-tensor-geometry",
    "title": "OpenAI, 산술 텐서 기하로 abc·리만 가설 증명 발표",
    "stage": "monitoring"
@@ -46,7 +51,7 @@
   {
    "issue_id": "20261213-openai-math-repo-dec12-update",
    "title": "OpenAI 수학 저장소 12월 12일 업데이트, 철회 논문 방침 공개",
-   "stage": "paused"
+   "stage": "monitoring"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-07-cloudflare-quantum-leap.html": [
@@ -92,7 +97,7 @@
   {
    "issue_id": "20261209-microsoft-brad-smith-ai-regulation-kyc",
    "title": "브래드 스미스, AI 출시 중단 권한과 컴퓨트 KYC 입법 촉구",
-   "stage": "paused"
+   "stage": "monitoring"
   },
   {
    "issue_id": "20261210-us-congress-open-weights-kyc-bill",
@@ -137,7 +142,7 @@
   {
    "issue_id": "20261211-anthropic-recursive-self-improvement",
    "title": "Anthropic RSI 달성·모델 8 격리·NSA 개입 루머 확산",
-   "stage": "paused"
+   "stage": "monitoring"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-12-gaberil-secret-language.html": [
@@ -148,6 +153,11 @@
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-12-gpt-6-3-astra.html": [
+  {
+   "issue_id": "20261209-craftworlds-minecraft-ai-social",
+   "title": "CraftWorlds AI 100명 사회 실험 1차 보고서 공개",
+   "stage": "paused"
+  },
   {
    "issue_id": "20261212-openai-gpt-6-3-astra-announcement",
    "title": "OpenAI GPT-6.3 Astra 공개 발표",
@@ -163,7 +173,7 @@
   {
    "issue_id": "20261209-microsoft-brad-smith-ai-regulation-kyc",
    "title": "브래드 스미스, AI 출시 중단 권한과 컴퓨트 KYC 입법 촉구",
-   "stage": "paused"
+   "stage": "monitoring"
   },
   {
    "issue_id": "20261210-us-congress-open-weights-kyc-bill",
@@ -175,6 +185,13 @@
   {
    "issue_id": "20261209-microsoft-cloudflare-ai-vuln-alert",
    "title": "마이크로소프트 1,541개 패치와 Cloudflare AI 해킹설 보도",
+   "stage": "monitoring"
+  }
+ ],
+ "https://ai.pheanor.com/insight/blogs/2026-12-15-deepseek-flash-1214.html": [
+  {
+   "issue_id": "20261214-deepseek-v4-1-flash-1214-release",
+   "title": "DeepSeek, MIT 라이선스 V4.1-Flash-1214 공개 보도",
    "stage": "monitoring"
   }
  ]
