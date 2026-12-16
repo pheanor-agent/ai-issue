@@ -29,7 +29,7 @@
   {
    "issue_id": "20261204-qwen4-35b-a3b-release",
    "title": "Qwen4-35B-A3B 오픈 웨이트 공개와 로컬 셋업 문의",
-   "stage": "paused"
+   "stage": "closed"
   },
   {
    "issue_id": "20261211-dgx-spark-qwen-inference-leaderboard",
