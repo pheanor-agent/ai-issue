@@ -39,7 +39,7 @@
   {
    "issue_id": "20261214-qwen4-finetune-vs-qfn-rumor",
    "title": "Qwen4 파인튜닝으로 QFN 능가 시도 계획 소문",
-   "stage": "monitoring"
+   "stage": "paused"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-06-openai-poincare-claim.html": [
@@ -182,6 +182,11 @@
    "issue_id": "20261214-gpt63-astra-avengers-doomsday-game",
    "title": "GPT-6.3 Astra로 만든 Doomsday 테마 게임 공유",
    "stage": "closed"
+  },
+  {
+   "issue_id": "20261216-chatgpt-dot-astra-delegation-trick",
+   "title": "ChatGPT Dot 지시문 조작으로 GPT-6.3 Astra 무료 활용 꼼수 소문 확산",
+   "stage": "monitoring"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-12-trace-act-open-weights.html": [
@@ -214,6 +219,18 @@
   {
    "issue_id": "20261215-google-gemini-personal-proactive-agent",
    "title": "구글, 개인화·능동형 새 Gemini 에이전트 출시 및 순차 배포 시작",
+   "stage": "monitoring"
+  }
+ ],
+ "https://ai.pheanor.com/insight/blogs/2026-12-16-lyria-4-music.html": [
+  {
+   "issue_id": "20261210-google-ai-ultra-third-party-coding",
+   "title": "구글 AI Ultra, 서드파티 코딩 에이전트에 Gemini 4 파일럿",
+   "stage": "monitoring"
+  },
+  {
+   "issue_id": "20261216-google-lyria-4-music-model-release",
+   "title": "구글, 음악 생성 모델 Lyria 4 공개 및 Gemini API·AI Studio 제공",
    "stage": "monitoring"
   }
  ]
