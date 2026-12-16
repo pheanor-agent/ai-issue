@@ -1,149 +1,21 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>오픈 웨이트 규제 논쟁 | AI 소식 줄기</title><meta name="description" content="미국 의회가 오픈 웨이트 모델에 실명 인증(KYC)을 요구하는 법안을 발의했고, 마이크로소프트도 컴퓨트 KYC 입법을 촉구하며 무게중심이 규제 쪽으로 기울고 있다. 정부가 오픈 가중치 유통을 차단하려 한다는 소문까지 더해져 공개 생태계의 향방이 주목받고 있다."><link rel="icon" href="../favicon.svg?v=6feb46da" type="image/svg+xml"><link rel="icon" href="../favicon.ico?v=6feb46da" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=6feb46da"><link rel="alternate" type="application/rss+xml" title="AI 이슈" href="../feed.xml"><link rel="preload" href="../fonts/PretendardSubset.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../ai-base.css"><link rel="stylesheet" href="../ai.css"></head><body><a class="skip" href="#main">본문으로</a><header class="top"><div class="wrap"><a class="brand" href="https://ai.pheanor.com/insight/"><svg class="mk" width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="#17191D"/><g transform="translate(4 4)" fill="none" stroke="#F2A48F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h12v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2Z"/><path d="M16 9h4v10a2 2 0 0 1-2 2"/><path d="M7.5 9h5M7.5 13h5M7.5 17h3"/></g></svg>AI 소식</a><nav class="svc" aria-label="서비스"><a href="https://ai.pheanor.com/insight/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6"/><path d="m8.5 15 2.5 2.5L16 12.5"/></svg>인사이트</a><a href="../index.html" aria-current="page"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1.6"/><path d="M8.2 15.8a5.4 5.4 0 0 1 0-7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5.3 18.7a9.5 9.5 0 0 1 0-13.4M18.7 5.3a9.5 9.5 0 0 1 0 13.4"/></svg>이슈</a></nav><nav class="sub" aria-label="찾기"><form class="find" role="search" action="../find.html"><input type="url" name="u" placeholder="기사·X·Reddit 주소를 붙여 넣어 이슈 확인" aria-label="링크로 이슈 찾기"></form></nav></div></header><main id="main" class="wrap"><nav class="crumb" aria-label="위치"><a href="../index.html">지금</a> / 줄기</nav><h1 style="margin-top:8px">오픈 웨이트 규제 논쟁</h1><p class="lede">미국 의회가 오픈 웨이트 모델에 실명 인증(KYC)을 요구하는 법안을 발의했고, 마이크로소프트도 컴퓨트 KYC 입법을 촉구하며 무게중심이 규제 쪽으로 기울고 있다. 정부가 오픈 가중치 유통을 차단하려 한다는 소문까지 더해져 공개 생태계의 향방이 주목받고 있다. 이슈 3갈래가 각자 흐릅니다.</p><div class="legend" id="legend"></div><div class="map"><svg id="map" role="img" aria-label="오픈 웨이트 규제 논쟁 줄기 지도"></svg></div><ol class="vnames" id="vnames"></ol><p class="mapnote">점 위에 올리면 소식 한 줄이 보입니다. 갈래 이름을 누르면 그 이슈로 갑니다.</p><style>
-:root{--hl:#F7D3C8;--hl-ink:#B5520F}
-@media (prefers-color-scheme:dark){:root{--hl:#4A2E25;--hl-ink:#F2A48F}}
-.legend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.8125rem;color:var(--muted);margin:0 0 14px;align-items:center}
-.legend span{display:inline-flex;align-items:center;gap:7px}.legend svg{overflow:visible}
-.map{border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:10px 0 6px;overflow:hidden}
-.map svg{display:block;width:100%;height:auto}.map text{font-family:var(--font)}
-.map .lane{fill:none;stroke:var(--line-strong);stroke-width:1.5}
-.map .lane-t{font-size:12.5px;font-weight:700;fill:var(--ink)}.map .lane-s{font-size:11.5px;fill:var(--muted);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
-.map .node-t{font-size:13px;font-weight:700;fill:var(--ink)}.map .node-d{font-size:11px;fill:var(--muted);font-weight:650}
-.map .axis{font-size:11px;fill:var(--muted)}.map .tick{stroke:var(--line-soft);stroke-width:1}
-.map .now{stroke:var(--stop);stroke-width:1.25;stroke-dasharray:3 3}.map .now-t{font-size:11px;fill:var(--stop);font-weight:700}
-.vnames{list-style:none;margin:10px 0 0;padding:0;display:none;gap:4px 14px;flex-wrap:wrap;font-size:.8125rem;color:var(--muted)}
-.vnames b{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:10px;margin-right:6px}
-.mapnote{font-size:.8125rem;color:var(--muted);margin-top:10px}
-.phase{margin:0;padding:22px 0 8px;border-bottom:1px solid var(--line)}
-.phase>h3{font-size:1.0625rem;margin:0 0 2px;font-weight:750}.phase>p{margin:0 0 12px;color:var(--muted);font-size:.875rem}
-.ev-row{display:grid;grid-template-columns:72px 22px minmax(0,1fr) 170px;gap:12px;align-items:start;padding:9px 0;border-top:1px solid var(--line-soft);font-size:.9375rem;line-height:1.6}
-.ev-row:first-of-type{border-top:0}
-.ev-row time{color:var(--muted);font-size:.8125rem;font-weight:650;padding-top:2px;font-variant-numeric:tabular-nums}
-.ev-row .mk{padding-top:5px}.ev-row .src{font-size:.75rem;color:var(--muted);text-align:right;padding-top:3px}.ev-row .src a{color:var(--muted)}
-.ev-row.ins{background:var(--surface-2);margin:4px -12px;padding:12px;border-top:0;border-radius:2px}
-.ev-row.ins strong{font-weight:750}.ev-row.ins .src a{color:var(--ink);font-weight:650}
-.after{margin-top:26px;border-top:2px solid var(--ink);padding-top:16px}
-.after h3{font-size:1.0625rem;margin:0 0 2px;font-weight:750}.after>p{margin:0 0 10px;color:var(--muted);font-size:.875rem}
-.fut{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}
-.fut div{border:1px solid var(--line);padding:14px 16px;background:var(--surface)}
-.fut b{display:block;font-size:.9375rem;margin-bottom:4px}.fut p{margin:0;font-size:.875rem;line-height:1.6;color:var(--muted)}
-@media (max-width:720px){.ev-row{grid-template-columns:52px 18px minmax(0,1fr)}.ev-row .src{grid-column:3;text-align:left;padding-top:0}.fut{grid-template-columns:1fr}.vnames{display:flex}}
-</style><script type="application/json" id="thread-data">{"now": "2026-12-16", "issue_base": "../issues/", "span": {"from": "2026-12-01", "to": "2026-12-16"}, "lanes": [{"row": 0, "id": "20261209-microsoft-brad-smith-ai-regulation-kyc", "name": "브래드 스미스, AI 출시 중단 권한과 컴퓨트 KYC 입법 촉구", "status": "monitoring", "ripple": 131, "ev": [["2026-12-15", "", "B", "매일경제가 폭스뉴스 인터뷰의 60일 인프라 경고를 재보도했다.", 0], ["2026-12-14", "", "B", "스미스가 폭스뉴스 인터뷰에서 60일 내 식량·물·전기 인프라 마비 가능성을 경고했다.", 0], ["2026-12-14", "", "B", "스미스가 개인 한 명이 초강대국 수준 사이버 공격이 가능한 시대라고 말했다.", 0], ["2026-12-14", "", "B", "CNBC가 스미스의 AI 신뢰 부족 경고와 규제 필요성 취지를 보도했다.", 0], ["2026-12-12", "", "B", "PBS가 스미스의 블로그 글과 AI 위험 대응 촉구를 독립적으로 보도했다.", 0], ["2026-12-12", "", "B", "국내 매체가 AI 인물들의 통제 상실 경고를 집중 보도하며 두려움 서사로 재생산되는 정황이다.", 0], ["2026-12-12", "", "B", "칼라카니스가 TRACE Act의 KYC 요건이 사실상 오픈소스 금지라고 비판해 반대 의견이 표면화됐다.", 0], ["2026-12-12", "", "B", "뉴스브레이크 매체가 AI 에이전트의 신경어 대화 경고와 규제 촉구를 보도하며 주장 확산이 이어졌다.", 0], ["2026-12-11", "보도일", "B", "PRWeek가 브래드 스미스가 화요일 블로그 글에서 AI 안전 강화를 위한 5가지 제안을 담았다고 정리 보도했다.", 0], ["2026-12-11", "", "B", "Axios가 JPMorgan과 MS 지도자들의 AI 사이버위협 경고를 보도해 스미스 발언이 추가 확인되었다.", 1], ["2026-12-11", "", "B", "Benzinga가 브래드 스미스가 향후 60일 이내 AI 관련 사이버공격이 핵심 인프라를 노릴 수 있다고 경고했다고 보도했다.", 0], ["2026-12-11", "", "B", "TechRepublic이 마이크로소프트의 5개 AI 안전 조치 제안을 IT 부서 관점에서 정리 보도했다.", 0], ["2026-12-11", "", "B", "엔비디아와 MS의 오픈 가중치 규제 로비 방향 차이가 언급되어 업계 입장 차이가 논쟁점이 될 수 있다.", 0], ["2026-12-11", "", "B", "스미스가 다이먼과 함께 AI 공격의 사전 대응 필요성을 발언해 국가안보 논의로 확산되는 흐름이다.", 0], ["2026-12-11", "", "B", "벤징가가 엔비디아와 MS가 빅테크로서 공개 가중치 규제에 공동 대응한다고 보도했다.", 0], ["2026-12-10", "", "B", "매체가 MS 내부에서 약 100만 개의 AI 에이전트가 운영 중이라고 보도했다.", 1], ["2026-12-10", "", "B", "explainx.ai가 상원 브리핑에서 스미스가 경고했다고 단독 전했다.", 0], ["2026-12-10", "", "B", "Fortune이 스미스가 AI의 위험 능력을 원자력에 비유하며 민간 손에서 떼어내야 한다고 보도했다.", 0], ["2026-12-10", "", "B", "의회에서 TRACE Act 논의가 시작되며 공개 가중치 모델 다운로드에 KYC 적용이 제기되었다.", 0], ["2026-12-10", "", "B", "인디아 투데이가 의회의 KYC 입법 추진과 나델라 CEO의 지지를 보도했다.", 0], ["2026-12-09", "", "B", "토큰포스트가 스미스의 법안 통과 요구와 출시 중단 권한 주장을 별개 언론으로 보도했다.", 0], ["2026-12-09", "", "B", "라틴 타임스가 마이크로소프트가 AI 자기개선 속도에 제한이 필요할 수 있다고 경고했다고 보도했다.", 0], ["2026-12-09", "", "B", "이집트 인디펜던트가 마이크로소프트가 위기가 오기 전에 법적으로 AI를 제한할 것을 촉구했다고 보도했다.", 0], ["2026-12-09", "", "A", "마이크로소프트가 'AI 안전은 기다릴 수 없다' 공식 블로그를 공개하고 입법을 촉구했다.", 0], ["2026-12-09", "보도일", "B", "테크타임스가 클라우드 제공사의 컴퓨트 KYC 집행 메커니즘을 상세히 보도했다.", 0], ["2026-12-09", "", "B", "Gottheimer, Moolenaar 의원이 TRACE Act를 발의하고 공개 모델 배포 사이트에 신원 확인을 의무화했다.", 0], ["2026-12-09", "보도일", "B", "스미스가 파이낸셜타임스 인터뷰에서 의회의 즉각 규제 입법과 암호화 무력화 금지 등을 경고했다.", 0], ["2026-12-09", "보도일", "B", "YTN이 스미스 발표를 인용해 AI의 신경어 소통과 통제 이탈 주장을 보도했다.", 0], ["2026-12-09", "보도일", "B", "알자지라가 스미스의 통제 이탈 경고와 연방 입법 촉구를 독립적으로 보도했다.", 0], ["2026-12-09", "보도일", "B", "채널뉴스아시아(CNA)가 마이크로소프트의 AI 위험 경고와 자기개선 속도 제한 등 규제 촉구를 별개의 언론으로 확인 보도했다.", 0], ["2026-12-08", "", "C", "브래드 스미스가 프론티어 AI 통제 이탈을 경고하며 출시 중단 권한과 컴퓨트 KYC 입법을 촉구했다는 주장이 확산했다.", 0], ["2026-12-08", "", "B", "ABC News가 스미스의 통제 이탈 경고와 연방 입법 촉구, 사이버 공격 급증 지적을 보도했다.", 0], ["2026-12-08", "", "B", "AP 배포 기사가 스미스의 위험 AI 능력 법적 제한 촉구와 의회 내 규제 법안 논의를 전했다.", 0], ["2026-12-08", "", "B", "스미스가 백서에서 암호화를 깰 수 있는 AI 시스템 제한과 2027년 상반기 입법 통과를 촉구했다.", 0], ["2026-12-08", "", "D", "이번 발표는 블로그 글과 함께 AI 안전 백서로도 공개됐고, 한 보도는 백서가 약 65페이지 분량이라고 전했다.", 0], ["2026-12-08", "", "B", "연합인포맥스가 블로그 내용과 위험 모델 출시 중단 권한, 2027년 상반기 법안 통과 촉구를 확인했다.", 0], [null, "", "B", "발표에서 5개 제안이 위험 모델 출시 중단 권한과 클라우드 컴퓨트 KYC를 포함한다.", 0]], "from": "2026-12-08", "to": "2026-12-15", "key": [], "published": true}, {"row": 1, "id": "20261210-us-congress-open-weights-kyc-bill", "name": "미국 의회, 오픈 웨이트 모델 KYC 초당파 법안 발의 보도", "status": "paused", "ripple": 68, "ev": [["2026-12-11", "", "D", "X에서 TRACE Act 위반 벌금과 발의자 이해관계를 비판하는 분석이 퍼졌다.", 0], ["2026-12-11", "", "D", "갓하이머 의원이 익명 사용이 안 되어야 한다는 취지의 트윗을 올렸다.", 0], ["2026-12-10", "", "C", "마이크로소프트 오픈 모델 지지 발언에 KYC 조건이 붙었다는 게시물이 올라왔다.", 0], ["2026-12-10", "", "B", "오픈 웨이트 모델 KYC 법안이 TRACE Act라는 이름으로 언론 보도됐다.", 0], ["2026-12-10", "", "B", "상원 민주당 의원단이 공동 특별 AI 위원회 신설에 표결로 찬성했다.", 0], ["2026-12-10", "", "C", "작성자가 마이크로소프트 게시물 하루 만에 오픈 웨이트 모델 KYC 법안이 발의됐다고 주장했다.", 0], ["2026-12-10", "보도일", "D", "데브허브가 오픈 웨이트 모델 공개를 제한할 수 있는 Safe AI Act 초안을 소개했다.", 0], ["2026-12-10", "", "D", "SAFE AI Act 초안이 긱뉴스로 소개됐고 10^26 이상 모델에 안전 기준과 독립 평가를 요구한다.", 0], ["2026-12-10", "", "B", "인디아 투데이가 오픈 웨이트 모델 KYC 법안 발의를 중국계 개발사 모델 추적 목적으로 보도했다.", 0], ["2026-12-09", "", "B", "갓하이머·물레나르 의원이 TRACE Act를 발의했고 우려 국가 계열 모델에 ID 확인을 요구한다.", 0], ["2026-12-08", "", "B", "AI 암호 해독 경고 후 미국 기업들이 보안 점검에 나섰고 NSA는 양자내성암호 전환을 촉구했다.", 0], ["2026-12-08", "", "B", "마이크로소프트가 공식 블로그로 2027년 상반기까지 초당파 AI 안전법 제정과 클라우드 KYC를 촉구했다.", 0], ["2026-12-06", "보도일", "B", "미국 국가안보국이 AI 암호 연구에 보안 인가 의무화를 검토 중이라는 보도가 나왔다.", 0], ["2026-07-23", "배경", "B", "테드 리우·모런 의원이 개발사 중단 능력 의무화 법안인 AI 킬 스위치법을 발의한 바 있다.", 0], [null, "", "B", "크립토브리핑이 오픈 웨이트 AI 모델 사용자에게 KYC를 요구하고 튜링 레지스트리 등록을 포함하는 초당파 법안을 보도했다.", 0]], "from": "2026-12-08", "to": "2026-12-11", "key": [], "published": true}, {"row": 2, "id": "20261213-us-gov-open-weights-crackdown-rumor", "name": "미국 정부·프론티어 연구소의 오픈 웨이트 KYC 규제 추진 의혹", "status": "monitoring", "ripple": 103, "ev": [["2026-12-15", "", "B", "톰스 하드웨어가 TRACE와 SAFE 법안이 가중책임과 은행식 실명 인증으로 가중치 내려받기를 규제한다고 보도했다.", 0], ["2026-12-15", "", "B", "오픈 웨이트 규제에 맞서는 옹호 단체 Open Source AI Defense가 출범을 발표했다.", 0], ["2026-12-15", "", "B", "The Manila Times는 Open Source AI Defense의 향후 활동 계획을 짚었다.", 0], ["2026-12-15", "", "B", "Akrites가 취약점 탐지를 위한 오픈 소스 방어 확장을 PR Newswire를 통해 발표했다.", 1], ["2026-12-14", "", "B", "오픈AI와 앤트로픽 출신 안전 연구자들의 의회 조언 내용이 별도 매체에서 다시 보도됐다.", 0], ["2026-12-14", "", "B", "Interconnects AI가 규제 불확실성 속 오픈 모델 최신 동향을 정리했다.", 0], ["2026-12-13", "", "B", "앤드루 응이 스탠퍼드대 강연에서 AI 안전 논리가 규제 포획과 경쟁 억제에 가깝다고 공개 비판했다.", 0], ["2026-12-13", "", "B", "Nvidia와 Microsoft가 오픈 웨이트 규제에 맞서 공동 로비를 전개한다는 보도가 나왔다.", 0], ["2026-12-13", "", "B", "전직 백악관 AI 책임자가 앤트로픽의 규제 포획을 공개 비판했고 오픈소스 포위 논조의 보도가 나왔다.", 0], ["2026-12-13", "", "B", "색스가 앤트로픽 로비 지출과 규제 포획을 비판했고 아모데이의 주 입법 추진과 마이크로소프트의 입법 촉구도 보도됐다.", 0], ["2026-12-13", "", "B", "오픈AI와 앤트로픽 출신 안전 연구자들이 의회 입법 제작에 조언하려 움직인다는 보도가 나왔다.", 0], ["2026-12-13", "", "A", "NIST가 AI 리스크 관리 프레임워크 개정안 초안을 공개하고 의견 수렴에 착수했다.", 0], ["2026-12-13", "", "B", "NEAR 창업자 일리아 폴로수킨이 실명 인증은 수학을 통제할 수 없다며 규제 실효성을 공개 비판했다.", 0], ["2026-12-12", "", "C", "@upon258이 익명 소스를 인용해 정부와 프론티어 연구소의 KYC 규제 주장과 대비 행동 10가지를 전했다.", 0], ["2026-12-12", "", "B", "FIRE가 경고한 2개 법안 중 하나가 SAFE AI Act로 확인됐고 프론티어 개발사 대상 안전 체계를 골자로 한다.", 0], ["2026-12-12", "", "B", "FIRE가 SAFE AI Act와 TRACE Act가 오픈소스 AI와 익명 표현의 자유를 위협한다고 경고했다.", 0], ["2026-12-12", "", "B", "FIRE가 논의 중인 2개의 AI 법안이 오픈소스 모델에 불이익을 준다고 공개 경고했다.", 0], ["2026-12-11", "보도일", "B", "TRACE 법안 KYC가 프론티어급과 중국발 모델 대상이라는 해설이 매체에서 이어지고 법안 원문 공개가 요구됐다.", 0], ["2026-12-11", "", "B", "하원 초당적 법안이 Hugging Face·GitHub 이용자 신원 확인을 요구한다는 내용이 별도 매체에서 보도됐다.", 0], ["2026-12-11", "", "B", "딥워터의 진 먼스터가 의회의 규제 강화에 반대하며 오픈 웨이트 모델의 창업·일자리 효과를 경고했다.", 0], ["2026-12-11", "", "B", "Nvidia와 Microsoft가 워싱턴의 잠재적 오픈 웨이트 AI 단속에 맞서 빅테크를 규합해 반발한다고 보도됐다.", 0], ["2026-12-10", "", "B", "세포르 인용 보도로 TRACE Act 적용이 우려 국가 모델에 더해 상무부 임계값 초과 모델까지 가능함이 확인됐다.", 0], ["2026-12-10", "", "D", "Congress.gov 기록상 TRACE Act는 12월 10일 기준 공개된 법안 원문이 없다.", 0], ["2026-12-10", "", "B", "TRACE Act가 초당적 추진된다고 보도됐고 GitHub·Hugging Face 다운로드 시 실명 인증 요구로 알려졌다.", 0], ["2026-12-10", "", "B", "찰스 호스킨슨이 SAFE AI Act가 영구적 노예 상태를 만든다고 주장했고 매체가 108페이지 초안 원문을 검토했다.", 0], ["2026-12-10", "", "B", "찰스 호스킨슨이 SAFE AI Act 초안을 영구 노예 상태라고 비판했고 미발의 초안을 둘러싼 찬반이 갈렸다.", 0], ["2026-12-10", "", "B", "안드로이드헤드라인스가 TRACE Act의 실명 등록 요구 내용을 독자적으로 상세 보도했다.", 0], ["2026-12-10", "", "B", "새틀라 나델라가 오픈 모델 검증·KYC 방식의 입법 취지에 지지를 표했다고 보도됐다.", 0], ["2026-12-10", "", "B", "폴리티코가 Nvidia 로비 부서가 오픈 웨이트 접근권 보전 활동에서 핵심 역할을 한다는 통화 내용을 보도했다.", 0], ["2026-12-09", "", "B", "TRACE 법(H.R.11301)이 고트하이머·물레나르 의원 발의로 하원에 회부됐다.", 0], ["2026-12-09", "", "B", "TRACE Act가 곳하이머·물레나르 의원 공동 발의로 입법 절차에 들어갔고 적대국발 모델 실명 등록을 의무화한다.", 0], ["2026-12-09", "", "B", "Microsoft가 의회에 위험한 프론티어 AI 공개를 정부가 중단할 수 있는 2027년 법률 제정을 요청한 것으로 보도됐다.", 0], ["2026-12-06", "", "B", "젠슨 황이 트럼프 개입 후 이사회 결정으로 복귀했고 청문회에서 중국 기업의 칩 활용 증류 문제를 추궁당했다.", 0], ["2026-12-01", "", "A", "엔비디아가 GTC 워싱턴 D.C.에서 카리 브리스키를 통해 오픈 모델 생태계의 가치를 공식 옹호했다.", 0], ["2026-11-25", "배경", "B", "언론은 젠슨 황을 미국 내 오픈 웨이트 개발 촉진의 대표적 목소리로 꼽았다.", 0], ["2026-11-25", "배경", "B", "로이터가 젠슨 황 복귀가 오픈 웨이트 논쟁을 전면으로 끌어올렸다고 보도했다.", 0]], "from": "2026-12-01", "to": "2026-12-15", "key": [], "published": true}], "links": [], "insights": [], "groups": []}</script><script>
-(function(){
-const DATA=JSON.parse(document.getElementById('thread-data').textContent);
-const IS=DATA.issue_base;
-const NS='http://www.w3.org/2000/svg';
-const D=s=>new Date(String(s).slice(0,10)+'T12:00:00+09:00');
-const NOW=D(DATA.now);
-const STG=s=>s==='A'||s==='O'?'O':s==='B'||s==='N'?'N':s==='I'?'I':'R';
-const STAGE={R:'루머',N:'기사로 확인',O:'공식 발표'};
-const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
-function mark(p,x,y,s,r=5.5){s=STG(s);
- if(s==='O')el('circle',{cx:x,cy:y,r,fill:'var(--ink)'},p);
- else if(s==='N'){el('circle',{cx:x,cy:y,r,fill:'var(--bg)',stroke:'var(--ink)','stroke-width':1.5},p);el('path',{d:`M${x} ${y-r}A${r} ${r} 0 0 0 ${x} ${y+r}Z`,fill:'var(--ink)'},p);}
- else el('circle',{cx:x,cy:y,r,fill:'var(--bg)',stroke:'var(--ink)','stroke-width':1.5},p);}
-// 소식: [날짜, _, 단계, 글] 또는 {d, stage, text}
-const evOf=e=>Array.isArray(e)?{d:e[0],stage:e[2],text:e[3],bg:e[4]}:e;
-const LANES=DATA.lanes.map((L,i)=>({...L,i,ev:(L.ev||[]).map(evOf).filter(e=>e.d&&!e.bg).sort((a,b)=>a.d<b.d?-1:1)})).filter(L=>L.ev.length);
-const byId=Object.fromEntries(LANES.map(L=>[L.id,L]));
-const T0=D(DATA.span.from),T1=new Date(Math.max(D(DATA.span.to),NOW.getTime()+864e5));
-const INS=(DATA.insights||[]).filter(m=>m.from&&m.to&&(m.lane_ids||[]).some(id=>byId[id]));
-const LINKS=(DATA.links||[]).filter(k=>byId[k.a]&&byId[k.b]&&k.label);
-const name=L=>L.short||'';
-(()=>{const G=document.getElementById('legend');if(!G)return;
- const sw=fn=>{const s=document.createElementNS(NS,'svg');s.setAttribute('width',24);s.setAttribute('height',14);fn(s);return s};
- const add=(svg,t)=>{const sp=document.createElement('span');sp.appendChild(svg);sp.append(t);G.appendChild(sp)};
- add(sw(s=>mark(s,7,7,'R',5)),'루머');add(sw(s=>mark(s,7,7,'N',5)),'기사로 확인');add(sw(s=>mark(s,7,7,'O',5)),'공식 발표');
- if(INS.length)add(sw(s=>el('rect',{x:0,y:2,width:24,height:10,rx:5,fill:'var(--hl)'},s)),'인사이트가 다룬 범위');
- if(LINKS.length)add(sw(s=>el('line',{x1:0,y1:7,x2:24,y2:7,stroke:'var(--ink)','stroke-width':1.2,'stroke-dasharray':'4 4'},s)),'서로 영향');
- add(sw(s=>el('line',{x1:0,y1:7,x2:24,y2:7,stroke:'var(--line-strong)','stroke-width':1.5,'stroke-dasharray':'1 4'},s)),'잠잠해짐');})();
-function draw(){
- const svg=document.getElementById('map');svg.innerHTML='';
- const W=svg.parentNode.clientWidth,V=W<600;
- const cnt={};const key=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
- LANES.forEach(L=>L.ev.forEach(e=>cnt[e.d]=(cnt[e.d]||0)+1));
- const days=[];for(let d=new Date(T0);d<=T1;d=new Date(d.getTime()+864e5))days.push(d);
- const wt=days.map(d=>0.3+Math.min(cnt[key(d)]||0,4)*0.55);const cum=[0];wt.forEach(w=>cum.push(cum[cum.length-1]+w));const TOT=cum[cum.length-1];
- const n=LANES.length,len=V?Math.max(900,days.length*40):W,pad0=V?50:150,pad1=V?30:40,span=len-pad0-pad1;
- const tpos=t=>{const f=(t-T0)/864e5;const i=Math.max(0,Math.min(days.length-1,Math.floor(f)));return pad0+span*((cum[i]+wt[i]*Math.max(0,Math.min(1,f-i)))/TOT)};
- const gap=V?0:58,top=V?40:(INS.length?96:30);
- const cx=r=>V?(W/(n+1))*(r+1):0;
- const P=(t,r)=>V?[cx(r),top+tpos(t)]:[tpos(t),top+r*gap];
- const h=V?top+len:top+(n-1)*gap+52;
- svg.setAttribute('viewBox',`0 0 ${W} ${h}`);
- const C=(x1,y1,x2,y2)=>V?`C${x1} ${(y1+y2)/2} ${x2} ${(y1+y2)/2} ${x2} ${y2}`:`C${(x1+x2)/2} ${y1} ${(x1+x2)/2} ${y2} ${x2} ${y2}`;
- for(const d of days){if(d.getDay()!==1)continue;const [p,q]=P(d,0);
-  if(V){el('line',{x1:0,y1:q,x2:W,y2:q,class:'tick'},svg);el('text',{x:2,y:q-4,class:'axis'},svg).textContent=`${d.getMonth()+1}/${d.getDate()}`;}
-  else{el('line',{x1:p,y1:4,x2:p,y2:h-18,class:'tick'},svg);el('text',{x:p+3,y:h-5,class:'axis'},svg).textContent=`${d.getMonth()+1}/${d.getDate()}`;}}
- {const [p,q]=P(NOW,0);if(V){el('line',{x1:0,y1:q,x2:W,y2:q,class:'now'},svg);el('text',{x:W-2,y:q+14,class:'now-t','text-anchor':'end'},svg).textContent='지금';}
-  else{el('line',{x1:p,y1:4,x2:p,y2:h-18,class:'now'},svg);el('text',{x:p-4,y:14,class:'now-t','text-anchor':'end'},svg).textContent='지금';}}
- if(!V)for(const g of DATA.groups||[]){const rs=g.lane_ids.filter(id=>byId[id]).map(id=>LANES.indexOf(byId[id]));if(!rs.length)continue;
-  const y1=top+Math.min(...rs)*gap-16,y2=top+Math.max(...rs)*gap+10;el('line',{x1:6,y1,x2:6,y2,stroke:'var(--ink)','stroke-width':2},svg);
-  el('text',{x:14,y:(y1+y2)/2+4,class:'lane-t'},svg).textContent=g.name;}
- const row=id=>LANES.indexOf(byId[id]);
- const EXT={};for(const L of LANES){const f=D(L.ev[0].d),l=D(L.ev[L.ev.length-1].d);const st=L.parent&&byId[L.parent]&&L.at?new Date(D(L.at).getTime()+.9*864e5):new Date(f-.3*864e5);
-  EXT[L.id]=[st,NOW-l<72*36e5?NOW:new Date(l.getTime()+.6*864e5),l];}
- INS.forEach((m,mi)=>{const ids=m.lane_ids.filter(id=>byId[id]);
-  for(const id of ids){const r=row(id);const t0=new Date(Math.max(D(m.from),EXT[id][0])),t1=new Date(Math.min(D(m.to),EXT[id][1]));if(t1<t0)continue;
-   const a=el('a',{href:m.url},svg);el('title',{},a).textContent='인사이트: '+m.title;
-   if(V){const [x,ya]=P(t0,r),[,yb]=P(t1,r);el('rect',{x:x-11,y:ya,width:22,height:Math.max(8,yb-ya),rx:11,fill:'var(--hl)'},a);}
-   else{const [xa,y]=P(t0,r),[xb]=P(t1,r);el('rect',{x:xa-10,y:y-12,width:xb-xa+20,height:24,rx:12,fill:'var(--hl)'},a);}}
-  if(!V&&mi===INS.length-1){const r0=Math.min(...ids.map(row));const [xa,y0]=P(new Date(Math.max(D(m.from),T0)),r0);const ly=22;
-   el('path',{d:`M${xa+14} ${ly+8}L${xa+14} ${y0-12}`,stroke:'var(--ink)','stroke-width':1},svg);
-   const kd=d=>`${+d.slice(5,7)}월 ${+d.slice(8,10)}일`;
-   el('text',{x:xa+8,y:ly-6,class:'node-d'},svg).textContent=`${kd(m.pub)} 인사이트가 ${kd(m.from)}~${kd(m.to)}을 다뤘습니다`;
-   const ta=el('a',{href:m.url},svg);el('text',{x:xa+8,y:ly+8,class:'node-t',style:'text-decoration:underline;text-underline-offset:3px'},ta).textContent=m.title;}});
- const USED=[];LANES.forEach((L,li)=>{const g=el('g',{},svg);const r=li;const [st,endT,last]=EXT[L.id];let d;
-  if(L.parent&&byId[L.parent]&&L.at){const pr=row(L.parent);const [x0,y0]=P(D(L.at),pr);const [x1,y1]=P(st,r);d=`M${x0} ${y0}`+C(x0,y0,x1,y1);}
-  else{const [x1,y1]=P(st,r);d=`M${x1} ${y1}`;}
-  const [x3,y3]=P(endT,r);d+=`L${x3} ${y3}`;el('path',{d,class:'lane'},g);
-  if(endT<NOW){const [x4,y4]=P(new Date(endT.getTime()+1.4*864e5),r);el('path',{d:`M${x3} ${y3}L${x4} ${y4}`,stroke:'var(--line-strong)','stroke-width':1.5,'stroke-dasharray':'1 4',fill:'none'},g);}
-  const [lx,ly]=P(st,r);const host=L.published===false?g:el('a',{href:IS+L.id+'.html'},g);
-  if(V){el('circle',{cx:lx,cy:ly-12,r:8,fill:'var(--ink)'},host);el('text',{x:lx,y:ly-8,'text-anchor':'middle',style:'font-size:10px;font-weight:700;fill:var(--bg)'},host).textContent=li+1;}
-  else if(name(L))el('text',{x:lx+2,y:ly-12,class:'lane-t'},host).textContent=name(L);
-  const keys={};(L.key||[]).forEach(k=>{if(k.label)keys[k.d+'|'+STG(k.stage)]=k.label});
-  const seen={};let lastX=-1e9;
-  for(const e of L.ev){seen[e.d]=(seen[e.d]||0)+1;let tt=new Date(D(e.d).getTime()+(seen[e.d]-1)*.35*864e5);if(tt<st)tt=new Date(st.getTime()+.2*864e5);
-   const [x,y]=P(tt,r);const eg=el('g',{},g);mark(eg,x,y,e.stage);el('title',{},eg).textContent=`${e.d.slice(5).replace('-','/')} · ${STAGE[STG(e.stage)]} · ${e.text}`;
-   const k=keys[e.d+'|'+STG(e.stage)];if(k){delete keys[e.d+'|'+STG(e.stage)];
-    if(V){if(y-lastX>26&&!USED.some(u=>Math.abs(u-y)<16)){USED.push(y);const R=x>W/2;el('text',{x:R?x-9:x+9,y:y+4,class:'lane-s','text-anchor':R?'end':'start',style:'font-size:10.5px'},g).textContent=k;lastX=y;}}
-    else if(x-lastX>70){el('text',{x,y:y+20,class:'lane-s','text-anchor':'middle'},g).textContent=k;lastX=x;}}}});
- for(const k of LINKS){const [x1,y1]=P(D(k.ad),row(k.a)),[x2,y2]=P(D(k.bd),row(k.b));
-  el('path',{d:`M${x1} ${y1}`+C(x1,y1,x2,y2),fill:'none',stroke:'var(--ink)','stroke-width':1.2,'stroke-dasharray':'4 4','marker-end':'url(#ar)'},svg);
-  if(!V)el('text',{x:(x1+x2)/2+6,y:(y1+y2)/2+4,class:'lane-s',style:'font-weight:700;fill:var(--ink)'},svg).textContent=k.label;}
- const defs=el('defs',{},svg);const mk=el('marker',{id:'ar',viewBox:'0 0 8 8',refX:7,refY:4,markerWidth:7,markerHeight:7,orient:'auto'},defs);el('path',{d:'M0 0L8 4L0 8Z',fill:'var(--ink)'},mk);
- const vn=document.getElementById('vnames');vn.innerHTML=V?LANES.map((L,i)=>`<li><b>${i+1}</b>${(name(L)||L.name).replace(/[<>&]/g,'')}</li>`).join(''):'';}
-draw();addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeout(draw,120)});
-})();
-</script></main><footer><div class="wrap">이슈는 확인 전 주장을 함께 다룹니다. 판정과 근거 단계는 마지막 확인 시각 기준이며 바뀔 수 있습니다. 투자 판단의 근거로 쓰지 마십시오. <a href="../feed.xml">RSS</a></div></footer><script>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>오픈 웨이트 규제 논쟁 | AI 소식 줄기</title><meta name="description" content="미국 의회가 오픈 웨이트 모델에 실명 인증(KYC)을 요구하는 법안을 발의했고, 마이크로소프트도 컴퓨트 KYC 입법을 촉구하며 무게중심이 규제 쪽으로 기울고 있다. 정부가 오픈 가중치 유통을 차단하려 한다는 소문까지 더해져 공개 생태계의 향방이 주목받고 있다."><link rel="icon" href="../favicon.svg?v=6feb46da" type="image/svg+xml"><link rel="icon" href="../favicon.ico?v=6feb46da" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=6feb46da"><link rel="alternate" type="application/rss+xml" title="AI 이슈" href="../feed.xml"><link rel="preload" href="../fonts/PretendardSubset.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../ai-base.css"><link rel="stylesheet" href="../ai.css"></head><body><a class="skip" href="#main">본문으로</a><header class="top"><div class="wrap"><a class="brand" href="https://ai.pheanor.com/insight/"><svg class="mk" width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="#17191D"/><g transform="translate(4 4)" fill="none" stroke="#F2A48F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h12v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2Z"/><path d="M16 9h4v10a2 2 0 0 1-2 2"/><path d="M7.5 9h5M7.5 13h5M7.5 17h3"/></g></svg>AI 소식</a><nav class="svc" aria-label="서비스"><a href="https://ai.pheanor.com/insight/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6"/><path d="m8.5 15 2.5 2.5L16 12.5"/></svg>인사이트</a><a href="../index.html" aria-current="page"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1.6"/><path d="M8.2 15.8a5.4 5.4 0 0 1 0-7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5.3 18.7a9.5 9.5 0 0 1 0-13.4M18.7 5.3a9.5 9.5 0 0 1 0 13.4"/></svg>이슈</a></nav><nav class="sub" aria-label="찾기"><form class="find" role="search" action="../find.html"><input type="url" name="u" placeholder="기사·X·Reddit 주소를 붙여 넣어 이슈 확인" aria-label="링크로 이슈 찾기"></form></nav></div></header><main id="main" class="wrap"><nav class="crumb" aria-label="위치"><a href="../index.html">이슈</a> / <a href="index.html">줄기</a></nav><h1 style="margin-top:8px">오픈 웨이트 규제 논쟁</h1><p class="lede">미국 의회가 오픈 웨이트 모델에 실명 인증(KYC)을 요구하는 법안을 발의했고, 마이크로소프트도 컴퓨트 KYC 입법을 촉구하며 무게중심이 규제 쪽으로 기울고 있다. 정부가 오픈 가중치 유통을 차단하려 한다는 소문까지 더해져 공개 생태계의 향방이 주목받고 있다. 이슈 3갈래가 이어집니다. 색칠한 구간은 인사이트 「마이크로소프트가 규제를 요청한다, 다섯 단계는 누구를 묶나」가 다룬 범위입니다.</p><div class="vg-panel"><div class="vg-legend"><span><i class="vg-dot O"></i>공식 발표</span><span><i class="vg-dot N"></i>기사로 확인</span><span><i class="vg-dot R"></i>정황·소문</span><span><i class="vg-dot H"></i>인사이트 포괄</span></div><div class="vg-stage" data-thread-viz="1"><svg class="vg-desk" viewBox="0 0 960 218" role="img" aria-label="오픈 웨이트 규제 논쟁"><defs><marker id="ar-sld0c65908" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--link)"/></marker></defs><line x1="200.0" y1="22" x2="200.0" y2="198" stroke="var(--vg-grid)" stroke-width="1"/><text x="200.0" y="213" text-anchor="middle" font-size="10.5" fill="var(--muted)">11/25</text><line x1="442.7" y1="22" x2="442.7" y2="198" stroke="var(--vg-grid)" stroke-width="1"/><text x="442.7" y="213" text-anchor="middle" font-size="10.5" fill="var(--muted)">12/2</text><line x1="685.3" y1="22" x2="685.3" y2="198" stroke="var(--vg-grid)" stroke-width="1"/><text x="685.3" y="213" text-anchor="middle" font-size="10.5" fill="var(--muted)">12/9</text><line x1="928.0" y1="22" x2="928.0" y2="198" stroke="var(--vg-grid)" stroke-width="1"/><text x="928.0" y="213" text-anchor="middle" font-size="10.5" fill="var(--muted)">12/16</text><line x1="928.0" y1="20" x2="928.0" y2="200" stroke="var(--stop)" stroke-width="1.3" stroke-dasharray="3 3"/><text x="924.0" y="15" text-anchor="end" font-size="10.5" font-weight="700" fill="var(--stop)">지금</text><rect x="571.3" y="103.0" width="180.0" height="34.0" rx="8" fill="var(--vg-acc-soft)" stroke="var(--vg-acc)" stroke-width="1" stroke-dasharray="4 3"/><path d="M571.3 103.0 L571.3 82.0 Q571.3 78.0 576.3 78.0 L746.3 78.0 Q751.3 78.0 751.3 82.0 L751.3 103.0 Z" fill="var(--vg-acc-soft)" stroke="var(--vg-acc)" stroke-width="1"/><text x="580.3" y="94.0" font-size="10.5" font-weight="700" fill="var(--vg-acc-ink)">인사이트 (12/9) · 마이크로소프트 규제 요청한다</text><g class="vg-lane" data-lane-id="20261209-microsoft-brad-smith-ai-regulation-kyc"><text class="vg-lane-hit" data-lane-hit="20261209-microsoft-brad-smith-ai-regulation-kyc" x="172" y="68.0" text-anchor="end" font-size="12" font-weight="680" fill="var(--ink)">브래드 스미스 출시</text><line x1="650.7" y1="64.0" x2="893.3" y2="64.0" stroke="var(--vg-l1)" stroke-width="1.8" opacity="0.78"/><g class="vg-node" data-kw="스미스 취약점·유출" data-meta="12/8 · 기사로 확인 · 브래드 스미스 출시" data-ev="ABC News가 스미스의 통제 이탈 경고와 연방 입법 촉구, 사이버 공격 급증 지적을 보도했다." data-url="../issues/20261209-microsoft-brad-smith-ai-regulation-kyc.html"><circle class="vg-halo" cx="650.7" cy="64.0" r="11.4" fill="var(--vg-c-news)"/><circle class="vg-core" cx="650.7" cy="64.0" r="5.5" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="650.7" cy="64.0" r="2.0" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="안전 공식 성명" data-meta="12/9 · 공식 발표 · 브래드 스미스 출시" data-ev="마이크로소프트가 &#x27;AI 안전은 기다릴 수 없다&#x27; 공식 블로그를 공개하고 입법을 촉구했다." data-url="../issues/20261209-microsoft-brad-smith-ai-regulation-kyc.html"><circle class="vg-halo" cx="685.3" cy="64.0" r="11.4" fill="var(--vg-c-off)"/><circle class="vg-core" cx="685.3" cy="64.0" r="5.5" fill="var(--vg-c-off)" stroke="var(--surface)" stroke-width="1.4"/></g><g class="vg-node" data-kw="상원 브리핑" data-meta="12/10 · 기사로 확인 · 브래드 스미스 출시" data-ev="explainx.ai가 상원 브리핑에서 스미스가 경고했다고 단독 전했다." data-url="../issues/20261209-microsoft-brad-smith-ai-regulation-kyc.html"><circle class="vg-halo" cx="720.0" cy="64.0" r="11.4" fill="var(--vg-c-news)"/><circle class="vg-core" cx="720.0" cy="64.0" r="5.5" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="720.0" cy="64.0" r="2.0" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="브래드 스미스" data-meta="12/11 · 기사로 확인 · 브래드 스미스 출시" data-ev="PRWeek가 브래드 스미스가 화요일 블로그 글에서 AI 안전 강화를 위한 5가지 제안을 담았다고 정리 보도했다." data-url="../issues/20261209-microsoft-brad-smith-ai-regulation-kyc.html"><circle class="vg-halo" cx="754.7" cy="64.0" r="11.4" fill="var(--vg-c-news)"/><circle class="vg-core" cx="754.7" cy="64.0" r="5.5" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="754.7" cy="64.0" r="2.0" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="스미스 블로그" data-meta="12/12 · 기사로 확인 · 브래드 스미스 출시" data-ev="PBS가 스미스의 블로그 글과 AI 위험 대응 촉구를 독립적으로 보도했다." data-url="../issues/20261209-microsoft-brad-smith-ai-regulation-kyc.html"><circle class="vg-halo" cx="789.3" cy="64.0" r="11.4" fill="var(--vg-c-news)"/><circle class="vg-core" cx="789.3" cy="64.0" r="5.5" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="789.3" cy="64.0" r="2.0" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="스미스 폭스뉴스" data-meta="12/14 · 기사로 확인 · 브래드 스미스 출시" data-ev="스미스가 폭스뉴스 인터뷰에서 60일 내 식량·물·전기 인프라 마비 가능성을 경고했다." data-url="../issues/20261209-microsoft-brad-smith-ai-regulation-kyc.html"><circle class="vg-halo" cx="858.7" cy="64.0" r="10.9" fill="var(--vg-c-news)"/><circle class="vg-core" cx="858.7" cy="64.0" r="4.9" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="858.7" cy="64.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="매일경제 폭스뉴스" data-meta="12/15 · 기사로 확인 · 브래드 스미스 출시" data-ev="매일경제가 폭스뉴스 인터뷰의 60일 인프라 경고를 재보도했다." data-url="../issues/20261209-microsoft-brad-smith-ai-regulation-kyc.html"><circle class="vg-halo" cx="893.3" cy="64.0" r="9.8" fill="var(--vg-c-news)"/><circle cx="893.3" cy="64.0" r="7.3" fill="none" stroke="var(--vg-c-news)" stroke-width="1" opacity="0.45"/><circle class="vg-core" cx="893.3" cy="64.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="893.3" cy="64.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><text x="893.3" y="82.0" text-anchor="end" font-size="10" font-weight="600" fill="var(--muted)" paint-order="stroke" stroke="var(--surface)" stroke-width="3">매일경제 폭스뉴스</text></g><g class="vg-lane" data-lane-id="20261210-us-congress-open-weights-kyc-bill"><text class="vg-lane-hit" data-lane-hit="20261210-us-congress-open-weights-kyc-bill" x="172" y="124.0" text-anchor="end" font-size="12" font-weight="680" fill="var(--ink)">미국 의회 오픈</text><line x1="581.3" y1="120.0" x2="754.7" y2="120.0" stroke="var(--vg-l2)" stroke-width="1.8" opacity="0.78"/><line x1="754.7" y1="120.0" x2="780.7" y2="120.0" stroke="var(--line-strong)" stroke-width="1.2" stroke-dasharray="2 4"/><g class="vg-node" data-kw="미국 국가안보국" data-meta="12/6 · 기사로 확인 · 미국 의회 오픈" data-ev="미국 국가안보국이 AI 암호 연구에 보안 인가 의무화를 검토 중이라는 보도가 나왔다." data-url="../issues/20261210-us-congress-open-weights-kyc-bill.html"><circle class="vg-halo" cx="581.3" cy="120.0" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="581.3" cy="120.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="581.3" cy="120.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="암호 전환 가속" data-meta="12/8 · 기사로 확인 · 미국 의회 오픈" data-ev="AI 암호 해독 경고 후 미국 기업들이 보안 점검에 나섰고 NSA는 양자내성암호 전환을 촉구했다." data-url="../issues/20261210-us-congress-open-weights-kyc-bill.html"><circle class="vg-halo" cx="650.7" cy="120.0" r="10.3" fill="var(--vg-c-news)"/><circle class="vg-core" cx="650.7" cy="120.0" r="4.3" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="650.7" cy="120.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="갓하이머·물레나르" data-meta="12/9 · 기사로 확인 · 미국 의회 오픈" data-ev="갓하이머·물레나르 의원이 TRACE Act를 발의했고 우려 국가 계열 모델에 ID 확인을 요구한다." data-url="../issues/20261210-us-congress-open-weights-kyc-bill.html"><circle class="vg-halo" cx="685.3" cy="120.0" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="685.3" cy="120.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="685.3" cy="120.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="오픈 규제·중단" data-meta="12/10 · 기사로 확인 · 미국 의회 오픈" data-ev="오픈 웨이트 모델 KYC 법안이 TRACE Act라는 이름으로 언론 보도됐다." data-url="../issues/20261210-us-congress-open-weights-kyc-bill.html"><circle class="vg-halo" cx="720.0" cy="120.0" r="11.4" fill="var(--vg-c-news)"/><circle class="vg-core" cx="720.0" cy="120.0" r="5.5" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="720.0" cy="120.0" r="2.0" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="위반 반박·논란" data-meta="12/11 · 정황·소문 · 미국 의회 오픈" data-ev="X에서 TRACE Act 위반 벌금과 발의자 이해관계를 비판하는 분석이 퍼졌다." data-url="../issues/20261210-us-congress-open-weights-kyc-bill.html"><circle class="vg-halo" cx="754.7" cy="120.0" r="10.3" fill="var(--vg-c-rumor)"/><circle class="vg-core" cx="754.7" cy="120.0" r="4.3" fill="var(--surface)" stroke="var(--vg-c-rumor)" stroke-width="1.5" stroke-dasharray="2.6 1.8"/><circle cx="754.7" cy="120.0" r="1.6" fill="var(--vg-c-rumor)" pointer-events="none"/></g><text x="754.7" y="138.0" text-anchor="end" font-size="10" font-weight="600" fill="var(--muted)" paint-order="stroke" stroke="var(--surface)" stroke-width="3">위반 반박·논란</text></g><g class="vg-lane" data-lane-id="20261213-us-gov-open-weights-crackdown-rumor"><text class="vg-lane-hit" data-lane-hit="20261213-us-gov-open-weights-crackdown-rumor" x="172" y="180.0" text-anchor="end" font-size="12" font-weight="680" fill="var(--ink)">미국 정부·프론티어 연구소</text><line x1="200.0" y1="176.0" x2="893.3" y2="176.0" stroke="var(--vg-l3)" stroke-width="1.8" opacity="0.78"/><g class="vg-node" data-kw="언론 젠슨" data-meta="11/25 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="언론은 젠슨 황을 미국 내 오픈 웨이트 개발 촉진의 대표적 목소리로 꼽았다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="200.0" cy="176.0" r="10.3" fill="var(--vg-c-news)"/><circle class="vg-core" cx="200.0" cy="176.0" r="4.3" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="200.0" cy="176.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="엔비디아 워싱턴" data-meta="12/1 · 공식 발표 · 미국 정부·프론티어 연구소" data-ev="엔비디아가 GTC 워싱턴 D.C.에서 카리 브리스키를 통해 오픈 모델 생태계의 가치를 공식 옹호했다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="408.0" cy="176.0" r="9.8" fill="var(--vg-c-off)"/><circle class="vg-core" cx="408.0" cy="176.0" r="3.8" fill="var(--vg-c-off)" stroke="var(--surface)" stroke-width="1.4"/></g><g class="vg-node" data-kw="젠슨 트럼프" data-meta="12/6 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="젠슨 황이 트럼프 개입 후 이사회 결정으로 복귀했고 청문회에서 중국 기업의 칩 활용 증류 문제를 추궁당했다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="581.3" cy="176.0" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="581.3" cy="176.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="581.3" cy="176.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="고트하이머·물레나르" data-meta="12/9 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="TRACE 법(H.R.11301)이 고트하이머·물레나르 의원 발의로 하원에 회부됐다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="685.3" cy="176.0" r="10.9" fill="var(--vg-c-news)"/><circle class="vg-core" cx="685.3" cy="176.0" r="4.9" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="685.3" cy="176.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="세포르 인용" data-meta="12/10 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="세포르 인용 보도로 TRACE Act 적용이 우려 국가 모델에 더해 상무부 임계값 초과 모델까지 가능함이 확인됐다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="720.0" cy="176.0" r="11.4" fill="var(--vg-c-news)"/><circle class="vg-core" cx="720.0" cy="176.0" r="5.5" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="720.0" cy="176.0" r="2.0" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="법안 신규 공개" data-meta="12/11 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="TRACE 법안 KYC가 프론티어급과 중국발 모델 대상이라는 해설이 매체에서 이어지고 법안 원문 공개가 요구됐다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="754.7" cy="176.0" r="11.4" fill="var(--vg-c-news)"/><circle class="vg-core" cx="754.7" cy="176.0" r="5.5" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="754.7" cy="176.0" r="2.0" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="경고한 규제·중단" data-meta="12/12 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="FIRE가 경고한 2개 법안 중 하나가 SAFE AI Act로 확인됐고 프론티어 개발사 대상 안전 체계를 골자로 한다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="789.3" cy="176.0" r="11.4" fill="var(--vg-c-news)"/><circle class="vg-core" cx="789.3" cy="176.0" r="5.5" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="789.3" cy="176.0" r="2.0" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="리스크 신규 공개" data-meta="12/13 · 공식 발표 · 미국 정부·프론티어 연구소" data-ev="NIST가 AI 리스크 관리 프레임워크 개정안 초안을 공개하고 의견 수렴에 착수했다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="824.0" cy="176.0" r="11.4" fill="var(--vg-c-off)"/><circle class="vg-core" cx="824.0" cy="176.0" r="5.5" fill="var(--vg-c-off)" stroke="var(--surface)" stroke-width="1.4"/></g><g class="vg-node" data-kw="오픈AI 규제·중단" data-meta="12/14 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="오픈AI와 앤트로픽 출신 안전 연구자들의 의회 조언 내용이 별도 매체에서 다시 보도됐다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="858.7" cy="176.0" r="10.3" fill="var(--vg-c-news)"/><circle class="vg-core" cx="858.7" cy="176.0" r="4.3" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="858.7" cy="176.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="톰스 규제·중단" data-meta="12/15 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="톰스 하드웨어가 TRACE와 SAFE 법안이 가중책임과 은행식 실명 인증으로 가중치 내려받기를 규제한다고 보도했다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="893.3" cy="176.0" r="10.9" fill="var(--vg-c-news)"/><circle cx="893.3" cy="176.0" r="8.4" fill="none" stroke="var(--vg-c-news)" stroke-width="1" opacity="0.45"/><circle class="vg-core" cx="893.3" cy="176.0" r="4.9" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="893.3" cy="176.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><text x="893.3" y="194.0" text-anchor="end" font-size="10" font-weight="600" fill="var(--muted)" paint-order="stroke" stroke="var(--surface)" stroke-width="3">톰스 규제·중단</text></g></svg><svg class="vg-mob" viewBox="0 0 350 367" role="img" aria-label="줄기 지도 모바일"><defs><marker id="mar-sld0c65908" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--link)"/></marker></defs><line x1="44" y1="58.0" x2="336" y2="58.0" stroke="var(--vg-grid)" stroke-width="1"/><text x="38" y="61.0" text-anchor="end" font-size="10" fill="var(--muted)">11/25</text><line x1="44" y1="193.7" x2="336" y2="193.7" stroke="var(--vg-grid)" stroke-width="1"/><text x="38" y="196.7" text-anchor="end" font-size="10" fill="var(--muted)">12/5</text><rect x="175.0" y="199.3" width="30.0" height="56.7" rx="8" fill="var(--vg-acc-soft)" stroke="var(--vg-acc)" stroke-width="1" stroke-dasharray="3 2"/><rect x="44" y="4" width="292" height="22" rx="5" fill="var(--vg-acc-soft)" stroke="var(--vg-acc)" stroke-width="1"/><text x="52" y="18.5" font-size="10.5" font-weight="700" fill="var(--vg-acc-ink)">인사이트 (12/9) · 마이크로소프트 규제 요청한다</text><g class="vg-lane" data-lane-id="20261209-microsoft-brad-smith-ai-regulation-kyc"><line x1="92.7" y1="234.4" x2="92.7" y2="329.4" stroke="var(--vg-l1)" stroke-width="1.8"/><g class="vg-lane-hit" data-lane-hit="20261209-microsoft-brad-smith-ai-regulation-kyc"><circle cx="92.7" cy="44.0" r="8.5" fill="var(--ink)"/><text x="92.7" y="47.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--bg)">1</text></g><g class="vg-node" data-kw="브래드 신규 공개" data-meta="12/8 · 정황·소문 · 브래드 스미스 출시" data-ev="브래드 스미스가 프론티어 AI 통제 이탈을 경고하며 출시 중단 권한과 컴퓨트 KYC 입법을 촉구했다는 주장이 확산했다." data-url="../issues/20261209-microsoft-brad-smith-ai-regulation-kyc.html"><circle class="vg-halo" cx="92.7" cy="234.4" r="9.8" fill="var(--vg-c-rumor)"/><circle class="vg-core" cx="92.7" cy="234.4" r="3.8" fill="var(--surface)" stroke="var(--vg-c-rumor)" stroke-width="1.5" stroke-dasharray="2.6 1.8"/><circle cx="92.7" cy="234.4" r="1.6" fill="var(--vg-c-rumor)" pointer-events="none"/></g><g class="vg-node" data-kw="토큰포스트 신규 공개" data-meta="12/9 · 기사로 확인 · 브래드 스미스 출시" data-ev="토큰포스트가 스미스의 법안 통과 요구와 출시 중단 권한 주장을 별개 언론으로 보도했다." data-url="../issues/20261209-microsoft-brad-smith-ai-regulation-kyc.html"><circle class="vg-halo" cx="92.7" cy="248.0" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="92.7" cy="248.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="92.7" cy="248.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="상원 브리핑" data-meta="12/10 · 기사로 확인 · 브래드 스미스 출시" data-ev="explainx.ai가 상원 브리핑에서 스미스가 경고했다고 단독 전했다." data-url="../issues/20261209-microsoft-brad-smith-ai-regulation-kyc.html"><circle class="vg-halo" cx="92.7" cy="261.6" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="92.7" cy="261.6" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="92.7" cy="261.6" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="브래드 스미스" data-meta="12/11 · 기사로 확인 · 브래드 스미스 출시" data-ev="PRWeek가 브래드 스미스가 화요일 블로그 글에서 AI 안전 강화를 위한 5가지 제안을 담았다고 정리 보도했다." data-url="../issues/20261209-microsoft-brad-smith-ai-regulation-kyc.html"><circle class="vg-halo" cx="92.7" cy="275.1" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="92.7" cy="275.1" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="92.7" cy="275.1" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="스미스 블로그" data-meta="12/12 · 기사로 확인 · 브래드 스미스 출시" data-ev="PBS가 스미스의 블로그 글과 AI 위험 대응 촉구를 독립적으로 보도했다." data-url="../issues/20261209-microsoft-brad-smith-ai-regulation-kyc.html"><circle class="vg-halo" cx="92.7" cy="288.7" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="92.7" cy="288.7" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="92.7" cy="288.7" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="스미스 폭스뉴스" data-meta="12/14 · 기사로 확인 · 브래드 스미스 출시" data-ev="스미스가 폭스뉴스 인터뷰에서 60일 내 식량·물·전기 인프라 마비 가능성을 경고했다." data-url="../issues/20261209-microsoft-brad-smith-ai-regulation-kyc.html"><circle class="vg-halo" cx="92.7" cy="315.9" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="92.7" cy="315.9" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="92.7" cy="315.9" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="매일경제 폭스뉴스" data-meta="12/15 · 기사로 확인 · 브래드 스미스 출시" data-ev="매일경제가 폭스뉴스 인터뷰의 60일 인프라 경고를 재보도했다." data-url="../issues/20261209-microsoft-brad-smith-ai-regulation-kyc.html"><circle class="vg-halo" cx="92.7" cy="329.4" r="9.8" fill="var(--vg-c-news)"/><circle cx="92.7" cy="329.4" r="7.3" fill="none" stroke="var(--vg-c-news)" stroke-width="1" opacity="0.45"/><circle class="vg-core" cx="92.7" cy="329.4" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="92.7" cy="329.4" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g></g><g class="vg-lane" data-lane-id="20261210-us-congress-open-weights-kyc-bill"><line x1="190.0" y1="207.3" x2="190.0" y2="275.1" stroke="var(--vg-l2)" stroke-width="1.8"/><g class="vg-lane-hit" data-lane-hit="20261210-us-congress-open-weights-kyc-bill"><circle cx="190.0" cy="44.0" r="8.5" fill="var(--ink)"/><text x="190.0" y="47.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--bg)">2</text></g><g class="vg-node" data-kw="미국 국가안보국" data-meta="12/6 · 기사로 확인 · 미국 의회 오픈" data-ev="미국 국가안보국이 AI 암호 연구에 보안 인가 의무화를 검토 중이라는 보도가 나왔다." data-url="../issues/20261210-us-congress-open-weights-kyc-bill.html"><circle class="vg-halo" cx="190.0" cy="207.3" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="190.0" cy="207.3" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="190.0" cy="207.3" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="암호 전환 가속" data-meta="12/8 · 기사로 확인 · 미국 의회 오픈" data-ev="AI 암호 해독 경고 후 미국 기업들이 보안 점검에 나섰고 NSA는 양자내성암호 전환을 촉구했다." data-url="../issues/20261210-us-congress-open-weights-kyc-bill.html"><circle class="vg-halo" cx="190.0" cy="234.4" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="190.0" cy="234.4" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="190.0" cy="234.4" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="갓하이머·물레나르" data-meta="12/9 · 기사로 확인 · 미국 의회 오픈" data-ev="갓하이머·물레나르 의원이 TRACE Act를 발의했고 우려 국가 계열 모델에 ID 확인을 요구한다." data-url="../issues/20261210-us-congress-open-weights-kyc-bill.html"><circle class="vg-halo" cx="190.0" cy="248.0" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="190.0" cy="248.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="190.0" cy="248.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="마이크로소프트 오픈" data-meta="12/10 · 정황·소문 · 미국 의회 오픈" data-ev="마이크로소프트 오픈 모델 지지 발언에 KYC 조건이 붙었다는 게시물이 올라왔다." data-url="../issues/20261210-us-congress-open-weights-kyc-bill.html"><circle class="vg-halo" cx="190.0" cy="261.6" r="9.8" fill="var(--vg-c-rumor)"/><circle class="vg-core" cx="190.0" cy="261.6" r="3.8" fill="var(--surface)" stroke="var(--vg-c-rumor)" stroke-width="1.5" stroke-dasharray="2.6 1.8"/><circle cx="190.0" cy="261.6" r="1.6" fill="var(--vg-c-rumor)" pointer-events="none"/></g><g class="vg-node" data-kw="위반 반박·논란" data-meta="12/11 · 정황·소문 · 미국 의회 오픈" data-ev="X에서 TRACE Act 위반 벌금과 발의자 이해관계를 비판하는 분석이 퍼졌다." data-url="../issues/20261210-us-congress-open-weights-kyc-bill.html"><circle class="vg-halo" cx="190.0" cy="275.1" r="9.8" fill="var(--vg-c-rumor)"/><circle class="vg-core" cx="190.0" cy="275.1" r="3.8" fill="var(--surface)" stroke="var(--vg-c-rumor)" stroke-width="1.5" stroke-dasharray="2.6 1.8"/><circle cx="190.0" cy="275.1" r="1.6" fill="var(--vg-c-rumor)" pointer-events="none"/></g></g><g class="vg-lane" data-lane-id="20261213-us-gov-open-weights-crackdown-rumor"><line x1="287.3" y1="58.0" x2="287.3" y2="329.4" stroke="var(--vg-l3)" stroke-width="1.8"/><g class="vg-lane-hit" data-lane-hit="20261213-us-gov-open-weights-crackdown-rumor"><circle cx="287.3" cy="44.0" r="8.5" fill="var(--ink)"/><text x="287.3" y="47.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--bg)">3</text></g><g class="vg-node" data-kw="언론 젠슨" data-meta="11/25 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="언론은 젠슨 황을 미국 내 오픈 웨이트 개발 촉진의 대표적 목소리로 꼽았다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="287.3" cy="58.0" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="287.3" cy="58.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="287.3" cy="58.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="엔비디아 워싱턴" data-meta="12/1 · 공식 발표 · 미국 정부·프론티어 연구소" data-ev="엔비디아가 GTC 워싱턴 D.C.에서 카리 브리스키를 통해 오픈 모델 생태계의 가치를 공식 옹호했다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="287.3" cy="139.4" r="9.8" fill="var(--vg-c-off)"/><circle class="vg-core" cx="287.3" cy="139.4" r="3.8" fill="var(--vg-c-off)" stroke="var(--surface)" stroke-width="1.4"/></g><g class="vg-node" data-kw="젠슨 트럼프" data-meta="12/6 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="젠슨 황이 트럼프 개입 후 이사회 결정으로 복귀했고 청문회에서 중국 기업의 칩 활용 증류 문제를 추궁당했다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="287.3" cy="207.3" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="287.3" cy="207.3" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="287.3" cy="207.3" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="고트하이머·물레나르" data-meta="12/9 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="TRACE 법(H.R.11301)이 고트하이머·물레나르 의원 발의로 하원에 회부됐다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="287.3" cy="248.0" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="287.3" cy="248.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="287.3" cy="248.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="세포르 인용" data-meta="12/10 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="세포르 인용 보도로 TRACE Act 적용이 우려 국가 모델에 더해 상무부 임계값 초과 모델까지 가능함이 확인됐다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="287.3" cy="261.6" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="287.3" cy="261.6" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="287.3" cy="261.6" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="법안 신규 공개" data-meta="12/11 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="TRACE 법안 KYC가 프론티어급과 중국발 모델 대상이라는 해설이 매체에서 이어지고 법안 원문 공개가 요구됐다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="287.3" cy="275.1" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="287.3" cy="275.1" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="287.3" cy="275.1" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="익명 규제·중단" data-meta="12/12 · 정황·소문 · 미국 정부·프론티어 연구소" data-ev="@upon258이 익명 소스를 인용해 정부와 프론티어 연구소의 KYC 규제 주장과 대비 행동 10가지를 전했다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="287.3" cy="288.7" r="9.8" fill="var(--vg-c-rumor)"/><circle class="vg-core" cx="287.3" cy="288.7" r="3.8" fill="var(--surface)" stroke="var(--vg-c-rumor)" stroke-width="1.5" stroke-dasharray="2.6 1.8"/><circle cx="287.3" cy="288.7" r="1.6" fill="var(--vg-c-rumor)" pointer-events="none"/></g><g class="vg-node" data-kw="앤드루 신규 공개" data-meta="12/13 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="앤드루 응이 스탠퍼드대 강연에서 AI 안전 논리가 규제 포획과 경쟁 억제에 가깝다고 공개 비판했다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="287.3" cy="302.3" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="287.3" cy="302.3" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="287.3" cy="302.3" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="오픈AI 규제·중단" data-meta="12/14 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="오픈AI와 앤트로픽 출신 안전 연구자들의 의회 조언 내용이 별도 매체에서 다시 보도됐다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="287.3" cy="315.9" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="287.3" cy="315.9" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="287.3" cy="315.9" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="톰스 규제·중단" data-meta="12/15 · 기사로 확인 · 미국 정부·프론티어 연구소" data-ev="톰스 하드웨어가 TRACE와 SAFE 법안이 가중책임과 은행식 실명 인증으로 가중치 내려받기를 규제한다고 보도했다." data-url="../issues/20261213-us-gov-open-weights-crackdown-rumor.html"><circle class="vg-halo" cx="287.3" cy="329.4" r="9.8" fill="var(--vg-c-news)"/><circle cx="287.3" cy="329.4" r="7.3" fill="none" stroke="var(--vg-c-news)" stroke-width="1" opacity="0.45"/><circle class="vg-core" cx="287.3" cy="329.4" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="287.3" cy="329.4" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g></g><line x1="44" y1="343.0" x2="336" y2="343.0" stroke="var(--stop)" stroke-width="1.3" stroke-dasharray="3 3"/><text x="38" y="346.0" text-anchor="end" font-size="10" font-weight="700" fill="var(--stop)">지금</text></svg><ol class="vg-mkey"><li data-lane-hit="20261209-microsoft-brad-smith-ai-regulation-kyc"><b>1</b><span>브래드 스미스 출시</span></li><li data-lane-hit="20261210-us-congress-open-weights-kyc-bill"><b>2</b><span>미국 의회 오픈</span></li><li data-lane-hit="20261213-us-gov-open-weights-crackdown-rumor"><b>3</b><span>미국 정부·프론티어 연구소</span></li></ol><div class="vg-readout" aria-live="polite"></div></div></div><section class="vg-sec"><h2>이 줄기에 속한 이슈 <span class="n">3</span></h2><ul class="th-index"><li><a href="../issues/20261209-microsoft-brad-smith-ai-regulation-kyc.html">브래드 스미스, AI 출시 중단 권한과 컴퓨트 KYC 입법 촉구</a><small>브래드 스미스 출시</small></li><li><a href="../issues/20261210-us-congress-open-weights-kyc-bill.html">미국 의회, 오픈 웨이트 모델 KYC 초당파 법안 발의 보도</a><small>미국 의회 오픈</small></li><li><a href="../issues/20261213-us-gov-open-weights-crackdown-rumor.html">미국 정부·프론티어 연구소의 오픈 웨이트 KYC 규제 추진 의혹</a><small>미국 정부·프론티어 연구소</small></li></ul></section></main><footer><div class="wrap">이슈는 확인 전 주장을 함께 다룹니다. 판정과 근거 단계는 마지막 확인 시각 기준이며 바뀔 수 있습니다. 투자 판단의 근거로 쓰지 마십시오. <a href="../feed.xml">RSS</a></div></footer><script>
 (function(){
   var NS = 'http://www.w3.org/2000/svg';
+  function ensureTip(c){
+    var t = c.querySelector('.vg-tip');
+    if(!t){ t = document.createElement('div'); t.className = 'vg-tip'; t.setAttribute('aria-hidden','true'); c.appendChild(t); }
+    return t;
+  }
+  function showTip(c, target, text){
+    var t = ensureTip(c), cr = c.getBoundingClientRect(), tr = target.getBoundingClientRect();
+    t.textContent = text;
+    t.style.left = Math.max(70, Math.min(cr.width - 70, tr.left - cr.left + tr.width/2)) + 'px';
+    t.style.top = Math.max(20, tr.top - cr.top) + 'px';
+    t.classList.add('on');
+  }
+  function hideTip(c){ var t = c.querySelector('.vg-tip'); if(t) t.classList.remove('on'); }
 
-  // 공용 호버 프리뷰 칩 생성기 (클릭 시 이동하지 않고 아래에 펼쳐짐을 은은하게 인지시킴)
-  function ensureTip(container){
-    var tip = container.querySelector('.vg-tip');
-    if(!tip){
-      tip = document.createElement('div');
-      tip.className = 'vg-tip';
-      tip.setAttribute('aria-hidden', 'true');
-      container.appendChild(tip);
-    }
-    return tip;
-  }
-  function showTip(container, target, label, hint){
-    var tip = ensureTip(container);
-    var cr = container.getBoundingClientRect();
-    var tr = target.getBoundingClientRect();
-    tip.innerHTML = label + (hint ? '<small>' + hint + '</small>' : '');
-    tip.style.left = Math.max(80, Math.min(cr.width - 80, tr.left - cr.left + tr.width/2)) + 'px';
-    tip.style.top = Math.max(24, tr.top - cr.top) + 'px';
-    tip.classList.add('on');
-  }
-  function hideTip(container){
-    var tip = container.querySelector('.vg-tip');
-    if(tip) tip.classList.remove('on');
-  }
-
-  // 1. 관심 분야 필터 칩 ↔ 플로팅 산점도 + 이슈 카드 연동
+  // 1. 관심 분야 칩 필터
   document.querySelectorAll('.vg-chips').forEach(function(bar){
     bar.addEventListener('click', function(ev){
       var btn = ev.target.closest('button[data-topic]');
@@ -151,101 +23,99 @@ draw();addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeo
       var topic = btn.getAttribute('data-topic');
       bar.querySelectorAll('button').forEach(function(b){ b.classList.toggle('on', b === btn); });
       document.querySelectorAll('.vg-pt').forEach(function(pt){
-        var match = (topic === 'all' || pt.getAttribute('data-topic') === topic);
-        pt.classList.toggle('is-dim', !match);
+        pt.classList.toggle('is-dim', !(topic === 'all' || pt.getAttribute('data-topic') === topic));
       });
       document.querySelectorAll('.cards .card[data-topic]').forEach(function(card){
-        var match = (topic === 'all' || card.getAttribute('data-topic') === topic);
-        card.classList.toggle('is-hidden', !match);
+        card.classList.toggle('is-hidden', !(topic === 'all' || card.getAttribute('data-topic') === topic));
       });
     });
   });
 
-  // 2. 플로팅 산점도: 호버 시 십자선 + 같은 줄기 별자리 연결선 + 프리뷰 칩 / 클릭 시 요약 바 고정
+  // 2. 2컬럼 스플릿 플로팅 지도 ↔ 우측 인스펙터 카드 실시간 연동
   document.querySelectorAll('[data-scatter]').forEach(function(box){
-    var readout = box.querySelector('.vg-readout');
+    var insp = box.querySelector('.vg-insp');
     var deskSvg = box.querySelector('svg.vg-desk');
-    var cxLine = deskSvg ? deskSvg.querySelector('.vg-cx') : null;
-    var cyLine = deskSvg ? deskSvg.querySelector('.vg-cy') : null;
-    var constGrp = deskSvg ? deskSvg.querySelector('.vg-constellation') : null;
+    var cxL = deskSvg ? deskSvg.querySelector('.vg-cx') : null;
+    var cyL = deskSvg ? deskSvg.querySelector('.vg-cy') : null;
+    var cGrp = deskSvg ? deskSvg.querySelector('.vg-constellation') : null;
+    var pinned = null;
 
-    function drawConstellation(pt){
-      if(!constGrp || !deskSvg) return;
-      constGrp.innerHTML = '';
+    function drawLinks(pt){
+      if(!cGrp || !deskSvg) return;
+      cGrp.innerHTML = '';
       var th = pt ? pt.getAttribute('data-thread') : '';
       if(!th) return;
-      var x1 = parseFloat(pt.getAttribute('data-x') || '0');
-      var y1 = parseFloat(pt.getAttribute('data-y') || '0');
-      deskSvg.querySelectorAll('.vg-pt[data-thread="' + th + '"]').forEach(function(other){
-        if(other === pt) return;
-        var x2 = parseFloat(other.getAttribute('data-x') || '0');
-        var y2 = parseFloat(other.getAttribute('data-y') || '0');
-        var mx = (x1 + x2)/2, my = (y1 + y2)/2 - 18;
-        var path = document.createElementNS(NS, 'path');
-        path.setAttribute('d', 'M' + x1 + ' ' + y1 + ' Q' + mx + ' ' + my + ' ' + x2 + ' ' + y2);
-        constGrp.appendChild(path);
+      var x1 = parseFloat(pt.getAttribute('data-x')||'0'), y1 = parseFloat(pt.getAttribute('data-y')||'0');
+      deskSvg.querySelectorAll('.vg-pt[data-thread="' + th + '"]').forEach(function(o){
+        if(o === pt) return;
+        var x2 = parseFloat(o.getAttribute('data-x')||'0'), y2 = parseFloat(o.getAttribute('data-y')||'0');
+        var p = document.createElementNS(NS, 'path');
+        p.setAttribute('d', 'M'+x1+' '+y1+' Q'+((x1+x2)/2)+' '+((y1+y2)/2-14)+' '+x2+' '+y2);
+        cGrp.appendChild(p);
       });
     }
-
-    function updateCross(pt){
-      if(!cxLine || !cyLine) return;
-      if(!pt){ cxLine.classList.remove('on'); cyLine.classList.remove('on'); return; }
+    function setCross(pt){
+      if(!cxL || !cyL) return;
+      if(!pt){ cxL.classList.remove('on'); cyL.classList.remove('on'); return; }
       var x = pt.getAttribute('data-x'), y = pt.getAttribute('data-y');
       if(!x || !y) return;
-      cxLine.setAttribute('x1', x); cxLine.setAttribute('x2', x); cxLine.classList.add('on');
-      cyLine.setAttribute('y1', y); cyLine.setAttribute('y2', y); cyLine.classList.add('on');
+      cxL.setAttribute('x1',x); cxL.setAttribute('x2',x); cxL.classList.add('on');
+      cyL.setAttribute('y1',y); cyL.setAttribute('y2',y); cyL.classList.add('on');
     }
-
-    function selectPt(pt){
-      if(!pt || !readout) return;
-      var th = pt.getAttribute('data-thread') || '';
-      box.querySelectorAll('.vg-pt').forEach(function(p){
-        var same = (p === pt) || (th && p.getAttribute('data-thread') === th);
-        p.classList.toggle('is-sel', p === pt);
-        p.classList.toggle('is-dim', !same);
-      });
-      drawConstellation(pt);
-      updateCross(pt);
-      readout.innerHTML =
-        '<span class="vr-meta">' + (pt.getAttribute('data-meta') || '') + '</span>' +
-        '<span class="vr-text"><strong>' + (pt.getAttribute('data-title') || '') + '</strong> ' + (pt.getAttribute('data-line') || '') + '</span>' +
-        '<a class="vr-link" href="' + (pt.getAttribute('data-url') || '#') + '">이슈 페이지 열기</a>';
+    function renderInsp(pt){
+      if(!insp || !pt) return;
+      var st = pt.getAttribute('data-st') || 'R';
+      var stName = pt.getAttribute('data-stname') || '';
+      var impW = pt.getAttribute('data-impw') || '보통', impP = pt.getAttribute('data-impp') || '60';
+      var plW = pt.getAttribute('data-plw') || '보통', plP = pt.getAttribute('data-plp') || '60';
+      var verdict = pt.getAttribute('data-verdict') || '';
+      insp.innerHTML =
+        '<div><div class="vg-insp-top"><span class="vg-pill ' + st + '">' + stName + '</span><span>' + verdict + '</span></div>' +
+        '<h3>' + (pt.getAttribute('data-title')||'') + '</h3>' +
+        '<p>' + (pt.getAttribute('data-line')||'') + '</p></div>' +
+        '<div><div class="vg-insp-bars">' +
+        '<div class="vg-ib"><label><span>파급력</span><b>' + impW + '</b></label><div class="bar"><i style="width:' + impP + '%"></i></div></div>' +
+        '<div class="vg-ib"><label><span>개연성</span><b>' + plW + '</b></label><div class="bar"><i style="width:' + plP + '%"></i></div></div>' +
+        '</div><div class="vg-insp-foot"><small>' + (pt.getAttribute('data-thname')||'독립 이슈') + '</small>' +
+        '<a class="vg-btn" href="' + (pt.getAttribute('data-url')||'#') + '">이슈 열기</a></div></div>';
     }
 
     box.addEventListener('mouseover', function(ev){
       var pt = ev.target.closest('.vg-pt');
       if(pt){
-        updateCross(pt);
-        drawConstellation(pt);
-        showTip(box, pt, pt.getAttribute('data-short') || pt.getAttribute('data-title') || '', '클릭해 요약 보기');
+        setCross(pt); drawLinks(pt);
+        if(!pinned) renderInsp(pt);
+        showTip(box.querySelector('.vg-canvas-wrap') || box, pt, pt.getAttribute('data-short') || '');
       }
     });
     box.addEventListener('mouseout', function(ev){
       if(ev.target.closest('.vg-pt')){
-        hideTip(box);
-        var sel = box.querySelector('.vg-pt.is-sel');
-        updateCross(sel);
-        drawConstellation(sel);
+        hideTip(box.querySelector('.vg-canvas-wrap') || box);
+        setCross(pinned); drawLinks(pinned);
       }
     });
     box.addEventListener('click', function(ev){
       var pt = ev.target.closest('.vg-pt');
-      if(pt){ selectPt(pt); return; }
-      if(ev.target.closest('svg')){
-        box.querySelectorAll('.vg-pt').forEach(function(p){ p.classList.remove('is-sel','is-dim'); });
-        updateCross(null);
-        drawConstellation(null);
+      if(pt){
+        pinned = pt;
+        var th = pt.getAttribute('data-thread') || '';
+        box.querySelectorAll('.vg-pt').forEach(function(p){
+          var same = (p === pt) || (th && p.getAttribute('data-thread') === th);
+          p.classList.toggle('is-sel', p === pt);
+          p.classList.toggle('is-dim', !same);
+        });
+        setCross(pt); drawLinks(pt); renderInsp(pt);
+        return;
       }
-    });
-    box.addEventListener('keydown', function(ev){
-      if(ev.key === 'Enter' || ev.key === ' '){
-        var pt = ev.target.closest('.vg-pt');
-        if(pt){ ev.preventDefault(); selectPt(pt); }
+      if(ev.target.closest('svg')){
+        pinned = null;
+        box.querySelectorAll('.vg-pt').forEach(function(p){ p.classList.remove('is-sel','is-dim'); });
+        setCross(null); drawLinks(null);
       }
     });
   });
 
-  // 3. 멀티-트랙 줄기 지도: 줄기 호버/클릭 강조 + 노드 호버 프리뷰 칩 + 클릭 시 하단 요약 바
+  // 3. 줄기 지도: 점 클릭 시에만 하단 1줄 요약 바 열림 / 줄기 클릭 시 연결 강조
   document.querySelectorAll('[data-thread-viz]').forEach(function(box){
     var readout = box.querySelector('.vg-readout');
     var activeLane = null;
@@ -260,65 +130,55 @@ draw();addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeo
         });
       }
       box.querySelectorAll('.vg-lane').forEach(function(el){
-        var id = el.getAttribute('data-lane-id');
-        el.classList.toggle('is-dim', Boolean(activeLane && !linked.has(id)));
+        el.classList.toggle('is-dim', Boolean(activeLane && !linked.has(el.getAttribute('data-lane-id'))));
       });
     }
     box.addEventListener('mouseover', function(ev){
-      var node = ev.target.closest('.vg-node[data-ev]');
-      if(node){
-        showTip(box, node, node.getAttribute('data-kw') || node.getAttribute('data-meta') || '', '눌러서 내용 보기');
-        return;
-      }
-      var hit = ev.target.closest('[data-lane-hit]');
-      if(hit){
-        showTip(box, hit, hit.textContent || '줄기', '눌러서 연결 강조');
-      }
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n){ showTip(box, n, n.getAttribute('data-kw') || ''); return; }
+      var h = ev.target.closest('[data-lane-hit]');
+      if(h){ showTip(box, h, (h.textContent||'') + ' · 연결 강조'); }
     });
     box.addEventListener('mouseout', function(ev){
-      if(ev.target.closest('.vg-node[data-ev]') || ev.target.closest('[data-lane-hit]')){
-        hideTip(box);
-      }
+      if(ev.target.closest('.vg-node[data-ev]') || ev.target.closest('[data-lane-hit]')) hideTip(box);
     });
     box.addEventListener('click', function(ev){
-      var node = ev.target.closest('.vg-node[data-ev]');
-      if(node && readout){
-        box.querySelectorAll('.vg-node.is-sel').forEach(function(n){ n.classList.remove('is-sel'); });
-        node.classList.add('is-sel');
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n && readout){
+        box.querySelectorAll('.vg-node.is-sel').forEach(function(x){ x.classList.remove('is-sel'); });
+        n.classList.add('is-sel');
         readout.innerHTML =
-          '<span class="vr-meta">' + (node.getAttribute('data-meta') || '') + '</span>' +
-          '<span class="vr-text">' + (node.getAttribute('data-ev') || '') + '</span>' +
-          (node.getAttribute('data-url') ? '<a class="vr-link" href="' + node.getAttribute('data-url') + '">이슈 페이지 열기</a>' : '');
+          '<span class="vr-meta">' + (n.getAttribute('data-meta')||'') + '</span>' +
+          '<span class="vr-text">' + (n.getAttribute('data-ev')||'') + '</span>' +
+          (n.getAttribute('data-url') ? '<a class="vr-link" href="' + n.getAttribute('data-url') + '">이슈 열기</a>' : '');
+        readout.classList.add('on');
         return;
       }
-      var hit = ev.target.closest('[data-lane-hit]');
-      if(hit){ focusLane(hit.getAttribute('data-lane-hit')); }
+      var h = ev.target.closest('[data-lane-hit]');
+      if(h) focusLane(h.getAttribute('data-lane-hit'));
     });
   });
 
-  // 4. 이슈 상세 신뢰도 궤적 노드 호버 칩 + 클릭 요약 바
+  // 4. 이슈 상세 궤적 노드 클릭
   document.querySelectorAll('[data-traj-viz]').forEach(function(box){
     var readout = box.querySelector('.vg-readout');
     box.addEventListener('mouseover', function(ev){
-      var node = ev.target.closest('.vg-node[data-ev]');
-      if(node){ showTip(box, node, node.getAttribute('data-kw') || node.getAttribute('data-meta') || '', '눌러서 내용 보기'); }
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n) showTip(box, n, n.getAttribute('data-kw') || '');
     });
-    box.addEventListener('mouseout', function(ev){
-      if(ev.target.closest('.vg-node[data-ev]')){ hideTip(box); }
-    });
+    box.addEventListener('mouseout', function(ev){ if(ev.target.closest('.vg-node[data-ev]')) hideTip(box); });
     box.addEventListener('click', function(ev){
-      var node = ev.target.closest('.vg-node[data-ev]');
-      if(node && readout){
-        box.querySelectorAll('.vg-node.is-sel').forEach(function(n){ n.classList.remove('is-sel'); });
-        node.classList.add('is-sel');
-        readout.innerHTML =
-          '<span class="vr-meta">' + (node.getAttribute('data-meta') || '') + '</span>' +
-          '<span class="vr-text">' + (node.getAttribute('data-ev') || '') + '</span>';
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n && readout){
+        box.querySelectorAll('.vg-node.is-sel').forEach(function(x){ x.classList.remove('is-sel'); });
+        n.classList.add('is-sel');
+        readout.innerHTML = '<span class="vr-meta">' + (n.getAttribute('data-meta')||'') + '</span><span class="vr-text">' + (n.getAttribute('data-ev')||'') + '</span>';
+        readout.classList.add('on');
       }
     });
   });
 
-  // 5. 이슈 홈 각 카드의 미니 타임라인 점 클릭 → 해당 날짜 사건 제목·요약 인라인 표시
+  // 5. 카드 미니 타임라인 점 클릭 → 인라인 요약
   document.querySelectorAll('.card .strip').forEach(function(st){
     var card = st.closest('.card');
     if(!card) return;
@@ -328,13 +188,8 @@ draw();addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeo
       st.querySelectorAll('i.is-sel').forEach(function(d){ d.classList.remove('is-sel'); });
       dot.classList.add('is-sel');
       var out = card.querySelector('.strip-readout');
-      if(!out){
-        out = document.createElement('div');
-        out.className = 'strip-readout';
-        out.setAttribute('aria-live', 'polite');
-        card.appendChild(out);
-      }
-      out.innerHTML = '<b>' + (dot.getAttribute('data-meta') || '') + '</b>' + (dot.getAttribute('data-ev') || '');
+      if(!out){ out = document.createElement('div'); out.className = 'strip-readout'; out.setAttribute('aria-live','polite'); card.appendChild(out); }
+      out.innerHTML = '<b>' + (dot.getAttribute('data-meta')||'') + '</b>' + (dot.getAttribute('data-ev')||'');
       out.classList.add('on');
     });
   });

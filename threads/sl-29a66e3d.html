@@ -1,149 +1,21 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>구글 에이전트 생태계 | AI 소식 줄기</title><meta name="description" content="구글이 개인화·능동형 새 Gemini 에이전트를 출시하고 서드파티 코딩 에이전트에 Gemini 4 접근을 허용하는 파일럿을 시작하며 에이전트 생태계 확장에 속도를 내고 있다. 동시에 외부 AI 에이전트의 Workspace 데이터 보관을 제한하는 정책을 발표해 개방과 통제의 균형을 조정하고 있다."><link rel="icon" href="../favicon.svg?v=6feb46da" type="image/svg+xml"><link rel="icon" href="../favicon.ico?v=6feb46da" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=6feb46da"><link rel="alternate" type="application/rss+xml" title="AI 이슈" href="../feed.xml"><link rel="preload" href="../fonts/PretendardSubset.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../ai-base.css"><link rel="stylesheet" href="../ai.css"></head><body><a class="skip" href="#main">본문으로</a><header class="top"><div class="wrap"><a class="brand" href="https://ai.pheanor.com/insight/"><svg class="mk" width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="#17191D"/><g transform="translate(4 4)" fill="none" stroke="#F2A48F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h12v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2Z"/><path d="M16 9h4v10a2 2 0 0 1-2 2"/><path d="M7.5 9h5M7.5 13h5M7.5 17h3"/></g></svg>AI 소식</a><nav class="svc" aria-label="서비스"><a href="https://ai.pheanor.com/insight/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6"/><path d="m8.5 15 2.5 2.5L16 12.5"/></svg>인사이트</a><a href="../index.html" aria-current="page"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1.6"/><path d="M8.2 15.8a5.4 5.4 0 0 1 0-7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5.3 18.7a9.5 9.5 0 0 1 0-13.4M18.7 5.3a9.5 9.5 0 0 1 0 13.4"/></svg>이슈</a></nav><nav class="sub" aria-label="찾기"><form class="find" role="search" action="../find.html"><input type="url" name="u" placeholder="기사·X·Reddit 주소를 붙여 넣어 이슈 확인" aria-label="링크로 이슈 찾기"></form></nav></div></header><main id="main" class="wrap"><nav class="crumb" aria-label="위치"><a href="../index.html">지금</a> / 줄기</nav><h1 style="margin-top:8px">구글 에이전트 생태계</h1><p class="lede">구글이 개인화·능동형 새 Gemini 에이전트를 출시하고 서드파티 코딩 에이전트에 Gemini 4 접근을 허용하는 파일럿을 시작하며 에이전트 생태계 확장에 속도를 내고 있다. 동시에 외부 AI 에이전트의 Workspace 데이터 보관을 제한하는 정책을 발표해 개방과 통제의 균형을 조정하고 있다. 이슈 3갈래가 각자 흐릅니다.</p><div class="legend" id="legend"></div><div class="map"><svg id="map" role="img" aria-label="구글 에이전트 생태계 줄기 지도"></svg></div><ol class="vnames" id="vnames"></ol><p class="mapnote">점 위에 올리면 소식 한 줄이 보입니다. 갈래 이름을 누르면 그 이슈로 갑니다.</p><style>
-:root{--hl:#F7D3C8;--hl-ink:#B5520F}
-@media (prefers-color-scheme:dark){:root{--hl:#4A2E25;--hl-ink:#F2A48F}}
-.legend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.8125rem;color:var(--muted);margin:0 0 14px;align-items:center}
-.legend span{display:inline-flex;align-items:center;gap:7px}.legend svg{overflow:visible}
-.map{border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:10px 0 6px;overflow:hidden}
-.map svg{display:block;width:100%;height:auto}.map text{font-family:var(--font)}
-.map .lane{fill:none;stroke:var(--line-strong);stroke-width:1.5}
-.map .lane-t{font-size:12.5px;font-weight:700;fill:var(--ink)}.map .lane-s{font-size:11.5px;fill:var(--muted);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
-.map .node-t{font-size:13px;font-weight:700;fill:var(--ink)}.map .node-d{font-size:11px;fill:var(--muted);font-weight:650}
-.map .axis{font-size:11px;fill:var(--muted)}.map .tick{stroke:var(--line-soft);stroke-width:1}
-.map .now{stroke:var(--stop);stroke-width:1.25;stroke-dasharray:3 3}.map .now-t{font-size:11px;fill:var(--stop);font-weight:700}
-.vnames{list-style:none;margin:10px 0 0;padding:0;display:none;gap:4px 14px;flex-wrap:wrap;font-size:.8125rem;color:var(--muted)}
-.vnames b{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:10px;margin-right:6px}
-.mapnote{font-size:.8125rem;color:var(--muted);margin-top:10px}
-.phase{margin:0;padding:22px 0 8px;border-bottom:1px solid var(--line)}
-.phase>h3{font-size:1.0625rem;margin:0 0 2px;font-weight:750}.phase>p{margin:0 0 12px;color:var(--muted);font-size:.875rem}
-.ev-row{display:grid;grid-template-columns:72px 22px minmax(0,1fr) 170px;gap:12px;align-items:start;padding:9px 0;border-top:1px solid var(--line-soft);font-size:.9375rem;line-height:1.6}
-.ev-row:first-of-type{border-top:0}
-.ev-row time{color:var(--muted);font-size:.8125rem;font-weight:650;padding-top:2px;font-variant-numeric:tabular-nums}
-.ev-row .mk{padding-top:5px}.ev-row .src{font-size:.75rem;color:var(--muted);text-align:right;padding-top:3px}.ev-row .src a{color:var(--muted)}
-.ev-row.ins{background:var(--surface-2);margin:4px -12px;padding:12px;border-top:0;border-radius:2px}
-.ev-row.ins strong{font-weight:750}.ev-row.ins .src a{color:var(--ink);font-weight:650}
-.after{margin-top:26px;border-top:2px solid var(--ink);padding-top:16px}
-.after h3{font-size:1.0625rem;margin:0 0 2px;font-weight:750}.after>p{margin:0 0 10px;color:var(--muted);font-size:.875rem}
-.fut{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}
-.fut div{border:1px solid var(--line);padding:14px 16px;background:var(--surface)}
-.fut b{display:block;font-size:.9375rem;margin-bottom:4px}.fut p{margin:0;font-size:.875rem;line-height:1.6;color:var(--muted)}
-@media (max-width:720px){.ev-row{grid-template-columns:52px 18px minmax(0,1fr)}.ev-row .src{grid-column:3;text-align:left;padding-top:0}.fut{grid-template-columns:1fr}.vnames{display:flex}}
-</style><script type="application/json" id="thread-data">{"now": "2026-12-16", "issue_base": "../issues/", "span": {"from": "2026-12-01", "to": "2026-12-16"}, "lanes": [{"row": 0, "id": "20261210-google-ai-ultra-third-party-coding", "name": "구글 AI Ultra, 서드파티 코딩 에이전트에 Gemini 4 파일럿", "status": "monitoring", "ripple": 73, "ev": [["2026-12-15", "", "B", "NeoTeo가 Antigravity의 Ultra 추정 사용량 산정 방식을 설명하는 글을 냈다.", 1], ["2026-12-14", "", "B", "The Defiant는 7개 에이전트 참여와 1월 9일 기한, 월 사용량 공유 방식을 전했다.", 0], ["2026-12-14", "보도일", "C", "올해 Krypton 미출시와 Neon 3D 우선 전언이 중화권 커뮤니티에서 퍼졌다.", 1], ["2026-12-12", "", "B", "Howl.Link가 파일럿의 데이터 거버넌스, 쿼터, 보안 함의를 다루는 분석 글을 냈다.", 0], ["2026-12-11", "", "B", "TechRepublic이 워크 계정은 파일럿에서 제외된다고 보도했다.", 0], ["2026-12-11", "", "B", "국내 보도가 구글 블로그를 인용해 카본과 하이드로젠의 용도 차이를 확인했다.", 0], ["2026-12-10", "", "C", "구글이 AI Ultra 구독자에게 서드파티 코딩 에이전트용 Gemini 4 파일럿을 시작했다.", 0], ["2026-12-10", "", "B", "Nous Research 소식지가 Hermes Agent에 Ultra 플랜 접근과 Gmail 도구 추가를 소개했다.", 0], ["2026-12-10", "", "B", "매쉬디기가 구독 한도를 7개 도구에 독립 쿼터로 연결한다고 보도하고 기업용 Gemini Agent 배포도 소개했다.", 0], ["2026-12-10", "", "B", "ChainCatcher가 7개 도구와 30일 기한의 파일럿 공개를 보도했다.", 0], ["2026-12-10", "", "B", "디지털포커스가 계정 연결 절차와 무료, 추론 용도 권한 한정을 보도했다.", 0], ["2026-12-10", "", "B", "Neowin이 구독 정지 논란 뒤에 파일럿이 시작됐다고 보도하고 데이터 기록 우려를 짚었다.", 0], ["2026-12-10", "", "A", "OpenClaw 공식 블로그가 Ultra 구독을 에이전트에 연결해 Gemini를 쓸 수 있다고 발표했다.", 0], ["2026-12-10", "", "C", "OpenClaw 12.6 이상에서 AI Ultra 구독을 쓸 수 있으며 DeepMind가 지원한다고 알렸다.", 0], ["2026-12-10", "", "C", "구글 AI Ultra 구독자 대상 Gemini Neon 30일 파일럿이 시작됐고 서드파티 도구에 월별 쿼터가 적용된다.", 0], ["2026-12-10", "", "A", "Google 공식 블로그가 파일럿 대상 서드파티 코딩 도구로 Amp, omp, OpenCode, Pi 등을 명시했다.", 0], ["2026-12-10", "보도일", "A", "Hermes Agent 문서가 AI Ultra 로그인 또는 Gemini API 키로 실행하는 방법을 안내한다.", 0], ["2026-12-09", "", "B", "테스팅카탈로그와 AI위클리가 1월 9일 종료, 월 사용량 공유, 개인 gmail 계정만 대상을 보도했다.", 0], ["2026-12-09", "", "B", "테크노베즈는 기존 한도 유지와 함께 파일럿 기한 1월 9일과 별도 월 사용량을 짚었다.", 0], ["2026-12-01", "", "D", "12월 1일 안티그래비티 프로 플랜 전역 사용량 리셋 공지를 정리한 글이 개인 블로그에 올라왔다.", 1], [null, "", "D", "OpenClaw v2026.12.1이 12월 2일 AI Ultra 플랜 OAuth 로그인을 구현했다고 보도됐다.", 0], [null, "", "B", "30일 파일럿이 2026년 12월 9일 시작됐고 Gemini 4 Carbon, Neon, Hydrogen 등이 대상 모델이다.", 0]], "from": "2026-12-01", "to": "2026-12-15", "key": [], "published": true}, {"row": 1, "id": "20261215-google-gemini-personal-proactive-agent", "name": "구글, 개인화·능동형 새 Gemini 에이전트 출시 및 순차 배포 시작", "status": "monitoring", "ripple": 70, "ev": [["2026-12-16", "", "B", "UkrMedia News가 구글이 4개국에 새 Gemini 에이전트 배포를 시작했다고 보도했다.", 0], ["2026-12-16", "", "B", "네이버가 AI 에이전트 버드를 검색, 예약, 쇼핑 기능과 함께 공식 출시했다.", 0], ["2026-12-16", "", "B", "버드는 네이버 생태계 연동과 피클, 뮤즈 대상 경쟁 구도가 보도됐다.", 0], ["2026-12-15", "", "C", "구글이 개인화·능동형 새 Gemini 에이전트 배포를 시작했으며 범용 어시스턴트 비전의 큰 진전이라 소개.", 0], ["2026-12-15", "", "B", "조선일보가 구글과 오픈AI의 에이전트 경쟁 본격화를 보도했고, 결제와 PC 조작 기능을 짚었다.", 0], ["2026-12-15", "", "B", "전자신문이 카카오·SK텔레콤·KT 등 국내외 AI 에이전트 6종을 비교 리뷰로 소개했다.", 0], ["2026-12-15", "", "B", "전국민 무료 서비스 모두의 AI가 15일 개시됐고, 참여사인 KT와 SK텔레콤, 카카오 주가는 엇갈려 마감했다.", 0], ["2026-12-15", "", "B", "경제타임스가 모두의 AI를 직접 사용해 본 결과 에이전트 기능이 아닌 구형 챗봇 수준이라고 리뷰했다.", 0], ["2026-12-15", "", "B", "디지털데일리가 모두의 AI의 안정과 안전 최우선 방침으로 대국민 AI 에이전트 시대가 열렸다고 보도했다.", 0], ["2026-12-15", "", "B", "일부 모두의 AI 연동 서비스에서 답변 생성 오류와 검색 기능 제한 등 이용 차질이 있었다.", 0], ["2026-12-15", "", "B", "연합뉴스와 이데일리가 네이버 '버드'를 16일 오전 출시한다고 보도했고, 앱 심사를 마쳤다.", 0], ["2026-12-15", "", "B", "연합뉴스가 카카오 AI 에이전트 '카나나 스페이스'도 이르면 내주 공개된다고 보도했다.", 0], ["2026-12-15", "", "B", "전파신문이 네이버 '버드'를 16일 출시한다고 보도했고, AI 비서 경쟁 가열을 짚었다.", 0], ["2026-12-15", "", "B", "포쓰저널이 국내 AI 에이전트 경쟁을 한국 시장 검증 무대로 묶어 보도했다.", 0], ["2026-12-15", "", "B", "전자신문이 카카오페이가 메타 에이전트 뮤즈에 유일 공식 결제수단으로 연동된다고 단독 보도했다.", 0], ["2026-12-15", "", "B", "카카오 플레이MCP의 공개 서버가 536개, 툴은 3301개를 넘어섰다.", 1], ["2026-12-15", "", "B", "버드는 만 19세 이상 실명 인증 회원 대상이며 친구 초대로 이용자를 순차 확대한다고 파이낸셜뉴스가 전했다.", 0], ["2026-12-15", "", "B", "Unite.AI가 구글의 새 Gemini 에이전트 4개국 무료 배포 시작을 보도했다.", 0], ["2026-12-15", "", "B", "디지털데일리가 제미나이 에이전트의 한국 출시와 예매, 결제, 전화 기능을 무료로 보도했다.", 0], ["2026-12-15", "", "B", "구글이 내년 초 더 많은 국가로 배포를 확대하겠다고 밝혔다.", 0], ["2026-12-15", "", "B", "에이전트는 Gmail과 캘린더 기반 아침 요약, Google Pay 결제, 업체 전화 기능을 제공한다.", 0], ["2026-12-15", "", "B", "배포 대상 4개국이 미국, 캐나다, 호주, 한국으로 확인됐다.", 0], ["2026-12-14", "", "B", "네이버가 16일경 자체 AI 에이전트 '버드'를 출시할 계획이라 위키트리가 보도했다.", 1], ["2026-12-14", "", "A", "새 Gemini 에이전트를 한국 포함 4개국에 무료 배포 시작, 구글 앱 작업을 연속 대화로 처리.", 0], ["2026-12-14", "", "B", "AI Magazine이 기업용 에이전트에 고유 계정과 사람 승인 단계가 들어간다고 보도했다.", 1], ["2026-12-11", "", "B", "조선비즈가 네이버의 개인용 에이전트 '버드'를 이르면 다음 주 출시한다고 보도했다.", 0], ["2026-12-10", "", "B", "구글이 기업용 제미나이 에이전트와 '미니'를 출시하고 MS 365 연동 지원을 발표.", 1]], "from": "2026-12-10", "to": "2026-12-16", "key": [], "published": true}, {"row": 2, "id": "20261216-google-workspace-agent-data-restriction", "name": "구글, Workspace 외부 AI 에이전트의 Gmail·캘린더·드라이브 데이터 보관 제한 발표", "status": "monitoring", "ripple": 15, "ev": [["2026-12-16", "", "B", "ASCII.jp가 구글이 AI 에이전트의 메모리 보관을 제한해 Gmail을 읽던 이용자에게 영향을 준다고 보도했다.", 0], ["2026-12-15", "", "C", "보낸 링크(@hiroshiy): 구글이 2027년 2월부터 Workspace API를 통해 Gmail·캘린더·드라이브 데이터를 다루는 외부 AI 에이전트(Claude, ChatGPT 등)의 파생 데이터를 30일 이상 보관하지 못하도록 제한하고 Gemini는 예외로 두어, 외부 AI의 개인화 능력 저하와 Gemini 잠금 효과를 우려하는 글이다.", 0], ["2026-12-15", "", "B", "trendingtopics가 구글 공개 규칙을 인용해 2027년 2월 외부 에이전트의 MCP 경유 의무화를 전했다.", 0], ["2026-12-09", "", "B", "구글이 자사 Gemini 에이전트를 Workspace에 통합해 글로벌 출시했고 Anthropic·OpenAI 모델 지원도 확대했다.", 1], ["2026-11-26", "배경", "B", "Infosecurity Magazine이 구글이 Workspace 전용 MCP 서버와 CLI를 공개했다고 보도했다.", 0], ["2026-11-25", "배경", "B", "구글이 2027년 2월부터 외부 AI 에이전트가 Workspace 데이터에 접근하려면 MCP 서버 경유를 의무화하고, 2027년 4월부터 대형 에이전트 개발자에게 MCP 서버 요금을 부과하기로 했다고 복수 언론이 보도했다.", 0]], "from": "2026-12-09", "to": "2026-12-16", "key": [], "published": true}], "links": [], "insights": [], "groups": []}</script><script>
-(function(){
-const DATA=JSON.parse(document.getElementById('thread-data').textContent);
-const IS=DATA.issue_base;
-const NS='http://www.w3.org/2000/svg';
-const D=s=>new Date(String(s).slice(0,10)+'T12:00:00+09:00');
-const NOW=D(DATA.now);
-const STG=s=>s==='A'||s==='O'?'O':s==='B'||s==='N'?'N':s==='I'?'I':'R';
-const STAGE={R:'루머',N:'기사로 확인',O:'공식 발표'};
-const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
-function mark(p,x,y,s,r=5.5){s=STG(s);
- if(s==='O')el('circle',{cx:x,cy:y,r,fill:'var(--ink)'},p);
- else if(s==='N'){el('circle',{cx:x,cy:y,r,fill:'var(--bg)',stroke:'var(--ink)','stroke-width':1.5},p);el('path',{d:`M${x} ${y-r}A${r} ${r} 0 0 0 ${x} ${y+r}Z`,fill:'var(--ink)'},p);}
- else el('circle',{cx:x,cy:y,r,fill:'var(--bg)',stroke:'var(--ink)','stroke-width':1.5},p);}
-// 소식: [날짜, _, 단계, 글] 또는 {d, stage, text}
-const evOf=e=>Array.isArray(e)?{d:e[0],stage:e[2],text:e[3],bg:e[4]}:e;
-const LANES=DATA.lanes.map((L,i)=>({...L,i,ev:(L.ev||[]).map(evOf).filter(e=>e.d&&!e.bg).sort((a,b)=>a.d<b.d?-1:1)})).filter(L=>L.ev.length);
-const byId=Object.fromEntries(LANES.map(L=>[L.id,L]));
-const T0=D(DATA.span.from),T1=new Date(Math.max(D(DATA.span.to),NOW.getTime()+864e5));
-const INS=(DATA.insights||[]).filter(m=>m.from&&m.to&&(m.lane_ids||[]).some(id=>byId[id]));
-const LINKS=(DATA.links||[]).filter(k=>byId[k.a]&&byId[k.b]&&k.label);
-const name=L=>L.short||'';
-(()=>{const G=document.getElementById('legend');if(!G)return;
- const sw=fn=>{const s=document.createElementNS(NS,'svg');s.setAttribute('width',24);s.setAttribute('height',14);fn(s);return s};
- const add=(svg,t)=>{const sp=document.createElement('span');sp.appendChild(svg);sp.append(t);G.appendChild(sp)};
- add(sw(s=>mark(s,7,7,'R',5)),'루머');add(sw(s=>mark(s,7,7,'N',5)),'기사로 확인');add(sw(s=>mark(s,7,7,'O',5)),'공식 발표');
- if(INS.length)add(sw(s=>el('rect',{x:0,y:2,width:24,height:10,rx:5,fill:'var(--hl)'},s)),'인사이트가 다룬 범위');
- if(LINKS.length)add(sw(s=>el('line',{x1:0,y1:7,x2:24,y2:7,stroke:'var(--ink)','stroke-width':1.2,'stroke-dasharray':'4 4'},s)),'서로 영향');
- add(sw(s=>el('line',{x1:0,y1:7,x2:24,y2:7,stroke:'var(--line-strong)','stroke-width':1.5,'stroke-dasharray':'1 4'},s)),'잠잠해짐');})();
-function draw(){
- const svg=document.getElementById('map');svg.innerHTML='';
- const W=svg.parentNode.clientWidth,V=W<600;
- const cnt={};const key=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
- LANES.forEach(L=>L.ev.forEach(e=>cnt[e.d]=(cnt[e.d]||0)+1));
- const days=[];for(let d=new Date(T0);d<=T1;d=new Date(d.getTime()+864e5))days.push(d);
- const wt=days.map(d=>0.3+Math.min(cnt[key(d)]||0,4)*0.55);const cum=[0];wt.forEach(w=>cum.push(cum[cum.length-1]+w));const TOT=cum[cum.length-1];
- const n=LANES.length,len=V?Math.max(900,days.length*40):W,pad0=V?50:150,pad1=V?30:40,span=len-pad0-pad1;
- const tpos=t=>{const f=(t-T0)/864e5;const i=Math.max(0,Math.min(days.length-1,Math.floor(f)));return pad0+span*((cum[i]+wt[i]*Math.max(0,Math.min(1,f-i)))/TOT)};
- const gap=V?0:58,top=V?40:(INS.length?96:30);
- const cx=r=>V?(W/(n+1))*(r+1):0;
- const P=(t,r)=>V?[cx(r),top+tpos(t)]:[tpos(t),top+r*gap];
- const h=V?top+len:top+(n-1)*gap+52;
- svg.setAttribute('viewBox',`0 0 ${W} ${h}`);
- const C=(x1,y1,x2,y2)=>V?`C${x1} ${(y1+y2)/2} ${x2} ${(y1+y2)/2} ${x2} ${y2}`:`C${(x1+x2)/2} ${y1} ${(x1+x2)/2} ${y2} ${x2} ${y2}`;
- for(const d of days){if(d.getDay()!==1)continue;const [p,q]=P(d,0);
-  if(V){el('line',{x1:0,y1:q,x2:W,y2:q,class:'tick'},svg);el('text',{x:2,y:q-4,class:'axis'},svg).textContent=`${d.getMonth()+1}/${d.getDate()}`;}
-  else{el('line',{x1:p,y1:4,x2:p,y2:h-18,class:'tick'},svg);el('text',{x:p+3,y:h-5,class:'axis'},svg).textContent=`${d.getMonth()+1}/${d.getDate()}`;}}
- {const [p,q]=P(NOW,0);if(V){el('line',{x1:0,y1:q,x2:W,y2:q,class:'now'},svg);el('text',{x:W-2,y:q+14,class:'now-t','text-anchor':'end'},svg).textContent='지금';}
-  else{el('line',{x1:p,y1:4,x2:p,y2:h-18,class:'now'},svg);el('text',{x:p-4,y:14,class:'now-t','text-anchor':'end'},svg).textContent='지금';}}
- if(!V)for(const g of DATA.groups||[]){const rs=g.lane_ids.filter(id=>byId[id]).map(id=>LANES.indexOf(byId[id]));if(!rs.length)continue;
-  const y1=top+Math.min(...rs)*gap-16,y2=top+Math.max(...rs)*gap+10;el('line',{x1:6,y1,x2:6,y2,stroke:'var(--ink)','stroke-width':2},svg);
-  el('text',{x:14,y:(y1+y2)/2+4,class:'lane-t'},svg).textContent=g.name;}
- const row=id=>LANES.indexOf(byId[id]);
- const EXT={};for(const L of LANES){const f=D(L.ev[0].d),l=D(L.ev[L.ev.length-1].d);const st=L.parent&&byId[L.parent]&&L.at?new Date(D(L.at).getTime()+.9*864e5):new Date(f-.3*864e5);
-  EXT[L.id]=[st,NOW-l<72*36e5?NOW:new Date(l.getTime()+.6*864e5),l];}
- INS.forEach((m,mi)=>{const ids=m.lane_ids.filter(id=>byId[id]);
-  for(const id of ids){const r=row(id);const t0=new Date(Math.max(D(m.from),EXT[id][0])),t1=new Date(Math.min(D(m.to),EXT[id][1]));if(t1<t0)continue;
-   const a=el('a',{href:m.url},svg);el('title',{},a).textContent='인사이트: '+m.title;
-   if(V){const [x,ya]=P(t0,r),[,yb]=P(t1,r);el('rect',{x:x-11,y:ya,width:22,height:Math.max(8,yb-ya),rx:11,fill:'var(--hl)'},a);}
-   else{const [xa,y]=P(t0,r),[xb]=P(t1,r);el('rect',{x:xa-10,y:y-12,width:xb-xa+20,height:24,rx:12,fill:'var(--hl)'},a);}}
-  if(!V&&mi===INS.length-1){const r0=Math.min(...ids.map(row));const [xa,y0]=P(new Date(Math.max(D(m.from),T0)),r0);const ly=22;
-   el('path',{d:`M${xa+14} ${ly+8}L${xa+14} ${y0-12}`,stroke:'var(--ink)','stroke-width':1},svg);
-   const kd=d=>`${+d.slice(5,7)}월 ${+d.slice(8,10)}일`;
-   el('text',{x:xa+8,y:ly-6,class:'node-d'},svg).textContent=`${kd(m.pub)} 인사이트가 ${kd(m.from)}~${kd(m.to)}을 다뤘습니다`;
-   const ta=el('a',{href:m.url},svg);el('text',{x:xa+8,y:ly+8,class:'node-t',style:'text-decoration:underline;text-underline-offset:3px'},ta).textContent=m.title;}});
- const USED=[];LANES.forEach((L,li)=>{const g=el('g',{},svg);const r=li;const [st,endT,last]=EXT[L.id];let d;
-  if(L.parent&&byId[L.parent]&&L.at){const pr=row(L.parent);const [x0,y0]=P(D(L.at),pr);const [x1,y1]=P(st,r);d=`M${x0} ${y0}`+C(x0,y0,x1,y1);}
-  else{const [x1,y1]=P(st,r);d=`M${x1} ${y1}`;}
-  const [x3,y3]=P(endT,r);d+=`L${x3} ${y3}`;el('path',{d,class:'lane'},g);
-  if(endT<NOW){const [x4,y4]=P(new Date(endT.getTime()+1.4*864e5),r);el('path',{d:`M${x3} ${y3}L${x4} ${y4}`,stroke:'var(--line-strong)','stroke-width':1.5,'stroke-dasharray':'1 4',fill:'none'},g);}
-  const [lx,ly]=P(st,r);const host=L.published===false?g:el('a',{href:IS+L.id+'.html'},g);
-  if(V){el('circle',{cx:lx,cy:ly-12,r:8,fill:'var(--ink)'},host);el('text',{x:lx,y:ly-8,'text-anchor':'middle',style:'font-size:10px;font-weight:700;fill:var(--bg)'},host).textContent=li+1;}
-  else if(name(L))el('text',{x:lx+2,y:ly-12,class:'lane-t'},host).textContent=name(L);
-  const keys={};(L.key||[]).forEach(k=>{if(k.label)keys[k.d+'|'+STG(k.stage)]=k.label});
-  const seen={};let lastX=-1e9;
-  for(const e of L.ev){seen[e.d]=(seen[e.d]||0)+1;let tt=new Date(D(e.d).getTime()+(seen[e.d]-1)*.35*864e5);if(tt<st)tt=new Date(st.getTime()+.2*864e5);
-   const [x,y]=P(tt,r);const eg=el('g',{},g);mark(eg,x,y,e.stage);el('title',{},eg).textContent=`${e.d.slice(5).replace('-','/')} · ${STAGE[STG(e.stage)]} · ${e.text}`;
-   const k=keys[e.d+'|'+STG(e.stage)];if(k){delete keys[e.d+'|'+STG(e.stage)];
-    if(V){if(y-lastX>26&&!USED.some(u=>Math.abs(u-y)<16)){USED.push(y);const R=x>W/2;el('text',{x:R?x-9:x+9,y:y+4,class:'lane-s','text-anchor':R?'end':'start',style:'font-size:10.5px'},g).textContent=k;lastX=y;}}
-    else if(x-lastX>70){el('text',{x,y:y+20,class:'lane-s','text-anchor':'middle'},g).textContent=k;lastX=x;}}}});
- for(const k of LINKS){const [x1,y1]=P(D(k.ad),row(k.a)),[x2,y2]=P(D(k.bd),row(k.b));
-  el('path',{d:`M${x1} ${y1}`+C(x1,y1,x2,y2),fill:'none',stroke:'var(--ink)','stroke-width':1.2,'stroke-dasharray':'4 4','marker-end':'url(#ar)'},svg);
-  if(!V)el('text',{x:(x1+x2)/2+6,y:(y1+y2)/2+4,class:'lane-s',style:'font-weight:700;fill:var(--ink)'},svg).textContent=k.label;}
- const defs=el('defs',{},svg);const mk=el('marker',{id:'ar',viewBox:'0 0 8 8',refX:7,refY:4,markerWidth:7,markerHeight:7,orient:'auto'},defs);el('path',{d:'M0 0L8 4L0 8Z',fill:'var(--ink)'},mk);
- const vn=document.getElementById('vnames');vn.innerHTML=V?LANES.map((L,i)=>`<li><b>${i+1}</b>${(name(L)||L.name).replace(/[<>&]/g,'')}</li>`).join(''):'';}
-draw();addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeout(draw,120)});
-})();
-</script></main><footer><div class="wrap">이슈는 확인 전 주장을 함께 다룹니다. 판정과 근거 단계는 마지막 확인 시각 기준이며 바뀔 수 있습니다. 투자 판단의 근거로 쓰지 마십시오. <a href="../feed.xml">RSS</a></div></footer><script>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>구글 에이전트 생태계 | AI 소식 줄기</title><meta name="description" content="구글이 개인화·능동형 새 Gemini 에이전트를 출시하고 서드파티 코딩 에이전트에 Gemini 4 접근을 허용하는 파일럿을 시작하며 에이전트 생태계 확장에 속도를 내고 있다. 동시에 외부 AI 에이전트의 Workspace 데이터 보관을 제한하는 정책을 발표해 개방과 통제의 균형을 조정하고 있다."><link rel="icon" href="../favicon.svg?v=6feb46da" type="image/svg+xml"><link rel="icon" href="../favicon.ico?v=6feb46da" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=6feb46da"><link rel="alternate" type="application/rss+xml" title="AI 이슈" href="../feed.xml"><link rel="preload" href="../fonts/PretendardSubset.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../ai-base.css"><link rel="stylesheet" href="../ai.css"></head><body><a class="skip" href="#main">본문으로</a><header class="top"><div class="wrap"><a class="brand" href="https://ai.pheanor.com/insight/"><svg class="mk" width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="#17191D"/><g transform="translate(4 4)" fill="none" stroke="#F2A48F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h12v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2Z"/><path d="M16 9h4v10a2 2 0 0 1-2 2"/><path d="M7.5 9h5M7.5 13h5M7.5 17h3"/></g></svg>AI 소식</a><nav class="svc" aria-label="서비스"><a href="https://ai.pheanor.com/insight/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6"/><path d="m8.5 15 2.5 2.5L16 12.5"/></svg>인사이트</a><a href="../index.html" aria-current="page"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1.6"/><path d="M8.2 15.8a5.4 5.4 0 0 1 0-7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5.3 18.7a9.5 9.5 0 0 1 0-13.4M18.7 5.3a9.5 9.5 0 0 1 0 13.4"/></svg>이슈</a></nav><nav class="sub" aria-label="찾기"><form class="find" role="search" action="../find.html"><input type="url" name="u" placeholder="기사·X·Reddit 주소를 붙여 넣어 이슈 확인" aria-label="링크로 이슈 찾기"></form></nav></div></header><main id="main" class="wrap"><nav class="crumb" aria-label="위치"><a href="../index.html">이슈</a> / <a href="index.html">줄기</a></nav><h1 style="margin-top:8px">구글 에이전트 생태계</h1><p class="lede">구글이 개인화·능동형 새 Gemini 에이전트를 출시하고 서드파티 코딩 에이전트에 Gemini 4 접근을 허용하는 파일럿을 시작하며 에이전트 생태계 확장에 속도를 내고 있다. 동시에 외부 AI 에이전트의 Workspace 데이터 보관을 제한하는 정책을 발표해 개방과 통제의 균형을 조정하고 있다. 이슈 3갈래가 이어집니다. 색칠한 구간은 인사이트 「구글 무료 Gemini agent, 결제·예약 전 사람 확인을 기본으로 두다」가 다룬 범위입니다.</p><div class="vg-panel"><div class="vg-legend"><span><i class="vg-dot O"></i>공식 발표</span><span><i class="vg-dot N"></i>기사로 확인</span><span><i class="vg-dot R"></i>정황·소문</span><span><i class="vg-dot H"></i>인사이트 포괄</span></div><div class="vg-stage" data-thread-viz="1"><svg class="vg-desk" viewBox="0 0 960 218" role="img" aria-label="구글 에이전트 생태계"><defs><marker id="ar-sl29a66e3d" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--link)"/></marker></defs><line x1="200.0" y1="22" x2="200.0" y2="198" stroke="var(--vg-grid)" stroke-width="1"/><text x="200.0" y="213" text-anchor="middle" font-size="10.5" fill="var(--muted)">11/25</text><line x1="442.7" y1="22" x2="442.7" y2="198" stroke="var(--vg-grid)" stroke-width="1"/><text x="442.7" y="213" text-anchor="middle" font-size="10.5" fill="var(--muted)">12/2</text><line x1="685.3" y1="22" x2="685.3" y2="198" stroke="var(--vg-grid)" stroke-width="1"/><text x="685.3" y="213" text-anchor="middle" font-size="10.5" fill="var(--muted)">12/9</text><line x1="928.0" y1="22" x2="928.0" y2="198" stroke="var(--vg-grid)" stroke-width="1"/><text x="928.0" y="213" text-anchor="middle" font-size="10.5" fill="var(--muted)">12/16</text><line x1="928.0" y1="20" x2="928.0" y2="200" stroke="var(--stop)" stroke-width="1.3" stroke-dasharray="3 3"/><text x="924.0" y="15" text-anchor="end" font-size="10.5" font-weight="700" fill="var(--stop)">지금</text><rect x="744.7" y="103.0" width="179.3" height="34.0" rx="8" fill="var(--vg-acc-soft)" stroke="var(--vg-acc)" stroke-width="1" stroke-dasharray="4 3"/><path d="M744.7 103.0 L744.7 82.0 Q744.7 78.0 749.7 78.0 L919.0 78.0 Q924.0 78.0 924.0 82.0 L924.0 103.0 Z" fill="var(--vg-acc-soft)" stroke="var(--vg-acc)" stroke-width="1"/><text x="753.7" y="94.0" font-size="10.5" font-weight="700" fill="var(--vg-acc-ink)">인사이트 (12/15) · 구글 무료 결제·예약</text><g class="vg-lane" data-lane-id="20261210-google-ai-ultra-third-party-coding"><text class="vg-lane-hit" data-lane-hit="20261210-google-ai-ultra-third-party-coding" x="172" y="68.0" text-anchor="end" font-size="12" font-weight="680" fill="var(--ink)">구글 서드파티 코딩</text><line x1="685.3" y1="64.0" x2="858.7" y2="64.0" stroke="var(--vg-l1)" stroke-width="1.8" opacity="0.78"/><g class="vg-node" data-kw="테스팅카탈로그" data-meta="12/9 · 기사로 확인 · 구글 서드파티 코딩" data-ev="테스팅카탈로그와 AI위클리가 1월 9일 종료, 월 사용량 공유, 개인 gmail 계정만 대상을 보도했다." data-url="../issues/20261210-google-ai-ultra-third-party-coding.html"><circle class="vg-halo" cx="685.3" cy="64.0" r="10.3" fill="var(--vg-c-news)"/><circle class="vg-core" cx="685.3" cy="64.0" r="4.3" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="685.3" cy="64.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="블로그 공식 성명" data-meta="12/10 · 공식 발표 · 구글 서드파티 코딩" data-ev="OpenClaw 공식 블로그가 Ultra 구독을 에이전트에 연결해 Gemini를 쓸 수 있다고 발표했다." data-url="../issues/20261210-google-ai-ultra-third-party-coding.html"><circle class="vg-halo" cx="720.0" cy="64.0" r="11.4" fill="var(--vg-c-off)"/><circle class="vg-core" cx="720.0" cy="64.0" r="5.5" fill="var(--vg-c-off)" stroke="var(--surface)" stroke-width="1.4"/></g><g class="vg-node" data-kw="워크 계정" data-meta="12/11 · 기사로 확인 · 구글 서드파티 코딩" data-ev="TechRepublic이 워크 계정은 파일럿에서 제외된다고 보도했다." data-url="../issues/20261210-google-ai-ultra-third-party-coding.html"><circle class="vg-halo" cx="754.7" cy="64.0" r="10.3" fill="var(--vg-c-news)"/><circle class="vg-core" cx="754.7" cy="64.0" r="4.3" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="754.7" cy="64.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="파일럿 데이터" data-meta="12/12 · 기사로 확인 · 구글 서드파티 코딩" data-ev="Howl.Link가 파일럿의 데이터 거버넌스, 쿼터, 보안 함의를 다루는 분석 글을 냈다." data-url="../issues/20261210-google-ai-ultra-third-party-coding.html"><circle class="vg-halo" cx="789.3" cy="64.0" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="789.3" cy="64.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="789.3" cy="64.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="7개 에이전트" data-meta="12/14 · 기사로 확인 · 구글 서드파티 코딩" data-ev="The Defiant는 7개 에이전트 참여와 1월 9일 기한, 월 사용량 공유 방식을 전했다." data-url="../issues/20261210-google-ai-ultra-third-party-coding.html"><circle class="vg-halo" cx="858.7" cy="64.0" r="9.8" fill="var(--vg-c-news)"/><circle cx="858.7" cy="64.0" r="7.3" fill="none" stroke="var(--vg-c-news)" stroke-width="1" opacity="0.45"/><circle class="vg-core" cx="858.7" cy="64.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="858.7" cy="64.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><text x="858.7" y="82.0" text-anchor="end" font-size="10" font-weight="600" fill="var(--muted)" paint-order="stroke" stroke="var(--surface)" stroke-width="3">7개 에이전트</text></g><g class="vg-lane" data-lane-id="20261215-google-gemini-personal-proactive-agent"><text class="vg-lane-hit" data-lane-hit="20261215-google-gemini-personal-proactive-agent" x="172" y="124.0" text-anchor="end" font-size="12" font-weight="680" fill="var(--ink)">구글 개인화·능동형</text><line x1="754.7" y1="120.0" x2="928.0" y2="120.0" stroke="var(--vg-l2)" stroke-width="1.8" opacity="0.78"/><g class="vg-node" data-kw="조선비즈 신규 공개" data-meta="12/11 · 기사로 확인 · 구글 개인화·능동형" data-ev="조선비즈가 네이버의 개인용 에이전트 &#x27;버드&#x27;를 이르면 다음 주 출시한다고 보도했다." data-url="../issues/20261215-google-gemini-personal-proactive-agent.html"><circle class="vg-halo" cx="754.7" cy="120.0" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="754.7" cy="120.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="754.7" cy="120.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="에이전트 신규 공개" data-meta="12/14 · 공식 발표 · 구글 개인화·능동형" data-ev="새 Gemini 에이전트를 한국 포함 4개국에 무료 배포 시작, 구글 앱 작업을 연속 대화로 처리." data-url="../issues/20261215-google-gemini-personal-proactive-agent.html"><circle class="vg-halo" cx="858.7" cy="120.0" r="9.8" fill="var(--vg-c-off)"/><circle class="vg-core" cx="858.7" cy="120.0" r="3.8" fill="var(--vg-c-off)" stroke="var(--surface)" stroke-width="1.4"/></g><g class="vg-node" data-kw="조선일보 구글" data-meta="12/15 · 기사로 확인 · 구글 개인화·능동형" data-ev="조선일보가 구글과 오픈AI의 에이전트 경쟁 본격화를 보도했고, 결제와 PC 조작 기능을 짚었다." data-url="../issues/20261215-google-gemini-personal-proactive-agent.html"><circle class="vg-halo" cx="893.3" cy="120.0" r="11.4" fill="var(--vg-c-news)"/><circle class="vg-core" cx="893.3" cy="120.0" r="5.5" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="893.3" cy="120.0" r="2.0" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="구글 신규 공개" data-meta="12/16 · 기사로 확인 · 구글 개인화·능동형" data-ev="UkrMedia News가 구글이 4개국에 새 Gemini 에이전트 배포를 시작했다고 보도했다." data-url="../issues/20261215-google-gemini-personal-proactive-agent.html"><circle class="vg-halo" cx="928.0" cy="120.0" r="10.9" fill="var(--vg-c-news)"/><circle cx="928.0" cy="120.0" r="8.4" fill="none" stroke="var(--vg-c-news)" stroke-width="1" opacity="0.45"/><circle class="vg-core" cx="928.0" cy="120.0" r="4.9" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="928.0" cy="120.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><text x="920.0" y="138.0" text-anchor="end" font-size="10" font-weight="600" fill="var(--muted)" paint-order="stroke" stroke="var(--surface)" stroke-width="3">구글 신규 공개</text></g><g class="vg-lane" data-lane-id="20261216-google-workspace-agent-data-restriction"><text class="vg-lane-hit" data-lane-hit="20261216-google-workspace-agent-data-restriction" x="172" y="180.0" text-anchor="end" font-size="12" font-weight="680" fill="var(--ink)">구글 외부 에이전트</text><line x1="200.0" y1="176.0" x2="928.0" y2="176.0" stroke="var(--vg-l3)" stroke-width="1.8" opacity="0.78"/><g class="vg-node" data-kw="구글 2027년" data-meta="11/25 · 기사로 확인 · 구글 외부 에이전트" data-ev="구글이 2027년 2월부터 외부 AI 에이전트가 Workspace 데이터에 접근하려면 MCP 서버 경유를 의무화하고, 2027년 4월부터 대형 에이전트 개발자에게 MCP 서버 요금을 부과하기로 했다고 복수 언론이 보도했다." data-url="../issues/20261216-google-workspace-agent-data-restriction.html"><circle class="vg-halo" cx="200.0" cy="176.0" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="200.0" cy="176.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="200.0" cy="176.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="구글 신규 공개" data-meta="11/26 · 기사로 확인 · 구글 외부 에이전트" data-ev="Infosecurity Magazine이 구글이 Workspace 전용 MCP 서버와 CLI를 공개했다고 보도했다." data-url="../issues/20261216-google-workspace-agent-data-restriction.html"><circle class="vg-halo" cx="234.7" cy="176.0" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="234.7" cy="176.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="234.7" cy="176.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="구글 신규 공개" data-meta="12/15 · 기사로 확인 · 구글 외부 에이전트" data-ev="trendingtopics가 구글 공개 규칙을 인용해 2027년 2월 외부 에이전트의 MCP 경유 의무화를 전했다." data-url="../issues/20261216-google-workspace-agent-data-restriction.html"><circle class="vg-halo" cx="893.3" cy="176.0" r="10.3" fill="var(--vg-c-news)"/><circle class="vg-core" cx="893.3" cy="176.0" r="4.3" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="893.3" cy="176.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="구글 에이전트" data-meta="12/16 · 기사로 확인 · 구글 외부 에이전트" data-ev="ASCII.jp가 구글이 AI 에이전트의 메모리 보관을 제한해 Gmail을 읽던 이용자에게 영향을 준다고 보도했다." data-url="../issues/20261216-google-workspace-agent-data-restriction.html"><circle class="vg-halo" cx="928.0" cy="176.0" r="9.8" fill="var(--vg-c-news)"/><circle cx="928.0" cy="176.0" r="7.3" fill="none" stroke="var(--vg-c-news)" stroke-width="1" opacity="0.45"/><circle class="vg-core" cx="928.0" cy="176.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="928.0" cy="176.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><text x="920.0" y="194.0" text-anchor="end" font-size="10" font-weight="600" fill="var(--muted)" paint-order="stroke" stroke="var(--surface)" stroke-width="3">구글 에이전트</text></g></svg><svg class="vg-mob" viewBox="0 0 350 367" role="img" aria-label="줄기 지도 모바일"><defs><marker id="mar-sl29a66e3d" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--link)"/></marker></defs><line x1="44" y1="58.0" x2="336" y2="58.0" stroke="var(--vg-grid)" stroke-width="1"/><text x="38" y="61.0" text-anchor="end" font-size="10" fill="var(--muted)">11/25</text><line x1="44" y1="193.7" x2="336" y2="193.7" stroke="var(--vg-grid)" stroke-width="1"/><text x="38" y="196.7" text-anchor="end" font-size="10" fill="var(--muted)">12/5</text><rect x="175.0" y="267.1" width="30.0" height="70.3" rx="8" fill="var(--vg-acc-soft)" stroke="var(--vg-acc)" stroke-width="1" stroke-dasharray="3 2"/><rect x="44" y="4" width="292" height="22" rx="5" fill="var(--vg-acc-soft)" stroke="var(--vg-acc)" stroke-width="1"/><text x="52" y="18.5" font-size="10.5" font-weight="700" fill="var(--vg-acc-ink)">인사이트 (12/15) · 구글 무료 결제·예약</text><g class="vg-lane" data-lane-id="20261210-google-ai-ultra-third-party-coding"><line x1="92.7" y1="248.0" x2="92.7" y2="315.9" stroke="var(--vg-l1)" stroke-width="1.8"/><g class="vg-lane-hit" data-lane-hit="20261210-google-ai-ultra-third-party-coding"><circle cx="92.7" cy="44.0" r="8.5" fill="var(--ink)"/><text x="92.7" y="47.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--bg)">1</text></g><g class="vg-node" data-kw="테스팅카탈로그" data-meta="12/9 · 기사로 확인 · 구글 서드파티 코딩" data-ev="테스팅카탈로그와 AI위클리가 1월 9일 종료, 월 사용량 공유, 개인 gmail 계정만 대상을 보도했다." data-url="../issues/20261210-google-ai-ultra-third-party-coding.html"><circle class="vg-halo" cx="92.7" cy="248.0" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="92.7" cy="248.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="92.7" cy="248.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="구글 구독자에게" data-meta="12/10 · 정황·소문 · 구글 서드파티 코딩" data-ev="구글이 AI Ultra 구독자에게 서드파티 코딩 에이전트용 Gemini 4 파일럿을 시작했다." data-url="../issues/20261210-google-ai-ultra-third-party-coding.html"><circle class="vg-halo" cx="92.7" cy="261.6" r="9.8" fill="var(--vg-c-rumor)"/><circle class="vg-core" cx="92.7" cy="261.6" r="3.8" fill="var(--surface)" stroke="var(--vg-c-rumor)" stroke-width="1.5" stroke-dasharray="2.6 1.8"/><circle cx="92.7" cy="261.6" r="1.6" fill="var(--vg-c-rumor)" pointer-events="none"/></g><g class="vg-node" data-kw="워크 계정" data-meta="12/11 · 기사로 확인 · 구글 서드파티 코딩" data-ev="TechRepublic이 워크 계정은 파일럿에서 제외된다고 보도했다." data-url="../issues/20261210-google-ai-ultra-third-party-coding.html"><circle class="vg-halo" cx="92.7" cy="275.1" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="92.7" cy="275.1" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="92.7" cy="275.1" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="파일럿 데이터" data-meta="12/12 · 기사로 확인 · 구글 서드파티 코딩" data-ev="Howl.Link가 파일럿의 데이터 거버넌스, 쿼터, 보안 함의를 다루는 분석 글을 냈다." data-url="../issues/20261210-google-ai-ultra-third-party-coding.html"><circle class="vg-halo" cx="92.7" cy="288.7" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="92.7" cy="288.7" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="92.7" cy="288.7" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="7개 에이전트" data-meta="12/14 · 기사로 확인 · 구글 서드파티 코딩" data-ev="The Defiant는 7개 에이전트 참여와 1월 9일 기한, 월 사용량 공유 방식을 전했다." data-url="../issues/20261210-google-ai-ultra-third-party-coding.html"><circle class="vg-halo" cx="92.7" cy="315.9" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="92.7" cy="315.9" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="92.7" cy="315.9" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g></g><g class="vg-lane" data-lane-id="20261215-google-gemini-personal-proactive-agent"><line x1="190.0" y1="275.1" x2="190.0" y2="343.0" stroke="var(--vg-l2)" stroke-width="1.8"/><g class="vg-lane-hit" data-lane-hit="20261215-google-gemini-personal-proactive-agent"><circle cx="190.0" cy="44.0" r="8.5" fill="var(--ink)"/><text x="190.0" y="47.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--bg)">2</text></g><g class="vg-node" data-kw="조선비즈 신규 공개" data-meta="12/11 · 기사로 확인 · 구글 개인화·능동형" data-ev="조선비즈가 네이버의 개인용 에이전트 &#x27;버드&#x27;를 이르면 다음 주 출시한다고 보도했다." data-url="../issues/20261215-google-gemini-personal-proactive-agent.html"><circle class="vg-halo" cx="190.0" cy="275.1" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="190.0" cy="275.1" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="190.0" cy="275.1" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="에이전트 신규 공개" data-meta="12/14 · 공식 발표 · 구글 개인화·능동형" data-ev="새 Gemini 에이전트를 한국 포함 4개국에 무료 배포 시작, 구글 앱 작업을 연속 대화로 처리." data-url="../issues/20261215-google-gemini-personal-proactive-agent.html"><circle class="vg-halo" cx="190.0" cy="315.9" r="9.8" fill="var(--vg-c-off)"/><circle class="vg-core" cx="190.0" cy="315.9" r="3.8" fill="var(--vg-c-off)" stroke="var(--surface)" stroke-width="1.4"/></g><g class="vg-node" data-kw="구글 신규 공개" data-meta="12/15 · 정황·소문 · 구글 개인화·능동형" data-ev="구글이 개인화·능동형 새 Gemini 에이전트 배포를 시작했으며 범용 어시스턴트 비전의 큰 진전이라 소개." data-url="../issues/20261215-google-gemini-personal-proactive-agent.html"><circle class="vg-halo" cx="190.0" cy="329.4" r="9.8" fill="var(--vg-c-rumor)"/><circle cx="190.0" cy="329.4" r="7.3" fill="none" stroke="var(--vg-c-rumor)" stroke-width="1" opacity="0.45"/><circle class="vg-core" cx="190.0" cy="329.4" r="3.8" fill="var(--surface)" stroke="var(--vg-c-rumor)" stroke-width="1.5" stroke-dasharray="2.6 1.8"/><circle cx="190.0" cy="329.4" r="1.6" fill="var(--vg-c-rumor)" pointer-events="none"/></g><g class="vg-node" data-kw="구글 신규 공개" data-meta="12/16 · 기사로 확인 · 구글 개인화·능동형" data-ev="UkrMedia News가 구글이 4개국에 새 Gemini 에이전트 배포를 시작했다고 보도했다." data-url="../issues/20261215-google-gemini-personal-proactive-agent.html"><circle class="vg-halo" cx="190.0" cy="343.0" r="9.8" fill="var(--vg-c-news)"/><circle cx="190.0" cy="343.0" r="7.3" fill="none" stroke="var(--vg-c-news)" stroke-width="1" opacity="0.45"/><circle class="vg-core" cx="190.0" cy="343.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="190.0" cy="343.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g></g><g class="vg-lane" data-lane-id="20261216-google-workspace-agent-data-restriction"><line x1="287.3" y1="58.0" x2="287.3" y2="343.0" stroke="var(--vg-l3)" stroke-width="1.8"/><g class="vg-lane-hit" data-lane-hit="20261216-google-workspace-agent-data-restriction"><circle cx="287.3" cy="44.0" r="8.5" fill="var(--ink)"/><text x="287.3" y="47.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--bg)">3</text></g><g class="vg-node" data-kw="구글 2027년" data-meta="11/25 · 기사로 확인 · 구글 외부 에이전트" data-ev="구글이 2027년 2월부터 외부 AI 에이전트가 Workspace 데이터에 접근하려면 MCP 서버 경유를 의무화하고, 2027년 4월부터 대형 에이전트 개발자에게 MCP 서버 요금을 부과하기로 했다고 복수 언론이 보도했다." data-url="../issues/20261216-google-workspace-agent-data-restriction.html"><circle class="vg-halo" cx="287.3" cy="58.0" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="287.3" cy="58.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="287.3" cy="58.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="구글 신규 공개" data-meta="11/26 · 기사로 확인 · 구글 외부 에이전트" data-ev="Infosecurity Magazine이 구글이 Workspace 전용 MCP 서버와 CLI를 공개했다고 보도했다." data-url="../issues/20261216-google-workspace-agent-data-restriction.html"><circle class="vg-halo" cx="287.3" cy="71.6" r="9.8" fill="var(--vg-c-news)"/><circle class="vg-core" cx="287.3" cy="71.6" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="287.3" cy="71.6" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g><g class="vg-node" data-kw="구글 2027년" data-meta="12/15 · 정황·소문 · 구글 외부 에이전트" data-ev="보낸 링크(@hiroshiy): 구글이 2027년 2월부터 Workspace API를 통해 Gmail·캘린더·드라이브 데이터를 다루는 외부 AI 에이전트(Claude, ChatGPT 등)의 파생 데이터를 30일 이상 보관하지 못하도록 제한하고 Gemini는 예외로 두어" data-url="../issues/20261216-google-workspace-agent-data-restriction.html"><circle class="vg-halo" cx="287.3" cy="329.4" r="9.8" fill="var(--vg-c-rumor)"/><circle cx="287.3" cy="329.4" r="7.3" fill="none" stroke="var(--vg-c-rumor)" stroke-width="1" opacity="0.45"/><circle class="vg-core" cx="287.3" cy="329.4" r="3.8" fill="var(--surface)" stroke="var(--vg-c-rumor)" stroke-width="1.5" stroke-dasharray="2.6 1.8"/><circle cx="287.3" cy="329.4" r="1.6" fill="var(--vg-c-rumor)" pointer-events="none"/></g><g class="vg-node" data-kw="구글 에이전트" data-meta="12/16 · 기사로 확인 · 구글 외부 에이전트" data-ev="ASCII.jp가 구글이 AI 에이전트의 메모리 보관을 제한해 Gmail을 읽던 이용자에게 영향을 준다고 보도했다." data-url="../issues/20261216-google-workspace-agent-data-restriction.html"><circle class="vg-halo" cx="287.3" cy="343.0" r="9.8" fill="var(--vg-c-news)"/><circle cx="287.3" cy="343.0" r="7.3" fill="none" stroke="var(--vg-c-news)" stroke-width="1" opacity="0.45"/><circle class="vg-core" cx="287.3" cy="343.0" r="3.8" fill="var(--vg-c-news)" fill-opacity="0.22" stroke="var(--vg-c-news)" stroke-width="1.6"/><circle cx="287.3" cy="343.0" r="1.8" fill="var(--vg-c-news)" pointer-events="none"/></g></g><line x1="44" y1="343.0" x2="336" y2="343.0" stroke="var(--stop)" stroke-width="1.3" stroke-dasharray="3 3"/><text x="38" y="346.0" text-anchor="end" font-size="10" font-weight="700" fill="var(--stop)">지금</text></svg><ol class="vg-mkey"><li data-lane-hit="20261210-google-ai-ultra-third-party-coding"><b>1</b><span>구글 서드파티 코딩</span></li><li data-lane-hit="20261215-google-gemini-personal-proactive-agent"><b>2</b><span>구글 개인화·능동형</span></li><li data-lane-hit="20261216-google-workspace-agent-data-restriction"><b>3</b><span>구글 외부 에이전트</span></li></ol><div class="vg-readout" aria-live="polite"></div></div></div><section class="vg-sec"><h2>이 줄기에 속한 이슈 <span class="n">3</span></h2><ul class="th-index"><li><a href="../issues/20261210-google-ai-ultra-third-party-coding.html">구글 AI Ultra, 서드파티 코딩 에이전트에 Gemini 4 파일럿</a><small>구글 서드파티 코딩</small></li><li><a href="../issues/20261215-google-gemini-personal-proactive-agent.html">구글, 개인화·능동형 새 Gemini 에이전트 출시 및 순차 배포 시작</a><small>구글 개인화·능동형</small></li><li><a href="../issues/20261216-google-workspace-agent-data-restriction.html">구글, Workspace 외부 AI 에이전트의 Gmail·캘린더·드라이브 데이터 보관 제한 발표</a><small>구글 외부 에이전트</small></li></ul></section></main><footer><div class="wrap">이슈는 확인 전 주장을 함께 다룹니다. 판정과 근거 단계는 마지막 확인 시각 기준이며 바뀔 수 있습니다. 투자 판단의 근거로 쓰지 마십시오. <a href="../feed.xml">RSS</a></div></footer><script>
 (function(){
   var NS = 'http://www.w3.org/2000/svg';
+  function ensureTip(c){
+    var t = c.querySelector('.vg-tip');
+    if(!t){ t = document.createElement('div'); t.className = 'vg-tip'; t.setAttribute('aria-hidden','true'); c.appendChild(t); }
+    return t;
+  }
+  function showTip(c, target, text){
+    var t = ensureTip(c), cr = c.getBoundingClientRect(), tr = target.getBoundingClientRect();
+    t.textContent = text;
+    t.style.left = Math.max(70, Math.min(cr.width - 70, tr.left - cr.left + tr.width/2)) + 'px';
+    t.style.top = Math.max(20, tr.top - cr.top) + 'px';
+    t.classList.add('on');
+  }
+  function hideTip(c){ var t = c.querySelector('.vg-tip'); if(t) t.classList.remove('on'); }
 
-  // 공용 호버 프리뷰 칩 생성기 (클릭 시 이동하지 않고 아래에 펼쳐짐을 은은하게 인지시킴)
-  function ensureTip(container){
-    var tip = container.querySelector('.vg-tip');
-    if(!tip){
-      tip = document.createElement('div');
-      tip.className = 'vg-tip';
-      tip.setAttribute('aria-hidden', 'true');
-      container.appendChild(tip);
-    }
-    return tip;
-  }
-  function showTip(container, target, label, hint){
-    var tip = ensureTip(container);
-    var cr = container.getBoundingClientRect();
-    var tr = target.getBoundingClientRect();
-    tip.innerHTML = label + (hint ? '<small>' + hint + '</small>' : '');
-    tip.style.left = Math.max(80, Math.min(cr.width - 80, tr.left - cr.left + tr.width/2)) + 'px';
-    tip.style.top = Math.max(24, tr.top - cr.top) + 'px';
-    tip.classList.add('on');
-  }
-  function hideTip(container){
-    var tip = container.querySelector('.vg-tip');
-    if(tip) tip.classList.remove('on');
-  }
-
-  // 1. 관심 분야 필터 칩 ↔ 플로팅 산점도 + 이슈 카드 연동
+  // 1. 관심 분야 칩 필터
   document.querySelectorAll('.vg-chips').forEach(function(bar){
     bar.addEventListener('click', function(ev){
       var btn = ev.target.closest('button[data-topic]');
@@ -151,101 +23,99 @@ draw();addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeo
       var topic = btn.getAttribute('data-topic');
       bar.querySelectorAll('button').forEach(function(b){ b.classList.toggle('on', b === btn); });
       document.querySelectorAll('.vg-pt').forEach(function(pt){
-        var match = (topic === 'all' || pt.getAttribute('data-topic') === topic);
-        pt.classList.toggle('is-dim', !match);
+        pt.classList.toggle('is-dim', !(topic === 'all' || pt.getAttribute('data-topic') === topic));
       });
       document.querySelectorAll('.cards .card[data-topic]').forEach(function(card){
-        var match = (topic === 'all' || card.getAttribute('data-topic') === topic);
-        card.classList.toggle('is-hidden', !match);
+        card.classList.toggle('is-hidden', !(topic === 'all' || card.getAttribute('data-topic') === topic));
       });
     });
   });
 
-  // 2. 플로팅 산점도: 호버 시 십자선 + 같은 줄기 별자리 연결선 + 프리뷰 칩 / 클릭 시 요약 바 고정
+  // 2. 2컬럼 스플릿 플로팅 지도 ↔ 우측 인스펙터 카드 실시간 연동
   document.querySelectorAll('[data-scatter]').forEach(function(box){
-    var readout = box.querySelector('.vg-readout');
+    var insp = box.querySelector('.vg-insp');
     var deskSvg = box.querySelector('svg.vg-desk');
-    var cxLine = deskSvg ? deskSvg.querySelector('.vg-cx') : null;
-    var cyLine = deskSvg ? deskSvg.querySelector('.vg-cy') : null;
-    var constGrp = deskSvg ? deskSvg.querySelector('.vg-constellation') : null;
+    var cxL = deskSvg ? deskSvg.querySelector('.vg-cx') : null;
+    var cyL = deskSvg ? deskSvg.querySelector('.vg-cy') : null;
+    var cGrp = deskSvg ? deskSvg.querySelector('.vg-constellation') : null;
+    var pinned = null;
 
-    function drawConstellation(pt){
-      if(!constGrp || !deskSvg) return;
-      constGrp.innerHTML = '';
+    function drawLinks(pt){
+      if(!cGrp || !deskSvg) return;
+      cGrp.innerHTML = '';
       var th = pt ? pt.getAttribute('data-thread') : '';
       if(!th) return;
-      var x1 = parseFloat(pt.getAttribute('data-x') || '0');
-      var y1 = parseFloat(pt.getAttribute('data-y') || '0');
-      deskSvg.querySelectorAll('.vg-pt[data-thread="' + th + '"]').forEach(function(other){
-        if(other === pt) return;
-        var x2 = parseFloat(other.getAttribute('data-x') || '0');
-        var y2 = parseFloat(other.getAttribute('data-y') || '0');
-        var mx = (x1 + x2)/2, my = (y1 + y2)/2 - 18;
-        var path = document.createElementNS(NS, 'path');
-        path.setAttribute('d', 'M' + x1 + ' ' + y1 + ' Q' + mx + ' ' + my + ' ' + x2 + ' ' + y2);
-        constGrp.appendChild(path);
+      var x1 = parseFloat(pt.getAttribute('data-x')||'0'), y1 = parseFloat(pt.getAttribute('data-y')||'0');
+      deskSvg.querySelectorAll('.vg-pt[data-thread="' + th + '"]').forEach(function(o){
+        if(o === pt) return;
+        var x2 = parseFloat(o.getAttribute('data-x')||'0'), y2 = parseFloat(o.getAttribute('data-y')||'0');
+        var p = document.createElementNS(NS, 'path');
+        p.setAttribute('d', 'M'+x1+' '+y1+' Q'+((x1+x2)/2)+' '+((y1+y2)/2-14)+' '+x2+' '+y2);
+        cGrp.appendChild(p);
       });
     }
-
-    function updateCross(pt){
-      if(!cxLine || !cyLine) return;
-      if(!pt){ cxLine.classList.remove('on'); cyLine.classList.remove('on'); return; }
+    function setCross(pt){
+      if(!cxL || !cyL) return;
+      if(!pt){ cxL.classList.remove('on'); cyL.classList.remove('on'); return; }
       var x = pt.getAttribute('data-x'), y = pt.getAttribute('data-y');
       if(!x || !y) return;
-      cxLine.setAttribute('x1', x); cxLine.setAttribute('x2', x); cxLine.classList.add('on');
-      cyLine.setAttribute('y1', y); cyLine.setAttribute('y2', y); cyLine.classList.add('on');
+      cxL.setAttribute('x1',x); cxL.setAttribute('x2',x); cxL.classList.add('on');
+      cyL.setAttribute('y1',y); cyL.setAttribute('y2',y); cyL.classList.add('on');
     }
-
-    function selectPt(pt){
-      if(!pt || !readout) return;
-      var th = pt.getAttribute('data-thread') || '';
-      box.querySelectorAll('.vg-pt').forEach(function(p){
-        var same = (p === pt) || (th && p.getAttribute('data-thread') === th);
-        p.classList.toggle('is-sel', p === pt);
-        p.classList.toggle('is-dim', !same);
-      });
-      drawConstellation(pt);
-      updateCross(pt);
-      readout.innerHTML =
-        '<span class="vr-meta">' + (pt.getAttribute('data-meta') || '') + '</span>' +
-        '<span class="vr-text"><strong>' + (pt.getAttribute('data-title') || '') + '</strong> ' + (pt.getAttribute('data-line') || '') + '</span>' +
-        '<a class="vr-link" href="' + (pt.getAttribute('data-url') || '#') + '">이슈 페이지 열기</a>';
+    function renderInsp(pt){
+      if(!insp || !pt) return;
+      var st = pt.getAttribute('data-st') || 'R';
+      var stName = pt.getAttribute('data-stname') || '';
+      var impW = pt.getAttribute('data-impw') || '보통', impP = pt.getAttribute('data-impp') || '60';
+      var plW = pt.getAttribute('data-plw') || '보통', plP = pt.getAttribute('data-plp') || '60';
+      var verdict = pt.getAttribute('data-verdict') || '';
+      insp.innerHTML =
+        '<div><div class="vg-insp-top"><span class="vg-pill ' + st + '">' + stName + '</span><span>' + verdict + '</span></div>' +
+        '<h3>' + (pt.getAttribute('data-title')||'') + '</h3>' +
+        '<p>' + (pt.getAttribute('data-line')||'') + '</p></div>' +
+        '<div><div class="vg-insp-bars">' +
+        '<div class="vg-ib"><label><span>파급력</span><b>' + impW + '</b></label><div class="bar"><i style="width:' + impP + '%"></i></div></div>' +
+        '<div class="vg-ib"><label><span>개연성</span><b>' + plW + '</b></label><div class="bar"><i style="width:' + plP + '%"></i></div></div>' +
+        '</div><div class="vg-insp-foot"><small>' + (pt.getAttribute('data-thname')||'독립 이슈') + '</small>' +
+        '<a class="vg-btn" href="' + (pt.getAttribute('data-url')||'#') + '">이슈 열기</a></div></div>';
     }
 
     box.addEventListener('mouseover', function(ev){
       var pt = ev.target.closest('.vg-pt');
       if(pt){
-        updateCross(pt);
-        drawConstellation(pt);
-        showTip(box, pt, pt.getAttribute('data-short') || pt.getAttribute('data-title') || '', '클릭해 요약 보기');
+        setCross(pt); drawLinks(pt);
+        if(!pinned) renderInsp(pt);
+        showTip(box.querySelector('.vg-canvas-wrap') || box, pt, pt.getAttribute('data-short') || '');
       }
     });
     box.addEventListener('mouseout', function(ev){
       if(ev.target.closest('.vg-pt')){
-        hideTip(box);
-        var sel = box.querySelector('.vg-pt.is-sel');
-        updateCross(sel);
-        drawConstellation(sel);
+        hideTip(box.querySelector('.vg-canvas-wrap') || box);
+        setCross(pinned); drawLinks(pinned);
       }
     });
     box.addEventListener('click', function(ev){
       var pt = ev.target.closest('.vg-pt');
-      if(pt){ selectPt(pt); return; }
-      if(ev.target.closest('svg')){
-        box.querySelectorAll('.vg-pt').forEach(function(p){ p.classList.remove('is-sel','is-dim'); });
-        updateCross(null);
-        drawConstellation(null);
+      if(pt){
+        pinned = pt;
+        var th = pt.getAttribute('data-thread') || '';
+        box.querySelectorAll('.vg-pt').forEach(function(p){
+          var same = (p === pt) || (th && p.getAttribute('data-thread') === th);
+          p.classList.toggle('is-sel', p === pt);
+          p.classList.toggle('is-dim', !same);
+        });
+        setCross(pt); drawLinks(pt); renderInsp(pt);
+        return;
       }
-    });
-    box.addEventListener('keydown', function(ev){
-      if(ev.key === 'Enter' || ev.key === ' '){
-        var pt = ev.target.closest('.vg-pt');
-        if(pt){ ev.preventDefault(); selectPt(pt); }
+      if(ev.target.closest('svg')){
+        pinned = null;
+        box.querySelectorAll('.vg-pt').forEach(function(p){ p.classList.remove('is-sel','is-dim'); });
+        setCross(null); drawLinks(null);
       }
     });
   });
 
-  // 3. 멀티-트랙 줄기 지도: 줄기 호버/클릭 강조 + 노드 호버 프리뷰 칩 + 클릭 시 하단 요약 바
+  // 3. 줄기 지도: 점 클릭 시에만 하단 1줄 요약 바 열림 / 줄기 클릭 시 연결 강조
   document.querySelectorAll('[data-thread-viz]').forEach(function(box){
     var readout = box.querySelector('.vg-readout');
     var activeLane = null;
@@ -260,65 +130,55 @@ draw();addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeo
         });
       }
       box.querySelectorAll('.vg-lane').forEach(function(el){
-        var id = el.getAttribute('data-lane-id');
-        el.classList.toggle('is-dim', Boolean(activeLane && !linked.has(id)));
+        el.classList.toggle('is-dim', Boolean(activeLane && !linked.has(el.getAttribute('data-lane-id'))));
       });
     }
     box.addEventListener('mouseover', function(ev){
-      var node = ev.target.closest('.vg-node[data-ev]');
-      if(node){
-        showTip(box, node, node.getAttribute('data-kw') || node.getAttribute('data-meta') || '', '눌러서 내용 보기');
-        return;
-      }
-      var hit = ev.target.closest('[data-lane-hit]');
-      if(hit){
-        showTip(box, hit, hit.textContent || '줄기', '눌러서 연결 강조');
-      }
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n){ showTip(box, n, n.getAttribute('data-kw') || ''); return; }
+      var h = ev.target.closest('[data-lane-hit]');
+      if(h){ showTip(box, h, (h.textContent||'') + ' · 연결 강조'); }
     });
     box.addEventListener('mouseout', function(ev){
-      if(ev.target.closest('.vg-node[data-ev]') || ev.target.closest('[data-lane-hit]')){
-        hideTip(box);
-      }
+      if(ev.target.closest('.vg-node[data-ev]') || ev.target.closest('[data-lane-hit]')) hideTip(box);
     });
     box.addEventListener('click', function(ev){
-      var node = ev.target.closest('.vg-node[data-ev]');
-      if(node && readout){
-        box.querySelectorAll('.vg-node.is-sel').forEach(function(n){ n.classList.remove('is-sel'); });
-        node.classList.add('is-sel');
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n && readout){
+        box.querySelectorAll('.vg-node.is-sel').forEach(function(x){ x.classList.remove('is-sel'); });
+        n.classList.add('is-sel');
         readout.innerHTML =
-          '<span class="vr-meta">' + (node.getAttribute('data-meta') || '') + '</span>' +
-          '<span class="vr-text">' + (node.getAttribute('data-ev') || '') + '</span>' +
-          (node.getAttribute('data-url') ? '<a class="vr-link" href="' + node.getAttribute('data-url') + '">이슈 페이지 열기</a>' : '');
+          '<span class="vr-meta">' + (n.getAttribute('data-meta')||'') + '</span>' +
+          '<span class="vr-text">' + (n.getAttribute('data-ev')||'') + '</span>' +
+          (n.getAttribute('data-url') ? '<a class="vr-link" href="' + n.getAttribute('data-url') + '">이슈 열기</a>' : '');
+        readout.classList.add('on');
         return;
       }
-      var hit = ev.target.closest('[data-lane-hit]');
-      if(hit){ focusLane(hit.getAttribute('data-lane-hit')); }
+      var h = ev.target.closest('[data-lane-hit]');
+      if(h) focusLane(h.getAttribute('data-lane-hit'));
     });
   });
 
-  // 4. 이슈 상세 신뢰도 궤적 노드 호버 칩 + 클릭 요약 바
+  // 4. 이슈 상세 궤적 노드 클릭
   document.querySelectorAll('[data-traj-viz]').forEach(function(box){
     var readout = box.querySelector('.vg-readout');
     box.addEventListener('mouseover', function(ev){
-      var node = ev.target.closest('.vg-node[data-ev]');
-      if(node){ showTip(box, node, node.getAttribute('data-kw') || node.getAttribute('data-meta') || '', '눌러서 내용 보기'); }
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n) showTip(box, n, n.getAttribute('data-kw') || '');
     });
-    box.addEventListener('mouseout', function(ev){
-      if(ev.target.closest('.vg-node[data-ev]')){ hideTip(box); }
-    });
+    box.addEventListener('mouseout', function(ev){ if(ev.target.closest('.vg-node[data-ev]')) hideTip(box); });
     box.addEventListener('click', function(ev){
-      var node = ev.target.closest('.vg-node[data-ev]');
-      if(node && readout){
-        box.querySelectorAll('.vg-node.is-sel').forEach(function(n){ n.classList.remove('is-sel'); });
-        node.classList.add('is-sel');
-        readout.innerHTML =
-          '<span class="vr-meta">' + (node.getAttribute('data-meta') || '') + '</span>' +
-          '<span class="vr-text">' + (node.getAttribute('data-ev') || '') + '</span>';
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n && readout){
+        box.querySelectorAll('.vg-node.is-sel').forEach(function(x){ x.classList.remove('is-sel'); });
+        n.classList.add('is-sel');
+        readout.innerHTML = '<span class="vr-meta">' + (n.getAttribute('data-meta')||'') + '</span><span class="vr-text">' + (n.getAttribute('data-ev')||'') + '</span>';
+        readout.classList.add('on');
       }
     });
   });
 
-  // 5. 이슈 홈 각 카드의 미니 타임라인 점 클릭 → 해당 날짜 사건 제목·요약 인라인 표시
+  // 5. 카드 미니 타임라인 점 클릭 → 인라인 요약
   document.querySelectorAll('.card .strip').forEach(function(st){
     var card = st.closest('.card');
     if(!card) return;
@@ -328,13 +188,8 @@ draw();addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeo
       st.querySelectorAll('i.is-sel').forEach(function(d){ d.classList.remove('is-sel'); });
       dot.classList.add('is-sel');
       var out = card.querySelector('.strip-readout');
-      if(!out){
-        out = document.createElement('div');
-        out.className = 'strip-readout';
-        out.setAttribute('aria-live', 'polite');
-        card.appendChild(out);
-      }
-      out.innerHTML = '<b>' + (dot.getAttribute('data-meta') || '') + '</b>' + (dot.getAttribute('data-ev') || '');
+      if(!out){ out = document.createElement('div'); out.className = 'strip-readout'; out.setAttribute('aria-live','polite'); card.appendChild(out); }
+      out.innerHTML = '<b>' + (dot.getAttribute('data-meta')||'') + '</b>' + (dot.getAttribute('data-ev')||'');
       out.classList.add('on');
     });
   });
