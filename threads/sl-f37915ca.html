@@ -1,0 +1,214 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>한국 메모리 반도체 경쟁 | AI 소식 줄기</title><meta name="description" content="삼성·SK하이닉스의 반도체 호황이 골든타임 2~3년뿐이라는 경고와 함께 중국 CXMT의 HBM3e 양산 추격이 현실화되고 있다. SK하이닉스의 차세대 HBM 설계 검토와 부품 공급 상태 변화로 경쟁 구도가 빠르게 재편되고 있다."><link rel="icon" href="../favicon.svg?v=6feb46da" type="image/svg+xml"><link rel="icon" href="../favicon.ico?v=6feb46da" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=6feb46da"><link rel="alternate" type="application/rss+xml" title="AI 이슈" href="../feed.xml"><link rel="preload" href="../fonts/PretendardSubset.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../ai-base.css"><link rel="stylesheet" href="../ai.css"></head><body><a class="skip" href="#main">본문으로</a><header class="top"><div class="wrap"><a class="brand" href="https://ai.pheanor.com/insight/"><svg class="mk" width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" fill="#17191D"/><g transform="translate(4 4)" fill="none" stroke="#F2A48F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h12v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2Z"/><path d="M16 9h4v10a2 2 0 0 1-2 2"/><path d="M7.5 9h5M7.5 13h5M7.5 17h3"/></g></svg>AI 소식</a><nav class="svc" aria-label="서비스"><a href="https://ai.pheanor.com/insight/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6"/><path d="m8.5 15 2.5 2.5L16 12.5"/></svg>인사이트</a><a href="../index.html" aria-current="page"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1.6"/><path d="M8.2 15.8a5.4 5.4 0 0 1 0-7.6M15.8 8.2a5.4 5.4 0 0 1 0 7.6M5.3 18.7a9.5 9.5 0 0 1 0-13.4M18.7 5.3a9.5 9.5 0 0 1 0 13.4"/></svg>이슈</a></nav><nav class="sub" aria-label="찾기"><form class="find" role="search" action="../find.html"><input type="url" name="u" placeholder="기사·X·Reddit 주소를 붙여 넣어 이슈 확인" aria-label="링크로 이슈 찾기"></form></nav></div></header><main id="main" class="wrap"><nav class="crumb" aria-label="위치"><a href="../index.html">지금</a> / 줄기</nav><h1 style="margin-top:8px">한국 메모리 반도체 경쟁</h1><p class="lede">삼성·SK하이닉스의 반도체 호황이 골든타임 2~3년뿐이라는 경고와 함께 중국 CXMT의 HBM3e 양산 추격이 현실화되고 있다. SK하이닉스의 차세대 HBM 설계 검토와 부품 공급 상태 변화로 경쟁 구도가 빠르게 재편되고 있다. 이슈 5갈래가 각자 흐릅니다.</p><div class="legend" id="legend"></div><div class="map"><svg id="map" role="img" aria-label="한국 메모리 반도체 경쟁 줄기 지도"></svg></div><ol class="vnames" id="vnames"></ol><p class="mapnote">점 위에 올리면 소식 한 줄이 보입니다. 갈래 이름을 누르면 그 이슈로 갑니다.</p><style>
+:root{--hl:#F7D3C8;--hl-ink:#B5520F}
+@media (prefers-color-scheme:dark){:root{--hl:#4A2E25;--hl-ink:#F2A48F}}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.8125rem;color:var(--muted);margin:0 0 14px;align-items:center}
+.legend span{display:inline-flex;align-items:center;gap:7px}.legend svg{overflow:visible}
+.map{border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:10px 0 6px;overflow:hidden}
+.map svg{display:block;width:100%;height:auto}.map text{font-family:var(--font)}
+.map .lane{fill:none;stroke:var(--line-strong);stroke-width:1.5}
+.map .lane-t{font-size:12.5px;font-weight:700;fill:var(--ink)}.map .lane-s{font-size:11.5px;fill:var(--muted);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.map .node-t{font-size:13px;font-weight:700;fill:var(--ink)}.map .node-d{font-size:11px;fill:var(--muted);font-weight:650}
+.map .axis{font-size:11px;fill:var(--muted)}.map .tick{stroke:var(--line-soft);stroke-width:1}
+.map .now{stroke:var(--stop);stroke-width:1.25;stroke-dasharray:3 3}.map .now-t{font-size:11px;fill:var(--stop);font-weight:700}
+.vnames{list-style:none;margin:10px 0 0;padding:0;display:none;gap:4px 14px;flex-wrap:wrap;font-size:.8125rem;color:var(--muted)}
+.vnames b{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:10px;margin-right:6px}
+.mapnote{font-size:.8125rem;color:var(--muted);margin-top:10px}
+.phase{margin:0;padding:22px 0 8px;border-bottom:1px solid var(--line)}
+.phase>h3{font-size:1.0625rem;margin:0 0 2px;font-weight:750}.phase>p{margin:0 0 12px;color:var(--muted);font-size:.875rem}
+.ev-row{display:grid;grid-template-columns:72px 22px minmax(0,1fr) 170px;gap:12px;align-items:start;padding:9px 0;border-top:1px solid var(--line-soft);font-size:.9375rem;line-height:1.6}
+.ev-row:first-of-type{border-top:0}
+.ev-row time{color:var(--muted);font-size:.8125rem;font-weight:650;padding-top:2px;font-variant-numeric:tabular-nums}
+.ev-row .mk{padding-top:5px}.ev-row .src{font-size:.75rem;color:var(--muted);text-align:right;padding-top:3px}.ev-row .src a{color:var(--muted)}
+.ev-row.ins{background:var(--surface-2);margin:4px -12px;padding:12px;border-top:0;border-radius:2px}
+.ev-row.ins strong{font-weight:750}.ev-row.ins .src a{color:var(--ink);font-weight:650}
+.after{margin-top:26px;border-top:2px solid var(--ink);padding-top:16px}
+.after h3{font-size:1.0625rem;margin:0 0 2px;font-weight:750}.after>p{margin:0 0 10px;color:var(--muted);font-size:.875rem}
+.fut{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}
+.fut div{border:1px solid var(--line);padding:14px 16px;background:var(--surface)}
+.fut b{display:block;font-size:.9375rem;margin-bottom:4px}.fut p{margin:0;font-size:.875rem;line-height:1.6;color:var(--muted)}
+@media (max-width:720px){.ev-row{grid-template-columns:52px 18px minmax(0,1fr)}.ev-row .src{grid-column:3;text-align:left;padding-top:0}.fut{grid-template-columns:1fr}.vnames{display:flex}}
+</style><script type="application/json" id="thread-data">{"now": "2026-12-16", "issue_base": "../issues/", "span": {"from": "2026-12-01", "to": "2026-12-16"}, "lanes": [{"row": 0, "id": "20261201-korea-memory-golden-time-warning", "name": "삼성·SK하이닉스 반도체 호황 골든타임 2~3년 경고와 중국 메모리 추격", "status": "closed", "ripple": 5, "ev": [["2026-12-01", "", "C", "보낸 링크(@db_goyoung): 골든타임 경고, 중국 추격, 엔비디아 HBM 압박을 전한 글이다.", 0], [null, "", "B", "2026-11-30 포럼에서 권석준 교수는 한중 낸드 격차가 1년 이내라며 골든타임 1년을 경고했다.", 0]], "from": "2026-12-01", "to": "2026-12-01", "key": [], "published": true}, {"row": 1, "id": "20261206-cxmt-hbm3e-mass-production-yield", "name": "CXMT, HBM3e 양산 시작과 40% 수율 보도", "status": "paused", "ripple": 149, "ev": [["2026-12-10", "보도일", "B", "보도에 따르면 양사도 초기 수율이 10~20%였고 CXMT 40%가 출발점으로 뒤처지지 않는 근거로 제시됐다.", 0], ["2026-12-08", "보도일", "B", "매일경제가 CXMT의 양산과 약 40% 수율, 내년 2분기 50~70% 전망과 2년 격차에도 빠른 추격 평가를 전했다.", 0], ["2026-12-08", "보도일", "B", "한국일보가 모건스탠리 인용으로 CXMT가 2026년 11월 HBM3E 양산에 들어갔고 수율은 약 40%로 추정된다고 보도했다.", 0], ["2026-12-08", "보도일", "B", "연합뉴스와 노컷뉴스, 포쓰저널이 쾌과기 기사를 인용해 CXMT의 양산 관측과 빠른 수율 개선, 약 2년 격차를 전했다.", 0], ["2026-12-08", "보도일", "B", "연합뉴스와 KBS 역시 모건스탠리 보고서를 근거로 CXMT의 HBM3E 양산 시작과 약 40% 초기 수율을 전했다.", 0], ["2026-12-08", "보도일", "B", "노무라는 CXMT의 HBM3E 최종검사 수율을 약 25%로 추정하고 실측 성능이 HBM3E보다 HBM3에 가깝다고 분석했다.", 0], ["2026-12-07", "보도일", "B", "국내 언론과 블로그에서 HBM3E 수율이 20~30% 수준이라는 상반된 수치가 나와 모건스탠리의 40%와 차이를 보였다.", 0], ["2026-12-07", "보도일", "B", "AI타임스는 CXMT의 HBM3E 생산이 소량 성공 수준이고 선두와의 격차가 한 세대로 좁혀졌다고 평가했다.", 0], ["2026-12-07", "보도일", "D", "해외 커뮤니티에서 CXMT의 리스크 프로덕션 진입과 2027년 본격 양산 가능성 전망이 공유됐다.", 0], ["2026-12-07", "보도일", "B", "디지타임스도 모건스탠리 보고서를 인용해 CXMT의 11월 HBM3E 양산 시작과 초기 수율 약 40%를 보도했다.", 0], ["2026-12-07", "보도일", "B", "헤럴드경제는 CXMT의 수율 40%가 시장 예상치 20~30%를 웃돌지만 SK하이닉스의 약 70%에는 못 미친다고 보도했다.", 0], ["2026-12-07", "보도일", "B", "모건스탠리 보고서는 CXMT가 고객사에 표준형과 개선형을 제시했고 양사 수율은 약 70%, 최고 80%에 근접한다고 추정했다.", 0], ["2026-12-07", "보도일", "B", "아주경제와 한국경제가 모건스탠리 인용으로 CXMT의 양산 시작과 초기 수율 약 40%를 보도했으나 공식 발표는 아니다.", 0], ["2026-12-07", "보도일", "B", "비즈니스포스트는 디지타임스를 인용해 CXMT가 11월부터 HBM3E 양산에 들어갔고 초기 수율 40%라는 추정을 전했다.", 0], ["2026-12-07", "보도일", "C", "X의 AI 계정이 CXMT의 양산과 40% 수율을 로이터의 20~30%보다 높다고 전했으나 원 보고서 확인이 불투명하다.", 0], ["2026-12-07", "보도일", "C", "X 분석 계정이 CXMT 수율을 약 40%로 평가하고 10월 로이터의 20~30%보다 높아졌다고 했으나 원문 확인은 못 했다.", 0], ["2026-12-06", "보도일", "B", "펨코와 퀘이사존에서 CXMT 양산 소식이 퍼지며 삼성전자·SK하이닉스 초기 수율을 10~20%로 보는 두 배 비교가 공유됐다.", 0], ["2026-12-06", "보도일", "D", "국내 커뮤니티에 모건스탠리 보고서 내용을 번역·전재한 글이 확산되었으며, 내용은 기존 보도와 동일해 새로운 사실 확인은 없다.", 0], ["2026-12-06", "보도일", "C", "투자 X 계정이 CXMT 양산과 40% 수율, 50~70% 목표를 재전파하고 양사 수율은 70% 안팎이라 했다.", 0], ["2026-12-06", "보도일", "C", "X 이용자는 CXMT HBM3e 성능이 SK하이닉스 HBM3에 가깝고 생산 확대가 범용 DRAM 공급을 줄인다고 분석했다.", 0], ["2026-12-06", "보도일", "B", "글로벌이코노믹은 로이터의 10월 샘플 테스트 성능이 HBM3 수준이었다는 점과 3분기 디램 점유율 9% 4위를 함께 전했다.", 0], ["2026-12-05", "", "C", "모건스탠리가 CXMT의 HBM3e 양산과 40% 수율을 확인했다는 주장과 화웨이·무어스레드 관련 소식이 전해졌다.", 1], ["2026-12-03", "보도일", "B", "반도체포커스 인용 보도는 CXMT의 HBM3E 양산과 약 40% 수율을 전하고 내년 공급은 약 80만 개분으로 봤다.", 0], [null, "", "B", "모건스탠리 인용 보도에서 CXMT의 11월 HBM3e 양산, 약 40% 수율과 2027년 2분기 50~70% 전망이 나왔다.", 0]], "from": "2026-12-05", "to": "2026-12-05", "key": [], "published": true}, {"row": 2, "id": "20261207-cxmt-lithography-18nm-competitiveness", "name": "CXMT, 노광장비 한계로 18나노 이하 양산 경쟁력 부족 의혹", "status": "paused", "ripple": 42, "ev": [["2026-12-08", "보도일", "B", "모건스탠리와 콰이커지: CXMT가 지난달부터 HBM3E 양산에 들어갔고 수율은 40% 수준.", 0], ["2026-12-08", "보도일", "D", "커뮤니티에서 NXT:1980i 개조로 미세 공정 능력을 높인다는 논의, CXMT 최신 장비 주장과 맥락이 같다.", 0], ["2026-12-08", "보도일", "D", "커뮤니티에서 CXMT와 YMTC가 확장 계획 대비 ASML 노광 장비를 미리 확보했다는 보도가 소개됐다.", 0], ["2026-12-08", "보도일", "B", "노컷뉴스를 통해 중국 매체 보도: CXMT가 HBM3E 양산 돌입, 2년 뒤처졌지만 추격 속도는 빠르다.", 0], ["2026-12-08", "", "B", "CXMT가 11월부터 HBM3E 양산 시작, 수율 40%로 뒤지지만 빠른 향상 가능성이 크다고 전했다.", 0], ["2026-12-08", "보도일", "B", "머니토링: CXMT 팹의 노광 장비로는 18나노 미만 경쟁이 어렵다는 지적이 12월 7일자로 다시 전해졌다.", 0], ["2026-12-08", "보도일", "B", "KBS·헤럴드경제가 로이터 인용: CXMT HBM3E 양산 시작, 수율 40%로 70%에는 못 미치지만 추격은 빠르다.", 0], ["2026-12-07", "", "C", "링크 게시자 주장: CXMT는 노광 장비 한계로 18나노 미만 경쟁과 비용·생산능력에서 불리하다는 내용이다.", 0], ["2026-12-07", "보도일", "B", "자본미디어: CXMT가 범용 D램 공급 공백을 파고들어 2026년 3분기 세계 D램 점유율을 확대 중.", 0], ["2026-12-07", "보도일", "B", "CXMT가 HBM3E 양산 시작, 초기 수율 40%, EUV 없이 DUV 장비로 추격 중이라는 보도.", 0], ["2026-12-07", "보도일", "B", "삼성전자 18나노 기술을 CXMT로 유출한 전직 직원 2명에 검찰이 징역 10년과 7년을 구형했다.", 0], ["2026-12-07", "보도일", "B", "아주경제: CXMT의 HBM3E 양산 시작과 수율 40%가 전해지며 삼성전자·SK하이닉스 도전이 조명됐다.", 0], ["2026-12-07", "보도일", "B", "삼성전자가 아이멕·ASML·램리서치와 하이NA EUV로 18나노 배선을 검증 중이라는 보도.", 0], ["2026-12-07", "", "D", "X 사용자 용운 강이 CXMT의 노광 장비 한계로 18나노 미만 양산 경쟁이 어렵고 비용·생산능력이 제약된다고 주장했다.", 0], ["2026-12-07", "보도일", "B", "중앙경제·더구루가 월가·WSJ 인용, CXMT 기술 의문과 삼성전자·SK하이닉스 우위 보도, 2028년 이전 양산 어렵다.", 0], ["2026-12-07", "보도일", "B", "서울파이낸스 보도: CXMT가 EUV 없이 LPDDR5X 양산에 돌입, 격차는 좁혔지만 한계가 명확하다는 평가.", 0], ["2026-12-07", "보도일", "B", "더이코노미 보도: CXMT 설비 가동률은 올랐지만 중국 수요로 공급 여력이 소진돼 글로벌 확장에 제동이 걸린다.", 0], ["2026-12-07", "보도일", "B", "연합뉴스: CXMT가 HBM3E 양산 시작, 수율 40%로 SK하이닉스 70%에 못 미치지만 AI 수요로 생산에 나설 전망.", 0], ["2026-12-06", "", "B", "트렌드포스: CXMT 3분기 모바일 D램 점유율이 마이크론 수준, 반면 LPDDR4X 재고 부담도 커지고 있다.", 0], ["2026-12-03", "", "B", "전자신문: 중국 메모리의 역습이 2027년 최대 변수, CXMT D램 점유율이 4%에서 10%로 상승.", 0], ["2026-12-02", "보도일", "B", "뉴시스: CXMT가 고용량 DDR5 양산 시작, 24Gb DDR5보다 용량 약 33% 높이고 수율 성과도 거두었다는 분석.", 0], ["2026-12-02", "보도일", "B", "조선일보 보도에서 CXMT가 EUV 없이 만든 5세대 D램을 지난 9월부터 양산하고 있다고 전했다.", 0], ["2026-12-01", "보도일", "B", "뉴스웨이: CXMT HBM3E 수율 20~30% 수준, 장비 확보가 어려우면 수율 개선과 양산 구축이 더 늦을 수 있다.", 0]], "from": "2026-12-03", "to": "2026-12-08", "key": [], "published": false}, {"row": 3, "id": "20261208-sk-hynix-hbm-base-die-compute", "name": "SK하이닉스, HBM 베이스 다이에 연산 통합하는 차세대 설계 검토", "status": "paused", "ripple": 47, "ev": [["2026-12-09", "보도일", "B", "머니투데이가 AI 메모리 슈퍼사이클 균열 관측을 보도하며 양사 HBM 수요는 견조하다고 전망했다.", 1], ["2026-12-09", "보도일", "B", "한국AI부동산신문이 HBM 구조와 기술 과제를 다뤘으나 새로운 사실은 없었다.", 1], ["2026-12-09", "보도일", "B", "경제트리뷴이 SK하이닉스가 D램 개발 수장 교체와 HBF, CPO 인력 전진 배치로 HBM 주도권을 지키겠다고 보도했다.", 0], ["2026-12-09", "보도일", "B", "녹색경제신문이 HBM3 양산과 PIM, CXL 개발을 주도한 김종환 부사장의 미래기술연구원 승진 보임을 보도했다.", 1], ["2026-12-09", "보도일", "B", "FETV가 SK하이닉스가 차세대 HBM 패키징 연구를 강화하며 HBM5 등에 적용할 계획이라고 보도했다.", 0], ["2026-12-09", "보도일", "D", "디시인사이드에서 SK하이닉스가 HBM에 추론용 NPU를 탑재할 것이라는 글이 올라왔다.", 0], ["2026-12-08", "", "C", "SK하이닉스가 AI 추론용 HBM 베이스 다이에 연산 기능을 통합하는 설계를 검토 중이며 2030년 상용화가 예상된다.", 0], ["2026-12-08", "보도일", "B", "migovi가 조선일보 인용 보도로 SK하이닉스의 HBM 베이스 다이 MAC 연산 유닛 검토와 2030년 목표를 전했다.", 0], ["2026-12-08", "보도일", "B", "코인리더스가 SK하이닉스의 HBM 베이스 다이 연산 기능 탑재 검토와 AI 반도체 판도 영향을 보도했다.", 0], ["2026-12-08", "", "B", "wccftech가 SK하이닉스가 iHBM 베이스 다이에 연산 로직을 넣어 2030년 상용화를 목표로 한다고 보도했다.", 0], ["2026-10-14", "배경", "B", "안현 SK하이닉스 사장이 SEDEX 2026 기조연설에서 2030년 AI 인프라 성능 20배 확대와 HBF 전략을 발표했다.", 0], [null, "", "B", "조선비즈가 SK하이닉스의 HBM 베이스 다이 연산 기능 통합 검토를 보도했다.", 0], [null, "", "B", "코인오태그가 해당 HBM 설계의 2030년 전후 상용화 전망을 보도했다.", 0]], "from": "2026-12-08", "to": "2026-12-08", "key": [], "published": true}, {"row": 4, "id": "20261208-component-lead-time-supply-shift", "name": "GPU·DRAM·eSSD·CPU 부품 리드타임과 공급 상태 변화", "status": "paused", "ripple": 60, "ev": [["2026-12-12", "보도일", "A", "커뮤니티가 트렌드포스 3분기 전망으로 DRAM 13~18%·NAND 10~15% 인상 예측을 소개했다.", 0], ["2026-12-12", "", "B", "올포칩이 AI 수요로 D램 가격 상승과 2027년까지 부족 지속 전망을 보도했고 기존 흐름의 재확인 수준이다.", 1], ["2026-12-11", "보도일", "A", "트렌드포스 페이스북 레이더 013에서 GPU 균형 복귀, DRAM·eSSD 완화, CPU 타이트 유지를 공식 발표했다.", 0], ["2026-12-10", "보도일", "D", "트렌드포스 레이더 정리 글이 GPU 30~40주, DRAM 16주 등 단축과 HDD 50주 유지로 부족 장기화를 전했다.", 0], ["2026-12-09", "", "B", "리서치 매체가 ABF 기판과 MLCC를 남은 병목으로 보며 새 공장 대부분은 2027년 하반기 이후 가동된다고 분석했다.", 0], ["2026-12-09", "", "B", "리서치 매체가 ABF 가격이 2027년 4분기까지 분기마다 10~15%씩 오를 전망과 2028년 수요 확인 지표를 전했다.", 0], ["2026-12-09", "보도일", "D", "중국 AI 연구소가 DRAM 병목을 완화하는 메모리 오프로딩 기법을 오픈소스로 공개했고 AMD GPU 지원 요청이 존재한다.", 0], ["2026-12-08", "보도일", "B", "메리츠증권 자료가 GPU 30~40주와 Balanced 전환을 재확인했고 CPU도 25~30주에서 단축됐다.", 0], ["2026-12-08", "보도일", "B", "토큰포스트가 D램 납기 19주와 CPU 25주 지속을 보도했고 AI 수요가 생산 능력을 초과해 공급이 빠듯하다고 전했다.", 0], ["2026-12-08", "보도일", "B", "토큰포스트 보도로 트렌드포스 12월 7일 조사에서 D램 납기 1주 단축, 노트북 CPU·D램·SSD 원가 비중 68%였다.", 0], ["2026-12-08", "보도일", "B", "디지털투데이가 AI 서버용 MLCC 리드타임이 약 40주로 기준의 3.3배에 달하며 물량을 조이고 가격을 올린다고 보도했다.", 0], ["2026-12-08", "보도일", "B", "세이브티커는 GPU 수급 균형 회복과 D램·기업용 SSD 완화와 함께 CPU 공급 부족 지속도 짚었다.", 0], ["2026-12-08", "보도일", "B", "씨티 예측을 소개한 글이 서버용 DRAM과 고용량 SSD 수요가 2027년까지 구조적 쇼티지를 이어갈 것이라고 전했다.", 0], ["2026-12-07", "", "C", "트렌드포스 주간 레이더에서 7개 중 4개 부품 리드타임이 단축됐고 GPU는 균형, DRAM은 타이트였다.", 0], ["2026-12-07", "", "A", "트렌드포스 레이더 013에서 4개 부품 단축, GPU Balanced, DRAM Tight, eSSD Easing을 발표했다.", 0], ["2026-12-07", "", "B", "우리경제신문 보도로 GPU 수급 균형 회복과 D램·eSSD 납기 단축, HDD·ABF 기판·MLCC 부족 지속이 전해졌다.", 0], ["2026-04-21", "보도일", "B", "비즈니스포스트가 비서형 AI로 CPU 비중이 15%에서 50%로 늘어 D램 호황이 2030년까지 이어질 수 있다고 보도했다.", 0]], "from": "2026-12-07", "to": "2026-12-12", "key": [], "published": true}], "links": [], "insights": [], "groups": []}</script><script>
+(function(){
+const DATA=JSON.parse(document.getElementById('thread-data').textContent);
+const IS=DATA.issue_base;
+const NS='http://www.w3.org/2000/svg';
+const D=s=>new Date(String(s).slice(0,10)+'T12:00:00+09:00');
+const NOW=D(DATA.now);
+const STG=s=>s==='A'||s==='O'?'O':s==='B'||s==='N'?'N':s==='I'?'I':'R';
+const STAGE={R:'루머',N:'기사로 확인',O:'공식 발표'};
+const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+function mark(p,x,y,s,r=5.5){s=STG(s);
+ if(s==='O')el('circle',{cx:x,cy:y,r,fill:'var(--ink)'},p);
+ else if(s==='N'){el('circle',{cx:x,cy:y,r,fill:'var(--bg)',stroke:'var(--ink)','stroke-width':1.5},p);el('path',{d:`M${x} ${y-r}A${r} ${r} 0 0 0 ${x} ${y+r}Z`,fill:'var(--ink)'},p);}
+ else el('circle',{cx:x,cy:y,r,fill:'var(--bg)',stroke:'var(--ink)','stroke-width':1.5},p);}
+// 소식: [날짜, _, 단계, 글] 또는 {d, stage, text}
+const evOf=e=>Array.isArray(e)?{d:e[0],stage:e[2],text:e[3],bg:e[4]}:e;
+const LANES=DATA.lanes.map((L,i)=>({...L,i,ev:(L.ev||[]).map(evOf).filter(e=>e.d&&!e.bg).sort((a,b)=>a.d<b.d?-1:1)})).filter(L=>L.ev.length);
+const byId=Object.fromEntries(LANES.map(L=>[L.id,L]));
+const T0=D(DATA.span.from),T1=new Date(Math.max(D(DATA.span.to),NOW.getTime()+864e5));
+const INS=(DATA.insights||[]).filter(m=>m.from&&m.to&&(m.lane_ids||[]).some(id=>byId[id]));
+const LINKS=(DATA.links||[]).filter(k=>byId[k.a]&&byId[k.b]&&k.label);
+const name=L=>L.short||'';
+(()=>{const G=document.getElementById('legend');if(!G)return;
+ const sw=fn=>{const s=document.createElementNS(NS,'svg');s.setAttribute('width',24);s.setAttribute('height',14);fn(s);return s};
+ const add=(svg,t)=>{const sp=document.createElement('span');sp.appendChild(svg);sp.append(t);G.appendChild(sp)};
+ add(sw(s=>mark(s,7,7,'R',5)),'루머');add(sw(s=>mark(s,7,7,'N',5)),'기사로 확인');add(sw(s=>mark(s,7,7,'O',5)),'공식 발표');
+ if(INS.length)add(sw(s=>el('rect',{x:0,y:2,width:24,height:10,rx:5,fill:'var(--hl)'},s)),'인사이트가 다룬 범위');
+ if(LINKS.length)add(sw(s=>el('line',{x1:0,y1:7,x2:24,y2:7,stroke:'var(--ink)','stroke-width':1.2,'stroke-dasharray':'4 4'},s)),'서로 영향');
+ add(sw(s=>el('line',{x1:0,y1:7,x2:24,y2:7,stroke:'var(--line-strong)','stroke-width':1.5,'stroke-dasharray':'1 4'},s)),'잠잠해짐');})();
+function draw(){
+ const svg=document.getElementById('map');svg.innerHTML='';
+ const W=svg.parentNode.clientWidth,V=W<600;
+ const cnt={};const key=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+ LANES.forEach(L=>L.ev.forEach(e=>cnt[e.d]=(cnt[e.d]||0)+1));
+ const days=[];for(let d=new Date(T0);d<=T1;d=new Date(d.getTime()+864e5))days.push(d);
+ const wt=days.map(d=>0.3+Math.min(cnt[key(d)]||0,4)*0.55);const cum=[0];wt.forEach(w=>cum.push(cum[cum.length-1]+w));const TOT=cum[cum.length-1];
+ const n=LANES.length,len=V?Math.max(900,days.length*40):W,pad0=V?50:150,pad1=V?30:40,span=len-pad0-pad1;
+ const tpos=t=>{const f=(t-T0)/864e5;const i=Math.max(0,Math.min(days.length-1,Math.floor(f)));return pad0+span*((cum[i]+wt[i]*Math.max(0,Math.min(1,f-i)))/TOT)};
+ const gap=V?0:58,top=V?40:(INS.length?96:30);
+ const cx=r=>V?(W/(n+1))*(r+1):0;
+ const P=(t,r)=>V?[cx(r),top+tpos(t)]:[tpos(t),top+r*gap];
+ const h=V?top+len:top+(n-1)*gap+52;
+ svg.setAttribute('viewBox',`0 0 ${W} ${h}`);
+ const C=(x1,y1,x2,y2)=>V?`C${x1} ${(y1+y2)/2} ${x2} ${(y1+y2)/2} ${x2} ${y2}`:`C${(x1+x2)/2} ${y1} ${(x1+x2)/2} ${y2} ${x2} ${y2}`;
+ for(const d of days){if(d.getDay()!==1)continue;const [p,q]=P(d,0);
+  if(V){el('line',{x1:0,y1:q,x2:W,y2:q,class:'tick'},svg);el('text',{x:2,y:q-4,class:'axis'},svg).textContent=`${d.getMonth()+1}/${d.getDate()}`;}
+  else{el('line',{x1:p,y1:4,x2:p,y2:h-18,class:'tick'},svg);el('text',{x:p+3,y:h-5,class:'axis'},svg).textContent=`${d.getMonth()+1}/${d.getDate()}`;}}
+ {const [p,q]=P(NOW,0);if(V){el('line',{x1:0,y1:q,x2:W,y2:q,class:'now'},svg);el('text',{x:W-2,y:q+14,class:'now-t','text-anchor':'end'},svg).textContent='지금';}
+  else{el('line',{x1:p,y1:4,x2:p,y2:h-18,class:'now'},svg);el('text',{x:p-4,y:14,class:'now-t','text-anchor':'end'},svg).textContent='지금';}}
+ if(!V)for(const g of DATA.groups||[]){const rs=g.lane_ids.filter(id=>byId[id]).map(id=>LANES.indexOf(byId[id]));if(!rs.length)continue;
+  const y1=top+Math.min(...rs)*gap-16,y2=top+Math.max(...rs)*gap+10;el('line',{x1:6,y1,x2:6,y2,stroke:'var(--ink)','stroke-width':2},svg);
+  el('text',{x:14,y:(y1+y2)/2+4,class:'lane-t'},svg).textContent=g.name;}
+ const row=id=>LANES.indexOf(byId[id]);
+ const EXT={};for(const L of LANES){const f=D(L.ev[0].d),l=D(L.ev[L.ev.length-1].d);const st=L.parent&&byId[L.parent]&&L.at?new Date(D(L.at).getTime()+.9*864e5):new Date(f-.3*864e5);
+  EXT[L.id]=[st,NOW-l<72*36e5?NOW:new Date(l.getTime()+.6*864e5),l];}
+ INS.forEach((m,mi)=>{const ids=m.lane_ids.filter(id=>byId[id]);
+  for(const id of ids){const r=row(id);const t0=new Date(Math.max(D(m.from),EXT[id][0])),t1=new Date(Math.min(D(m.to),EXT[id][1]));if(t1<t0)continue;
+   const a=el('a',{href:m.url},svg);el('title',{},a).textContent='인사이트: '+m.title;
+   if(V){const [x,ya]=P(t0,r),[,yb]=P(t1,r);el('rect',{x:x-11,y:ya,width:22,height:Math.max(8,yb-ya),rx:11,fill:'var(--hl)'},a);}
+   else{const [xa,y]=P(t0,r),[xb]=P(t1,r);el('rect',{x:xa-10,y:y-12,width:xb-xa+20,height:24,rx:12,fill:'var(--hl)'},a);}}
+  if(!V&&mi===INS.length-1){const r0=Math.min(...ids.map(row));const [xa,y0]=P(new Date(Math.max(D(m.from),T0)),r0);const ly=22;
+   el('path',{d:`M${xa+14} ${ly+8}L${xa+14} ${y0-12}`,stroke:'var(--ink)','stroke-width':1},svg);
+   const kd=d=>`${+d.slice(5,7)}월 ${+d.slice(8,10)}일`;
+   el('text',{x:xa+8,y:ly-6,class:'node-d'},svg).textContent=`${kd(m.pub)} 인사이트가 ${kd(m.from)}~${kd(m.to)}을 다뤘습니다`;
+   const ta=el('a',{href:m.url},svg);el('text',{x:xa+8,y:ly+8,class:'node-t',style:'text-decoration:underline;text-underline-offset:3px'},ta).textContent=m.title;}});
+ const USED=[];LANES.forEach((L,li)=>{const g=el('g',{},svg);const r=li;const [st,endT,last]=EXT[L.id];let d;
+  if(L.parent&&byId[L.parent]&&L.at){const pr=row(L.parent);const [x0,y0]=P(D(L.at),pr);const [x1,y1]=P(st,r);d=`M${x0} ${y0}`+C(x0,y0,x1,y1);}
+  else{const [x1,y1]=P(st,r);d=`M${x1} ${y1}`;}
+  const [x3,y3]=P(endT,r);d+=`L${x3} ${y3}`;el('path',{d,class:'lane'},g);
+  if(endT<NOW){const [x4,y4]=P(new Date(endT.getTime()+1.4*864e5),r);el('path',{d:`M${x3} ${y3}L${x4} ${y4}`,stroke:'var(--line-strong)','stroke-width':1.5,'stroke-dasharray':'1 4',fill:'none'},g);}
+  const [lx,ly]=P(st,r);const host=L.published===false?g:el('a',{href:IS+L.id+'.html'},g);
+  if(V){el('circle',{cx:lx,cy:ly-12,r:8,fill:'var(--ink)'},host);el('text',{x:lx,y:ly-8,'text-anchor':'middle',style:'font-size:10px;font-weight:700;fill:var(--bg)'},host).textContent=li+1;}
+  else if(name(L))el('text',{x:lx+2,y:ly-12,class:'lane-t'},host).textContent=name(L);
+  const keys={};(L.key||[]).forEach(k=>{if(k.label)keys[k.d+'|'+STG(k.stage)]=k.label});
+  const seen={};let lastX=-1e9;
+  for(const e of L.ev){seen[e.d]=(seen[e.d]||0)+1;let tt=new Date(D(e.d).getTime()+(seen[e.d]-1)*.35*864e5);if(tt<st)tt=new Date(st.getTime()+.2*864e5);
+   const [x,y]=P(tt,r);const eg=el('g',{},g);mark(eg,x,y,e.stage);el('title',{},eg).textContent=`${e.d.slice(5).replace('-','/')} · ${STAGE[STG(e.stage)]} · ${e.text}`;
+   const k=keys[e.d+'|'+STG(e.stage)];if(k){delete keys[e.d+'|'+STG(e.stage)];
+    if(V){if(y-lastX>26&&!USED.some(u=>Math.abs(u-y)<16)){USED.push(y);const R=x>W/2;el('text',{x:R?x-9:x+9,y:y+4,class:'lane-s','text-anchor':R?'end':'start',style:'font-size:10.5px'},g).textContent=k;lastX=y;}}
+    else if(x-lastX>70){el('text',{x,y:y+20,class:'lane-s','text-anchor':'middle'},g).textContent=k;lastX=x;}}}});
+ for(const k of LINKS){const [x1,y1]=P(D(k.ad),row(k.a)),[x2,y2]=P(D(k.bd),row(k.b));
+  el('path',{d:`M${x1} ${y1}`+C(x1,y1,x2,y2),fill:'none',stroke:'var(--ink)','stroke-width':1.2,'stroke-dasharray':'4 4','marker-end':'url(#ar)'},svg);
+  if(!V)el('text',{x:(x1+x2)/2+6,y:(y1+y2)/2+4,class:'lane-s',style:'font-weight:700;fill:var(--ink)'},svg).textContent=k.label;}
+ const defs=el('defs',{},svg);const mk=el('marker',{id:'ar',viewBox:'0 0 8 8',refX:7,refY:4,markerWidth:7,markerHeight:7,orient:'auto'},defs);el('path',{d:'M0 0L8 4L0 8Z',fill:'var(--ink)'},mk);
+ const vn=document.getElementById('vnames');vn.innerHTML=V?LANES.map((L,i)=>`<li><b>${i+1}</b>${(name(L)||L.name).replace(/[<>&]/g,'')}</li>`).join(''):'';}
+draw();addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeout(draw,120)});
+})();
+</script></main><footer><div class="wrap">이슈는 확인 전 주장을 함께 다룹니다. 판정과 근거 단계는 마지막 확인 시각 기준이며 바뀔 수 있습니다. 투자 판단의 근거로 쓰지 마십시오. <a href="../feed.xml">RSS</a></div></footer><script>
+(function(){
+  // 1. 관심 분야 필터 칩 ↔ 산점도 + 이슈 카드 연동
+  document.querySelectorAll('.vg-chips').forEach(function(bar){
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('button[data-topic]');
+      if(!btn) return;
+      var topic = btn.getAttribute('data-topic');
+      bar.querySelectorAll('button').forEach(function(b){ b.classList.toggle('on', b === btn); });
+      document.querySelectorAll('.vg-pt').forEach(function(pt){
+        var match = (topic === 'all' || pt.getAttribute('data-topic') === topic);
+        pt.classList.toggle('is-dim', !match);
+      });
+      document.querySelectorAll('.cards .card[data-topic]').forEach(function(card){
+        var match = (topic === 'all' || card.getAttribute('data-topic') === topic);
+        card.classList.toggle('is-hidden', !match);
+      });
+    });
+  });
+
+  // 2. 산점도 점 클릭/키보드 → 인스펙터 바 업데이트 + 같은 줄기 동시 강조
+  document.querySelectorAll('[data-scatter]').forEach(function(box){
+    var readout = box.querySelector('.vg-readout');
+    function selectPt(pt){
+      if(!pt || !readout) return;
+      var th = pt.getAttribute('data-thread') || '';
+      box.querySelectorAll('.vg-pt').forEach(function(p){
+        var same = (p === pt) || (th && p.getAttribute('data-thread') === th);
+        p.classList.toggle('is-sel', p === pt);
+        p.classList.toggle('is-dim', !same);
+      });
+      readout.innerHTML =
+        '<span class="vr-meta">' + (pt.getAttribute('data-meta') || '') + '</span>' +
+        '<span class="vr-text"><strong>' + (pt.getAttribute('data-title') || '') + '</strong> ' + (pt.getAttribute('data-line') || '') + '</span>' +
+        '<a class="vr-link" href="' + (pt.getAttribute('data-url') || '#') + '">이슈 보기</a>';
+    }
+    box.addEventListener('click', function(ev){
+      var pt = ev.target.closest('.vg-pt');
+      if(pt){ selectPt(pt); return; }
+      if(ev.target.closest('svg')){
+        box.querySelectorAll('.vg-pt').forEach(function(p){ p.classList.remove('is-sel','is-dim'); });
+      }
+    });
+    box.addEventListener('keydown', function(ev){
+      if(ev.key === 'Enter' || ev.key === ' '){
+        var pt = ev.target.closest('.vg-pt');
+        if(pt){ ev.preventDefault(); selectPt(pt); }
+      }
+    });
+  });
+
+  // 3. 멀티-트랙 줄기 지도: 줄기 클릭 → 연결된 줄기만 강조 / 노드 클릭 → 하단 1줄 요약 바
+  document.querySelectorAll('[data-thread-viz]').forEach(function(box){
+    var readout = box.querySelector('.vg-readout');
+    var activeLane = null;
+    function focusLane(lid){
+      if(activeLane === lid){ activeLane = null; } else { activeLane = lid; }
+      var linked = new Set(activeLane ? [activeLane] : []);
+      if(activeLane){
+        box.querySelectorAll('[data-link-a]').forEach(function(lk){
+          var a = lk.getAttribute('data-link-a'), b = lk.getAttribute('data-link-b');
+          if(a === activeLane) linked.add(b);
+          if(b === activeLane) linked.add(a);
+        });
+      }
+      box.querySelectorAll('.vg-lane').forEach(function(el){
+        var id = el.getAttribute('data-lane-id');
+        el.classList.toggle('is-dim', Boolean(activeLane && !linked.has(id)));
+      });
+    }
+    box.addEventListener('click', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(node && readout){
+        readout.innerHTML =
+          '<span class="vr-meta">' + (node.getAttribute('data-meta') || '') + '</span>' +
+          '<span class="vr-text">' + (node.getAttribute('data-ev') || '') + '</span>' +
+          (node.getAttribute('data-url') ? '<a class="vr-link" href="' + node.getAttribute('data-url') + '">이슈 보기</a>' : '');
+        return;
+      }
+      var hit = ev.target.closest('[data-lane-hit]');
+      if(hit){ focusLane(hit.getAttribute('data-lane-hit')); }
+    });
+  });
+
+  // 4. 신뢰도 궤적 노드 클릭 → 하단 1줄 요약 바
+  document.querySelectorAll('[data-traj-viz]').forEach(function(box){
+    var readout = box.querySelector('.vg-readout');
+    box.addEventListener('click', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(node && readout){
+        readout.innerHTML =
+          '<span class="vr-meta">' + (node.getAttribute('data-meta') || '') + '</span>' +
+          '<span class="vr-text">' + (node.getAttribute('data-ev') || '') + '</span>';
+      }
+    });
+  });
+})();
+</script></body></html>

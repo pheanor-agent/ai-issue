@@ -7,4 +7,101 @@ function run(q){if(!q)return;(idx?Promise.resolve(idx):fetch('data/url_index.jso
 .catch(function(){show('색인을 불러오지 못했습니다.');});}
 var f=document.getElementById('find'),u=document.getElementById('u');f.addEventListener('submit',function(e){e.preventDefault();run(u.value);});
 var q=new URLSearchParams(location.search).get('u');if(q){u.value=q;run(q);}})();
-</script></main><footer><div class="wrap">이슈는 확인 전 주장을 함께 다룹니다. 판정과 근거 단계는 마지막 확인 시각 기준이며 바뀔 수 있습니다. 투자 판단의 근거로 쓰지 마십시오. <a href="feed.xml">RSS</a></div></footer></body></html>
+</script></main><footer><div class="wrap">이슈는 확인 전 주장을 함께 다룹니다. 판정과 근거 단계는 마지막 확인 시각 기준이며 바뀔 수 있습니다. 투자 판단의 근거로 쓰지 마십시오. <a href="feed.xml">RSS</a></div></footer><script>
+(function(){
+  // 1. 관심 분야 필터 칩 ↔ 산점도 + 이슈 카드 연동
+  document.querySelectorAll('.vg-chips').forEach(function(bar){
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('button[data-topic]');
+      if(!btn) return;
+      var topic = btn.getAttribute('data-topic');
+      bar.querySelectorAll('button').forEach(function(b){ b.classList.toggle('on', b === btn); });
+      document.querySelectorAll('.vg-pt').forEach(function(pt){
+        var match = (topic === 'all' || pt.getAttribute('data-topic') === topic);
+        pt.classList.toggle('is-dim', !match);
+      });
+      document.querySelectorAll('.cards .card[data-topic]').forEach(function(card){
+        var match = (topic === 'all' || card.getAttribute('data-topic') === topic);
+        card.classList.toggle('is-hidden', !match);
+      });
+    });
+  });
+
+  // 2. 산점도 점 클릭/키보드 → 인스펙터 바 업데이트 + 같은 줄기 동시 강조
+  document.querySelectorAll('[data-scatter]').forEach(function(box){
+    var readout = box.querySelector('.vg-readout');
+    function selectPt(pt){
+      if(!pt || !readout) return;
+      var th = pt.getAttribute('data-thread') || '';
+      box.querySelectorAll('.vg-pt').forEach(function(p){
+        var same = (p === pt) || (th && p.getAttribute('data-thread') === th);
+        p.classList.toggle('is-sel', p === pt);
+        p.classList.toggle('is-dim', !same);
+      });
+      readout.innerHTML =
+        '<span class="vr-meta">' + (pt.getAttribute('data-meta') || '') + '</span>' +
+        '<span class="vr-text"><strong>' + (pt.getAttribute('data-title') || '') + '</strong> ' + (pt.getAttribute('data-line') || '') + '</span>' +
+        '<a class="vr-link" href="' + (pt.getAttribute('data-url') || '#') + '">이슈 보기</a>';
+    }
+    box.addEventListener('click', function(ev){
+      var pt = ev.target.closest('.vg-pt');
+      if(pt){ selectPt(pt); return; }
+      if(ev.target.closest('svg')){
+        box.querySelectorAll('.vg-pt').forEach(function(p){ p.classList.remove('is-sel','is-dim'); });
+      }
+    });
+    box.addEventListener('keydown', function(ev){
+      if(ev.key === 'Enter' || ev.key === ' '){
+        var pt = ev.target.closest('.vg-pt');
+        if(pt){ ev.preventDefault(); selectPt(pt); }
+      }
+    });
+  });
+
+  // 3. 멀티-트랙 줄기 지도: 줄기 클릭 → 연결된 줄기만 강조 / 노드 클릭 → 하단 1줄 요약 바
+  document.querySelectorAll('[data-thread-viz]').forEach(function(box){
+    var readout = box.querySelector('.vg-readout');
+    var activeLane = null;
+    function focusLane(lid){
+      if(activeLane === lid){ activeLane = null; } else { activeLane = lid; }
+      var linked = new Set(activeLane ? [activeLane] : []);
+      if(activeLane){
+        box.querySelectorAll('[data-link-a]').forEach(function(lk){
+          var a = lk.getAttribute('data-link-a'), b = lk.getAttribute('data-link-b');
+          if(a === activeLane) linked.add(b);
+          if(b === activeLane) linked.add(a);
+        });
+      }
+      box.querySelectorAll('.vg-lane').forEach(function(el){
+        var id = el.getAttribute('data-lane-id');
+        el.classList.toggle('is-dim', Boolean(activeLane && !linked.has(id)));
+      });
+    }
+    box.addEventListener('click', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(node && readout){
+        readout.innerHTML =
+          '<span class="vr-meta">' + (node.getAttribute('data-meta') || '') + '</span>' +
+          '<span class="vr-text">' + (node.getAttribute('data-ev') || '') + '</span>' +
+          (node.getAttribute('data-url') ? '<a class="vr-link" href="' + node.getAttribute('data-url') + '">이슈 보기</a>' : '');
+        return;
+      }
+      var hit = ev.target.closest('[data-lane-hit]');
+      if(hit){ focusLane(hit.getAttribute('data-lane-hit')); }
+    });
+  });
+
+  // 4. 신뢰도 궤적 노드 클릭 → 하단 1줄 요약 바
+  document.querySelectorAll('[data-traj-viz]').forEach(function(box){
+    var readout = box.querySelector('.vg-readout');
+    box.addEventListener('click', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(node && readout){
+        readout.innerHTML =
+          '<span class="vr-meta">' + (node.getAttribute('data-meta') || '') + '</span>' +
+          '<span class="vr-text">' + (node.getAttribute('data-ev') || '') + '</span>';
+      }
+    });
+  });
+})();
+</script></body></html>
