@@ -21,7 +21,7 @@ header.top .svc a{display:flex;align-items:center;gap:6px;text-decoration:none;c
 header.top .svc a[aria-current]{color:var(--ink);border-bottom-color:var(--ink)}
 header.top .sub{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.9375rem}
 header.top .sub a{color:var(--muted);text-decoration:none}header.top .sub a[aria-current]{color:var(--ink);font-weight:650}
-header.top .find input{font:inherit;font-size:.875rem;width:200px;padding:6px 10px;border:1px solid var(--line-strong);border-radius:6px;background:var(--surface);color:var(--ink)}
+header.top .find input{font:inherit;font-size:.875rem;width:292px;padding:6px 10px;border:1px solid var(--line-strong);border-radius:6px;background:var(--surface);color:var(--ink)}
 header.top{background:var(--bg);color:var(--ink);font-size:1rem;line-height:1.5}
 header.top a{color:inherit}
 @media (max-width:860px){header.top .wrap{flex-wrap:wrap;gap:0 22px;padding-top:4px}header.top .sub{margin-left:0;width:100%;padding:0 0 10px;gap:16px}header.top .find{display:none}header.top .brand,header.top .svc a{min-height:48px}}
