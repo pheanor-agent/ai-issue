@@ -240,5 +240,19 @@
    "title": "구글, 음악 생성 모델 Lyria 4 공개 및 Gemini API·AI Studio 제공",
    "stage": "monitoring"
   }
+ ],
+ "https://ai.pheanor.com/insight/blogs/2026-12-17-anthropic-concealment.html": [
+  {
+   "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
+   "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
+   "stage": "monitoring"
+  }
+ ],
+ "https://ai.pheanor.com/insight/blogs/2026-12-17-openai-dwmp.html": [
+  {
+   "issue_id": "20261215-ai-agent-gaming-distraction-cyber",
+   "title": "게임으로 AI 사이버공격 에이전트 방해하는 실험 화제",
+   "stage": "monitoring"
+  }
  ]
 }
