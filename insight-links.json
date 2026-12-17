@@ -8,7 +8,7 @@
   {
    "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
    "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
-   "stage": "monitoring"
+   "stage": "paused"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-01-amodei-frontier-delay.html": [
@@ -56,7 +56,7 @@
   {
    "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
    "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
-   "stage": "monitoring"
+   "stage": "paused"
   },
   {
    "issue_id": "20261213-openai-abc-riemann-tensor-geometry",
@@ -95,7 +95,7 @@
   {
    "issue_id": "20261211-amodei-time-2026-person-of-year",
    "title": "다리오 아모데이, 타임 2026 올해의 인물 선정과 내부 정렬 우려 보도",
-   "stage": "monitoring"
+   "stage": "paused"
   },
   {
    "issue_id": "20261211-anthropic-ai-capabilities-acceleration",
@@ -245,7 +245,7 @@
   {
    "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
    "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
-   "stage": "monitoring"
+   "stage": "paused"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-17-openai-dwmp.html": [
