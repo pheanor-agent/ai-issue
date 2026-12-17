@@ -100,7 +100,7 @@
   {
    "issue_id": "20261211-anthropic-ai-capabilities-acceleration",
    "title": "Anthropic, 2028년 AI 급도약 전망 논문 발표",
-   "stage": "monitoring"
+   "stage": "paused"
   },
   {
    "issue_id": "20261211-anthropic-risk-report-update-alignment",
@@ -112,7 +112,7 @@
   {
    "issue_id": "20261209-microsoft-brad-smith-ai-regulation-kyc",
    "title": "브래드 스미스, AI 출시 중단 권한과 컴퓨트 KYC 입법 촉구",
-   "stage": "monitoring"
+   "stage": "paused"
   },
   {
    "issue_id": "20261210-us-congress-open-weights-kyc-bill",
@@ -159,7 +159,7 @@
   {
    "issue_id": "20261211-anthropic-ai-capabilities-acceleration",
    "title": "Anthropic, 2028년 AI 급도약 전망 논문 발표",
-   "stage": "monitoring"
+   "stage": "paused"
   },
   {
    "issue_id": "20261211-anthropic-recursive-self-improvement",
@@ -200,7 +200,7 @@
   {
    "issue_id": "20261209-microsoft-brad-smith-ai-regulation-kyc",
    "title": "브래드 스미스, AI 출시 중단 권한과 컴퓨트 KYC 입법 촉구",
-   "stage": "monitoring"
+   "stage": "paused"
   },
   {
    "issue_id": "20261210-us-congress-open-weights-kyc-bill",
