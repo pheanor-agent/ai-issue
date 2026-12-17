@@ -61,7 +61,7 @@
   {
    "issue_id": "20261213-openai-abc-riemann-tensor-geometry",
    "title": "OpenAI, 산술 텐서 기하로 abc·리만 가설 증명 발표",
-   "stage": "monitoring"
+   "stage": "paused"
   },
   {
    "issue_id": "20261213-openai-math-repo-dec12-update",
