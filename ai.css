@@ -393,3 +393,26 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex="0"]:focus-vi
   .vg-brcard::before{left:-10px;top:24px;width:10px;height:2px}
   .vg-panel{padding:14px}
 }
+/* Phase 4: 일일 브리프 B안 카드 · 인사이트 분야 필터 칩 · 푸터 RSS */
+.daily-brief{margin:24px 0 32px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.db-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--line-soft)}
+.db-head h2{margin:0;font-size:1.05rem;font-weight:750;letter-spacing:-.01em}
+.db-all{font-size:.8125rem;color:var(--muted);text-decoration:none}
+.db-all:hover{color:var(--ink);text-decoration:underline}
+.db-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.db-list li{padding-bottom:10px;border-bottom:1px solid var(--line-soft)}
+.db-list li:last-child{padding-bottom:0;border-bottom:none}
+.db-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.db-title{font-weight:650;font-size:.9375rem;color:var(--ink);text-decoration:none}
+.db-title:hover{text-decoration:underline}
+.db-ref{font-size:.78rem;font-weight:600;color:var(--vg-acc);text-decoration:none;white-space:nowrap}
+.db-ref.is-src{color:var(--muted)}
+.db-ref:hover{text-decoration:underline}
+.db-lede{display:block;margin-top:3px;font-size:.84rem;color:var(--muted);line-height:1.48}
+.ins-topics{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 18px}
+.ins-chip{appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--muted);font:inherit;font-size:.8125rem;font-weight:600;padding:5px 11px;border-radius:999px;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.ins-chip:hover{border-color:var(--ink);color:var(--ink)}
+.ins-chip.is-active{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.foot-rss{margin-top:6px;font-size:.8125rem;color:var(--muted)}
+.foot-rss a{color:var(--muted);text-decoration:none}
+.foot-rss a:hover{color:var(--ink);text-decoration:underline}
