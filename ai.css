@@ -477,3 +477,8 @@ main[data-home-mode="flow"] .day li p.ld{margin:4px 0 0;font-size:.84rem;color:v
   .db-list{grid-template-columns:1fr}
   main[data-home-mode="flow"] .day{padding:14px}
 }
+
+/* 자료 지연 한 줄(JOB-6269 2단계) */
+.stale{margin:0;padding:7px var(--gutter,20px);font-size:.8rem;line-height:1.4;background:var(--surface-2);color:var(--ink);border-bottom:1px solid var(--line);box-shadow:inset 3px 0 0 var(--line-strong)}
+.stale[hidden]{display:none}
+.verdict .obs{margin:.2rem 0 .4rem;font-size:.85rem;font-weight:650;color:var(--muted);font-variant-numeric:tabular-nums}

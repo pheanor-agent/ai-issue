@@ -1,0 +1,202 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>리눅스 커널 더티 랩 취약점 보도, 로컬 권한 상승과 조건부 도커 컨테이너 탈출 | AI 소식 이슈</title><meta name="description" content="NVD가 커널 결함 수정을 기록했고 두 매체가 로컬 루트 권한 상승과 안정판 5개 계열의 수정을 보도했다."><link rel="icon" href="../favicon.svg?v=6feb46da" type="image/svg+xml"><link rel="icon" href="../favicon.ico?v=6feb46da" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=6feb46da"><link rel="alternate" type="application/rss+xml" title="AI 이슈" href="../feed.xml"><link rel="preload" href="../fonts/PretendardSubset.woff2" as="font" type="font/woff2" crossorigin><script>(function(){try{var t=localStorage.getItem("ai-news-theme")||localStorage.getItem("ai-issue-theme");if(t==="dark"||t==="light"){document.documentElement.setAttribute("data-theme",t);return;}}catch(e){}if(window.matchMedia&&window.matchMedia("(prefers-color-scheme:dark)").matches)document.documentElement.setAttribute("data-theme","dark");else document.documentElement.setAttribute("data-theme","light");})();</script><link rel="stylesheet" href="../ai-base.css?v=d4150a3a"><link rel="stylesheet" href="../ai.css?v=d4150a3a"></head><body><a class="skip" href="#main">본문으로</a><header class="top u-bar"><div class="wrap"><div class="u-left"><a class="brand u-brand" href="https://ai.pheanor.com/insight/"><i></i>AI 소식</a><nav class="svc u-svc" aria-label="서비스"><a href="https://ai.pheanor.com/insight/">인사이트</a><a href="../index.html" aria-current="page">이슈</a></nav></div><div class="u-right"><a class="u-link" href="../find.html">링크 찾기</a><a class="u-link" href="../threads/index.html">줄기 목록</a><button type="button" class="u-theme" id="ai-theme-btn" title="테마 전환">테마</button></div></div></header><p class="stale" role="status" data-built="2026-12-18T00:51:58+09:00" hidden>12월 18일 오전 12시 51분까지의 자료입니다. 그 뒤 소식은 아직 반영되지 않았습니다.</p><script>(function(){var e=document.querySelector(".stale[data-built]");if(!e)return;var b=Date.parse(e.getAttribute("data-built"));if(!isNaN(b)&&Date.now()-b>10800000)e.hidden=false;})();</script><main id="main" class="wrap"><div class="read"><nav class="crumb" aria-label="위치"><a href="../index.html">이슈</a> / 보안</nav><h1 style="margin-top:8px">리눅스 커널 더티 랩 취약점 보도, 로컬 권한 상승과 조건부 도커 컨테이너 탈출</h1><div class="meta"><b>확인 중</b><span>처음 포착 12월 18일 00:03</span><span>마지막 새 소식 50분 전</span><span>다음 확인 12월 18일 01:03</span></div><section class="verdict" aria-labelledby="h-v"><h2 id="h-v" class="sr">판정</h2><p class="obs">방금 전 새 소식이 붙음, 출처 3건</p><p class="line">NVD가 커널 결함 수정을 기록했고 두 매체가 로컬 루트 권한 상승과 안정판 5개 계열의 수정을 보도했다.</p><div class="bigst" role="img" aria-label="핵심 주장 근거 단계 보도"><span class="on">소문</span><span class="on">정황</span><span class="on cur">보도</span><span class="">공식</span></div><div class="say"><div><h3>지금 전해도 되는 말</h3><ul><li>NVD는 리눅스 kTLS 결함 수정을 기록했고, 더해커뉴스와 데일리시큐는 영향받는 시스템에서 이미 코드를 실행할 수 있는 사용자가 루트 권한을 얻을 수 있다고 보도했다.</li><li>두 매체는 커널 안정판 5개 계열에 수정이 반영됐으며 배포판별 수정 패키지 제공 시점은 다르다고 전했다.</li></ul></div><div><h3>아직 단정하면 안 되는 것</h3><ul><li>기본 도커 컨테이너라면 호스트 구성에 관계없이 루트 권한을 얻을 수 있다는 주장</li><li>실제 공격에 악용된 적이 없다는 단정</li></ul></div></div></section><section class="vg-sec" aria-labelledby="h-eval-viz"><div class="vg-head"><h2 id="h-eval-viz">그림으로 보는 지금 평가</h2><span class="vg-sub">확인 단계, 파급, 개연성과 시간에 따른 변화</span></div>
+    <div class="vg-metrics">
+      <div class="vg-mcard"><div class="vg-mlab"><span>신뢰도 (핵심 주장 단계)</span><span>누적 4건</span></div><div class="vg-mval"><b>보도</b> 단계</div><div class="vg-steps4"><span class="on">소문</span><span class="on">정황</span><span class="cur">보도</span><span class="">공식</span></div></div>
+      <div class="vg-mcard"><div class="vg-mlab"><span>파급력</span></div><div class="vg-mval"><b>큼</b></div><div class="vg-gauge"><i style="width:94%"></i></div><p class="vg-mnote">신뢰 수준이 다른 사용자가 코드를 실행하는 공유 리눅스 서버, 빌드 실행기, 클라우드 컨테이너 호스트가 직접 영향을 받는다. 운영 환경</p></div>
+      <div class="vg-mcard"><div class="vg-mlab"><span>개연성</span></div><div class="vg-mval"><b>높음</b></div><div class="vg-gauge"><i style="width:88%"></i></div><p class="vg-mnote">NVD에 커널 결함 수정이 기록됐고 두 매체가 로컬 권한 상승과 안정판 수정 버전을 보도했다. 운영 환경마다 패치 제공 시점이 달라 공</p></div>
+    </div></section><section class="vg-sec" aria-labelledby="h-outlook-tree"><div class="vg-head"><h2 id="h-outlook-tree">앞으로의 전망 갈래</h2><span class="vg-sub">지금 상태에서 갈라지는 확인 조건</span></div><div class="vg-tree"><div class="vg-root"><span class="vg-tag">지금 상태</span><p>NVD가 커널 결함 수정을 기록했고 두 매체가 로컬 루트 권한 상승과 안정판 5개 계열의 수정을 보도했다.</p></div><div class="vg-trunk" aria-hidden="true"></div><div class="vg-branches"><div class="vg-brcard"><h4>확인 갈래</h4><p><b>지켜볼 조건</b>데비안 보안 추적기의 북웜 수정 패키지 등재 여부</p></div><div class="vg-brcard"><h4>확인 갈래</h4><p><b>지켜볼 조건</b>우분투와 레드햇 보안 권고에 기재되는 영향 범위와 최초 수정 패키지</p></div><div class="vg-brcard"><h4>확인 갈래</h4><p><b>지켜볼 조건</b>보안기관 또는 배포판이 조사한 실제 악용 사례의 공개 여부</p></div></div></div></section><section><h2>얼마나 번지고, 얼마나 그럴듯한가</h2><dl class="kv"><div><dt>파급</dt><dd><b>큼 (세계·산업)</b>신뢰 수준이 다른 사용자가 코드를 실행하는 공유 리눅스 서버, 빌드 실행기, 클라우드 컨테이너 호스트가 직접 영향을 받는다. 운영 환경의 노출 여부는 커널 구성과 배포판의 수정 반영 상태에 달려 있다.</dd></div><div><dt>개연성</dt><dd><b>높음</b>NVD에 커널 결함 수정이 기록됐고 두 매체가 로컬 권한 상승과 안정판 수정 버전을 보도했다. 운영 환경마다 패치 제공 시점이 달라 공유 서버 운영자의 대응은 배포판별로 달라질 가능성이 크다.</dd></div></dl></section><section><h2>확인할 것</h2><p class="h2note">아래 중 하나가 나오면 판정이 바뀝니다.</p><ul class="watch"><li>데비안, 우분투, 레드햇의 공식 보안 공지에서 지원 릴리스별 수정 패키지 상태를 확인한다.</li><li>배포판 보안팀이나 보안기관이 실제 악용을 보고했는지 확인한다.</li><li>데비안 보안 추적기의 북웜 수정 패키지 등재 여부</li><li>우분투와 레드햇 보안 권고에 기재되는 영향 범위와 최초 수정 패키지</li><li>보안기관 또는 배포판이 조사한 실제 악용 사례의 공개 여부</li></ul></section><section><h2>주장별 판정</h2><p class="h2note">처음 퍼진 주장을 나눠, 지금 어디까지 확인됐는지 적었습니다.</p><ol class="claims"><li><div class="stage" aria-label="근거 단계 보도, 4단계 중 3"><span>보도</span><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div><div><div class="txt">더해커뉴스는 리눅스 커널의 kTLS 취약점이 CVE-2026-145930으로 공개됐으며, 영향받는 시스템에서 이미 로컬 코드를 실행할 수 있는 일반 사용자가 루트 권한을 얻을 수 있다고 보도했다.<span class=core>핵심</span></div><p>NVD는 리눅스 커널 TLS 결함의 수정 사실을 기록했다. 더해커뉴스와 데일리시큐는 로컬 코드 실행을 전제로 한 루트 권한 상승을 보도했다. 실제 노출은 커널 빌드와 배포판의 수정 반영 상태에 따라 달라진다.</p><p>이게 나오면 올라갑니다: 리눅스 커널 프로젝트나 배포판의 공식 권고가 로컬 루트 권한 상승과 적용 조건을 명시하면 A로 올릴 수 있다.</p></div></li><li><div class="stage" aria-label="근거 단계 보도, 4단계 중 3"><span>보도</span><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div><div><div class="txt">보안 연구원 후안 아구스틴 니콜리니는 우분투, 데비안, 레드햇 엔터프라이즈 리눅스, 페도라를 포함한 주요 배포판 6개 계열의 기본 구성에서 루트 권한을 얻었다고 보고했다.</div><p>더해커뉴스가 니콜리니의 시험 결과를 전했다. 기사에서 이름을 밝힌 배포판 계열은 4개이며, 6개 계열 각각의 시험 대상 버전과 기본 구성은 확인되지 않았다.</p><p>이게 나오면 올라갑니다: 연구자의 공개 시험 보고서나 배포판 보안팀의 공식 자료에서 6개 계열과 시험 구성을 명시하면 A로 올릴 수 있다.</p></div></li><li><div class="stage" aria-label="근거 단계 보도, 4단계 중 3"><span>보도</span><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div><div><div class="txt">니콜리니는 호스트에 kTLS 모듈이 이미 로드된 우분투 22.04와 24.04 환경에서 추가 권한을 부여하지 않은 기본 도커 컨테이너로부터 호스트 루트 권한을 얻었다고 보고했다.</div><p>더해커뉴스는 우분투 22.04와 24.04에서 시험했으며, 호스트가 kTLS 모듈을 이미 로드한 상태였고 컨테이너에 추가 권한을 부여하지 않았다고 전했다. 데일리시큐는 특정 환경의 컨테이너 격리 위험을 보도했으나 해당 조건에서의 호스트 루트 권한 획득까지 명시하지 않았다.</p><p>이게 나오면 올라갑니다: 연구자의 공개 권고나 우분투 보안팀의 공식 보고서에 해당 환경과 호스트 루트 권한 획득 결과가 명시되면 A로 올릴 수 있다.</p></div></li><li><div class="stage" aria-label="근거 단계 보도, 4단계 중 3"><span>보도</span><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div><div><div class="txt">더해커뉴스는 2026년 12월 14일에 배포된 리눅스 커널 안정판 5개 계열에 수정이 반영됐으며, 배포판별 수정 패키지의 제공 시점은 다르다고 보도했다.</div><p>더해커뉴스와 데일리시큐가 제시한 수정 안정판은 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9로 일치한다. 더해커뉴스가 별도로 언급한 7.4-rc6은 개발판이다. 기사 발행 당시 더해커뉴스는 데비안 트릭시 보안 업데이트에 수정이 반영됐고 북웜은 취약 상태로 표시됐다고 전했다.</p><p>이게 나오면 올라갑니다: 리눅스 커널 프로젝트의 릴리스 기록에서 안정판 5개 계열의 최초 수정 버전과 배포일을 확인하고 배포판별 보안 권고에서 패키지 상태를 확인하면 A로 올릴 수 있다.</p></div></li></ol><details class="more"><summary>주장 1개 더 보기</summary><ol class="claims"><li><div class="stage" aria-label="근거 단계 보도, 4단계 중 3"><span>보도</span><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div><div><div class="txt">더해커뉴스는 2026년 12월 16일 기사 발행 시점까지 공개적으로 보고된 실제 악용 사례가 없었다고 전했다.</div><p>더해커뉴스는 기사 발행 시점까지 공개 악용 보고를 찾지 못했다고 전했고 데일리시큐도 실제 악용 여부가 확인되지 않았다고 보도했다. 두 보도는 각 발행 시점에 공개된 정보의 범위를 보여준다.</p><p>이게 나오면 올라갑니다: 보안기관이나 배포판 보안팀이 조사 기간과 관측 범위를 명시해 악용 관측 여부를 공개하면 그 범위의 판정을 A로 올릴 수 있다.</p></div></li></ol></details><ol hidden></ol></section><section><h2>이야기가 쌓인 과정</h2><p class="h2note">최근 소식부터 적었습니다.</p><ol class="tl"><li><time>12월 18일<span class="bas">보도일</span></time><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><div>보낸 링크(New Linux &#x27;Dirty Wrap&#x27; Exploit Lets Unprivileged Users Gain ): 더해커뉴스는 리눅스 커널 취약점 더티 랩으로 주요 배포판에서 일반 사용자가 루트 권한을 얻을 수 있고, 특정 환경에서는 도커 컨테이너에서 호스트 루트 권한까지 얻을 수 있으며, 커널 안정판 5개 계열에 수정이 반영됐다고 보도했다.</div></li><li><time>12월 17일</time><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><div>더해커뉴스와 데일리시큐는 2026년 12월 14일 리눅스 커널 안정판 5개 계열에 수정이 배포됐다고 보도했다.</div></li><li><time>날짜 미상</time><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><div>더해커뉴스는 2026년 10월 30일부터 관련 리눅스 커널 패치가 공개됐다고 보도했다.</div></li><li><time>날짜 미상</time><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><div>2026년 12월 더해커뉴스는 니콜리니가 특정 우분투 환경의 기본 도커 컨테이너에서 호스트 루트 권한을 얻었다고 보도했다.</div></li></ol></section><section><h2>함께 읽기와 출처</h2><ol class="src"><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145930" rel="noopener">NVD 공식 취약점: CVE-2026-145930</a> <small>1차 출처</small></li><li><a href="https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html" rel="noopener">New Linux &#x27;Dirty Wrap&#x27; Exploit Lets Unprivileged Users Gain Root Across Major Distributions</a> <small>2차 출처</small></li><li><a href="https://www.dailysecu.com/news/articleView.html?idxno=210293" rel="noopener">8년간 숨어 있던 리눅스 커널 취약점…일반 사용자도 최고 관리자 권한 획득 가능</a> <small>2차 출처</small></li></ol></section></div></main><footer><div class="wrap">이슈는 확인 전 주장을 함께 다룹니다. 판정과 근거 단계는 마지막 확인 시각 기준이며 바뀔 수 있습니다. 투자 판단의 근거로 쓰지 마십시오. <a href="../feed.xml">RSS</a></div></footer><script>
+(function(){
+  var NS = 'http://www.w3.org/2000/svg';
+  function ensureTip(c){
+    var t = c.querySelector('.vg-tip');
+    if(!t){ t = document.createElement('div'); t.className = 'vg-tip'; t.setAttribute('aria-hidden','true'); c.appendChild(t); }
+    return t;
+  }
+  function showTip(c, target, text){
+    var t = ensureTip(c), cr = c.getBoundingClientRect(), tr = target.getBoundingClientRect();
+    t.textContent = text;
+    t.style.left = Math.max(70, Math.min(cr.width - 70, tr.left - cr.left + tr.width/2)) + 'px';
+    t.style.top = Math.max(20, tr.top - cr.top) + 'px';
+    t.classList.add('on');
+  }
+  function hideTip(c){ var t = c.querySelector('.vg-tip'); if(t) t.classList.remove('on'); }
+
+  // 1. 관심 분야 칩 필터
+  document.querySelectorAll('.vg-chips').forEach(function(bar){
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('button[data-topic]');
+      if(!btn) return;
+      var topic = btn.getAttribute('data-topic');
+      bar.querySelectorAll('button').forEach(function(b){ b.classList.toggle('on', b === btn); });
+      document.querySelectorAll('.vg-pt').forEach(function(pt){
+        pt.classList.toggle('is-dim', !(topic === 'all' || pt.getAttribute('data-topic') === topic));
+      });
+      document.querySelectorAll('.cards .card[data-topic]').forEach(function(card){
+        card.classList.toggle('is-hidden', !(topic === 'all' || card.getAttribute('data-topic') === topic));
+      });
+    });
+  });
+
+  // 2. 2컬럼 스플릿 플로팅 지도 ↔ 우측 인스펙터 카드 실시간 연동
+  document.querySelectorAll('[data-scatter]').forEach(function(box){
+    var insp = box.querySelector('.vg-insp');
+    var deskSvg = box.querySelector('svg.vg-desk');
+    var cxL = deskSvg ? deskSvg.querySelector('.vg-cx') : null;
+    var cyL = deskSvg ? deskSvg.querySelector('.vg-cy') : null;
+    var cGrp = deskSvg ? deskSvg.querySelector('.vg-constellation') : null;
+    var pinned = null;
+
+    function drawLinks(pt){
+      if(!cGrp || !deskSvg) return;
+      cGrp.innerHTML = '';
+      var th = pt ? pt.getAttribute('data-thread') : '';
+      if(!th) return;
+      var x1 = parseFloat(pt.getAttribute('data-x')||'0'), y1 = parseFloat(pt.getAttribute('data-y')||'0');
+      deskSvg.querySelectorAll('.vg-pt[data-thread="' + th + '"]').forEach(function(o){
+        if(o === pt) return;
+        var x2 = parseFloat(o.getAttribute('data-x')||'0'), y2 = parseFloat(o.getAttribute('data-y')||'0');
+        var p = document.createElementNS(NS, 'path');
+        p.setAttribute('d', 'M'+x1+' '+y1+' Q'+((x1+x2)/2)+' '+((y1+y2)/2-14)+' '+x2+' '+y2);
+        cGrp.appendChild(p);
+      });
+    }
+    function setCross(pt){
+      if(!cxL || !cyL) return;
+      if(!pt){ cxL.classList.remove('on'); cyL.classList.remove('on'); return; }
+      var x = pt.getAttribute('data-x'), y = pt.getAttribute('data-y');
+      if(!x || !y) return;
+      cxL.setAttribute('x1',x); cxL.setAttribute('x2',x); cxL.classList.add('on');
+      cyL.setAttribute('y1',y); cyL.setAttribute('y2',y); cyL.classList.add('on');
+    }
+    function renderInsp(pt){
+      if(!insp || !pt) return;
+      var st = pt.getAttribute('data-st') || 'R';
+      var stName = pt.getAttribute('data-stname') || '';
+      var impW = pt.getAttribute('data-impw') || '보통', impP = pt.getAttribute('data-impp') || '60';
+      var plW = pt.getAttribute('data-plw') || '보통', plP = pt.getAttribute('data-plp') || '60';
+      var verdict = pt.getAttribute('data-verdict') || '';
+      insp.innerHTML =
+        '<div><div class="vg-insp-top"><span class="vg-pill ' + st + '">' + stName + '</span><span>' + verdict + '</span></div>' +
+        '<h3>' + (pt.getAttribute('data-title')||'') + '</h3>' +
+        '<p>' + (pt.getAttribute('data-line')||'') + '</p></div>' +
+        '<div><div class="vg-insp-bars">' +
+        '<div class="vg-ib"><label><span>파급력</span><b>' + impW + '</b></label><div class="bar"><i style="width:' + impP + '%"></i></div></div>' +
+        '<div class="vg-ib"><label><span>개연성</span><b>' + plW + '</b></label><div class="bar"><i style="width:' + plP + '%"></i></div></div>' +
+        '</div><div class="vg-insp-foot"><small>' + (pt.getAttribute('data-thname')||'독립 이슈') + '</small>' +
+        '<a class="vg-btn" href="' + (pt.getAttribute('data-url')||'#') + '">이슈 열기</a></div></div>';
+    }
+
+    box.addEventListener('mouseover', function(ev){
+      var pt = ev.target.closest('.vg-pt');
+      if(pt){
+        setCross(pt); drawLinks(pt);
+        if(!pinned) renderInsp(pt);
+        showTip(box.querySelector('.vg-canvas-wrap') || box, pt, pt.getAttribute('data-short') || '');
+      }
+    });
+    box.addEventListener('mouseout', function(ev){
+      if(ev.target.closest('.vg-pt')){
+        hideTip(box.querySelector('.vg-canvas-wrap') || box);
+        setCross(pinned); drawLinks(pinned);
+      }
+    });
+    box.addEventListener('click', function(ev){
+      var pt = ev.target.closest('.vg-pt');
+      if(pt){
+        pinned = pt;
+        var th = pt.getAttribute('data-thread') || '';
+        box.querySelectorAll('.vg-pt').forEach(function(p){
+          var same = (p === pt) || (th && p.getAttribute('data-thread') === th);
+          p.classList.toggle('is-sel', p === pt);
+          p.classList.toggle('is-dim', !same);
+        });
+        setCross(pt); drawLinks(pt); renderInsp(pt);
+        return;
+      }
+      if(ev.target.closest('svg')){
+        pinned = null;
+        box.querySelectorAll('.vg-pt').forEach(function(p){ p.classList.remove('is-sel','is-dim'); });
+        setCross(null); drawLinks(null);
+      }
+    });
+  });
+
+  // 3. 줄기 지도: 점 클릭 시에만 하단 1줄 요약 바 열림 / 줄기 클릭 시 연결 강조
+  document.querySelectorAll('[data-thread-viz]').forEach(function(box){
+    var readout = box.querySelector('.vg-readout');
+    var activeLane = null;
+    function focusLane(lid){
+      activeLane = (activeLane === lid) ? null : lid;
+      var linked = new Set(activeLane ? [activeLane] : []);
+      if(activeLane){
+        box.querySelectorAll('[data-link-a]').forEach(function(lk){
+          var a = lk.getAttribute('data-link-a'), b = lk.getAttribute('data-link-b');
+          if(a === activeLane) linked.add(b);
+          if(b === activeLane) linked.add(a);
+        });
+      }
+      box.querySelectorAll('.vg-lane').forEach(function(el){
+        el.classList.toggle('is-dim', Boolean(activeLane && !linked.has(el.getAttribute('data-lane-id'))));
+      });
+    }
+    box.addEventListener('mouseover', function(ev){
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n){ showTip(box, n, n.getAttribute('data-kw') || ''); return; }
+      var h = ev.target.closest('[data-lane-hit]');
+      if(h){ showTip(box, h, (h.textContent||'') + ' · 연결 강조'); }
+    });
+    box.addEventListener('mouseout', function(ev){
+      if(ev.target.closest('.vg-node[data-ev]') || ev.target.closest('[data-lane-hit]')) hideTip(box);
+    });
+    box.addEventListener('click', function(ev){
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n && readout){
+        box.querySelectorAll('.vg-node.is-sel').forEach(function(x){ x.classList.remove('is-sel'); });
+        n.classList.add('is-sel');
+        readout.innerHTML =
+          '<span class="vr-meta">' + (n.getAttribute('data-meta')||'') + '</span>' +
+          '<span class="vr-text">' + (n.getAttribute('data-ev')||'') + '</span>' +
+          (n.getAttribute('data-url') ? '<a class="vr-link" href="' + n.getAttribute('data-url') + '">이슈 열기</a>' : '');
+        readout.classList.add('on');
+        return;
+      }
+      var h = ev.target.closest('[data-lane-hit]');
+      if(h) focusLane(h.getAttribute('data-lane-hit'));
+    });
+  });
+
+  // 4. 이슈 상세 궤적 노드 클릭
+  document.querySelectorAll('[data-traj-viz]').forEach(function(box){
+    var readout = box.querySelector('.vg-readout');
+    box.addEventListener('mouseover', function(ev){
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n) showTip(box, n, n.getAttribute('data-kw') || '');
+    });
+    box.addEventListener('mouseout', function(ev){ if(ev.target.closest('.vg-node[data-ev]')) hideTip(box); });
+    box.addEventListener('click', function(ev){
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n && readout){
+        box.querySelectorAll('.vg-node.is-sel').forEach(function(x){ x.classList.remove('is-sel'); });
+        n.classList.add('is-sel');
+        readout.innerHTML = '<span class="vr-meta">' + (n.getAttribute('data-meta')||'') + '</span><span class="vr-text">' + (n.getAttribute('data-ev')||'') + '</span>';
+        readout.classList.add('on');
+      }
+    });
+  });
+
+  // 5. 카드 미니 타임라인 점 클릭 → 인라인 요약
+  document.querySelectorAll('.card .strip').forEach(function(st){
+    var card = st.closest('.card');
+    if(!card) return;
+    st.addEventListener('click', function(ev){
+      var dot = ev.target.closest('i[data-ev]');
+      if(!dot) return;
+      st.querySelectorAll('i.is-sel').forEach(function(d){ d.classList.remove('is-sel'); });
+      dot.classList.add('is-sel');
+      var out = card.querySelector('.strip-readout');
+      if(!out){ out = document.createElement('div'); out.className = 'strip-readout'; out.setAttribute('aria-live','polite'); card.appendChild(out); }
+      out.innerHTML = '<b>' + (dot.getAttribute('data-meta')||'') + '</b>' + (dot.getAttribute('data-ev')||'');
+      out.classList.add('on');
+    });
+  });
+})();
+</script><script>(function(){var b=document.getElementById("ai-theme-btn");if(!b)return;function s(){b.textContent=(document.documentElement.getAttribute("data-theme")==="dark")?"라이트":"다크";}s();b.addEventListener("click",function(){var n=(document.documentElement.getAttribute("data-theme")==="dark")?"light":"dark";document.documentElement.setAttribute("data-theme",n);try{localStorage.setItem("ai-news-theme",n);localStorage.setItem("ai-issue-theme",n);}catch(e){}s();});})();</script></body></html>

@@ -253,6 +253,11 @@
    "issue_id": "20261215-ai-agent-gaming-distraction-cyber",
    "title": "게임으로 AI 사이버공격 에이전트 방해하는 실험 화제",
    "stage": "paused"
+  },
+  {
+   "issue_id": "20261218-nginx-gpt-cyber-rce",
+   "title": "NGINX 취약점과 GPT-6 Cyber 원격 코드 실행 시험 성공 주장",
+   "stage": "monitoring"
   }
  ]
 }
