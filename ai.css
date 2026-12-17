@@ -416,3 +416,29 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex="0"]:focus-vi
 .foot-rss{margin-top:6px;font-size:.8125rem;color:var(--muted)}
 .foot-rss a{color:var(--muted);text-decoration:none}
 .foot-rss a:hover{color:var(--ink);text-decoration:underline}
+/* 전 페이지 통합 50px 슬림 헤더 + 공용 다크/라이트 테마 토큰 */
+[data-theme="dark"]{--bg:#080b12;--surface:#101521;--surface-2:#151d2e;--ink:#f1f5f9;--muted:#8e9bb0;--line:#232f46;--line-soft:#1a2336;--line-strong:#334155;--link:#60a5fa;--stop:#f87171;--vg-acc:#f59e0b;--vg-acc-soft:rgba(245,158,11,.14);--vg-acc-ink:#fbbf24;--vg-grid:rgba(241,245,249,.08);--vg-fut:#a78bfa;--vg-c-off:#34d399;--vg-c-news:#60a5fa;--vg-c-rumor:#fbbf24}
+[data-theme="light"]{--bg:#f3f6fb;--surface:#ffffff;--surface-2:#eef2f8;--ink:#0f172a;--muted:#5c6678;--line:#d8e1ee;--line-soft:#e7edf6;--line-strong:#cbd5e1;--link:#2563eb;--stop:#dc2626;--vg-acc:#d97706;--vg-acc-soft:rgba(217,119,6,.11);--vg-acc-ink:#b45309;--vg-grid:rgba(15,23,42,.08);--vg-fut:#7c3aed;--vg-c-off:#059669;--vg-c-news:#2563eb;--vg-c-rumor:#d97706}
+[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
+header.top.u-bar{height:50px;background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40;padding:0}
+header.top.u-bar .wrap{height:50px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:0;padding-bottom:0}
+.u-left{display:flex;align-items:center;gap:14px}
+.u-brand{font-weight:850;font-size:.96rem;letter-spacing:-.02em;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.u-brand i{width:9px;height:9px;border-radius:50%;background:var(--vg-acc);box-shadow:0 0 10px var(--vg-acc);display:inline-block}
+.u-svc{display:flex;gap:4px}
+.u-svc a{font-size:.82rem;font-weight:650;color:var(--muted);text-decoration:none;padding:5px 10px;border-radius:7px;border:0}
+.u-svc a:hover{color:var(--ink)}
+.u-svc a[aria-current="page"]{color:var(--ink);background:var(--surface-2)}
+.u-right{display:flex;align-items:center;gap:12px}
+.u-link{font-size:.78rem;font-weight:600;color:var(--muted);text-decoration:none;white-space:nowrap}
+.u-link:hover{color:var(--ink)}
+.u-theme{appearance:none;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font:inherit;font-size:.74rem;font-weight:700;padding:4px 10px;border-radius:7px;cursor:pointer;white-space:nowrap}
+.u-theme:hover{border-color:var(--ink)}
+.vg-ins-link{cursor:pointer}
+.vg-ins-link:hover rect{fill:var(--vg-acc-soft)}
+@media (max-width:760px){
+  .u-left{gap:8px}
+  .u-brand{font-size:.88rem}
+  .u-svc a{font-size:.76rem;padding:4px 8px}
+  .u-link{display:none}
+}
