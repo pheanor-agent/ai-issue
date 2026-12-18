@@ -241,6 +241,13 @@
    "stage": "monitoring"
   }
  ],
+ "https://ai.pheanor.com/insight/blogs/2026-12-16-nvidia-nemotron-3-5-decision.html": [
+  {
+   "issue_id": "20261219-claude-nemotron-handoff",
+   "title": "클로드의 네모트론 관리설과 엔비디아 코딩 작업 인계 실험",
+   "stage": "monitoring"
+  }
+ ],
  "https://ai.pheanor.com/insight/blogs/2026-12-17-anthropic-concealment.html": [
   {
    "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
@@ -257,6 +264,13 @@
   {
    "issue_id": "20261218-nginx-gpt-cyber-rce",
    "title": "NGINX 취약점과 GPT-6 Cyber 원격 코드 실행 시험 성공 주장",
+   "stage": "monitoring"
+  }
+ ],
+ "https://ai.pheanor.com/insight/blogs/2026-12-18-mistral-5-nano-flash-preview.html": [
+  {
+   "issue_id": "20261219-mistral-5-nano-flash-preview",
+   "title": "미스트랄, 엔비디아와 공동 사전학습한 미스트랄 5 나노·플래시 프리뷰 공개 보도",
    "stage": "monitoring"
   }
  ]
