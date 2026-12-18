@@ -193,7 +193,7 @@
   {
    "issue_id": "20261216-chatgpt-dot-astra-delegation-trick",
    "title": "ChatGPT Dot 지시문 조작으로 GPT-6.3 Astra 무료 활용 꼼수 소문 확산",
-   "stage": "monitoring"
+   "stage": "paused"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-12-trace-act-open-weights.html": [
