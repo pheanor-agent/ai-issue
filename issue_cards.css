@@ -1,0 +1,92 @@
+/* Issue cards and event evidence */
+.card-recent-title {margin: 0 0 6px; font-size: .94rem;}
+.card-events {list-style: none; margin: 0; padding: 0;}
+.card-events > li {display: grid; grid-template-columns: 3.15rem minmax(0,1fr); gap: .45rem; padding: .55rem 0; border-top: 1px solid var(--line); font-size: .875rem;}
+.card-events time {color: var(--muted); font-variant-numeric: tabular-nums;}
+.card-events p {margin: 0 0 .2rem; color: var(--ink);}
+.card-events a, .event-sources a {text-decoration: underline; text-underline-offset: .17em; overflow-wrap: anywhere;}
+.card-events a {display: inline-block; margin: 0 .65rem .1rem 0;}
+.issue-expand > summary {padding: .55rem .75rem; border: 1px solid var(--line-strong); border-radius: 8px; cursor: pointer; color: var(--ink); background: var(--surface); font-weight: 690;}
+.issue-expand > summary:focus-visible, .event-sources > summary:focus-visible {outline: 2px solid var(--link); outline-offset: 2px;}
+.issue-extra {padding-top: .35rem; color: var(--ink);}
+.issue-extra section {margin: .8rem 0 1rem; padding: 0; border: 0;}
+.issue-extra h3, .thread-issue-card h3 {font-size: .98rem; margin: 0 0 .35rem;}
+.card-claims {font-size: .875rem; list-style: none; margin: 0; padding: 0;}
+.card-claims li {padding: .45rem 0; border-top: 1px solid var(--line);}
+.card-claims small {display: block; margin-top: .2rem; color: var(--muted); font-size: .875rem;}
+.card-claims meter {display: block; width: min(100%, 12rem); margin-top: .3rem;}
+.event-sources {margin: .3rem 0; font-size: .875rem;}
+.event-sources summary {cursor: pointer; width: fit-content; color: var(--link); font-weight: 650;}
+.event-sources ul {list-style: none; margin: .35rem 0 0; padding: 0;}
+.card-events .event-sources time, .read .tl .event-sources time {display: inline; padding: 0 .5rem; color: var(--muted);}
+.event-sources p {color: var(--muted);}
+.event-selected {box-shadow: inset 3px 0 var(--link); background: color-mix(in srgb, var(--link) 7%, var(--surface)); border-radius: 4px;}
+.read .tl li.event-selected {padding-inline: .65rem;}
+[data-event-day], [data-event-history] {scroll-margin-top: 80px;}
+.vg-node[data-has-source="0"] .vg-core, .unconfirmed-event {opacity: .45;}
+.vg-node:focus-visible .vg-halo {opacity: .5;}
+.vg-lane.is-focused > line {stroke: var(--link); stroke-width: 4;}
+.vg-readout:has(.thread-issue-card) {display: block; background: var(--surface); padding: 1rem;}
+.thread-issue-card p {margin: .3rem 0 .65rem;}
+.thread-issue-meta {color: var(--muted);}
+.thread-selected-event {padding: .7rem; border-left: 3px solid var(--link); background: var(--surface-2);}
+.thread-selected-event strong, .thread-selected-event a {display: block;}
+.thread-issue-card section {margin: .8rem 0;}
+.card-metrics {display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; margin: .7rem 0;}
+.card-metrics > div {border-top: 1px solid var(--line); padding-top: .35rem;}
+.card-metrics dt {color: var(--muted);}
+.card-metrics dd {margin: 0; font-weight: 670;}
+@media (max-width: 540px) {
+  .card-metrics {grid-template-columns: repeat(2, minmax(0, 1fr));}
+}
+.issue-stage {font-size: .84rem; font-weight: 700;}
+.issue-stage::before {content: ""; display: inline-block; width: .5rem; height: .5rem; margin-right: .35rem; border-radius: 50%; background: var(--c-r);}
+.issue-stage.st-O::before {background: var(--c-o);}
+.issue-stage.st-N::before {background: var(--c-n);}
+.issue-card-actions {position: relative;}
+.issue-card-actions > a {display: inline-block; margin-top: .25rem; font-size: .875rem; text-underline-offset: .17em;}
+.issue-card-actions > a[hidden] {display: none;}
+.insp-head {position: sticky; top: -16px; z-index: 2; background: var(--surface); padding: .55rem 0; margin-top: -.55rem;}
+.insp-head .insp-title {margin-top: .35rem;}
+.insp .issue-expand > summary {scroll-margin-top: 5.5rem;}
+.insp .card-events > li {grid-template-columns: 2.75rem minmax(0,1fr);}
+.insp .issue-extra a {color: var(--link);}
+.read .tl .event-sources li {display: flex; flex-wrap: wrap; align-items: baseline; gap: .45rem; padding: .25rem 0; border: 0;}
+.read .tl .event-sources li time {white-space: nowrap; padding: 0;}
+.mob-map .mm-it {word-break: keep-all; overflow-wrap: anywhere;}
+
+/* Give the article and chronology space next to the map on larger screens. */
+.issue-extra-layout {min-width: 0;}
+.issue-extra-layout > * {min-width: 0;}
+.issue-context > summary, .card-earlier > summary {
+  width: fit-content;
+  cursor: pointer;
+  color: var(--link);
+  font-size: .875rem;
+  font-weight: 650;
+}
+.issue-context {margin: .65rem 0;}
+.card-earlier {margin: .6rem 0;}
+.insp .mini-head {display: list-item; cursor: pointer; margin: 0; color: var(--ink); font-size: .875rem;}
+.insp .mini-head #i-last {float: right; margin-left: .5rem; color: var(--muted);}
+.insp .mini-box[open] .mini-head {margin-bottom: .5rem;}
+.insp:has(#i-more > details[open]) :is(#i-recent, .mini-box, .insp-quick) {display: none;}
+@media (min-width: 901px) {
+  #main.studio {grid-template-columns: minmax(0, 1fr) clamp(380px, 39vw, 600px);}
+  #main.studio:has(#i-more > details[open]) {grid-template-columns: minmax(0, 1fr) clamp(480px, 55vw, 940px);}
+  .studio .insp {padding-inline: 1.35rem;}
+  .insp #i-title {font-size: clamp(1.1rem, 1.4vw, 1.42rem);}
+  .insp #i-line, .insp .card-events, .insp .card-events > li, .insp .card-claims {font-size: .94rem; line-height: 1.55;}
+  .insp .tele-grid {grid-template-columns: repeat(4, minmax(0, 1fr));}
+  .insp .tele-top {flex-wrap: wrap; gap: .15rem .4rem;}
+  .studio .stage-head {flex-wrap: wrap; row-gap: .25rem;}
+  .studio .insp:has(#i-more > details[open]) .insp-head {padding-bottom: .65rem; border-bottom: 1px solid var(--line);}
+  .thread-issue-card .issue-extra-layout:has(> :nth-child(2)) {display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.25rem;}
+}
+@media (min-width: 1200px) {
+  .insp .issue-extra-layout:has(> :nth-child(2)) {
+    display: grid;
+    grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+    gap: 1.25rem;
+  }
+}
