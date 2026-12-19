@@ -8,7 +8,7 @@
   {
    "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
    "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
-   "stage": "paused"
+   "stage": "monitoring"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-01-amodei-frontier-delay.html": [
@@ -56,7 +56,7 @@
   {
    "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
    "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
-   "stage": "paused"
+   "stage": "monitoring"
   },
   {
    "issue_id": "20261213-openai-abc-riemann-tensor-geometry",
@@ -105,7 +105,7 @@
   {
    "issue_id": "20261211-anthropic-risk-report-update-alignment",
    "title": "Anthropic 보고서, 정렬 불일치 위험 '낮음' 재평가",
-   "stage": "paused"
+   "stage": "monitoring"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-09-microsoft-ai-safety-whitepaper.html": [
@@ -252,7 +252,7 @@
   {
    "issue_id": "20261209-levent-alpoge-abc-vojta-conjectures",
    "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
-   "stage": "paused"
+   "stage": "monitoring"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-17-openai-dwmp.html": [
