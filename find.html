@@ -187,7 +187,10 @@ var q=new URLSearchParams(location.search).get('u');if(q){u.value=q;run(q);}})()
       readout.querySelector("summary")?.focus();
     });
     function applyFocus(){
-      const id = IssueCards.hashValue("focus");
+      const rawId = IssueCards.hashValue("focus");
+      const aliasData = document.getElementById("thread-aliases");
+      const aliases = aliasData ? JSON.parse(aliasData.textContent) : {};
+      const id = Object.prototype.hasOwnProperty.call(aliases, rawId) ? aliases[rawId] : rawId;
       const lane = Array.from(box.querySelectorAll(".vg-lane")).find(
         el => el.dataset.laneId === id && el.closest("svg").getClientRects().length
       );
