@@ -217,9 +217,13 @@ window.IssueCards = (() => {
       const entries = Array.from(area.querySelectorAll("[data-event-day]"));
       entries.forEach(entry => entry.classList.remove("event-selected"));
       const day = hashValue("ev");
+      const eventId = hashValue("event");
       const after = hashValue("after");
-      if (isDate(day)) {
-        const matches = entries.filter(entry => entry.dataset.eventDay === day || entry.dataset.reportDay === day);
+      const exact = eventId && entries.filter(entry => entry.dataset.eventId === eventId);
+      if (exact?.length || isDate(day)) {
+        const matches = exact?.length ? exact : entries.filter(
+          entry => entry.dataset.eventDay === day || entry.dataset.reportDay === day
+        );
         for (const entry of matches) {
           entry.classList.add("event-selected");
           entry.querySelector(".event-sources")?.setAttribute("open", "");
