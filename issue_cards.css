@@ -70,12 +70,9 @@
 .insp .mini-head {display: list-item; cursor: pointer; margin: 0; color: var(--ink); font-size: .875rem;}
 .insp .mini-head #i-last {float: right; margin-left: .5rem; color: var(--muted);}
 .insp .mini-box[open] .mini-head {margin-bottom: .5rem;}
-.insp:has(#i-more > details[open]) :is(.mini-box, .insp-quick) {display: none;}
 @media (min-width: 901px) {
-  #main.studio {grid-template-columns: minmax(0, 1fr) clamp(380px, 39vw, 600px);}
-  #main.studio:has(#i-more > details[open]) {grid-template-columns: minmax(0, 1fr) clamp(480px, 55vw, 940px);}
+  #main.studio {grid-template-columns: minmax(0, 1fr) clamp(360px, 35vw, 560px);}
   .studio .insp {padding-inline: 1.35rem;}
-  .insp #i-title {font-size: clamp(1.1rem, 1.4vw, 1.42rem);}
   .insp .card-events, .insp .card-events > li, .insp .card-claims {font-size: .94rem; line-height: 1.65;}
   .studio .stage-head {flex-wrap: wrap; row-gap: .25rem;}
   .studio .insp:has(#i-more > details[open]) .insp-head {padding-bottom: .65rem; border-bottom: 1px solid var(--line);}
@@ -131,3 +128,62 @@
 }
 .skip {position:absolute;left:8px;top:-80px;z-index:100;background:var(--surface);color:var(--ink);padding:8px}
 .skip:focus {top:4px}
+
+
+/* The issue reader uses the same type, strokes and selected states as the studio. */
+.insp.is-pinned {border-color: var(--line-strong);}
+.insp-head .insp-title {font-size: clamp(20px, 1.55vw, 23px); font-weight: 750; line-height: 1.32; margin: 6px 0 0;}
+.insp .insp-badges {justify-content: space-between; min-height: 24px;}
+.insp .issue-stage {display: inline-flex; align-items: center; color: var(--muted); font-size: 13px; font-weight: 600;}
+.insp :is(.badge.pin, .sheet-x) {
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 650;
+}
+.insp .insp-lead {
+  display: grid;
+  gap: 6px;
+  padding: 12px 0;
+  border-block: 1px solid var(--line);
+}
+.insp .insp-lead .news-label {color: var(--ink); font-size: 16px; font-weight: 720; line-height: 1.4;}
+.insp .issue-background h2 {color: var(--ink); font-size: 14px; font-weight: 650; line-height: 1.4;}
+.insp :is(.insp-line, .issue-background p) {font-size: 16px; line-height: 1.65; font-weight: 400;}
+.insp .lead-sources {font-size: 13px; line-height: 1.5; font-weight: 400;}
+.insp .issue-card-actions > #i-issue {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 8px 14px;
+  border: 1px solid var(--ink);
+  border-radius: 6px;
+  background: var(--ink);
+  color: var(--surface);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+}
+.insp .issue-card-actions > #i-issue:hover {background: var(--muted); border-color: var(--muted);}
+.insp .mini-box {padding: 0; border: 0;}
+.insp :is(.mini-head, #i-more .issue-expand > summary) {
+  min-height: 38px;
+  padding: 8px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.45;
+}
+.insp :is(.mini-head, #i-more .issue-expand > summary):hover {background: var(--surface-2);}
+.insp .mini-box[open] :is(.mini-track,.mini-ev) {margin-inline: 10px;}
+.insp .insp-quick h4 {font-size: 14px; color: var(--ink); font-weight: 650;}
+.insp .q-btn {font-size: 14px; line-height: 1.45;}
+.insp .q-btn small {font-size: 12px;}
+.insp .ins-ref {border-color: var(--line-strong); background: var(--surface); border-radius: 6px; line-height: 1.45;}
+.insp .ins-ref small {color: var(--link);}
