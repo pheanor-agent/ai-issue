@@ -1,0 +1,41 @@
+/* AI 소식 공통 머리줄. 인사이트는 mast.css에 합치고 이슈는 이 자산을 그대로 복사한다. */
+[data-theme="light"]{--bg:#f3f6fb;--surface:#fff;--surface-2:#eef2f8;--ink:#0f172a;--muted:#5c6678;--line:#d8e1ee;--line-soft:#e7edf6;--line-strong:#a4b2c5;--link:#2563eb;--focus:#2563eb;--vg-acc:#d97706}
+[data-theme="dark"]{--bg:#080b12;--surface:#101521;--surface-2:#151d2e;--ink:#f1f5f9;--muted:#a6b3c8;--line:#334155;--line-soft:#232f46;--line-strong:#64748b;--link:#8ab4ff;--focus:#8ab4ff;--vg-acc:#f59e0b}
+html[data-theme] body{background:var(--bg);color:var(--ink)}
+html body header.top.u-bar{height:52px;min-height:52px;flex:0 0 52px;position:sticky;top:0;z-index:40;background:var(--surface);border:0;border-bottom:1px solid var(--line);padding:0;margin:0;font-family:var(--font,Pretendard,"Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif);line-height:1.3}
+html body header.top.u-bar .wrap{box-sizing:border-box;height:51px;min-height:0;max-width:none;width:100%;margin:0;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:nowrap}
+header.top.u-bar .u-left,header.top.u-bar .u-right{display:flex;align-items:center;gap:12px;min-width:0}
+header.top.u-bar a.u-brand{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-size:15px;font-weight:800;letter-spacing:0;min-height:36px;white-space:nowrap;text-decoration:none;padding:0;border:0}
+header.top.u-bar .u-brand i{width:8px;height:8px;border-radius:50%;background:var(--vg-acc);display:inline-block;flex:none}
+header.top.u-bar nav.u-svc{display:inline-flex;align-items:center;gap:2px;background:var(--surface-2);padding:3px;border:1px solid var(--line);border-radius:8px;margin:0;min-height:0}
+header.top.u-bar .u-svc a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:30px;margin:0;padding:3px 9px;border:0;border-radius:5px;font-size:14px;font-weight:700;line-height:1.3;color:var(--muted);text-decoration:none;white-space:nowrap}
+header.top.u-bar .u-svc a[aria-current="page"]{color:var(--ink);background:var(--surface);box-shadow:inset 0 -2px 0 var(--ink)}
+header.top.u-bar a.u-link{display:inline-flex;align-items:center;min-height:36px;font-size:13px;font-weight:600;color:var(--muted);text-decoration:none;white-space:nowrap}
+header.top.u-bar a:hover{color:var(--ink);text-decoration:underline}
+header.top.u-bar button.u-theme{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:36px;padding:3px 7px;border:1px solid var(--line-strong);border-radius:7px;background:var(--surface-2);color:var(--ink);font:700 13px/1.3 var(--font,Pretendard,"Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif);cursor:pointer;white-space:nowrap}
+header.top.u-bar :is(a,button):focus-visible{outline:3px solid var(--focus,var(--link));outline-offset:2px}
+@media(max-width:760px){
+  html body header.top.u-bar .wrap{padding:0 12px;gap:6px}
+  header.top.u-bar .u-left,header.top.u-bar .u-right{gap:6px}
+  header.top.u-bar a.u-brand{font-size:14px;gap:4px}
+  header.top.u-bar .u-svc a{padding:3px 6px}
+}
+.insight-nav{display:flex;align-items:center;gap:4px 18px;flex-wrap:wrap;padding:0 20px;background:var(--surface);border-bottom:1px solid var(--line);font-family:var(--font,Pretendard,"Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif)}
+.insight-nav a{display:inline-flex;align-items:center;min-height:40px;font-size:14px;font-weight:650;color:var(--muted);text-decoration:none;border-bottom:2px solid transparent}
+.insight-nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--ink)}
+.insight-nav a:hover{color:var(--ink);text-decoration:underline}
+.insight-nav a:focus-visible{outline:3px solid var(--focus,var(--link));outline-offset:2px}
+@media(max-width:760px){.insight-nav{padding:0 12px;gap:4px 12px}}
+/* 저자 스타일의 display:grid/flex가 검색 결과의 hidden 상태를 덮지 않게 한다. */
+[hidden]:not([hidden="until-found"]){display:none!important}
+/* 구형 style.css의 header div 규칙이 안쪽 묶음에 여백을 더하지 않게 한다. */
+html body header.top.u-bar .u-left,html body header.top.u-bar .u-right{
+  padding:0;margin:0;flex:0 0 auto;flex-wrap:nowrap;justify-content:flex-start
+}
+header.top.u-bar nav.u-svc{flex-wrap:nowrap}
+
+@media(max-width:360px){
+  html body header.top.u-bar .wrap,html body header.top.u-bar .u-left,html body header.top.u-bar .u-right{gap:4px}
+  header.top.u-bar .u-svc a{padding-inline:5px}
+  header.top.u-bar a.u-link{font-size:12px}
+}
