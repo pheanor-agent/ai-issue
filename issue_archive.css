@@ -1,5 +1,6 @@
 .head.ia-head { margin: 0; padding: 20px 0 8px; }
 .ia-head h1 { margin: 0; }
+.ia-head p { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
 .ia-archive { margin: 8px 0 48px; }
 .ia-filters {
   display: grid;

@@ -64,22 +64,6 @@
     });
     history.replaceState(Object.assign({}, history.state, {archive: null}), "", url);
   }
-  function urlKey(address) {
-    var url;
-    try { url = new URL(address); } catch (_) { return null; }
-    if (url.protocol !== "https:" && url.protocol !== "http:") return null;
-    var host = url.host.replace(/^(?:www\.|mobile\.)/, "");
-    if (host === "twitter.com") host = "x.com";
-    if (host === "m.youtube.com") host = "youtube.com";
-    Array.from(new Set(url.searchParams.keys())).forEach(function (name) {
-      if (/^(utm_|(?:fbclid|gclid|igshid|msclkid)$)/i.test(name) ||
-          (host === "x.com" && /^(s|t)$/.test(name)) ||
-          (host === "youtube.com" && /^(si|feature|t|start)$/.test(name))) url.searchParams.delete(name);
-    });
-    url.searchParams.sort();
-    return host + url.pathname.replace(/\/+$/, "") + url.search;
-  }
-  var indexPromise;
   var request = 0;
   var lastUrl = "";
   var urlId = null;
@@ -90,25 +74,9 @@
     var current = ++request;
     urlResult.hidden = true;
     urlResult.replaceChildren();
-    if (!urlKey(address)) return;
-    if (!indexPromise) {
-      indexPromise = fetch("data/url_index.json").then(function (r) {
-        if (!r.ok) throw new Error("index");
-        return r.json();
-      }).then(function (entries) {
-        var canonical = new Map();
-        Object.entries(entries).forEach(function (entry) {
-          var key = urlKey(entry[0]), id = entry[1];
-          if (!key) return;
-          canonical.set(key, !canonical.has(key) || canonical.get(key) === id ? id : null);
-        });
-        return {entries: entries, canonical: canonical};
-      }).catch(function (e) { indexPromise = null; throw e; });
-    }
-    indexPromise.then(function (index) {
+    if (!window.IssueUrlLookup.key(address)) return;
+    window.IssueUrlLookup.find(address).then(function (id) {
       if (current !== request) return;
-      var id = Object.prototype.hasOwnProperty.call(index.entries, address)
-        ? index.entries[address] : index.canonical.get(urlKey(address));
       var row = rows.find(function (r) { return r.dataset.id === id; });
       urlId = row ? id : null;
       urlResult.hidden = false;
