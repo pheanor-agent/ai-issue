@@ -233,7 +233,7 @@
   {
    "issue_id": "20261210-google-ai-ultra-third-party-coding",
    "title": "구글 AI Ultra, 서드파티 코딩 에이전트에 Gemini 4 파일럿",
-   "stage": "paused"
+   "stage": "monitoring"
   },
   {
    "issue_id": "20261216-google-lyria-4-music-model-release",
