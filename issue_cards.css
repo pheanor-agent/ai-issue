@@ -70,15 +70,13 @@
 .insp .mini-head {display: list-item; cursor: pointer; margin: 0; color: var(--ink); font-size: .875rem;}
 .insp .mini-head #i-last {float: right; margin-left: .5rem; color: var(--muted);}
 .insp .mini-box[open] .mini-head {margin-bottom: .5rem;}
-.insp:has(#i-more > details[open]) :is(#i-recent, .mini-box, .insp-quick) {display: none;}
+.insp:has(#i-more > details[open]) :is(.mini-box, .insp-quick) {display: none;}
 @media (min-width: 901px) {
   #main.studio {grid-template-columns: minmax(0, 1fr) clamp(380px, 39vw, 600px);}
   #main.studio:has(#i-more > details[open]) {grid-template-columns: minmax(0, 1fr) clamp(480px, 55vw, 940px);}
   .studio .insp {padding-inline: 1.35rem;}
   .insp #i-title {font-size: clamp(1.1rem, 1.4vw, 1.42rem);}
-  .insp #i-line, .insp .card-events, .insp .card-events > li, .insp .card-claims {font-size: .94rem; line-height: 1.55;}
-  .insp .tele-grid {grid-template-columns: repeat(4, minmax(0, 1fr));}
-  .insp .tele-top {flex-wrap: wrap; gap: .15rem .4rem;}
+  .insp .card-events, .insp .card-events > li, .insp .card-claims {font-size: .94rem; line-height: 1.65;}
   .studio .stage-head {flex-wrap: wrap; row-gap: .25rem;}
   .studio .insp:has(#i-more > details[open]) .insp-head {padding-bottom: .65rem; border-bottom: 1px solid var(--line);}
   .thread-issue-card .issue-extra-layout:has(> :nth-child(2)) {display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.25rem;}
@@ -89,4 +87,38 @@
     grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
     gap: 1.25rem;
   }
+}
+
+.card-events p, .card-claims li, .thread-issue-card p, .read .issue-lead p {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+  line-height: 1.65;
+}
+.card-events a, .read .issue-lead a {color: var(--link);}
+.read .issue-lead {margin-block: 1rem;}
+.read .issue-lead p {margin-bottom: .45rem;}
+.read .issue-lead .lead-sources {display: flex; flex-wrap: wrap; gap: .35rem .85rem; font-size: .875rem;}
+
+.issue-background {margin: .85rem 0; line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere;}
+.issue-background h2, .news-label, .issue-lead h2 {font-size: 1rem; margin: .8rem 0 .3rem;}
+.issue-background p {margin: .25rem 0; color: var(--ink);}
+.news-label {color: var(--muted);}
+.read .issue-background {padding: 0; border: 0; margin: 1rem 0;}
+.read .issue-lead {margin: 1rem 0 1.4rem;}
+
+.insp .issue-background, .insp .issue-background h2, .insp .news-label {margin: 0;}
+
+.timeline-dates {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: start;
+  gap: 0 .65rem;
+  color: var(--muted);
+  font-size: .875rem;
+  font-variant-numeric: tabular-nums;
+}
+.timeline-dates > span {white-space: nowrap;}
+@media (width > 860px) {
+  .read .tl li[data-event-day] {grid-template-columns: 12.5rem 64px minmax(0, 1fr);}
 }

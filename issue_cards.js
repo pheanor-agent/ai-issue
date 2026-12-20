@@ -27,7 +27,11 @@ window.IssueCards = (() => {
     for (const event of rows) {
       const item = node("li");
       const body = node("div");
-      item.append(dateLabel(event.d), body);
+      item.append(dateLabel(event.reported_on || event.occurred_on), body);
+      const dates = [["occurred", "발생"], ["reported", "보도·발표"], ["recorded", "기록"]]
+        .filter(([key]) => event[key + "_on"])
+        .map(([key, label]) => label + " " + (event[key + "_at"] || event[key + "_on"]).slice(0, 16).replace("T", " "));
+      if (dates.length) body.append(node("small", dates.join(" · ")));
       body.append(node("p", event.text));
       if (!full && event.d) {
         body.append(link("그날 소식 보기", issueUrl + "#ev=" + event.d));
@@ -62,12 +66,14 @@ window.IssueCards = (() => {
   function fill(panel, data, item) {
     const layout = node("div", null, "issue-extra-layout");
     const summary = node("div", null, "issue-extra-notes");
-    for (const [label, confirmed] of [["주요 사실", true], ["남은 쟁점", false]]) {
-      const claims = data.claims.filter(claim => (claim.grade === "A") === confirmed && claim.text);
-      if (!claims.length) continue;
-      const list = node("ul", null, "card-claims");
-      for (const claim of claims) list.append(node("li", claim.text));
-      summary.append(section(label, list));
+    const claims = node("ul", null, "card-claims");
+    for (const claim of data.claims) {
+      if (claim.text) claims.append(node("li", claim.text));
+    }
+    if (claims.childElementCount) {
+      const claimNotes = node("details", null, "issue-context");
+      claimNotes.append(node("summary", "검토한 주장"), claims);
+      summary.append(claimNotes);
     }
     const outlook = node("ul", null, "card-claims");
     for (const scenario of data.outlook.scenarios) {
@@ -104,7 +110,7 @@ window.IssueCards = (() => {
     if (summary.childElementCount) layout.append(summary);
     if (data.events.length) {
       const chronology = events(data.events.slice(0, 6), item.url, true);
-      const timeline = section("날짜별 소식", chronology);
+      const timeline = section("날짜별 기록", chronology);
       if (data.events.length > 6) {
         const earlier = node("details", null, "card-earlier");
         earlier.append(node("summary", "이전 소식 " + (data.events.length - 6) + "건"),
@@ -213,7 +219,7 @@ window.IssueCards = (() => {
       const day = hashValue("ev");
       const after = hashValue("after");
       if (isDate(day)) {
-        const matches = entries.filter(entry => entry.dataset.eventDay === day);
+        const matches = entries.filter(entry => entry.dataset.eventDay === day || entry.dataset.reportDay === day);
         for (const entry of matches) {
           entry.classList.add("event-selected");
           entry.querySelector(".event-sources")?.setAttribute("open", "");
