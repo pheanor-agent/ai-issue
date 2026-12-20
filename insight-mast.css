@@ -37,8 +37,10 @@ header.top.u-bar nav.u-svc{flex-wrap:nowrap}
 
 @media(max-width:360px){
   html body header.top.u-bar .wrap,html body header.top.u-bar .u-left,html body header.top.u-bar .u-right{gap:3px}
-  header.top.u-bar a.u-brand{gap:3px}
+  html body header.top.u-bar .wrap{padding-inline:10px}
+  header.top.u-bar a.u-brand{gap:3px;flex:0 0 58px}
   header.top.u-bar nav.u-svc{padding:2px}
-  header.top.u-bar .u-svc a{padding-inline:4px}
+  header.top.u-bar .u-svc a{box-sizing:border-box;padding-inline:4px}
+  header.top.u-bar .u-svc a:first-child{inline-size:60px}
   header.top.u-bar a.u-link{font-size:12px}
 }
