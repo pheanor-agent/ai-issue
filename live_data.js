@@ -58,10 +58,10 @@
   }
 
   function hydrateIndex(manifest) {
-    var main = document.getElementById("main");
-    if (!main || !manifest || !Array.isArray(manifest.latest)) return;
+    var feedList = document.querySelector("#news-feed > ol");
+    if (!feedList || !manifest || !Array.isArray(manifest.latest)) return;
     var existing = new Set();
-    document.querySelectorAll('a[href^="issues/"]').forEach(function (a) {
+    feedList.querySelectorAll('a[href^="issues/"]').forEach(function (a) {
       var m = (a.getAttribute("href") || "").match(/^issues\/([^/.#?]+)\.html/);
       if (m) existing.add(m[1]);
     });
@@ -69,27 +69,22 @@
       return it.id && !existing.has(it.id);
     });
     if (!freshItems.length) return;
-    var box = document.getElementById("live-new-issues");
-    if (!box) {
-      box = document.createElement("section");
-      box.id = "live-new-issues";
-      box.className = "live-strip";
-      box.style.cssText = "margin:0 0 1rem;padding:0.9rem 1.1rem;border:1px solid var(--line,#d0d7de);border-radius:10px;background:var(--surface,#f6f8fa);";
-      main.insertBefore(box, main.firstChild);
-    }
-    var rows = freshItems.slice(0, 8).map(function (it) {
-      return '<li style="margin:0.35rem 0;">' +
-        '<a href="issue.html?id=' + encodeURIComponent(it.id) + '" style="font-weight:600;">' + esc(it.title || it.id) + '</a>' +
-        (it.summary ? ' <span style="opacity:0.8;font-size:0.92em;">— ' + esc(it.summary.slice(0, 110)) + '</span>' : '') +
-        ' <time style="opacity:0.65;font-size:0.85em;">(' + esc(shortDate(it.updated_at)) + ')</time>' +
-        '</li>';
-    }).join("");
-    box.innerHTML =
-      '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:0.5rem;margin-bottom:0.4rem;">' +
-      '<strong style="font-size:0.95rem;">방금 반영된 이슈 (' + freshItems.length + '건)</strong>' +
-      '<span style="font-size:0.8rem;opacity:0.7;">라이브 데이터 · ' + esc(shortDate(manifest.updated_at)) + '</span>' +
-      '</div>' +
-      '<ul style="margin:0;padding-left:1.2rem;">' + rows + '</ul>';
+    freshItems.slice(0, 10).reverse().forEach(function (it) {
+      var li = document.createElement("li");
+      li.className = "news-entry";
+      li.setAttribute("data-live", "1");
+      var meta = [shortDate(it.updated_at), "방금 반영"].filter(Boolean).join(" · ");
+      var summary = it.summary ? esc(it.summary) : "방금 수집·등록된 최신 이슈입니다.";
+      li.innerHTML =
+        '<h3><a href="issue.html?id=' + encodeURIComponent(it.id) + '">' + esc(it.title || it.id) + '</a></h3>' +
+        '<ol class="news-changes"><li class="news-change">' +
+        '<p>' + summary + '</p>' +
+        '<p class="news-meta" style="font-size:0.85em;opacity:0.75;">' + esc(meta) + '</p>' +
+        '</li></ol>';
+      feedList.insertBefore(li, feedList.firstChild);
+    });
+    var empty = document.getElementById("news-empty");
+    if (empty) empty.hidden = true;
   }
 
   function hydrateArchive(manifest) {
@@ -121,9 +116,7 @@
   function init() {
     var page = document.body ? (document.body.getAttribute("data-live-page") || "") : "";
     if (!page || page === "detail") return;
-    var built = builtAt();
     fetchManifest().then(function (manifest) {
-      if (built && manifest.updated_at && manifest.updated_at <= built) return;
       if (page === "index") hydrateIndex(manifest);
       else if (page === "archive") hydrateArchive(manifest);
     }).catch(function () {});
