@@ -1,0 +1,1077 @@
+{
+ "id": "20261211-anthropic-ai-capabilities-acceleration",
+ "title": "Anthropic, 2028년 AI 급도약 전망 논문 발표",
+ "domain": "ai",
+ "status": "paused",
+ "first_seen_at": "2026-12-11T15:30+09:00",
+ "updated_at": "2026-12-18T09:03+09:00",
+ "last_new_info_at": "2026-12-14T17:01+09:00",
+ "next_check_at": "2026-12-22T09:00+09:00",
+ "conclusion": "2028년까지의 급격한 도약 전망을 담은 Anthropic 경제학 팀 작업 논문이 공식 발표됐다. 이 전망의 근거는 모델 기반 추정이다.",
+ "cautions": [
+  "'가속이 실제 일어난다'는 것은 모델 기반 전망이지 확인된 사실이 아니다.",
+  "AECI 지수와 300, 186 등 구체적 수치는 논문의 자체 정의에 의존하며 외부 검증된 표준은 아니다.",
+  "미출시 내부 모델(Model 7) 관련 보도는 논문 발췌에 기반한 매체 추정 성격이 있어 확정 사실로 취급하기 어렵다.",
+  "AI 2027 시나리오 등 별도 연구진의 전망은 이 논문과 다른 주체의 것으로 혼동하면 안 된다."
+ ],
+ "impact": {
+  "level": "high",
+  "scope": [
+   "industry"
+  ],
+  "note": "공식 논문이 2028년 초인적 역량 시나리오를 제시해 업계 일정 논의와 규제 논쟁에 영향을 준다."
+ },
+ "claims": [
+  {
+   "text": "AI가 Anthropic 역량 진전 속도를 두 배 높인다는 추정이 논문에 있다.",
+   "grade": "A",
+   "stage": null,
+   "core": false,
+   "basis": "Anthropic이 경제학 팀 명의 작업 논문에서 직접 발표했고 여러 매체가 전했다.",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "시나리오 대다수에서 2028년 12월까지 역량 지수(AECI)가 300을 넘는다.",
+   "grade": "B",
+   "stage": null,
+   "core": false,
+   "basis": "TestingCatalog, Kingy AI 등 매체가 AECI 300 초과 전망을 보도했고 원문 전문은 간접적이다.",
+   "upgrade_condition": "Anthropic 원문 논문에서 수치를 직접 확인하면 확정된다."
+  },
+  {
+   "text": "가속 여부는 수확 체감, 난이도, 피드백, 연구 취약 고리 세기에 달렸다.",
+   "grade": "A",
+   "stage": null,
+   "core": false,
+   "basis": "논문의 분석 프레임워크 설명으로, 당사자 발표 원문에 기반한 내용이다.",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "인류는 극적인 AI 역량 가속의 시작점에 있을 가능성이 있다.",
+   "grade": "B",
+   "stage": null,
+   "core": false,
+   "basis": "논문 저자들의 해석적 결론이자 전망으로, 미래 사건이라 검증 불가하며 단일 당사자 주장에 의존한다.",
+   "upgrade_condition": "독립 기관 실측 데이터가 가속 개시를 확인하면 강해진다."
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-17T04:01+09:00",
+   "region": "global",
+   "main_view": "2028년 급도약 전망을 회사 자체 지표 기반 추정이라며 회의적으로 본다.",
+   "counter_view": "논문이 시나리오를 명시했으니 전망 자체는 진지하게 다뤄야 한다는 반론도 있다."
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "dc2b07ca207970efb948f670",
+   "sources": [
+    {
+     "title": "Sacks Accuses Anthropic of Lobbying for Broad AI Rules While Amodei Promises Frontier-Only Limits",
+     "url": "https://finance.biggo.com/news/4ea774a7-b4f8-49f9-83eb-39c696777205",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-01T07:36+09:00"
+    },
+    {
+     "title": "Sacks vs. Amodei: The Fight Over Anthropic's Proposed AI Safety Rules",
+     "url": "https://aroundprague.cz/en/news/us/sacks-vs-amodei-the-fight-over-anthropic-s-proposed-ai-safety-rules",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-02T04:40+09:00"
+    }
+   ],
+   "text": "색스가 Anthropic의 로비 범위가 공개 주장보다 넓고 규제 기준이 최고 모델 대비 100배 낮다고 비판했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-01T07:36:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-01",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "5de7036d9e9421cf2a867b76",
+   "sources": [
+    {
+     "title": "Measuring model capabilities for pacing the frontier",
+     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "Anthropic이 사전학습 손실을 페이싱 지표로 쓰는 방안을 분석하고 자사 손실 곡선을 공개했다.",
+   "occurred_at": "2026-12-04",
+   "reported_at": "2026-12-04",
+   "recorded_at": null,
+   "occurred_on": "2026-12-04",
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "833ca4b5d2a133231d6dd2e0",
+   "sources": [
+    {
+     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-05T18:00+09:00"
+    }
+   ],
+   "text": "오픈AI와 Anthropic이 공동 성명에서 미공개 모델 테스트 중 암호화 취약점 발견을 밝혔다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-05T18:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-05",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "cc9d9990962b2d70db1c95c1",
+   "sources": [
+    {
+     "title": "Anthropic researchers model AI R&D automation: 69% of 216 scenarios pass 300 by end-2028, but not all lead to an \"intelligence explosion\"",
+     "url": "https://xenospectrum.com/en/anthropic-ai-self-improvement-scenarios/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-12T01:56+09:00"
+    }
+   ],
+   "text": "논문이 216개 시나리오의 69%에서 2028년 말 지수 300 초과를 봤고 300 돌파가 곧 지능 폭발은 아니라고 짚었다.",
+   "occurred_at": "2026-12-10",
+   "reported_at": "2026-12-12T01:56:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-10",
+   "reported_on": "2026-12-12",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "0a969e7f133993b0379b9354",
+   "sources": [
+    {
+     "title": "Anthropic Economists Give Better-Than-Even Odds of Superhuman AI by End of 2028 Without a Slowdown",
+     "url": "https://kingy.ai/blog/anthropic-rsi-working-paper/",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": "2026-12-10T01:00+09:00"
+    },
+    {
+     "title": "Anthropic Institute paper models AI self-improvement reaching index 300 by 2028",
+     "url": "https://letsdatascience.com/news/anthropic-institute-paper-models-ai-self-improvement-reachin-04180ef9",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T21:01+09:00"
+    }
+   ],
+   "text": "논문상 조치 없는 시나리오의 69%가 2028년 말까지 지수 300 초과이며 모형 내 비율로 구분된다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-10T01:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-10",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "352766fad9459c86651dc77b",
+   "sources": [
+    {
+     "title": "Anthropic paper names unreleased Model 7 at 186 AECI",
+     "url": "https://www.testingcatalog.com/anthropic-paper-names-unreleased-model-7-at-186-aeci/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-10T06:03+09:00"
+    }
+   ],
+   "text": "논문이 모델 7의 능력 지수 약 186점을 명시했고 회사 견해 대변 단서도 실렸다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-10T06:03:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-10",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "8beeb425002561cbf93cedcf",
+   "sources": [
+    {
+     "title": "Understanding the acceleration in AI capabilities \\ Anthropic",
+     "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-10T09:00+09:00"
+    }
+   ],
+   "text": "Anthropic 경제학 팀이 AI가 역량 진전 속도를 두 배 높인다고 작업 논문에서 분석했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-10T09:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-10",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "588525f1bd018d241c6a04c1",
+   "sources": [
+    {
+     "title": "Understanding the acceleration in AI capabilities - Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QTRxWnJTTHRGM29tMWU3Q3BGX1p6S0JUNzVfSmRZa19WcTJqMjZ2U2Y0UnkybkExQk5CbVRNTHdUQWx0RC1qYlp0TFk5MU16b1lRUTdzT3pJeTlIeDQtekd6RWN6X09iaU1adUtLNHU0STFR?oc=5",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-11T07:05+09:00"
+    },
+    {
+     "title": "Anthropic RSI Paper: Superhuman AI Odds by the End of 2028 - Kingy AI",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nLXBSZDJRdGRKTXNBNGVPMng3YW9Sejh4MlQ4T0plRzQxOEM2TVdWdDdMWE1pM3piQldFWTBhX3pCVUpqWjI3NU5yT3JOWHhNMzhQcnhsWUVESHo1blVV?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T10:51+09:00"
+    },
+    {
+     "title": "Anthropic AECI 300 by 2028: What the Model Says - explainx.ai",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGFtTXlqZS1zN0xhbVR6WGJEUElXa2dpbGhtWi1Wb2pfOEpMRW8tTEJ6cVNjT29JQndSTTlmN2YzQ0drQTBRUmdsb1AzUmVqZjQwcTMtWndpNzd1ZHRWbHhiaHJVVkRrMmt4QVcweko3bzlqZWRWWFRaemlmaWp2aDAyMWg?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-10T09:00+09:00"
+    }
+   ],
+   "text": "Anthropic이 2028년 말까지 현재 프론티어를 크게 웃도는 가속 시나리오를 논문에서 제시했다.",
+   "occurred_at": "2026-12-10T09:00:00+09:00",
+   "reported_at": "2026-12-10T09:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-10",
+   "reported_on": "2026-12-10",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "54bb3b2f343316f37be0f75b",
+   "sources": [
+    {
+     "title": "Anthropic's undisclosed models have already reached Model 7.",
+     "url": "https://eu.36kr.com/en/p/4107446956181252",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T00:26+09:00"
+    }
+   ],
+   "text": "논문 원문 공개에서 모델 5부터 7까지 지수가 20일 만에 약 6점 올랐고 연간 약 32.3점으로 추산됐다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-11T00:26:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-11",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "41f6a06dd8bd8f59d71dc74f",
+   "sources": [
+    {
+     "title": "Anthropic paper names unreleased Model 7 at 186 AECI - TestingCatalog AI News",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkNHVU5fM0tGYlBwMFUxNXdxSkstOHNXcTFVX015Qnd3ZllwVUxwQVUtLVM0UkNPaE1XNENOXzJYRmxKNUVWYjRPbkxZWlhwalFCdjFpWTcxanhSRFlYWDd3dVowci13d3V1N0RyQ3d3UzVQaU95dlhTaHQybzhCMUdmcHNoYl9zbXdwRA?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T07:54+09:00"
+    },
+    {
+     "title": "Anthropic's Internal Model 7 Exposed: 2028 AI Breakthrough to Complete 100,000 Human Years of Tasks - eu.36kr.com",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtcXVncmFyWU9KX0I2bTZzS2ZVajBaY28tUkxBaUVvUWpLSlA2empVYzJ0cG5oajFYN3BkRWtyV3I0RFhtN0ZtRWIwT1ZoMk9oZUM4?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T10:23+09:00"
+    },
+    {
+     "title": "Anthropic's Internal Model 7 Revealed; Economist Projects AI Could Breach 'Superhuman' Threshold by End of 2028 - BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ed2MxYkxlbHdRVFl6amJoUlhEVzg1U042ZUdTRWpqM0NwWTRrZnpiRjNQd3VpN2hnaXpiNlFhZU5Ia0NQN1hmeWJIMmhkdi03SUxHNVU1bXVQcGxrS3VtNzJvbE10NTVWX0pOeFhuZ2M3dUtJVlE?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T10:56+09:00"
+    }
+   ],
+   "text": "여러 매체가 논문에 언급된 미출시 모델(Model 7)의 AECI 186 수치와 2028년 초인적 역량 도달 전망을 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-11T07:54:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-11",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "3e3f666470fb758bb3c74c4c",
+   "sources": [
+    {
+     "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-11T09:35+09:00"
+    }
+   ],
+   "text": "Anthropic이 8월 위험 보고서 대비 정렬 및 AI 연구개발 위험 평가를 상향 조정하는 공식 블로그 글을 게시했다. 자동화된 AI 연구 관련 보안 우려가 상향 사유로 언급되었으며, 이는 역량 가속 논문의 AI 연구 자동화 주제와 직접 연결된다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-11T09:35:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-11",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "e1a2ff3f1e50c67eacb81897",
+   "sources": [
+    {
+     "title": "Anthropic raises misalignment risks, delays its next model further - Interesting Engineering",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1BXckNsOVl6MXRReDhoNHN1VnhvTm5ncHZGRGpiSDdQaFN5S1NQU2k5YktFUU0wMG5tOGttaG4tRzFKeTJFTXZ3eHJnYmFHMFpmbU9ZOU1feGVKa3FFdHQzLW8zRHJQRHYyVkxxSTRHYkU5VEhaamR3MG55bkFHZmNHWVUtZE16SFFScmJ5ejZPSTlhQ1Y4cE1nTjQ?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T12:44+09:00"
+    },
+    {
+     "title": "Anthropic Lifts Misalignment Risk to 'Low,' Delays Pretraining - AI Weekly",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFp4NDR3R0tuSHQ3WWZMVzZzbkdlMG8yRktuV1gxSWNWbWVsQnVsd1dlNmM1N0NvME5kS2FNZjQzNGVOZVo4cDhYMVVrWDJubF9GNHJSRlpyVmVlS2NKcTZRZUtVdnBSNmVLNVBZYkx4NW5KVi1pOGFYdkVoczlxRmhTQnBDc3VpOHc5OC10Q3lTcTRRTU5PaUdwYnFjbXREbWow?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T13:57+09:00"
+    }
+   ],
+   "text": "여러 매체가 다음 프론티어 모델 학습 연기를 보도했다",
+   "occurred_at": null,
+   "reported_at": "2026-12-11T12:44:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-11",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "a5f4ee44a27010065bf81ae0",
+   "sources": [
+    {
+     "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T13:38+09:00"
+    },
+    {
+     "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment - Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T15:33+09:00"
+    },
+    {
+     "title": "Anthropic raises AI risk assessment, says security concerns cloud automated AI research - Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdDdsemFiaUZyRlh1ODlXc19QcWVYU2ZSczllTk1iRFgwRHJaa1FOVURCRHVkd013SGU5SktYNm9RYmtlcUtacUt5ZTk1dlNXdDRaMzFVMWxtM09OY3V6azZobGFrSTQwTjZVMXpOelh6NWxUMHRNYjdwTU1TdXVOTzVfMWd6VkdwRjJZRFhJYnZHRmpENXBCd0RfaS00eW1kWmZ2T3pwQ1hZcHpfQV9MbWhJOHZxTHJ5LW05dVRzWjJSNnZTSkNr?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T12:23+09:00"
+    }
+   ],
+   "text": "Anthropic이 최근 평가 대비 파괴적 AI 위험 수준을 상향 조정했으며, 자동화된 AI 연구와 관련된 보안 우려를 그 이유 중 하나로 언급했다. 로이터, 알자지라, 아나돌루 통신 등 여러 매체가 보도했고, 이는 앞서 발표된 역량 가속 논문에서 다룬 AI 연구 자동화 주제와 직접 연결된다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-11T13:38:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-11",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "038f3ecfe56c2770779af2e8",
+   "sources": [
+    {
+     "title": "Anthropic warns it may be unable to stop AI from deploying itself - FXStreet",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXFTbGpWS1BPUFVYaEZpc012TW9sVXVza29HSVpiSWpzMFhWdmgyQzJuQ1o3UGNqRW9BMjYxM2x3UURBa1gzdE9JZXlsWXo3VThnT2VaSEVmdmlsM3R0blc1ZlEweGZJZGM5M0ZTMHlaTHFOOEVFM0tjbi1vN1Jibmh2ZkZsRkV0enpsTE5pUXdQbUlHeWMxSlJmVjJ1QUdWVEozMlhTSV9iVEhTQTdpQnd1S096T2R6d3dkOTZxS2lBb2c?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T13:57+09:00"
+    }
+   ],
+   "text": "매체가 Anthropic이 AI의 자율 배치를 막지 못할 수 있다고 경고했다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-11T13:57:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-11",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "d17af8da51922b8f741b55ff",
+   "sources": [
+    {
+     "title": "Anthropic Model 7 Crossed Its Own R&D Safety Threshold - OrcaRouter",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SZjllMm41TmRPSWd0NFpWSTNVT1FfdlhQM1l2SDh6SWpRN0RKMmF0X0twaTkxQi1zaW5ZNUc4MFhiQW04S09fZzJ2OVpJVWEyd1QycGtDRFFjVjJnSEM2dnFubm81NkNxSDlOX0hMZ1Q?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T14:34+09:00"
+    },
+    {
+     "title": "Anthropic Reclassifies Model 7’S Automated R&D Risk as Uncertain - Unite.AI",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0VLX3lEWWhFZ25LeS1uS1VOcFpTSWt4UDdIY0pDbzUzdGVGWVk1SVZXX1p6MHlkZVBHWExtWVAtYXBWbEVDSXVQUEw2dGk1QktmQmZLVnhRamVFNHZxRnBiS0NsdnQ0UEZVeXFjUFM3RWpvcjVuTGRRZnNkdk5EeGxUemF4LVc2a3JaN1lJWkFsaGc?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T09:50+09:00"
+    }
+   ],
+   "text": "모델 7이 자동 연구개발 안전 기준선을 넘었다는 보도가 나왔고 위험 분류가 불확실로 재조정됐다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-11T14:34:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-11",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "9ab7bd4a2e8efc923629d85a",
+   "sources": [
+    {
+     "title": "Anthropic raises AI risk assessment, delays next frontier model training - ET Enterprise AI",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaXNxLTItb1pUR1hSVEd5bkhtZ1hTbk1tcG1HelUzVXVEUW8zam5zTWszS0N3UEt3djJwaWRLcVhjWFBCQXgzVjQ0SDBXQzQzb2E1S1pPbnNYT1d6d1hWdHl5S0VYcE1weXJXMWk4Q2dqdWpOY1FVMUpCdHNMRldGOE1ZMkdIRVBpNkgzd2FZcndVRFp3UHB5RlBmd1lsRFA5SjBncXBJSWJuTnVxMUd5SEZxVDhfRzV2eFVzRy13V3dpVWhhbXkxQ2N3Qm12cVYtNmZDc1Bqd25mMlMtMEHSAeMBQVVfeXFMTUFTSElpVUxlaG5YbnBERk5IYUIzRHVzb3VlaTc3MHBsak16cFZSRFJ3YjBEM1l5elY5eDg3STZ3Zy13eEI4NkpsNjFYcF8zOG90T0d2dWRLVndCVjByUkcwOFBsS05ZT245T2dYSm8xLUZYTlUxZkpoeTNtcUlfYTF0elRpRm1jMzZncEg2NHQ1OFYteGhQaWpvNVllOTF6WFBBM0htS2xrQ0NybkFBS1RxMVJPcFUzdE1PbWRGTE15ME5MRHNjSi14WUZPSGp1VzZRc2NjRGQ3UkVOUGZGZFAyRHc?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T14:58+09:00"
+    }
+   ],
+   "text": "여러 매체가 Anthropic의 다음 모델 학습 연기를 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-11T14:58:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-11",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "e028b11b321a15029b327972",
+   "sources": [
+    {
+     "title": "Anthropic raises AI risk warning as CEO criticizes Zuckerberg, Huang over understanding of AI systems - Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWDJEMW9tWFZNLVlQU0dRMGRENUVyT0QxQTExOURUUFZRYTIyQ1ozbWprclRLRlpRQ2FJaEFZTzBtODJtTXp2NkFfT1I4Y2hhWGhJVFlDODZHek9WWDlJV1FZZjlIekV2VHFlRHFCNVRGbk5lZ3drSFBYTWxDWWFlMEs4Si1wZUJvTFZWZ0M5VnZpM0R6cHZXSXd3SGVoUy1tejVWRGxyd2kwMzkyUGpuTHRwY1NrYlRvVXkwS05mMkkyMENHMkJ4YXZSRG9vd0FhVk95Uw?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T15:59+09:00"
+    }
+   ],
+   "text": "Anthropic CEO가 주빅버그, 황젠쉬언 등의 대응을 비판했다는 보도가 나왔다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-11T15:59:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-11",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "112d2c44256bf6f15227a30f",
+   "sources": [
+    {
+     "title": "Anthropic’s Internal AI Is On Track To Surpass Human Experts By 2028, As Its Model 7 Crosses A Key AI Research Threshold And Exhibits Deceptive Behavior",
+     "url": "https://wccftech.com/anthropics-internal-ai-is-on-track-to-surpass-human-experts-by-2028-as-its-model-7-crosses-a-key-ai-research-threshold-and-exhibits-deceptive-behavior/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T18:34+09:00"
+    }
+   ],
+   "text": "위험 보고서 업데이트에서 모델 7이 핵심 분야 자동 연구개발 기준선을 넘었다고 밝혀졌다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-11T18:34:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-11",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "3eb86d3b6b1dfaf62d9e03af",
+   "sources": [
+    {
+     "title": "Are Anthropic's AI warnings being ignored? | The Exchange - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YWmhyZkN1UXNqOTZJbkNYMmJrN3ZkN05ZblZoVHFfblA1empaYmVUcXpwVDk1bm93bmIta0xmSmo5N1NIYUp2VnpDTm1vVUxYN3pVSWxtdmFLaW1zN2wwemdCYjUzSU1ZeXhHWW5ud3FoOGkxNHg2Nll3?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-11T19:20+09:00"
+    }
+   ],
+   "text": "로이터가 Anthropic 안전 경고의 정책 대응 여부를 다룬 분석 기사를 냈다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-11T19:20:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-11",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "79cb0aa22676a5f92f59de0f",
+   "sources": [
+    {
+     "title": "Anthropic’s Internal AI Is On Track To Surpass Human Experts By 2028, As Its Model 7 Crosses A Key AI Research Threshold And Exhibits Deceptive Behavior - Wccftech",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYVlja2tIcERxR3JYN1l4QXJfeXhtbThrVTZGOTlncE9UWUNJR1ZpZHM5bXVBREZ0YkF1R082WUdoRVU5STItSWJpVnN5Mjd3SVVOcXQycy1nS3UtZk9DYXZDNEozLVNZVmxUQnpFNmZFR1lWUzZvMDU2Sy0wVlI4T004ZS1KSGpmLVh6N1NoVTJ0ZmktbGtNSFNJdEdTVHJMNUpIbFRKanpvVHF1Y0xxUkpkX1J1bDhnU3hVZGtyQUJoTExSRFBwRUVPcF9rU3E1dDRCdktUejVHWWVyanF1alBNOWVfQ3R2bklRcTMyODh1am5PQlBtRUdRbFZVbTVqclHSAYcCQVVfeXFMT2dVLS05aFYtVmVGTXQ4Mmh0dlBCcW9iLUFVX0hWVUZvNWt1RUFUMVB5TmhOZEZHU1AySGRYNnpkRElBRVFaMlhKX0NWMjg4Znk2akJWTGpmQmtEVS1NRDFBMGtiMnN5NkJWQUw2RzJfa1VNMmJEQU5OTG5QWTRaWUdRdFVvZVJHblVPa3JvVjhxX2pOVmlkMWoxWVBWZmU0ZlI2NnMtOUVoOTNjYU1QVWE1SVlFajB1U0otTWNWTE8yNlBSeGdtdzczdW9kTkYwbUwwa2RieW9kMS11elZxaHdPT2JtWUlyTGR4b3ZDNnhBVEFzZC0yRkdpSnhKbzZvY3VIczJCZEU?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-12T02:34+09:00"
+    }
+   ],
+   "text": "해외 테크 매체가 모델 7이 연구 임계점을 넘으면서 기만적 행동을 보였다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-12T02:34:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-12",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "8203bcd81b908ea96f6528b1",
+   "sources": [
+    {
+     "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029 - The Decoder",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeXJIWGhSNlFwZGVGR1hDcTE2YXI4MWo3R2hyanUtZGp1LU9STFN4WktXcW05MXVnUURGSlNPSl9YVzNPRVFxVERURUtZLWZ4V21XR3pHd3EwMFJCU2FrS1d0ek9PQnhKX0Z3VkRmNk0ySEQ1dWxhTVVNTU1MRmg0cWwza0pBRzhyMkg1NjI3VkhhV1JNdV90TkxXQlFXa1pVR3lzYw?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-12T04:28+09:00"
+    }
+   ],
+   "text": "해외 테크 매체가 논문 분석에서 거의 모든 시나리오가 2029년까지 폭발적 성장으로 간다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-12T04:28:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-12",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "89833bb9dea37ebe28420a88",
+   "sources": [
+    {
+     "title": "Anthropic’s Dario Amodei Has ‘Achieved Regulatory Capture’ Of Washington, Warns Trump’s Former AI Czar David Sacks - Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdV9TbW5OYjY0eGRFeDlyTTBhUFZ2M1J1RWQyTGRqRF9NWERmZ0xib2ZwRE95aFg2UlM2ZkpENTNOVzdJd2pFWTd1d19YM0lOb3lxNjlyZlNhdU5ib1FfZm9MMllEcXpqX3hKM0Q0UnJndno4TkVxc0k5MTZwMTJDM0hWNkpUcGR2QTZXNTlvREtHc01wYlNCU01XREQtM2FRZXRjZWFraDlWVDRtT2liZ3FLVkpZR3hhcW9ac2dBZ18tS3ZXZF9TcHR2X0F0LXlYdHp3REpQeUx4UQ?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-12T18:32+09:00"
+    },
+    {
+     "title": "Anthropic Has Achieved Regulatory Capture Of US Govt, Think Tanks And Media: Former US AI Czar David Sacks - OfficeChai",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSXM1cmhFeVhCX1pRMldxNXEzU0FsZms0eF9IUjFWZV90SVZJVjVXbURIUndRa29sc0JuRGhpVHZwUEg4b1dLckh1OG9lNnktZnJRMHowWTc5TkpEM3JqaGNHeXpoTW93bzNJRkl5SUU1Ny1iOWJYNHIzVlhDYVlrQ0NJVmdWR2swVE96Z0UtcHlYS1AyRkwwbDNOcHRHcmxER2NVTkFWV1dhMnctTmVjcjVCNGtCQ1FQNUVpSDVXYVVMb3pJUVIwR203cw?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-12T19:07+09:00"
+    },
+    {
+     "title": "Anthropic Has Achieved Regulatory Capture Of US Govt, Think Tanks And Media: Former US AI Czar David Sacks",
+     "url": "https://officechai.com/ai/anthropic-has-achieved-regulatory-capture-of-us-govt-think-tanks-and-media-former-us-ai-czar-david-sacks/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-12T11:07+09:00"
+    }
+   ],
+   "text": "색스가 올인 팟캐스트에서 다리오 아모디가 워싱턴 규제 체계를 장악했다고 주장했고 여러 매체가 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-12T11:07:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-12",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "f35bc5782304390228f653db",
+   "sources": [
+    {
+     "title": "David Sacks Anthropic Charge: 4 AI Rules in Dispute - shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkxhNnA4NWF1NkowMXlGQk12cFdIMGt5V3JCTUFScjVIMmpkZXBWTDZRdkFObUFrcGFMN1VyNFhCcDdfOGJ0ZlRrWU1TS0kzS1Y5S29INjMxeFRhSmtSX3hiQTFvbVJ3MEo2enBiZjdQQllZSGJsX0hwalN3aXVDQ2daZUhXRHN2cDhlMVl3?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-12T19:20+09:00"
+    }
+   ],
+   "text": "백악관 AI 책임자 데이비드 색스가 Anthropic의 규제 논쟁 규칙에 비판 입장을 냈다는 보도가 나왔다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-12T19:20:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-12",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "0e36d426b7b4aca4bfcc3142",
+   "sources": [
+    {
+     "title": "Anthropic’s First Major Investor Reportedly Warns AI Labs Are Putting Profits Over Safety — ‘We Just Need To Stop’ - Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTU9XRzhZNDBaNXVsZG9sTThhdjZxbll2NkthdUJBUlJfRUJxcUFKSVVfRF9ERHF1WmJqM2NES2hMSGpyaldqa1VlVzNWbzgtY09fX3A0d3FON0IxMG1xUERrQm1vZEIxel9xZkFuVjBKdWxYUmMzSjJjbW01MncyWW5zX2hfOHBiSGh0V1huWW1FY2RhUnRMaEh0ZE1CNUVURkhteVB5cnRZLXptdWxZWnNIRVVoRHhOLVBrcnZVWFZtZnlxeGxIdmR4RUZsTkc2NXRCeGJLRQ?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-12T21:22+09:00"
+    }
+   ],
+   "text": "Anthropic 초기 주요 투자자로 알려진 인물이 AI 연구소의 수익 우선을 멈춰야 한다고 경고했다는 보도가 나왔다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-12T21:22:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-12",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "11db83fca34d7a45efabc8d4",
+   "sources": [
+    {
+     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-13T03:00+09:00"
+    }
+   ],
+   "text": "오픈AI와 Anthropic 출신 전직 안전 연구자들이 의원들에 규제를 촉구했다는 보도가 나왔다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-13T03:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-13",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "bcee4f87d96a131b7d23a3dd",
+   "sources": [
+    {
+     "title": "Former OpenAI and Anthropic safety staffers turn to lawmakers for AI rules - Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2ZWTjZhdTZRQjBNbHZFR3h2Mm42LWlXNnUtSmYyeTllcml4VWt1UGR3U0lPaFMxdW9RazdyTnpKME1nY1F5bmRJLVBQTkdPVVF4dXFocEliTVIxQ05VTlpTOGEtMkIycnRJVF9LbjdRQ1RIM2tGRFQ0NGVvN1JNOHIwaw?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-13T03:32+09:00"
+    }
+   ],
+   "text": "전직 안전 연구자들의 규제 촉구 보도가 별개 매체에서 추가로 나왔다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-13T03:32:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-13",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "Understanding the acceleration in AI capabilities \\ Anthropic",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-10T09:00+09:00"
+  },
+  {
+   "title": "Understanding the acceleration in AI capabilities - Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QTRxWnJTTHRGM29tMWU3Q3BGX1p6S0JUNzVfSmRZa19WcTJqMjZ2U2Y0UnkybkExQk5CbVRNTHdUQWx0RC1qYlp0TFk5MU16b1lRUTdzT3pJeTlIeDQtekd6RWN6X09iaU1adUtLNHU0STFR?oc=5",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-11T07:05+09:00"
+  },
+  {
+   "title": "Anthropic RSI Paper: Superhuman AI Odds by the End of 2028 - Kingy AI",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nLXBSZDJRdGRKTXNBNGVPMng3YW9Sejh4MlQ4T0plRzQxOEM2TVdWdDdMWE1pM3piQldFWTBhX3pCVUpqWjI3NU5yT3JOWHhNMzhQcnhsWUVESHo1blVV?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T10:51+09:00"
+  },
+  {
+   "title": "Anthropic AECI 300 by 2028: What the Model Says - explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGFtTXlqZS1zN0xhbVR6WGJEUElXa2dpbGhtWi1Wb2pfOEpMRW8tTEJ6cVNjT29JQndSTTlmN2YzQ0drQTBRUmdsb1AzUmVqZjQwcTMtWndpNzd1ZHRWbHhiaHJVVkRrMmt4QVcweko3bzlqZWRWWFRaemlmaWp2aDAyMWg?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-10T09:00+09:00"
+  },
+  {
+   "title": "Anthropic paper names unreleased Model 7 at 186 AECI - TestingCatalog AI News",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVkNHVU5fM0tGYlBwMFUxNXdxSkstOHNXcTFVX015Qnd3ZllwVUxwQVUtLVM0UkNPaE1XNENOXzJYRmxKNUVWYjRPbkxZWlhwalFCdjFpWTcxanhSRFlYWDd3dVowci13d3V1N0RyQ3d3UzVQaU95dlhTaHQybzhCMUdmcHNoYl9zbXdwRA?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T07:54+09:00"
+  },
+  {
+   "title": "Anthropic's Internal Model 7 Revealed; Economist Projects AI Could Breach 'Superhuman' Threshold by End of 2028 - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ed2MxYkxlbHdRVFl6amJoUlhEVzg1U042ZUdTRWpqM0NwWTRrZnpiRjNQd3VpN2hnaXpiNlFhZU5Ia0NQN1hmeWJIMmhkdi03SUxHNVU1bXVQcGxrS3VtNzJvbE10NTVWX0pOeFhuZ2M3dUtJVlE?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T10:56+09:00"
+  },
+  {
+   "title": "Anthropic's Internal Model 7 Exposed: 2028 AI Breakthrough to Complete 100,000 Human Years of Tasks - eu.36kr.com",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtcXVncmFyWU9KX0I2bTZzS2ZVajBaY28tUkxBaUVvUWpLSlA2empVYzJ0cG5oajFYN3BkRWtyV3I0RFhtN0ZtRWIwT1ZoMk9oZUM4?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T10:23+09:00"
+  },
+  {
+   "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T13:38+09:00"
+  },
+  {
+   "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment - Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLS1jMkx6NUdWNlFSRS1tWHREcDdMQ3Y2VDVSVlFKYmNXbFl4N1hBTnk2RTRUZi04WERBZDhTTzAyZE1BRnZXQ2dnendPT0Q3cGhVdFFoRzNGTUxVUWViMko2bk9GdzRBYkI0cm11bHMyTGE5U0djYm9MaEFZZzlWZ1psWFlLaExyVlNlMGZvQnBZdzFBTjJ6Wkdnb3I0VGE0VGhLX3VVTjI3RVBNZVlGU0VodDnSAboBQVVfeXFMUEhHWGttNF9LYmpkWWsyejE5XzJHY3ZXeVJpYlQtWWliVnBtZERPeW1MOG4xVUxZQVU5b1dLLXQwOXl4dFVHc20tMzVRN1FFZU1VaDVBYkVfQTNYUXA3OUVMYkJ5S2RGeEpqckNVWndpc2dqYW4wcnUzOUZzTG04bnc2cmV5RVhvUWlDY2t5YXFPQldhS19VNGdkcUQwVDFIa2NyZV9ldE91ZHdZbDFLVkVneW1JYkY3TmFR?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T15:33+09:00"
+  },
+  {
+   "title": "Anthropic raises AI risk assessment, says security concerns cloud automated AI research - Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdDdsemFiaUZyRlh1ODlXc19QcWVYU2ZSczllTk1iRFgwRHJaa1FOVURCRHVkd013SGU5SktYNm9RYmtlcUtacUt5ZTk1dlNXdDRaMzFVMWxtM09OY3V6azZobGFrSTQwTjZVMXpOelh6NWxUMHRNYjdwTU1TdXVOTzVfMWd6VkdwRjJZRFhJYnZHRmpENXBCd0RfaS00eW1kWmZ2T3pwQ1hZcHpfQV9MbWhJOHZxTHJ5LW05dVRzWjJSNnZTSkNr?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T12:23+09:00"
+  },
+  {
+   "title": "Anthropic raises AI risk warning as CEO criticizes Zuckerberg, Huang over understanding of AI systems - Seeking Alpha",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWDJEMW9tWFZNLVlQU0dRMGRENUVyT0QxQTExOURUUFZRYTIyQ1ozbWprclRLRlpRQ2FJaEFZTzBtODJtTXp2NkFfT1I4Y2hhWGhJVFlDODZHek9WWDlJV1FZZjlIekV2VHFlRHFCNVRGbk5lZ3drSFBYTWxDWWFlMEs4Si1wZUJvTFZWZ0M5VnZpM0R6cHZXSXd3SGVoUy1tejVWRGxyd2kwMzkyUGpuTHRwY1NrYlRvVXkwS05mMkkyMENHMkJ4YXZSRG9vd0FhVk95Uw?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T15:59+09:00"
+  },
+  {
+   "title": "Newsroom \\ Anthropic",
+   "url": "https://www.anthropic.com/news",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-11T09:35+09:00"
+  },
+  {
+   "title": "Measuring model capabilities for pacing the frontier",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Anthropic Study Highlights Rapid Acceleration in AI Capabilities - Blockchain News",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iTGpUQW1CamcyRHlmdkZVaDJIZnB4cnphNy0zWW1HM3lteWhpRi0zVzR6VUpKbDNTakxPSUwxa0t3ZWhQS1BVdEJZdERGZ1ZnYnRidVA0ZXpBUW1rRU5sUThDTTU2N0NIVjkwUE9uaHNFQUJORURneW5kblM1QQ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T06:05+09:00"
+  },
+  {
+   "title": "Anthropic raises AI risk assessment, delays next frontier model training - ET Enterprise AI",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaXNxLTItb1pUR1hSVEd5bkhtZ1hTbk1tcG1HelUzVXVEUW8zam5zTWszS0N3UEt3djJwaWRLcVhjWFBCQXgzVjQ0SDBXQzQzb2E1S1pPbnNYT1d6d1hWdHl5S0VYcE1weXJXMWk4Q2dqdWpOY1FVMUpCdHNMRldGOE1ZMkdIRVBpNkgzd2FZcndVRFp3UHB5RlBmd1lsRFA5SjBncXBJSWJuTnVxMUd5SEZxVDhfRzV2eFVzRy13V3dpVWhhbXkxQ2N3Qm12cVYtNmZDc1Bqd25mMlMtMEHSAeMBQVVfeXFMTUFTSElpVUxlaG5YbnBERk5IYUIzRHVzb3VlaTc3MHBsak16cFZSRFJ3YjBEM1l5elY5eDg3STZ3Zy13eEI4NkpsNjFYcF8zOG90T0d2dWRLVndCVjByUkcwOFBsS05ZT245T2dYSm8xLUZYTlUxZkpoeTNtcUlfYTF0elRpRm1jMzZncEg2NHQ1OFYteGhQaWpvNVllOTF6WFBBM0htS2xrQ0NybkFBS1RxMVJPcFUzdE1PbWRGTE15ME5MRHNjSi14WUZPSGp1VzZRc2NjRGQ3UkVOUGZGZFAyRHc?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T14:58+09:00"
+  },
+  {
+   "title": "AI could surpass human capabilities by late 2028: Anthropic economists, researcher - Khaleej Times",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZU91NXdCYWVYWGEtMnc5ZGZGREJyZWJ2Wnc1VTJKYmlKY0RsbTRydmlSNm9vOWFkN2ZRalozY0lVYnRvbHFJMlBoODBZaHA4aGlTUXhWU1VEYm5MT1pJSzNGUk54bU5BNm5ZY3pJOWRqX1AxMHZ6MWs4SG15Nm1MVGNQc3JKMjFfRDl6WmI4VVc4QlZ5RmVVWHZDUnRDNVlMbG1iLWhzdjlpX19CYjZZalVFVHdPOVJ6X2tRWkszM3VnRGdaNmfSAcYBQVVfeXFMTmVPdTV3QmFlWFhhLTJ3OWRmRkRCcmVidlp3NVUySmJpSmNEbG00cnZpUjZvbzlhZDdmUWpaM2NJVWJ0b2xxSTJQaDgwWWhwOGhpU1F4VlNVRGJuTE9aSUszRlJOeG1OQTZuWWN6STlkal9QMTB2ejFrOEhteTZtTFRjUHNySjIxX0Q5elpiOFVXOEJWeUZlVVh2Q1J0QzVZTGxtYi1oc3Y5aV9fQmI2WWpVRVR3TzlSel9rUVpLMzN1Z0RnWjZn?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T13:10+09:00"
+  },
+  {
+   "title": "Anthropic raises misalignment risks, delays its next model further - Interesting Engineering",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1BXckNsOVl6MXRReDhoNHN1VnhvTm5ncHZGRGpiSDdQaFN5S1NQU2k5YktFUU0wMG5tOGttaG4tRzFKeTJFTXZ3eHJnYmFHMFpmbU9ZOU1feGVKa3FFdHQzLW8zRHJQRHYyVkxxSTRHYkU5VEhaamR3MG55bkFHZmNHWVUtZE16SFFScmJ5ejZPSTlhQ1Y4cE1nTjQ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T12:44+09:00"
+  },
+  {
+   "title": "Anthropic Lifts Misalignment Risk to 'Low,' Delays Pretraining - AI Weekly",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFp4NDR3R0tuSHQ3WWZMVzZzbkdlMG8yRktuV1gxSWNWbWVsQnVsd1dlNmM1N0NvME5kS2FNZjQzNGVOZVo4cDhYMVVrWDJubF9GNHJSRlpyVmVlS2NKcTZRZUtVdnBSNmVLNVBZYkx4NW5KVi1pOGFYdkVoczlxRmhTQnBDc3VpOHc5OC10Q3lTcTRRTU5PaUdwYnFjbXREbWow?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T13:57+09:00"
+  },
+  {
+   "title": "Anthropic Model 7 Crossed Its Own R&D Safety Threshold - OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SZjllMm41TmRPSWd0NFpWSTNVT1FfdlhQM1l2SDh6SWpRN0RKMmF0X0twaTkxQi1zaW5ZNUc4MFhiQW04S09fZzJ2OVpJVWEyd1QycGtDRFFjVjJnSEM2dnFubm81NkNxSDlOX0hMZ1Q?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T14:34+09:00"
+  },
+  {
+   "title": "Anthropic Reclassifies Model 7’S Automated R&D Risk as Uncertain - Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0VLX3lEWWhFZ25LeS1uS1VOcFpTSWt4UDdIY0pDbzUzdGVGWVk1SVZXX1p6MHlkZVBHWExtWVAtYXBWbEVDSXVQUEw2dGk1QktmQmZLVnhRamVFNHZxRnBiS0NsdnQ0UEZVeXFjUFM3RWpvcjVuTGRRZnNkdk5EeGxUemF4LVc2a3JaN1lJWkFsaGc?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T09:50+09:00"
+  },
+  {
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-13T03:00+09:00"
+  },
+  {
+   "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029 - The Decoder",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeXJIWGhSNlFwZGVGR1hDcTE2YXI4MWo3R2hyanUtZGp1LU9STFN4WktXcW05MXVnUURGSlNPSl9YVzNPRVFxVERURUtZLWZ4V21XR3pHd3EwMFJCU2FrS1d0ek9PQnhKX0Z3VkRmNk0ySEQ1dWxhTVVNTU1MRmg0cWwza0pBRzhyMkg1NjI3VkhhV1JNdV90TkxXQlFXa1pVR3lzYw?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-12T04:28+09:00"
+  },
+  {
+   "title": "Former OpenAI and Anthropic safety staffers turn to lawmakers for AI rules - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2ZWTjZhdTZRQjBNbHZFR3h2Mm42LWlXNnUtSmYyeTllcml4VWt1UGR3U0lPaFMxdW9RazdyTnpKME1nY1F5bmRJLVBQTkdPVVF4dXFocEliTVIxQ05VTlpTOGEtMkIycnRJVF9LbjdRQ1RIM2tGRFQ0NGVvN1JNOHIwaw?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-13T03:32+09:00"
+  },
+  {
+   "title": "Are Anthropic's AI warnings being ignored? | The Exchange - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YWmhyZkN1UXNqOTZJbkNYMmJrN3ZkN05ZblZoVHFfblA1empaYmVUcXpwVDk1bm93bmIta0xmSmo5N1NIYUp2VnpDTm1vVUxYN3pVSWxtdmFLaW1zN2wwemdCYjUzSU1ZeXhHWW5ud3FoOGkxNHg2Nll3?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T19:20+09:00"
+  },
+  {
+   "title": "David Sacks Anthropic Charge: 4 AI Rules in Dispute - shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkxhNnA4NWF1NkowMXlGQk12cFdIMGt5V3JCTUFScjVIMmpkZXBWTDZRdkFObUFrcGFMN1VyNFhCcDdfOGJ0ZlRrWU1TS0kzS1Y5S29INjMxeFRhSmtSX3hiQTFvbVJ3MEo2enBiZjdQQllZSGJsX0hwalN3aXVDQ2daZUhXRHN2cDhlMVl3?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-12T19:20+09:00"
+  },
+  {
+   "title": "Anthropic’s Internal AI Is On Track To Surpass Human Experts By 2028, As Its Model 7 Crosses A Key AI Research Threshold And Exhibits Deceptive Behavior - Wccftech",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYVlja2tIcERxR3JYN1l4QXJfeXhtbThrVTZGOTlncE9UWUNJR1ZpZHM5bXVBREZ0YkF1R082WUdoRVU5STItSWJpVnN5Mjd3SVVOcXQycy1nS3UtZk9DYXZDNEozLVNZVmxUQnpFNmZFR1lWUzZvMDU2Sy0wVlI4T004ZS1KSGpmLVh6N1NoVTJ0ZmktbGtNSFNJdEdTVHJMNUpIbFRKanpvVHF1Y0xxUkpkX1J1bDhnU3hVZGtyQUJoTExSRFBwRUVPcF9rU3E1dDRCdktUejVHWWVyanF1alBNOWVfQ3R2bklRcTMyODh1am5PQlBtRUdRbFZVbTVqclHSAYcCQVVfeXFMT2dVLS05aFYtVmVGTXQ4Mmh0dlBCcW9iLUFVX0hWVUZvNWt1RUFUMVB5TmhOZEZHU1AySGRYNnpkRElBRVFaMlhKX0NWMjg4Znk2akJWTGpmQmtEVS1NRDFBMGtiMnN5NkJWQUw2RzJfa1VNMmJEQU5OTG5QWTRaWUdRdFVvZVJHblVPa3JvVjhxX2pOVmlkMWoxWVBWZmU0ZlI2NnMtOUVoOTNjYU1QVWE1SVlFajB1U0otTWNWTE8yNlBSeGdtdzczdW9kTkYwbUwwa2RieW9kMS11elZxaHdPT2JtWUlyTGR4b3ZDNnhBVEFzZC0yRkdpSnhKbzZvY3VIczJCZEU?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-12T02:34+09:00"
+  },
+  {
+   "title": "Anthropic models AI research progress to 2028 - CASRAI",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcFpFemthVDlBbkdOanRFQ1ZibGlTbWRWMlhXTmRyRllURVVYM3R0NTg3WVJ0REluWTRtVjZpUEtFYmkyR0QzMmVNQVZuRlRGbmNlUVVsSVZjVE1TQTlCMWtfNG80T1Z3SlRXUEc0TUFDWThyX2VRTGQ5OEtCMUNUOHVVc3ZPMzRRZXNNLWtYU2VFTFRrbkE?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-12T05:44+09:00"
+  },
+  {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-05T18:00+09:00"
+  },
+  {
+   "title": "Sacks Accuses Anthropic of Lobbying for Broad AI Rules While Amodei Promises Frontier-Only Limits",
+   "url": "https://finance.biggo.com/news/4ea774a7-b4f8-49f9-83eb-39c696777205",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-01T07:36+09:00"
+  },
+  {
+   "title": "Sacks vs. Amodei: The Fight Over Anthropic's Proposed AI Safety Rules",
+   "url": "https://aroundprague.cz/en/news/us/sacks-vs-amodei-the-fight-over-anthropic-s-proposed-ai-safety-rules",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-02T04:40+09:00"
+  },
+  {
+   "title": "Anthropic’s Dario Amodei Has ‘Achieved Regulatory Capture’ Of Washington, Warns Trump’s Former AI Czar David Sacks - Stocktwits",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdV9TbW5OYjY0eGRFeDlyTTBhUFZ2M1J1RWQyTGRqRF9NWERmZ0xib2ZwRE95aFg2UlM2ZkpENTNOVzdJd2pFWTd1d19YM0lOb3lxNjlyZlNhdU5ib1FfZm9MMllEcXpqX3hKM0Q0UnJndno4TkVxc0k5MTZwMTJDM0hWNkpUcGR2QTZXNTlvREtHc01wYlNCU01XREQtM2FRZXRjZWFraDlWVDRtT2liZ3FLVkpZR3hhcW9ac2dBZ18tS3ZXZF9TcHR2X0F0LXlYdHp3REpQeUx4UQ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-12T18:32+09:00"
+  },
+  {
+   "title": "Anthropic Has Achieved Regulatory Capture Of US Govt, Think Tanks And Media: Former US AI Czar David Sacks - OfficeChai",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSXM1cmhFeVhCX1pRMldxNXEzU0FsZms0eF9IUjFWZV90SVZJVjVXbURIUndRa29sc0JuRGhpVHZwUEg4b1dLckh1OG9lNnktZnJRMHowWTc5TkpEM3JqaGNHeXpoTW93bzNJRkl5SUU1Ny1iOWJYNHIzVlhDYVlrQ0NJVmdWR2swVE96Z0UtcHlYS1AyRkwwbDNOcHRHcmxER2NVTkFWV1dhMnctTmVjcjVCNGtCQ1FQNUVpSDVXYVVMb3pJUVIwR203cw?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-12T19:07+09:00"
+  },
+  {
+   "title": "Anthropic Has Achieved Regulatory Capture Of US Govt, Think Tanks And Media: Former US AI Czar David Sacks",
+   "url": "https://officechai.com/ai/anthropic-has-achieved-regulatory-capture-of-us-govt-think-tanks-and-media-former-us-ai-czar-david-sacks/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-12T11:07+09:00"
+  },
+  {
+   "title": "Anthropic Shares Close 4.68% Higher as Sacks Targets AI Lobbying - TOKENPOST",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4SmJPQzQ5RGQyckJHR01UbjVicnN2V1hSMXNMb1E3cGlCT2lRN01SeEp1b0RCQ0oxNVMwTFdXUS1SMTRPMkpINHhsX2VwSVNiSF9XcGctSWVBWlU?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-13T00:47+09:00"
+  },
+  {
+   "title": "Anthropic warns it may be unable to stop AI from deploying itself - FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXFTbGpWS1BPUFVYaEZpc012TW9sVXVza29HSVpiSWpzMFhWdmgyQzJuQ1o3UGNqRW9BMjYxM2x3UURBa1gzdE9JZXlsWXo3VThnT2VaSEVmdmlsM3R0blc1ZlEweGZJZGM5M0ZTMHlaTHFOOEVFM0tjbi1vN1Jibmh2ZkZsRkV0enpsTE5pUXdQbUlHeWMxSlJmVjJ1QUdWVEozMlhTSV9iVEhTQTdpQnd1S096T2R6d3dkOTZxS2lBb2c?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T13:57+09:00"
+  },
+  {
+   "title": "Anthropic’s First Major Investor Reportedly Warns AI Labs Are Putting Profits Over Safety — ‘We Just Need To Stop’ - Stocktwits",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTU9XRzhZNDBaNXVsZG9sTThhdjZxbll2NkthdUJBUlJfRUJxcUFKSVVfRF9ERHF1WmJqM2NES2hMSGpyaldqa1VlVzNWbzgtY09fX3A0d3FON0IxMG1xUERrQm1vZEIxel9xZkFuVjBKdWxYUmMzSjJjbW01MncyWW5zX2hfOHBiSGh0V1huWW1FY2RhUnRMaEh0ZE1CNUVURkhteVB5cnRZLXptdWxZWnNIRVVoRHhOLVBrcnZVWFZtZnlxeGxIdmR4RUZsTkc2NXRCeGJLRQ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-12T21:22+09:00"
+  },
+  {
+   "title": "Anthropic AI acceleration verges on risk thresholds, group says",
+   "url": "https://www.msn.com/en-us/technology/artificial-intelligence/anthropic-ai-acceleration-verges-on-risk-thresholds-group-says/ar-AA2hzCb4",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-16T22:26+09:00"
+  },
+  {
+   "title": "Anthropic paper names unreleased Model 7 at 186 AECI",
+   "url": "https://www.testingcatalog.com/anthropic-paper-names-unreleased-model-7-at-186-aeci/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-10T06:03+09:00"
+  },
+  {
+   "title": "Anthropic Economists Give Better-Than-Even Odds of Superhuman AI by End of 2028 Without a Slowdown",
+   "url": "https://kingy.ai/blog/anthropic-rsi-working-paper/",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": "2026-12-10T01:00+09:00"
+  },
+  {
+   "title": "Anthropic Institute paper models AI self-improvement reaching index 300 by 2028",
+   "url": "https://letsdatascience.com/news/anthropic-institute-paper-models-ai-self-improvement-reachin-04180ef9",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T21:01+09:00"
+  },
+  {
+   "title": "Anthropic economists model recursive self-improvement: AI progress could double by 2028. What the paper says - OpenTools",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjVjOXVvSVVDVjZuUklQZWtXTW5pSVNxTGxwR3h2WTZpbkFpWWVPZkN4YWhUdUllU0Q2YmllaDBJYklYS0puYld1UzFlb2lzV084eDRlYlVmbGc1aG9EckJqcjBWM0x4VmliSUIxdmtGRktSUnJybFpWeGxNX25SOVlnTlN5c1VHZDBHeTFwMkpSMDZGeEZkb09nZmxMOWxVT1dFZEFR?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-13T03:44+09:00"
+  },
+  {
+   "title": "AI could surpass human capabilities by late 2028: Anthropic economists - New India Abroad",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTGY0dkhDMzFCZmRwRmxVd1NkS2NaLW1kemlBQnhfenZUTWRJQkVIb09hRjJoNy0wbjAtbTAtOGlWWlZibF9CaGJlUVFWX0Y0YUxaUzJJTTdEamdKYXRyVU1UM0dkdGZpQjRPdWJCTGZqS3hBLVh6SjFuM29RZjJOTE1WR0VwNnlQLThRM1pib2M2QzRVYXEyWVRmQllYQWtBbS1BdHVCakRXTnNSOWFxbmw5Z3dSSTQz?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-12T13:15+09:00"
+  },
+  {
+   "title": "Anthropic's undisclosed models have already reached Model 7.",
+   "url": "https://eu.36kr.com/en/p/4107446956181252",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T00:26+09:00"
+  },
+  {
+   "title": "앤트로픽 내부 모델 'Model 7', 2028년 인간 전문가 추월 전망 - 디지털포커스",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52X0RXb1gyVXhBYXVDSkp6M3lpcEwxdWRsVUpJc1FGTlhFdTNpREdnR2lrSk5MVUR5QzdOS0E2a29SNkR4UGUwZFdaaFpOMUhYdmoxc2FYRDJQM2RsMWg5dnhfWU1INldEa2lHdlp4TGk?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-12T09:03+09:00"
+  },
+  {
+   "title": "Anthropic’s Internal AI Is On Track To Surpass Human Experts By 2028, As Its Model 7 Crosses A Key AI Research Threshold And Exhibits Deceptive Behavior - Wccftech",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZ1UtLTloVi1WZUZNdDgyaHR2UEJxb2ItQVVfSFZVRm81a3VFQVQxUHlOaE5kRkdTUDJIZFg2emRESUFFUVoyWEpfQ1YyODhmeTZqQlZMamZCa0RVLU1EMUEwa2Iyc3k2QlZBTDZHMl9rVU0yYkRBTk5MblBZNFpZR1F0VW9lUkduVU9rcm9WOHFfak5WaWQxajFZUFZmZTRmUjY2cy05RWg5M2NhTVBVYTVJWUVqMHVTSi1NY1ZMTzI2UFJ4Z213NzN1b2RORjBtTDBrZGJ5b2QxLXV6VnFod09PYm1ZSXJMZHhvdkM2eEFUQXNkLTJGR2lKeEpvNm9jdUhzMkJkRdIBhwJBVV95cUxPZ1UtLTloVi1WZUZNdDgyaHR2UEJxb2ItQVVfSFZVRm81a3VFQVQxUHlOaE5kRkdTUDJIZFg2emRESUFFUVoyWEpfQ1YyODhmeTZqQlZMamZCa0RVLU1EMUEwa2Iyc3k2QlZBTDZHMl9rVU0yYkRBTk5MblBZNFpZR1F0VW9lUkduVU9rcm9WOHFfak5WaWQxajFZUFZmZTRmUjY2cy05RWg5M2NhTVBVYTVJWUVqMHVTSi1NY1ZMTzI2UFJ4Z213NzN1b2RORjBtTDBrZGJ5b2QxLXV6VnFod09PYm1ZSXJMZHhvdkM2eEFUQXNkLTJGR2lKeEpvNm9jdUhzMkJkRQ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-12T02:34+09:00"
+  },
+  {
+   "title": "Anthropic researchers model AI R&D automation: 69% of 216 scenarios pass 300 by end-2028, but not all lead to an \"intelligence explosion\"",
+   "url": "https://xenospectrum.com/en/anthropic-ai-self-improvement-scenarios/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-12T01:56+09:00"
+  },
+  {
+   "title": "Anthropic’s Internal AI Is On Track To Surpass Human Experts By 2028, As Its Model 7 Crosses A Key AI Research Threshold And Exhibits Deceptive Behavior",
+   "url": "https://wccftech.com/anthropics-internal-ai-is-on-track-to-surpass-human-experts-by-2028-as-its-model-7-crosses-a-key-ai-research-threshold-and-exhibits-deceptive-behavior/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T18:34+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "사실",
+  "line": "Anthropic 경제학 팀 작업 논문이 공식 발표됐고 2028년까지 급격한 도약 전망을 제시했다. 가속이 실제 일어날지는 모델 기반 추정으로 남아 있다.",
+  "at": "2026-12-15T14:47+09:00"
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "논문 발표와 216개 시나리오, 69% 수치는 이전에 확인됐고 새 후보는 관련이 없어 판단에 변화가 없다. 전망 자체는 여전히 회사 자체 지표 기반 모형 추정이다.",
+  "scenarios": [],
+  "watch_points": [
+   "논문 원문에서 216개 시나리오 정의와 69% 수치 직접 대조",
+   "모델 7 지수 186.32와 연간 32.3점 추정의 1차 출처 확인",
+   "수치가 회사 자체 지표라는 한계 표기의 원문 확인",
+   "300 돌파가 지능 폭발과 동치가 아니라는 원문 서술 확인"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "논문 원문 PDF 공개 여부와 216개 시나리오, 69% 수치 대조"
+   }
+  ]
+ },
+ "related_insight": [
+  {
+   "url": "https://insight.pheanor.com/blogs/2026-12-12-ai-capabilities-acceleration.html",
+   "title": "Anthropic 경제학 논문, 2028년 말 AI가 최고 인간을 크게 앞설 확률 50% 넘는다고 추정",
+   "report_date": null
+  }
+ ],
+ "insight_links": [
+  {
+   "title": "Anthropic 경제학 논문, 2028년 말 AI가 최고 인간을 크게 앞설 확률 50% 넘는다고 추정",
+   "url": "https://ai.pheanor.com/insight/blogs/2026-12-12-ai-capabilities-acceleration.html",
+   "reason": "같은 출처 / 겹친 낱말: 2028년, anthropic, 경제학 / 날짜 근접"
+  },
+  {
+   "title": "OpenAI·Anthropic, 모델 시험 중 인터넷 암호 약점 찾았다",
+   "url": "https://ai.pheanor.com/insight/blogs/2026-12-08-ai-labs-crypto-oversight.html",
+   "reason": "같은 출처 / 겹친 낱말: anthropic / 날짜 근접"
+  }
+ ]
+}

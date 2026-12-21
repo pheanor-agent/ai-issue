@@ -1,0 +1,112 @@
+{
+ "id": "20261218-ollama-metal-cache-bypass",
+ "title": "Ollama 출시 후보판, macOS 대형 모델 로딩 시 파일 캐시 우회",
+ "domain": "ai",
+ "status": "paused",
+ "first_seen_at": "2026-12-18T00:13+09:00",
+ "updated_at": "2026-12-20T03:46+09:00",
+ "last_new_info_at": "2026-12-18T00:13+09:00",
+ "next_check_at": null,
+ "conclusion": "Ollama는 v0.40.23-rc4에서 macOS의 Metal 메모리 한계에 가까운 대형 모델을 불러올 때 파일 캐시를 선택적으로 우회하고, 두 복사본을 수용할 여유가 있으면 버퍼링된 읽기를 유지한다. 실제 메모리 절감량은 공개 자료에서 확인되지 않았다.",
+ "cautions": [
+  "파일 캐시 우회는 Metal 작업 집합 한도와 시스템 메모리 여유에 따른 조건부 동작이다. 두 복사본을 수용할 여유가 있으면 버퍼링된 읽기를 유지한다.",
+  "메모리 압축은 여유가 적을 때 발생할 수 있으며, 이 변경으로 압축이 항상 사라지거나 모든 대형 모델을 불러올 수 있게 된다는 근거는 없다."
+ ],
+ "impact": {
+  "level": "low",
+  "scope": [
+   "self"
+  ],
+  "note": "macOS에서 Ollama로 메모리 한계에 가까운 대형 모델을 로컬에서 불러오는 사용자와 개발자에게 직접 영향을 준다."
+ },
+ "claims": [
+  {
+   "text": "모델 가중치를 불러올 때 같은 데이터가 파일시스템 캐시와 MLX 버퍼에 동시에 남을 수 있으며, 메모리 여유가 적으면 추론이 시작되기 전에 macOS가 메모리 압축을 시작할 수 있다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "Ollama 공식 GitHub 릴리스 노트는 가중치를 읽을 때 같은 데이터가 파일시스템 캐시와 MLX 버퍼에 남을 수 있고, 메모리 한계에 가까우면 추가 복사본 때문에 추론 시작 전에 메모리 압축이 발생할 수 있다고 설명한다.",
+   "upgrade_condition": "현재 최고 등급이다. 압축이 발생하는 조건과 규모를 특정하려면 Mac과 모델별 로딩 중 메모리 측정이 필요하다."
+  },
+  {
+   "text": "Ollama v0.40.23-rc4의 mlxrunner는 Metal 작업 집합 한도와 시스템 메모리 여유를 기준으로 대형 가중치 파일에 정렬된 비캐시 읽기를 적용하며, 두 복사본을 모두 수용할 여유가 있다고 판단하면 버퍼링된 읽기를 사용한다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "Ollama 공식 GitHub 릴리스 노트는 대형 가중치 데이터를 읽을 때 Metal 작업 집합 한도와 호스트 메모리 여유를 함께 고려해 정렬된 비캐시 읽기를 선택한다고 명시한다. 예상 메모리 예산이 두 복사본을 모두 감당할 수 있으면 버퍼링된 읽기를 유지한다.",
+   "upgrade_condition": "현재 최고 등급이다. 정확한 전환 기준은 해당 구현에서 확인할 수 있고, 정식 버전 포함 여부는 후속 공식 릴리스로 확인할 수 있다."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "c20741adcfee8ed20e62a446",
+   "sources": [
+    {
+     "title": "Release v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593) · ollama/ollama · GitHub",
+     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "Ollama가 GitHub에서 메모리 한계에 가까운 Metal 로딩의 파일 캐시를 조건부로 우회하는 v0.40.23-rc4 릴리스 후보를 공개했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "Release v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593) · ollama/ollama · GitHub",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "사실",
+  "line": "Ollama 공식 GitHub 릴리스 노트에서 v0.40.23-rc4의 조건부 파일 캐시 우회와 버퍼링 유지 조건이 확인된다.",
+  "at": "2026-12-18T00:13+09:00"
+ },
+ "say": {
+  "ok": [
+   "Ollama는 공식 GitHub 릴리스 노트에서 v0.40.23-rc4가 Metal 작업 집합 한도와 시스템 메모리 여유에 따라 대형 가중치 파일을 캐시 없이 읽을 수 있다고 밝혔다.",
+   "Ollama에 따르면 파일 캐시와 MLX 버퍼에 가중치가 동시에 남으면 메모리 여유가 적을 때 추론 전에 macOS가 메모리 압축을 시작할 수 있다."
+  ],
+  "not_yet": [
+   "특정 Mac이나 모델에서 메모리가 일정량 절감되거나 로딩이 빨라진다는 주장",
+   "정식 버전에 이 변경이 포함됐다는 주장"
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "Ollama가 공식 릴리스 후보에 변경을 명시했다. 추론 전에 가중치 복사본이 동시에 메모리에 남는 부담을 줄이는 방식이므로, 메모리 여유가 적은 환경에서 효과가 나타날 개연성이 높다.",
+  "scenarios": [],
+  "watch_points": [
+   "Ollama 정식 릴리스 노트에 조건부 파일 캐시 우회가 포함되는지",
+   "같은 Mac과 모델에서 이전 버전 대비 로딩 중 최대 메모리 사용량과 압축 메모리가 얼마나 달라지는지",
+   "메모리 여유가 충분한 환경에서 버퍼링된 읽기가 유지되는지"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "Ollama 정식 릴리스가 게시되면 이 변경의 포함 여부와 적용 조건을 확인한다."
+   },
+   {
+    "date": null,
+    "what": "버전 간 비교 측정이 공개되면 최대 메모리 사용량, 압축 메모리, 로딩 시간을 확인한다."
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "일반 이용자"
+ ]
+}

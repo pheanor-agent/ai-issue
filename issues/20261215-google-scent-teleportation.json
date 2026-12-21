@@ -1,0 +1,245 @@
+{
+ "id": "20261215-google-scent-teleportation",
+ "title": "구글 출신 창업자 스타트업, AI 냄새 재현 기술 보도",
+ "domain": "ai",
+ "status": "paused",
+ "first_seen_at": "2026-12-15T06:31+09:00",
+ "updated_at": "2026-12-21T09:02+09:00",
+ "last_new_info_at": "2026-12-15T16:46+09:00",
+ "next_check_at": "2026-12-22T09:00+09:00",
+ "conclusion": "냄새를 AI로 기록·재현하는 기술은 확인된다. 주체는 구글이 아닌 구글 브레인 출신 창업자의 스타트업 Osmo이고 달성 표현은 언론 부각이다.",
+ "cautions": [
+  "원문은 구글이 이 기술을 달성한 것처럼 서술하지만 언론 보도상 실제 기술 주체는 구글 브레인 출신 창업자가 2022년에 세운 스타트업 Osmo다.",
+  "'냄새 텔레포테이션 달성'이라는 표현은 공식 검증이 아닌 언론 프레임일 수 있다."
+ ],
+ "impact": {
+  "level": "low",
+  "scope": [
+   "industry"
+  ],
+  "note": "초기 스타트업이 해당 기술 분야에서 먼저 성과를 내면 산업 경쟁 구도에 영향을 준다."
+ },
+ "claims": [
+  {
+   "text": "구글이 분자의 화학 구조와 인간의 냄새 인지 사이 관계를 매핑하도록 AI를 훈련했다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "알렉스 윌츠코 팀의 Principal Odor Map 연구는 2023년 논문으로 확인되며 후속은 스타트업 Osmo가 진행했다.",
+   "upgrade_condition": "구글이 현재 자사 AI로 해당 기술을 개발 중이라고 공식 발표하면 A."
+  },
+  {
+   "text": "공기를 흡입해 분자 지문을 디지털 레시피로 바꾸고 원격 장치가 재현한다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": true,
+   "basis": "공기 흡입에서 원격 재현까지의 파이프라인은 단일 언론 전달만 있고 공식 시연은 없다.",
+   "upgrade_condition": "Osmo 공식 데모 공개나 독립 언론 두 곳 이상 보도가 나오면."
+  },
+  {
+   "text": "이 기술은 카메라가 빛을 포착하듯 냄새를 기록하고 재생하는 방식이다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "카메라처럼 냄새를 기록·재생한다는 비유는 원문에 나온 표현이다.",
+   "upgrade_condition": "공식 발표에서 동일 비유가 확인되면."
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-15T16:46+09:00",
+   "region": "kr",
+   "main_view": "구글이 냄새를 디지털화했다는 소문으로 관심이 모인다.",
+   "counter_view": "냄새 재현 실제 수준에 대한 의문이 함께 나온다."
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "e04c906959a05671651dcbda",
+   "sources": [
+    {
+     "title": "Osmo, Digital Scent Design Company, Announces $70M in Series B Funding and Executive Leadership Team to Scale AI-Powered Olfaction Technology",
+     "url": "https://www.streetinsider.com/Business+Wire/Osmo%2C+Digital+Scent+Design+Company%2C+Announces+%2470M+in+Series+B+Funding+and+Executive+Leadership+Team+to+Scale+AI-Powered+Olfaction+Technology/25943795.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-02-04T09:40+09:00"
+    }
+   ],
+   "text": "Osmo가 7,000만 달러 시리즈 B를 유치했다.",
+   "occurred_at": "2026-02-04T09:40:00+09:00",
+   "reported_at": "2026-02-04T09:40:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-02-04",
+   "reported_on": "2026-02-04",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "ff8847f925c4a1b3e094eae3",
+   "sources": [
+    {
+     "title": "Osmo, Digital Scent Design Company, Announces $70M in Series B Funding and Executive Leadership Team to Scale AI-Powered Olfaction Technology",
+     "url": "https://www.businesswire.com/news/home/20260204293785/en/Osmo-Digital-Scent-Design-Company-Announces-%2470M-in-Series-B-Funding-and-Executive-Leadership-Team-to-Scale-AI-Powered-Olfaction-Technology",
+     "kind": "official",
+     "tier": "secondary",
+     "published_at": "2026-02-04T09:40+09:00"
+    }
+   ],
+   "text": "Osmo가 보도자료로 시리즈 B 7,000만 달러 투자 유치를 공식 확인했다.",
+   "occurred_at": "2026-02-04T09:40:00+09:00",
+   "reported_at": "2026-02-04T09:40:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-02-04",
+   "reported_on": "2026-02-04",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "25849f0832655f4e60f3de07",
+   "sources": [
+    {
+     "title": "A Startup Spun Out of Google Brain Says It Can Record and Reproduce Smell With AI",
+     "url": "https://glitchwire.com/news/a-startup-spun-out-of-google-brain-says-it-can-record-and/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T13:57+09:00"
+    }
+   ],
+   "text": "Glitchwire가 구글 브레인 출신 스타트업의 AI 냄새 기록·재현을 보도하며 Osmo 기술로 바로잡았다.",
+   "occurred_at": "2026-12-14T13:57:00+09:00",
+   "reported_at": "2026-12-14T13:57:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-14",
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "a8fd279d042ec4ea5066ef25",
+   "sources": [
+    {
+     "title": "A Startup Spun Out of Google Brain Says It Can Record and Reproduce Smell With AI",
+     "url": "https://glitchwire.com/news/a-startup-spun-out-of-google-brain-says-it-can-record-and/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T13:57+09:00"
+    }
+   ],
+   "text": "알렉스 윌츠코 팀의 Principal Odor Map 연구가 2023년 논문으로 발표됐다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-14T13:57:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "37595d9cf53d9edc635772ca",
+   "sources": [
+    {
+     "title": "@thesupermannx 원문(X)",
+     "url": "https://x.com/thesupermannx/status/2132423602293166327",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-14T19:32+09:00"
+    }
+   ],
+   "text": "보낸 링크가 구글이 공기 중 냄새를 분자 지문으로 디지털화해 원격 재현했다고 알렸다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-14T19:32:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@thesupermannx 원문(X)",
+   "url": "https://x.com/thesupermannx/status/2132423602293166327",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-14T19:32+09:00"
+  },
+  {
+   "title": "A Startup Spun Out of Google Brain Says It Can Record and Reproduce Smell With AI",
+   "url": "https://glitchwire.com/news/a-startup-spun-out-of-google-brain-says-it-can-record-and/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T13:57+09:00"
+  },
+  {
+   "title": "Osmo, Digital Scent Design Company, Announces $70M in Series B Funding and Executive Leadership Team to Scale AI-Powered Olfaction Technology",
+   "url": "https://www.streetinsider.com/Business+Wire/Osmo%2C+Digital+Scent+Design+Company%2C+Announces+%2470M+in+Series+B+Funding+and+Executive+Leadership+Team+to+Scale+AI-Powered+Olfaction+Technology/25943795.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-02-04T09:40+09:00"
+  },
+  {
+   "title": "Osmo: $70 Million Series B Closed For AI-Based Olfaction Platform",
+   "url": "https://pulse2.com/osmo-70-million-series-b-closed-for-ai-based-olfaction-platform/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-02-05T01:01+09:00"
+  },
+  {
+   "title": "Osmo, Digital Scent Design Company, Announces $70M in Series B Funding and Executive Leadership Team to Scale AI-Powered Olfaction Technology",
+   "url": "https://www.businesswire.com/news/home/20260204293785/en/Osmo-Digital-Scent-Design-Company-Announces-%2470M-in-Series-B-Funding-and-Executive-Leadership-Team-to-Scale-AI-Powered-Olfaction-Technology",
+   "kind": "official",
+   "tier": "secondary",
+   "published_at": "2026-02-04T09:40+09:00"
+  },
+  {
+   "title": "Osmo, Digital Scent Design Company, Announces $70M in Series B Funding and Executive Leadership Team to Scale AI-Powered Olfaction Technology",
+   "url": "https://finance.yahoo.com/news/osmo-digital-scent-design-company-134000979.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-02-04T14:40+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "핵심 미확인",
+  "line": "냄새를 AI로 기록·재현하는 기술은 확인된다. 주체는 구글이 아닌 구글 브레인 출신 창업자의 스타트업 Osmo이고 달성 표현은 언론 부각이다.",
+  "at": "2026-12-15T16:46+09:00"
+ },
+ "say": {
+  "ok": [],
+  "not_yet": [
+   "원문은 구글이 이 기술을 달성한 것처럼 서술하지만 언론 보도상 실제 기술 주체는 구글 브레인 출신 창업자가 2022년에 세운 스타트업 Osmo다.",
+   "'냄새 텔레포테이션 달성'이라는 표현은 공식 검증이 아닌 언론 프레임일 수 있다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "Osmo의 AI 후각 개발과 투자 유치는 공식 확인됐으나 냄새 원격 재현 실증은 부재하다.",
+  "scenarios": [],
+  "watch_points": [
+   "Osmo가 공식 데모 영상이나 동료 평가 논문을 내놓는지",
+   "구글이 이 기술과의 공식 관계를 밝히는지",
+   "Glitchwire 외 독립 언론의 후속 검증 보도 여부"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "Osmo 공식 블로그·학술지 발표 확인"
+   },
+   {
+    "date": null,
+    "what": "주요 기술 언론의 교차 확인 보도"
+   }
+  ]
+ },
+ "affects": [
+  "연구자",
+  "기업 의사결정자",
+  "투자자"
+ ],
+ "origin_account": "thesupermannx"
+}

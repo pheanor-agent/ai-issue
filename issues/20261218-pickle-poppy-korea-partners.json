@@ -1,0 +1,264 @@
+{
+ "id": "20261218-pickle-poppy-korea-partners",
+ "title": "피클의 포피 공통 식별 방식 도입 계획과 국내 기업 20여 곳의 설계 파트너 합류",
+ "domain": "ai",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-18T00:07+09:00",
+ "updated_at": "2026-12-21T16:46+09:00",
+ "last_new_info_at": "2026-12-19T04:18+09:00",
+ "next_check_at": "2026-12-22T04:46+09:00",
+ "conclusion": "피클의 포피 전자서명 기반 공통 식별 방식 우선 도입 계획과 국내 기업 20여 곳의 설계 파트너 합류 발표는 확인됐으며, 참여사별 예약·주문 상용 연동과 적용 일정은 미확인이다.",
+ "cautions": [
+  "전자서명은 요청을 보낸 에이전트를 식별하는 기능이다. 고객 계정 접근과 실제 거래에는 별도로 고객 인증과 업무 권한이 필요하다.",
+  "피클이 이미 제공하는 예약·주문·전화 대행을 포피를 통한 국내 참여사 상용 연동의 근거로 볼 수 없다.",
+  "국내 20여 곳과 글로벌 100곳 이상은 설계 파트너 규모다. 피클의 개인정보 논란과 정부의 ‘모두의 AI’ 연동 검토는 각각 별개 사안이다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "kr",
+   "industry"
+  ],
+  "note": "피클과 대한항공·BGF리테일·LG유플러스·카카오뱅크 등 국내 참여사에 공통 연동 규격이 생긴다. 이용자가 실제로 맡길 수 있는 업무는 각 기업이 적용하는 기능과 허용 범위에 달려 있다."
+ },
+ "claims": [
+  {
+   "text": "피클은 기업이 요청 발신 에이전트를 확인할 수 있도록 포피의 전자서명 기반 공통 식별 방식을 우선 도입할 계획이라고 밝혔다. [시에라의 피클 합류 발표](https://sierra.ai/blog/pickle-joins-poppy)",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "시에라와 피클 대표는 기업이 예약·주문 요청의 전자서명을 확인해 발신 에이전트를 식별할 수 있도록 피클이 공개 규격을 적용할 계획이라고 밝혔다. 기업이 피클 전용 식별 체계를 따로 구축해야 하는 부담을 줄이는 것이 목적이다. [시에라의 피클 합류 발표](https://sierra.ai/blog/pickle-joins-poppy)",
+   "upgrade_condition": "도입 계획은 공식 발표로 확인됐다. 실제 적용은 피클의 배포 공지나 참여사의 운영 문서에 적용 버전과 서명 요청 처리 범위가 명시되면 별도로 판정할 수 있다."
+  },
+  {
+   "text": "포피는 개인용 AI 에이전트와 기업의 연동을 위한 개방형 기술 규격으로, 에이전트 식별과 고객 인증, 기업이 허용하는 업무 범위 공개 방식을 정의한다. [시에라의 피클 합류 발표](https://sierra.ai/blog/pickle-joins-poppy)",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "시에라에 따르면 공개된 1.0 규격은 탐색·세션·로그인·연속성·채널 연동의 다섯 요소로 구성된다. 기업은 자체 웹사이트에서 허용 업무와 인증 방식을 공개한다. 계정 접근이 필요한 업무는 고객이 기업 웹페이지에서 직접 로그인해 권한을 부여하고, 에이전트는 비밀번호에 접근하지 않은 채 승인 범위에서 작업한다. 아이티데일리는 재고나 반품 정책처럼 계정 정보가 필요 없는 업무는 비회원 상태에서도 처리할 수 있다고 설명했다. [시에라의 규격 설명](https://sierra.ai/kr/blog/poppy-in-korea)",
+   "upgrade_condition": "규격의 기능은 공식 설명으로 확인됐다. 기업별 지원 범위는 해당 기업이 게시한 설정이나 운영 문서에 공개되면 별도로 판정할 수 있다."
+  },
+  {
+   "text": "제공된 시에라 발표문에 따르면 피클의 합류 발표에 이어 대한항공, BGF리테일(CU), LG유플러스, 카카오뱅크 등 국내 기업 20여 곳이 설계 파트너로 합류했다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "시에라 한국 배포문은 금융·보험, 항공·여행·모빌리티, 통신·유통 등 국내 설계 파트너를 실명으로 열거했다. 아이티데일리는 23곳으로 집계했다. 지디넷코리아와 콕스뉴스는 개별 참여사의 실제 연동 일정이 공개되지 않았다고 보도했다. [시에라의 국내 참여사 발표](https://sierra.ai/kr/blog/poppy-in-korea)",
+   "upgrade_condition": "설계 파트너 합류 발표는 공식 자료로 확인됐다. 참여사별 상용 연동은 해당 기업이나 피클이 지원 업무, 이용 대상, 개시일을 공식 공개하면 별도로 판정할 수 있다."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "824f3c8bb71cdf0e14550157",
+   "sources": [
+    {
+     "title": "시에라: 피클의 포피 합류 및 공통 식별 방식 도입 계획",
+     "url": "https://sierra.ai/blog/pickle-joins-poppy",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-16"
+    }
+   ],
+   "text": "2026년 12월 16일자 시에라 한국 배포문에서 피클의 설계 파트너 합류와 포피 공통 식별 방식 우선 도입 계획을 발표했다.",
+   "occurred_at": "2026-12-16",
+   "reported_at": "2026-12-16",
+   "recorded_at": null,
+   "occurred_on": "2026-12-16",
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "79bdff8518463e86bb7c41ef",
+   "sources": [
+    {
+     "title": "고객 대신 AI가 기업에 접속한다…대한항공·LGU+·카카오뱅크 등 표준화 동참",
+     "url": "https://www.itdaily.kr/news/articleView.html?idxno=243754",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-17T14:52+09:00"
+    },
+    {
+     "title": "대한항공·카카오뱅크·LG유플러스, 시에라·메타 주도 'AI 에이전트 표준' 설계 참여",
+     "url": "https://www.coxnews.co.kr/news/articleView.html?idxno=7400",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-17T04:49+09:00"
+    },
+    {
+     "title": "시에라: 국내 기업 20여 곳의 포피 설계 파트너 합류",
+     "url": "https://sierra.ai/es/blog/poppy-in-korea",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-17"
+    }
+   ],
+   "text": "2026년 12월 17일자 시에라 한국 배포문은 피클의 표준 도입과 제휴 확대 계획을 다뤘다.",
+   "occurred_at": "2026-12-17",
+   "reported_at": "2026-12-17",
+   "recorded_at": null,
+   "occurred_on": "2026-12-17",
+   "reported_on": "2026-12-17",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "6a6364db4ea235c5bbf19dcb",
+   "sources": [
+    {
+     "title": "피클, 글로벌 AI 표준 기반 제휴 시동…대한항공·CU·카카오 유력",
+     "url": "https://www.etnews.com/20261217000287",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-17T14:32+09:00"
+    }
+   ],
+   "text": "전자신문은 참여사별 지원 업무와 적용 일정을 다뤘다.",
+   "occurred_at": "2026-12-17T13:32:00+09:00",
+   "reported_at": "2026-12-17T14:32:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-17",
+   "reported_on": "2026-12-17",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "e51146d7b4f3550b4e501031",
+   "sources": [
+    {
+     "title": "카카오뱅크·한화손보 등 메타 AI에이전트 출입 인증 '포피' 합류",
+     "url": "https://zdnet.co.kr/view/?no=20261217153829",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-17T17:11+09:00"
+    }
+   ],
+   "text": "피클의 포피 도입 계획과 직접 관련 없는 별도 보도다.",
+   "occurred_at": "2026-12-17T16:11:00+09:00",
+   "reported_at": "2026-12-17T17:11:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-17",
+   "reported_on": "2026-12-17",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@danifesto 원문(X)",
+   "url": "https://x.com/danifesto/status/2133398755164713167",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-17T12:07+09:00"
+  },
+  {
+   "title": "AI 비서 '피클', 예약·주문 연동 기반 넓힌다…개방형 표준 도입",
+   "url": "https://zdnet.co.kr/view/?no=20261217155614",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T03:10+09:00"
+  },
+  {
+   "title": "고객 대신 AI가 기업에 접속한다…대한항공·LGU+·카카오뱅크 등 표준화 동참",
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=243754",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T14:52+09:00"
+  },
+  {
+   "title": "대한항공·카카오뱅크·LG유플러스, 시에라·메타 주도 'AI 에이전트 표준' 설계 참여",
+   "url": "https://www.coxnews.co.kr/news/articleView.html?idxno=7400",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T04:49+09:00"
+  },
+  {
+   "title": "시에라: 피클의 포피 합류 및 공통 식별 방식 도입 계획",
+   "url": "https://sierra.ai/blog/pickle-joins-poppy",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-16"
+  },
+  {
+   "title": "Personal Agent Protocol 공식 규격 안내",
+   "url": "https://personalagentprotocol.org/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "시에라: 국내 기업 20여 곳의 포피 설계 파트너 합류",
+   "url": "https://sierra.ai/es/blog/poppy-in-korea",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-17"
+  },
+  {
+   "title": "카카오뱅크·한화손보 등 메타 AI에이전트 출입 인증 '포피' 합류",
+   "url": "https://zdnet.co.kr/view/?no=20261217153829",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T17:11+09:00"
+  },
+  {
+   "title": "피클, 글로벌 AI 표준 기반 제휴 시동…대한항공·CU·카카오 유력",
+   "url": "https://www.etnews.com/20261217000287",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T14:32+09:00"
+  },
+  {
+   "title": "트립스토어, 시에라·메타 주도 AI 표준 '포피' 국내 설계 파트너 합류",
+   "url": "https://www.ittimes.com/news/articleView.html?idxno=88556",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-18T11:47+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "사실",
+  "line": "피클의 포피 전자서명 기반 공통 식별 방식 우선 도입 계획과 국내 기업 20여 곳의 설계 파트너 합류 발표는 확인됐으며, 참여사별 예약·주문 상용 연동과 적용 일정은 미확인이다.",
+  "at": "2026-12-19T04:18+09:00"
+ },
+ "say": {
+  "ok": [
+   "시에라와 피클은 기업이 요청 발신 에이전트를 확인할 수 있도록 피클이 포피의 전자서명 기반 공통 식별 방식을 우선 도입할 계획이라고 밝혔다.",
+   "시에라는 대한항공·BGF리테일·LG유플러스·카카오뱅크 등 국내 기업 20여 곳이 포피 설계 파트너로 합류한다고 발표했다."
+  ],
+  "not_yet": [
+   "국내 설계 파트너 20여 곳 모두가 피클과 상용 연동을 시작했다.",
+   "피클에서 포피를 통한 특정 참여사의 예약·주문·결제를 이용할 수 있거나 출시일이 확정됐다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "시에라의 규격 발표와 피클 도입 계획은 공식 확인됐고, 트립스토어는 피클 연동 완료를 밝혔지만 실제 예약 지원 범위는 공개되지 않았다.",
+  "scenarios": [],
+  "watch_points": [
+   "피클 앱 공지의 적용 버전, 개시일, 대상 업무",
+   "참여사 문서에 공개되는 허용 업무와 인증 방식",
+   "트립스토어 연동의 예약 조회·신청·변경 지원 범위"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "피클과 트립스토어 공지에서 연동 이용 시점과 예약 지원 범위를 확인한다."
+   },
+   {
+    "date": null,
+    "what": "대한항공·BGF리테일·LG유플러스·카카오뱅크 공지에서 연동 일정을 확인한다."
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "보안 담당",
+  "기업 의사결정자"
+ ],
+ "origin_account": "danifesto"
+}

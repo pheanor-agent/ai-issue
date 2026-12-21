@@ -1,0 +1,472 @@
+{
+ "id": "20261216-google-ai-in-science-early-insights",
+ "title": "구글·딥마인드·MIT FutureTech, AI in Science 실증 연구 결과 공개",
+ "domain": "ai",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-16T00:01+09:00",
+ "updated_at": "2026-12-21T06:32+09:00",
+ "last_new_info_at": "2026-12-20T06:01+09:00",
+ "next_check_at": "2026-12-22T06:32+09:00",
+ "conclusion": "구글 딥마인드는 Gemini 4와 Antigravity를 활용한 3차원 수동 양자 메모리의 이론적 증명, 단백질 예측 개선, 효소 800개 이상 설계·검증, 시뮬레이션 엔진 10개 중 9개의 속도 개선을 발표했고 구글은 과학자 수천 명에게 최고 사용량 등급을 무료 제공했다고 밝혔지만, 개별 사례를 넘어 과학 연구 전반이 빨라졌는지는 확인되지 않았다.",
+ "cautions": [
+  "주 8시간 절약과 약 3분의 2의 응답은 구글·구글 딥마인드·MIT FutureTech의 별도 활용 실태 조사에서 나온 자기보고 수치다. 연구 성과가 실제로 얼마나 빨라졌는지를 직접 측정한 수치는 확인되지 않았다.",
+  "3차원 수동 양자 메모리 성과는 이론적 증명에 관한 발표다. The Next Web이 11월에 보도한 핵융합 계산 비용 11.8배 절감은 별도의 양자 알고리즘 사례다.",
+  "단백질 예측 개선은 CASP17의 어려운 표적에 관한 발표이며, TM 점수 0.66에서 0.84라는 수치를 CASP17 전체에 적용할 근거는 확인되지 않았다.",
+  "효소 800개 이상은 여러 반응에 걸친 설계·검증 수치다. 루비스코 연구는 초기 단계이며 작물 수확량 개선은 확인되지 않았다.",
+  "코드 패치 62건이 유지관리자 검토 후 수용됐지만, 배포된 버전과 환경별 속도 개선 폭은 확인되지 않았다.",
+  "과학자 수천 명에게 제공된 무료 최고 사용량 등급은 Antigravity 내 Gemini에 적용된다. 대기 명단 등록 후 접근권을 받는 조건과 제공 기간은 확인되지 않았다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "global",
+   "industry"
+  ],
+  "note": "구글의 무료 시범 제공은 지원 대상 연구자의 도구 접근 비용을 낮추며, 수용된 패치는 적용 버전에 따라 오픈소스 시뮬레이션 도구 이용자에게 영향을 줄 수 있다."
+ },
+ "claims": [
+  {
+   "text": "AI를 사용하는 과학자 5명 중 4명 가까이가 시간 절약 효과를 보고하며 평균 주 8시간을 절약하고 대부분을 연구에 재투자한다고 답했다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "구글·구글 딥마인드·MIT FutureTech의 공식 조사 발표가 해당 수치를 제시했다. 전체 설문에는 현역 과학자 1,600명 이상이 참여했고, 주 8시간은 AI 사용자의 자기보고 평균이다.",
+   "upgrade_condition": "독립 표본에서 실제 업무 시간을 측정하면 절약 규모를 추가로 뒷받침할 수 있다."
+  },
+  {
+   "text": "AI 사용 과학자의 3분의 2가 이전에는 실현 불가능하다고 여겼던 연구 질문을 이제 추구할 수 있다고 답했다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "구글의 공동 조사 발표는 응답자 약 3분의 2가 이전에 다루기 어려웠던 질문을 추구할 수 있다고 답했다고 전했다. 이 수치는 응답자가 인식한 연구 가능성을 나타낸다.",
+   "upgrade_condition": "공식 조사 결과로 최고 등급이다. 후속 연구에서 해당 질문이 실제 과제로 이어졌는지 추적하면 효과 범위를 구체화할 수 있다."
+  },
+  {
+   "text": "구글 Antigravity 과학 워크플로우의 약 12%가 AlphaFold 같은 전문 도구를 함께 언급하며 범용 에이전트와 도메인 특화 도구의 병용이 나타나고 있다.",
+   "grade": "A",
+   "stage": "소문",
+   "core": false,
+   "basis": "구글 공식 블로그가 Antigravity 워크플로우 18만 5천 건 분석 결과로 발표",
+   "upgrade_condition": "해당 없음(공식 발표)"
+  },
+  {
+   "text": "Google DeepMind는 Gemini 4 모델과 Google Antigravity를 활용해 3차원 수동 양자 메모리의 가능성을 보였다고 밝혔다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "구글 딥마인드의 공식 블로그는 형식 검증을 거친 양자 증명을 소개했고, 발표를 알린 X 게시물은 증명이 다룬 대상을 3차원 수동 양자 메모리로 명시했다. 발표에서 제시한 성과는 이론적 가능성에 관한 것이다.",
+   "upgrade_condition": "증명 원문과 형식 검증 자료를 공개하면 적용 가정을 독립적으로 검토할 수 있다."
+  },
+  {
+   "text": "Google DeepMind는 Gemini가 AlphaFold 3를 지원해 희귀하거나 빠르게 진화하는 단백질의 예측 정확도를 높였으며 CASP17의 어려운 표적에서 성능을 개선했다고 밝혔다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "구글 딥마인드는 공식 블로그에서 단백질 구조 예측 개선을 소개했고, X 게시물에서 AlphaFold 3와 CASP17의 어려운 표적을 명시했다. explainx.ai는 구조 유사도 지표인 TM 점수가 0.66에서 0.84로 올랐다고 전했으나 이 수치의 평가 대상과 집계 범위는 확인되지 않았다.",
+   "upgrade_condition": "당사자 발표로 최고 등급이다. CASP17 표적별 점수와 AlphaFold 3 단독 비교 결과가 공개되면 개선 폭을 구체화할 수 있다."
+  },
+  {
+   "text": "Google DeepMind는 여러 복잡한 반응을 위해 800개가 넘는 효소를 설계·검증했다고 밝혔다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "구글 딥마인드의 공식 블로그는 실험실 효소 설계 사례를 소개했고, X 게시물은 800개 이상이라는 수치와 플라스틱 첨가제 분해 사례를 제시했다. 탄소 고정에 관여하는 루비스코 작업은 초기 단계로 설명했다.",
+   "upgrade_condition": "당사자 발표로 최고 등급이다. 반응별 검증 기준과 결과가 공개되면 800개 이상이라는 수치가 포괄하는 범위를 확인할 수 있다."
+  },
+  {
+   "text": "Google DeepMind는 인용이 많은 오픈소스 시뮬레이션 엔진 10개 중 9개에서 속도 개선을 찾았고, 62개 코드 패치가 유지관리자 검토 후 수용됐다고 밝혔다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "구글 딥마인드의 공식 블로그는 오픈소스 시뮬레이터 개선을 소개했다. X 게시물에 따르면 10개 중 9개는 속도 개선을 찾은 엔진 수이고, 62건은 8개 핵심 패키지 계열에서 유지관리자 검토를 통과한 패치 수다.",
+   "upgrade_condition": "당사자 발표로 최고 등급이다. 저장소의 수용 기록과 릴리스별 벤치마크가 공개되면 반영 버전과 개선 폭을 확인할 수 있다."
+  },
+  {
+   "text": "Google은 전 세계 수천 명의 과학자에게 Google Antigravity에서 Gemini 모델의 최고 사용량 등급을 무료 제공했다고 밝혔다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "구글 공식 블로그는 무료 시범 사업의 신청 대기 명단을 안내했고, X 게시물은 이미 최고 사용량 등급을 받은 인원이 수천 명이라고 밝혔다. 추가 신청자는 대기 명단에 등록할 수 있다.",
+   "upgrade_condition": "당사자 발표로 최고 등급이다. 프로그램 약관과 운영 현황이 공개되면 제공 기간, 사용량 한도, 참가 자격을 확인할 수 있다."
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-17T04:17+09:00",
+   "region": "global",
+   "main_view": "해외 매체들이 설문 규모와 절약 효과 수치를 그대로 인용하며 조사 결과를 전했다.",
+   "counter_view": "일부에서 절약 시간이 검증에 소모된다는 점을 짚며 효과 해석에 신중한 태도를 보였다."
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "9c4bdb4bbb986fb7cf408315",
+   "sources": [
+    {
+     "title": "AI Is Accelerating Scientific Inquiry, Google Study Finds",
+     "url": "https://www.hpcwire.com/aiwire/2026/10/14/ai-is-accelerating-scientific-inquiry-google-study-finds/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-10-14T16:01+09:00"
+    }
+   ],
+   "text": "HPCwire는 10월 14일 AI 사용 과학자의 생산성 증가를 다뤘다.",
+   "occurred_at": "2026-10-14",
+   "reported_at": "2026-10-14T16:01:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-10-14",
+   "reported_on": "2026-10-14",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "4eb8960a001f0f338c871167",
+   "sources": [
+    {
+     "title": "New research shows how scientists are using Google AI to advance discovery",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-15T00:00+09:00"
+    }
+   ],
+   "text": "공동 조사 발표의 한국시간 기록을 2026-12-16T00:00:00+09:00으로 정정한다.",
+   "occurred_at": "2026-12-15",
+   "reported_at": "2026-12-15T00:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false,
+   "corrected_at": "2026-12-20T06:01+09:00"
+  },
+  {
+   "event_key": "6199ed828bff674062174a4e",
+   "sources": [
+    {
+     "title": "과학자 4명 중 3명이 AI로 주당 8시간 절약, 구글 신규 조사",
+     "url": "https://www.digitalfocus.news/news/articleView.html?idxno=26380",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T10:04+09:00"
+    }
+   ],
+   "text": "디지털포커스가 AI 사용 과학자 약 80%의 시간 절약 응답을 보도했으며 조사 수치의 독립 검증은 남았다.",
+   "occurred_at": "2026-12-15",
+   "reported_at": "2026-12-17T12:51:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-17",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "f58b34db1bb94418fc2e9a0f",
+   "sources": [
+    {
+     "title": "New research shows how scientists are using Google AI to advance discovery",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-15T00:00+09:00"
+    }
+   ],
+   "text": "공동 조사 블로그의 한국시간 기록은 2026-12-16T00:00:00+09:00이다. 구글 블로그 본문에는 12월 15일로 표시된다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T00:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false,
+   "corrected_at": "2026-12-20T06:01+09:00"
+  },
+  {
+   "event_key": "a93309742e5d8a66d4819151",
+   "sources": [
+    {
+     "title": "How Gemini 4 is helping scientists accelerate their research",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-16T02:30+09:00"
+    },
+    {
+     "title": "Google DeepMind Details Gemini 4 Science Case Studies in Antigravity",
+     "url": "https://letsdatascience.com/news/google-deepmind-details-gemini-4-science-case-studies-in-ant-3510c27e",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T06:00+09:00"
+    }
+   ],
+   "text": "구글 딥마인드가 Gemini 4와 Antigravity를 활용한 양자 메모리 증명, 단백질 예측, 효소 설계, 시뮬레이션 개선 사례와 무료 시범 사업을 공개했다.",
+   "occurred_at": "2026-12-15T18:53:00+09:00",
+   "reported_at": "2026-12-15T06:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "35d788a588a7d6bf055ef1f1",
+   "sources": [
+    {
+     "title": "Google and MIT FutureTech Survey Over 1,600 Researchers - Brief IA",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNEtjcWdnUUZmSmhLSzBpdUI4Y2l4Tk10bG1GQk5ldWhtVmxLVlFOUDdITlltazcwR3RwdmxfUG5DM1QwMmMxbWxNcE1MYkVCYlExUVVQWmtiT2F1SW9qY1MtenRYbjl1RUpSUHV0NWJjQm5ReU1GM2d0UkNXRFI0OWJYLXNaOVBJZFlHZ2l4Uzk5WWc?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T00:17+09:00"
+    }
+   ],
+   "text": "Brief IA가 구글과 MIT FutureTech의 1,600명 이상 연구자 설문을 재보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16T00:17:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "0722615df70f8acb04600fda",
+   "sources": [
+    {
+     "title": "Google-Led Study Reports AI Time Savings and Verification Bottlenecks - Unite.AI",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORlNFeVpCeVRhbkJTN1VuMkY4ejhpaWh5WDZBSF92Wk1OWVpsQldnS05wTUQyUEo1d2JtUkFzalZnaUVFUzZmSG9yRXBNYzdlNUF3NXBxZHZqQ1hDZ3N1VEJsRXdCVTlBQjVNNkFKWDFsTlRJLVNkNUlFSWZEQkRYQWdjZUdoelg5aWFacjJkRjJaNVkyWWc?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T00:25+09:00"
+    },
+    {
+     "title": "Google says AI saves scientists 8 hours a week, but checking cuts into it - MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1VhUDF3eW5MNjBWajJ0OUpZNUFvMnNGeHlxa0RaUHpzLTZTRVh0RWExUjhoOWdYMVBQZ3hseGMwUWFIX2dTVHR0WHBNX3pCNE9HQTh5QVlEeGZ0ZS1aWXl6OWxtWlFjdmx4bWh2ODlsSjZLVDZncjA5dUgxRzZVWmxpNElLdFlzNXJMRERjWkhheEV1dWlFMA?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T01:18+09:00"
+    }
+   ],
+   "text": "Unite.AI와 MLQ.ai가 구글 조사를 재보도하며 절약 시간의 상당 부분이 결과 검증에 소모된다는 점을 짚었다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16T00:25:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "d7140907589d7547a764ae58",
+   "sources": [
+    {
+     "title": "@pushmeet 원문(X)",
+     "url": "https://x.com/pushmeet/status/2132895599561519135",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-16T02:48+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(@pushmeet): 구글 딥마인드는 수천 명의 과학자에게 최고 사용량 등급을 무료 제공한다고 밝혔다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16T02:48:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "19aae3e48f5ca752edd409d3",
+   "sources": [
+    {
+     "title": "@pushmeet 원문(X)",
+     "url": "https://x.com/pushmeet/status/2132895599561519135",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-16T02:48+09:00"
+    }
+   ],
+   "text": "발표를 알린 X 게시물은 전 세계 과학자 수천 명이 이미 Antigravity에서 Gemini 최고 사용량 등급을 무료로 받았다고 밝혔다.",
+   "occurred_at": "2026-12-16T02:48:00+09:00",
+   "reported_at": "2026-12-16T02:48:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-16",
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "0b7746435811835b8e299cd7",
+   "sources": [
+    {
+     "title": "Scientists using AI report saving eight hours a week, Google says - jeu.video",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRnJJS0U4OU1aVXdNVWJ1bzUwWVRPZld2dFljc2pDVGZKUVFwYWVxQ2ZIT3NscGpqNWpDb3NWemNnZ1pJQVY5ejY1b1l4WHBwOHNrTDctRGRSazRjbWViTm82MTFHMjJFZlpDU0o3V2dXQkhQVDA3Nlh6MTV4bEJPVg?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T21:50+09:00"
+    }
+   ],
+   "text": "프랑스 매체 jeu.video가 과학자의 주 8시간 절약 수치를 인용해 구글 조사를 재보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16T21:50:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "New research shows how scientists are using Google AI to advance discovery",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-15T00:00+09:00"
+  },
+  {
+   "title": "Google-Led Study Reports AI Time Savings and Verification Bottlenecks - Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORlNFeVpCeVRhbkJTN1VuMkY4ejhpaWh5WDZBSF92Wk1OWVpsQldnS05wTUQyUEo1d2JtUkFzalZnaUVFUzZmSG9yRXBNYzdlNUF3NXBxZHZqQ1hDZ3N1VEJsRXdCVTlBQjVNNkFKWDFsTlRJLVNkNUlFSWZEQkRYQWdjZUdoelg5aWFacjJkRjJaNVkyWWc?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T00:25+09:00"
+  },
+  {
+   "title": "Google says AI saves scientists 8 hours a week, but checking cuts into it - MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1VhUDF3eW5MNjBWajJ0OUpZNUFvMnNGeHlxa0RaUHpzLTZTRVh0RWExUjhoOWdYMVBQZ3hseGMwUWFIX2dTVHR0WHBNX3pCNE9HQTh5QVlEeGZ0ZS1aWXl6OWxtWlFjdmx4bWh2ODlsSjZLVDZncjA5dUgxRzZVWmxpNElLdFlzNXJMRERjWkhheEV1dWlFMA?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T01:18+09:00"
+  },
+  {
+   "title": "How scientists really use AI, according to new data - blog.google",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVVAxbW5PY29IajZMWWp5VS1GWG9qWmFmb2FfdFZqSzM4ekJuNGx0MG5URmxkNnVyQkNNaXpYZFFKYnFIbEFnaHZEMDJGYjc2YTcxWl85ZlRqdjBla3o5UE9CN0h3alM4enJISG9uLTF6dkZYdjBHMjhwdGRwbUEtQVF6UHJfUFZLMEZHa2NiSQ?oc=5",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-16T00:21+09:00"
+  },
+  {
+   "title": "Google-Led Study Reports AI Time Savings and Verification Bottlenecks",
+   "url": "https://www.unite.ai/google-led-study-reports-ai-time-savings-and-verification-bottlenecks/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T16:25+09:00"
+  },
+  {
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-16T02:30+09:00"
+  },
+  {
+   "title": "Scientists using AI report saving eight hours a week, Google says - jeu.video",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRnJJS0U4OU1aVXdNVWJ1bzUwWVRPZld2dFljc2pDVGZKUVFwYWVxQ2ZIT3NscGpqNWpDb3NWemNnZ1pJQVY5ejY1b1l4WHBwOHNrTDctRGRSazRjbWViTm82MTFHMjJFZlpDU0o3V2dXQkhQVDA3Nlh6MTV4bEJPVg?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T21:50+09:00"
+  },
+  {
+   "title": "Google and MIT FutureTech Survey Over 1,600 Researchers - Brief IA",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNEtjcWdnUUZmSmhLSzBpdUI4Y2l4Tk10bG1GQk5ldWhtVmxLVlFOUDdITlltazcwR3RwdmxfUG5DM1QwMmMxbWxNcE1MYkVCYlExUVVQWmtiT2F1SW9qY1MtenRYbjl1RUpSUHV0NWJjQm5ReU1GM2d0UkNXRFI0OWJYLXNaOVBJZFlHZ2l4Uzk5WWc?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T00:17+09:00"
+  },
+  {
+   "title": "AI Is Accelerating Scientific Inquiry, Google Study Finds",
+   "url": "https://www.hpcwire.com/aiwire/2026/10/14/ai-is-accelerating-scientific-inquiry-google-study-finds/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-10-14T16:01+09:00"
+  },
+  {
+   "title": "과학자 4명 중 3명이 AI로 주당 8시간 절약, 구글 신규 조사",
+   "url": "https://www.digitalfocus.news/news/articleView.html?idxno=26380",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T10:04+09:00"
+  },
+  {
+   "title": "Scientists say AI puts once-impractical research within reach. Cue the fact-checking. - Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBuVG1SMmZBSW94alp6cGRiNFJoUk44cHZIQlBoRW1QTzg2VWJnbzVnZWJCS1VGcnlhbVFnUDdkSzFQUQ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T15:17+09:00"
+  },
+  {
+   "title": "Google DeepMind Details Gemini 4 Science Case Studies in Antigravity",
+   "url": "https://letsdatascience.com/news/google-deepmind-details-gemini-4-science-case-studies-in-ant-3510c27e",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T06:00+09:00"
+  },
+  {
+   "title": "@pushmeet 원문(X)",
+   "url": "https://x.com/pushmeet/status/2132895599561519135",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-16T02:48+09:00"
+  },
+  {
+   "title": "Gemini 4 Science Report: AlphaFold 3 TM-score 0.66 to 0.84 - explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0tNcFZKLTdiWDA5MWs4a0VRYzZjdExmUFQ3U2w5ODk5dEh6M1JBZXpDUGZkUDFVQjNSbWdXTUZtdmROOHRLYkdMRkxDWHI5TW5vb09nTUx6N01xc1VVemY3eXVDR1NKaUl6WTlUbW4wdEFadUlhSm1PaERrMlBIV0dZV2xTVy1pOVRnVEhmcUZTVExid0dHWXJod21XRENxNkRRMm40SWdpMTFaQ1dDQw?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T09:00+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "사실",
+  "line": "Gemini 4 연구 사례 공개는 구글 딥마인드 공식 블로그로 확인되며, 과학 연구 전반의 가속은 입증 여부가 확인되지 않았다.",
+  "at": "2026-12-20T06:01+09:00"
+ },
+ "say": {
+  "ok": [
+   "구글 딥마인드는 Gemini 4와 Antigravity를 활용한 양자 메모리 증명, 단백질 예측, 효소 설계, 오픈소스 시뮬레이션 개선 사례를 공개했다.",
+   "구글 측은 전 세계 과학자 수천 명에게 Antigravity 내 Gemini 최고 사용량 등급을 무료 제공했다고 밝혔고, 공식 블로그는 시범 사업 대기 명단을 안내했다."
+  ],
+  "not_yet": [
+   "AI 도입으로 과학 연구 전반의 발전 속도가 급격히 높아졌다는 단정",
+   "3차원 수동 양자 메모리가 실험 장치로 구현됐거나 신청한 과학자 모두에게 최고 사용량 등급이 제공된다는 단정"
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "구글이 연구 사례와 무료 시범 사업 대기 명단을 공식 공개했고 오픈소스 유지관리자가 패치를 수용했다고 밝혀 연구 현장에 적용될 경로가 있다. 실제 활용 범위는 참여 조건과 도구별 성능 개선의 재현성에 달려 있다.",
+  "scenarios": [],
+  "watch_points": [
+   "구글의 Antigravity for Science 대기 명단에서 추가 초대가 시작되는지와 무료 등급의 적용 기간",
+   "CASP17 공개 결과에서 어려운 표적의 Gemini 보조 성능과 AlphaFold 3 단독 성능을 비교할 수 있는지",
+   "시뮬레이션 도구 유지관리자가 수용된 패치를 어느 릴리스에 포함하는지"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "구글의 다음 Antigravity for Science 안내에서 추가 초대 일정, 지원 자격, 무료 등급의 사용량 한도 확인"
+   },
+   {
+    "date": null,
+    "what": "CASP17 결과나 후속 논문 공개 시 표적별 성능과 AlphaFold 3 단독 기준선 확인"
+   },
+   {
+    "date": null,
+    "what": "관련 오픈소스 도구의 다음 릴리스에서 패치 반영 범위와 재현 가능한 벤치마크 확인"
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "연구자"
+ ]
+}

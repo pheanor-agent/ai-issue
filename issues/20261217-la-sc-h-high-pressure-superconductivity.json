@@ -1,0 +1,147 @@
+{
+ "id": "20261217-la-sc-h-high-pressure-superconductivity",
+ "title": "고압 란타넘·스칸듐 수소화물의 초전도 전이 보고",
+ "domain": "science",
+ "status": "paused",
+ "first_seen_at": "2026-12-17T22:22+09:00",
+ "updated_at": "2026-12-20T11:02+09:00",
+ "last_new_info_at": "2026-12-17T22:22+09:00",
+ "next_check_at": null,
+ "conclusion": "Nature의 주 논문은 187–272 GPa에서 270 K를 넘는 온도에서 저항 감소가 시작되고 무저항이 관측된 최고 온도는 약 236 K였다고 보고했다.",
+ "cautions": [
+  "270 K를 넘는 수치는 주 논문에서 저항이 감소하기 시작한 온도다. 약 236 K는 무저항이 기록된 최고 온도이며 187–272 GPa 전 구간에서 같은 무저항 온도가 관측됐다고 해석할 수 없다.",
+  "가열 시 287 K 무저항은 195–268 GPa를 사용한 별도 논문의 결과다. 주 논문의 수치와 합치거나 냉각 시 262 K라는 값을 생략하면 실험 조건이 달라진다.",
+  "한 연구팀은 시료 불균일성과 내부 압력 구배가 여러 단계의 저항 감소를 설명할 수 있다고 지적했다. 실험 간 전이 온도를 비교할 때 시료 상태와 냉각·가열 경로가 중요하다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "global"
+  ],
+  "note": "고압 수소화물을 연구하는 팀에 후속 실험의 기준이 되는 결과다. 직접적인 영향은 초고압 실험 연구에 집중된다."
+ },
+ "claims": [
+  {
+   "text": "Nature 논문은 고압의 란타넘·스칸듐·수소 삼원계에서 약 270 K에 초전도 전이가 시작된다는 증거를 제시했다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "Nature 논문은 187–272 GPa에서 저항 감소가 270 K를 넘는 온도에서 시작됐고, 무저항이 관측된 최고 온도는 약 236 K였다고 보고했다.",
+   "upgrade_condition": "같은 조성과 압력 조건에서 독립 연구팀이 전이 시작과 무저항을 각각 재현하는지 확인한다."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "054e8b1cd4233cba9620d998",
+   "sources": [
+    {
+     "title": "Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H",
+     "url": "https://www.nature.com/articles/s41586-026-11437-z",
+     "kind": "paper",
+     "tier": "primary",
+     "published_at": "2026-12-16"
+    },
+    {
+     "title": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H",
+     "url": "https://www.nature.com/articles/s41586-026-11438-y",
+     "kind": "paper",
+     "tier": "primary",
+     "published_at": "2026-12-16"
+    },
+    {
+     "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
+     "url": "https://www.nature.com/articles/s41586-026-11367-w",
+     "kind": "paper",
+     "tier": "primary",
+     "published_at": "2026-12-16"
+    }
+   ],
+   "text": "Nature가 고압 La–Sc–H의 초전도 증거를 다룬 논문 세 편을 같은 날 공개했다. 주 논문은 187–272 GPa에서 270 K를 넘는 전이 시작과 최고 약 236 K의 무저항을 보고했다.",
+   "occurred_at": "2026-12-16",
+   "reported_at": "2026-12-16",
+   "recorded_at": null,
+   "occurred_on": "2026-12-16",
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@Nature 원문(X)",
+   "url": "https://x.com/Nature/status/2133265655545688217",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-17T03:19+09:00"
+  },
+  {
+   "title": "Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H",
+   "url": "https://www.nature.com/articles/s41586-026-11437-z",
+   "kind": "paper",
+   "tier": "primary",
+   "published_at": "2026-12-16"
+  },
+  {
+   "title": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H",
+   "url": "https://www.nature.com/articles/s41586-026-11438-y",
+   "kind": "paper",
+   "tier": "primary",
+   "published_at": "2026-12-16"
+  },
+  {
+   "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H",
+   "url": "https://www.nature.com/articles/s41586-026-11367-w",
+   "kind": "paper",
+   "tier": "primary",
+   "published_at": "2026-12-16"
+  },
+  {
+   "title": "'꿈의 물질' 상온 초전도체 문턱 넘었다…영하 3도서 구현",
+   "url": "https://www.hani.co.kr/arti/science/science_general/1292419.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T13:12+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "사실",
+  "line": "Nature 논문은 187–272 GPa에서 저항 감소가 270 K를 넘는 온도에서 시작됐고, 무저항이 관측된 최고 온도는 약 236 K였다고 보고했다.",
+  "at": "2026-12-17T22:24+09:00"
+ },
+ "say": {
+  "ok": [
+   "Nature에 실린 주 논문에 따르면 La–Sc–H 실험은 187–272 GPa에서 수행됐고, 저항 감소는 270 K를 넘는 온도에서 시작됐으며 무저항이 관측된 최고 온도는 약 236 K였다.",
+   "Nature는 같은 날 다른 실험 조건을 사용한 La–Sc–H 논문 두 편도 게재했다."
+  ],
+  "not_yet": [
+   "주 논문이 270 K에서 무저항을 달성했다는 주장",
+   "세 논문이 동일한 초전도상을 같은 조건에서 재현했거나 상압에서도 무저항을 달성했다는 주장"
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "Nature 논문 세 편이 고압 La–Sc–H 계열에서 270 K 부근 또는 그 이상의 전이 시작을 보고해 후속 재현 연구로 이어질 근거가 충분하다. 무저항 온도와 열 이력이 실험마다 달라, 비슷한 온도에서 전이가 시작됐다는 사실만으로 같은 초전도상이 재현됐다고 판단하기는 어렵다.",
+  "scenarios": [],
+  "watch_points": [
+   "원 논문에 참여하지 않은 연구팀이 187–272 GPa에서 전이 시작 온도와 무저항 온도를 각각 재현하는지",
+   "감압 과정에서 어떤 압력까지 무저항이 유지되는지와 그때의 온도",
+   "후속 연구가 냉각과 가열 결과를 따로 공개하고 자기장 반응이나 자기 차폐를 함께 측정하는지"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "동일 조성 및 압력 조건의 독립 재현 논문이나 사전공개 원고가 올라오는지 확인"
+   },
+   {
+    "date": null,
+    "what": "187 GPa 미만에서 무저항을 측정한 후속 연구와 압력별 저항 곡선이 공개되는지 확인"
+   }
+  ]
+ },
+ "affects": [
+  "연구자"
+ ],
+ "origin_account": "Nature"
+}

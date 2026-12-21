@@ -1,0 +1,93 @@
+{
+ "id": "20261218-feng-ji-ai-sleep-discussion",
+ "title": "펑지의 AI 사용 소감과 중국의 ‘대수면 이론’ 논의",
+ "domain": "ai",
+ "status": "paused",
+ "first_seen_at": "2026-12-18T07:30+09:00",
+ "updated_at": "2026-12-18T22:33+09:00",
+ "last_new_info_at": "2026-12-18T07:30+09:00",
+ "next_check_at": null,
+ "conclusion": "게임 사이언스 창업자 펑지는 GPT-6.3 Astra 실험을 소개하며 AI로 아낀 시간을 휴식과 일상에 쓰자고 제안했다. 이용자들은 이를 ‘대수면 이론’으로 요약했다. ‘잠만 자며 기다리면 문제가 풀린다’는 소셜미디어의 해석이다. 펑지의 발언은 AI 과열과 기술 학습에 관한 개인 견해이며 예측을 검증한 연구 결과는 아니다.",
+ "cautions": [
+  "36Kr가 인용한 12월 12일 웨이보 글과 댓글을 근거로 삼았다."
+ ],
+ "impact": {
+  "level": "low",
+  "scope": [
+   "industry"
+  ],
+  "note": "‘잠만 자며 기다리면 문제가 풀린다’는 소셜미디어의 해석이다. 펑지의 발언은 AI 과열과 기술 학습에 관한 개인 견해이며 예측을 검증한 연구 결과는 아니다."
+ },
+ "claims": [
+  {
+   "text": "게임 사이언스 창업자 펑지는 GPT-6.3 Astra 실험을 소개하며 AI로 아낀 시간을 휴식과 일상에 쓰자고 제안했다. 이용자들은 이를 ‘대수면 이론’으로 요약했다.",
+   "grade": "C",
+   "stage": "보도",
+   "core": true,
+   "basis": "‘잠만 자며 기다리면 문제가 풀린다’는 소셜미디어의 해석이다. 펑지의 발언은 AI 과열과 기술 학습에 관한 개인 견해이며 예측을 검증한 연구 결과는 아니다.",
+   "upgrade_condition": "원자료와 독립 검증 결과가 나오면 판단 범위를 갱신한다."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "3e902c5aff8f051b25a85503",
+   "sources": [
+    {
+     "title": "등록 X 게시물",
+     "url": "https://x.com/FOMO_King_x/status/2133425600383906143",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-17T13:54+09:00"
+    },
+    {
+     "title": "36Kr가 인용한 펑지 발언과 댓글",
+     "url": "https://eu.36kr.com/zh/p/4115914283910916",
+     "kind": "news",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "게임 사이언스 창업자 펑지는 GPT-6.3 Astra 실험을 소개하며 AI로 아낀 시간을 휴식과 일상에 쓰자고 제안했다. 이용자들은 이를 ‘대수면 이론’으로 요약했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-17T13:54:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-17",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "등록 X 게시물",
+   "url": "https://x.com/FOMO_King_x/status/2133425600383906143",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-17T13:54+09:00"
+  },
+  {
+   "title": "36Kr가 인용한 펑지 발언과 댓글",
+   "url": "https://eu.36kr.com/zh/p/4115914283910916",
+   "kind": "news",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "미확인",
+  "line": "‘잠만 자며 기다리면 문제가 풀린다’는 소셜미디어의 해석이다. 펑지의 발언은 AI 과열과 기술 학습에 관한 개인 견해이며 예측을 검증한 연구 결과는 아니다.",
+  "at": "2026-12-18T07:30+09:00"
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "‘잠만 자며 기다리면 문제가 풀린다’는 소셜미디어의 해석이다. 펑지의 발언은 AI 과열과 기술 학습에 관한 개인 견해이며 예측을 검증한 연구 결과는 아니다.",
+  "scenarios": [],
+  "watch_points": [
+   "원출처의 후속 설명과 독립 검증 또는 정정"
+  ],
+  "next_check": []
+ },
+ "origin_account": "FOMO_King_x"
+}

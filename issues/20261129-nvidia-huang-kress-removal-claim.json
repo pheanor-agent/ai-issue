@@ -1,0 +1,214 @@
+{
+ "id": "20261129-nvidia-huang-kress-removal-claim",
+ "title": "젠슨 황, NVIDIA CFO 콜레트 크레스 해임·퇴거 최후통첩 의혹",
+ "domain": "ai",
+ "status": "closed",
+ "first_seen_at": "2026-11-29T10:22+09:00",
+ "updated_at": "2026-11-29T10:22+09:00",
+ "last_new_info_at": "2026-11-29T10:22+09:00",
+ "next_check_at": null,
+ "conclusion": "황이 크레스 해임·퇴거를 요구했다는 주장은 X 게시물과 팩트체크에서만 나온다. 사임 발표와 임시 CEO 임명 보도만 확인된다.",
+ "cautions": [
+  "원문의 해임·퇴거·재산반환 주장은 나시오날레가 소개한 X 바이럴 게시물에 기반하며, NVIDIA 공식 발표나 독립 언론 교차 확인이 없다.",
+  "",
+  "야후 파이낸스의 크레스 사퇴 경고 주장과 예측시장의 황 복직 언급은 상충·미확인 자료이므로 사실로 채택하지 않았다.",
+  "일부 출처는 날짜가 '날짜 미상'이거나 소셜 게시물·예측시장 자료여서 신뢰도에 제한이 있다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [],
+  "note": "NVIDIA 거버넌스와 주가 충격은 요구 주장이 사실일 때 생긴다."
+ },
+ "claims": [
+  {
+   "text": "황이 CFO 크레스를 해임하고 다음 주 수요일까지 사무실을 비우라고 했다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "X 게시물을 인용한 팩트체크 기사가 있고 NVIDIA 공식 발표는 없다.",
+   "upgrade_condition": "NVIDIA 공식 성명이 나오면 공식으로 재평가"
+  },
+  {
+   "text": "콜레트 크레스는 공식 차량, 출입 카드 등 회사 재산을 반환하라는 요구를 받았다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "바이럴 주장에 재산 반환 요구가 포함되나 이를 확인한 공식·독립 검증이 없다.",
+   "upgrade_condition": "공식 문서에 반환 요구가 나오면 공식으로 재평가"
+  },
+  {
+   "text": "해임 배경에 내부 권력 투쟁과 크레스가 황의 리더십을 약화시키려 했다는 의혹이 있다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "나시오날레는 내부 불화를 언급했고 리더십 약화 의혹에 대한 독립 보도는 아직 없다.",
+   "upgrade_condition": "공식 발표나 독립 보도 2곳 이상으로 의혹이 확인되면 재평가"
+  },
+  {
+   "text": "황은 권력 투쟁이나 퇴진 요구가 NVIDIA 리더십 결정을 좌우하지 않을 것이라고 했다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "",
+   "upgrade_condition": "발언 원문 또는 독립 언론 2곳 이상 교차 보도가 확인되면 상향한다."
+  },
+  {
+   "text": "해임, 마감, 의혹, 인용 발언 각각에 대한 검증은 이루어지지 않았다.",
+   "grade": "C",
+   "stage": null,
+   "core": false,
+   "basis": "팩트체크는 이 주장이 X 게시물 기반이며 독립 확인이 없음을 보여준다.",
+   "upgrade_condition": "NVIDIA 공식 발표나 독립 보도로 확인되면 판정을 철회·수정한다."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "8bcd096cabcd2e589ed9c4bd",
+   "sources": [
+    {
+     "title": "Nvidia CEO Jensen Huang resigns, Colette Kress named interim By Investing.com",
+     "url": "https://www.investing.com/news/company-news/nvidia-ceo-jensen-huang-resigns-colette-kress-named-interim-93CH-5021973",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "NVIDIA won't reinstate Jensen Huang as CEO, Colette Kress confirms - VideoCardz.com",
+     "url": "https://videocardz.com/newz/nvidia-wont-reinstate-jensen-huang-as-ceo-colette-kress-confirms",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Jensen Huang resigns from NVIDIA (NVDA), Colette Kress appointed interim CEO | Shacknews",
+     "url": "https://www.shacknews.com/article/151340/jensen-huang-nvidia-nvda-resignation",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Jensen Huang resigns as Nvidia CEO; Colette Kress interim",
+     "url": "https://www.nacionale.com/en/articles/is-jensen-huang-still-nvidia-ceo-board-oust-report-kimberly-powell",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Jensen Huang Resigns, Leaving CFO Colette Kress to Run Nvidia",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-resigns-leaving-cfo-155030892.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "2026-11-12, NVIDIA가 황의 사임을 발표하고 크레스를 임시 CEO로 임명했다는 보도가 나왔다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "358185c08029db87cb95326a",
+   "sources": [
+    {
+     "title": "Fact Check: Did Jensen Huang fire Nvidia CFO Colette Kress and order her to vacate office?",
+     "url": "https://news.meaww.com/fact-check-did-jensen-huang-fire-nvidia-cfo-colette-kress-and-order-her-to-vacate-office",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "나시오날레에 따르면 2026-11-28 X에서 해임·퇴거 요구를 담은 게시물이 퍼지기 시작했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "6597a804e3e3a195a5477915",
+   "sources": [
+    {
+     "title": "@jimmieX07 원문(X)",
+     "url": "https://x.com/jimmieX07/status/2126715348854485101",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-11-29T01:30+09:00"
+    }
+   ],
+   "text": "미검증 보도에서 황이 CFO 크레스를 해임하고 수요일까지 사무실을 비우라는 주장이 제기됐다.",
+   "occurred_at": null,
+   "reported_at": "2026-11-29T01:30:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-11-29",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@jimmieX07 원문(X)",
+   "url": "https://x.com/jimmieX07/status/2126715348854485101",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-11-29T01:30+09:00"
+  },
+  {
+   "title": "Fact Check: Did Jensen Huang fire Nvidia CFO Colette Kress and order her to vacate office?",
+   "url": "https://news.meaww.com/fact-check-did-jensen-huang-fire-nvidia-cfo-colette-kress-and-order-her-to-vacate-office",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang resigns, Colette Kress named interim By Investing.com",
+   "url": "https://www.investing.com/news/company-news/nvidia-ceo-jensen-huang-resigns-colette-kress-named-interim-93CH-5021973",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "NVIDIA won't reinstate Jensen Huang as CEO, Colette Kress confirms - VideoCardz.com",
+   "url": "https://videocardz.com/newz/nvidia-wont-reinstate-jensen-huang-as-ceo-colette-kress-confirms",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Jensen Huang resigns from NVIDIA (NVDA), Colette Kress appointed interim CEO | Shacknews",
+   "url": "https://www.shacknews.com/article/151340/jensen-huang-nvidia-nvda-resignation",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Jensen Huang resigns as Nvidia CEO; Colette Kress interim",
+   "url": "https://www.nacionale.com/en/articles/is-jensen-huang-still-nvidia-ceo-board-oust-report-kimberly-powell",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Jensen Huang Resigns, Leaving CFO Colette Kress to Run Nvidia",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-resigns-leaving-cfo-155030892.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "미확인",
+  "line": "황이 크레스 해임·퇴거를 요구했다는 주장은 X 게시물과 팩트체크에서만 나온다. 사임 발표와 임시 CEO 임명 보도만 확인된다.",
+  "at": null
+ }
+}

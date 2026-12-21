@@ -1,0 +1,328 @@
+{
+ "id": "20261221-openai-voyager-announcement",
+ "title": "OpenAI Voyager 프로그램 발표",
+ "domain": "ai",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-21T23:16+09:00",
+ "updated_at": "2026-12-22T04:35+09:00",
+ "last_new_info_at": "2026-12-21T23:20+09:00",
+ "next_check_at": "2026-12-22T10:35+09:00",
+ "conclusion": "OpenAI는 일부 기업과 연구기관에 먼저 제공하는 GPT-Ada로 영화 제작 자료를 활용한 CRITTERZ 게임과 언리얼 엔진 오리지널 게임을 2주 동안 만들었다고 발표했으며, 일반적인 게임 제작에서 절감되는 시간과 비용은 확인되지 않았다.",
+ "cautions": [
+  "전달된 원문 기록에는 2026년 12월 18일이 작성일로 표시되며, OpenAI 본문에 표시된 게시일은 2026년 12월 21일이다. 게임 제작을 시작하고 마친 날짜는 확인되지 않았다.",
+  "2주는 OpenAI가 두 게임에 대해 밝힌 제작 기간이다. CRITTERZ에는 기존 영화 영상과 콘셉트 아트가 쓰였고, 제작 인력의 총 작업 시간과 비용, 기존 방식 대비 절감 폭은 공개된 설명에서 확인되지 않았다.",
+  "에픽게임즈 최고운영책임자는 OpenAI의 Voyager 발표문에서 GPT-Ada를 활용해 더 많은 아이디어를 시험할 수 있다고 평가했다. 두 게임의 제작 기간과 성능에 관한 독립 리뷰는 확인되지 않았다.",
+  "OpenAI는 CRITTERZ 연구 프리뷰가 기기에 따라 느리거나 실행되지 않을 수 있다고 안내했다. 오리지널 게임의 배포 여부는 확인되지 않았다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "industry"
+  ],
+  "note": "OpenAI Voyager 참여 조직에 모델 접근이 제공되며, 맥과 윈도우 이용자는 CRITTERZ 연구 프리뷰를 내려받을 수 있다. OpenAI는 기기에 따라 성능이 다르거나 실행되지 않을 수 있다고 안내했다."
+ },
+ "claims": [
+  {
+   "text": "OpenAI는 기업과 연구기관이 차세대 AI 역량을 활용하도록 돕는 OpenAI Voyager 프로그램을 발표했다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "OpenAI는 기업과 연구기관이 파트너로 참여해 개발 중인 AI 역량을 활용할 수 있는 프로그램이라고 발표했다. 로이터와 더넥스트웹도 제한된 조직을 대상으로 한 제공 계획을 보도했다.",
+   "upgrade_condition": "최고 등급이다. 실제 참여 범위는 OpenAI의 파트너 명단이나 참여 조건이 공개되면 구체화할 수 있다."
+  },
+  {
+   "text": "Voyager는 파트너와 협력해 새로운 AI 역량을 개발하며, 일부 역량은 특정 파트너십에 맞춰질 수 있다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "OpenAI의 Voyager 발표문은 개발 중인 역량을 제공하는 것과 함께 새로운 역량을 공동 개발하며 일부는 개별 파트너십에 특화될 수 있다고 설명한다.",
+   "upgrade_condition": "최고 등급이다. 구체적인 공동 개발 결과와 사용 범위는 해당 파트너십의 발표나 기술 문서가 공개되면 확인할 수 있다."
+  },
+  {
+   "text": "OpenAI는 Voyager 파트너십에서 얻은 결과를 모델 개선에 활용할 계획이다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "OpenAI는 파트너십에서 배운 내용을 바탕으로 일반에 제공하는 모델을 개선하겠다고 밝혔다.",
+   "upgrade_condition": "계획 발표는 최고 등급이다. 실제 반영 여부는 OpenAI의 모델 변경 기록이나 기술 보고서에서 확인할 수 있다."
+  },
+  {
+   "text": "OpenAI는 GPT-Ada가 자사 Voyager 프로그램에서 이용할 수 있는 첫 모델이라고 밝혔다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "OpenAI는 Voyager 프로그램 발표문과 게임 개발 소개 글에서 GPT-Ada를 프로그램의 첫 제공 모델로 명시했다.",
+   "upgrade_condition": "최고 등급이다. 이후 모델 추가 여부는 OpenAI의 Voyager 제공 목록에서 확인할 수 있다."
+  },
+  {
+   "text": "OpenAI는 두 편의 프리프린트에서 GPT-Ada를 활용해 M이론의 가속 팽창 우주 모델과 표준모형 입자 시뮬레이션 문제에 진전이 있었다고 소개했다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "OpenAI의 물리학 소개 글에 따르면, 한 연구는 M이론의 가속 팽창 모형에서 여분 차원의 안정성을 수치로 살폈고 다른 연구는 격자 계산에서 원치 않는 짝입자의 간섭을 줄이는 방법을 다뤘다.",
+   "upgrade_condition": "연구 소개 사실은 최고 등급이다. 연구 결과의 적용 범위는 프리프린트 원문과 독립 후속 연구를 통해 평가할 수 있다."
+  },
+  {
+   "text": "OpenAI는 Voyager를 통해 GPT-Ada를 일부 기업과 연구기관에 먼저 제공한다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "OpenAI는 게임 개발 글에서 조기 접근 대상을 선별된 기업과 연구기관으로 설명했다.",
+   "upgrade_condition": "선별 제공 발표는 최고 등급이다. 계정별 이용 자격과 비용은 OpenAI가 별도 안내를 공개하면 확인할 수 있다."
+  },
+  {
+   "text": "OpenAI는 GPT-Ada를 사용해 CRITTERZ 기반 게임과 Unreal Engine 오리지널 게임을 제작했다고 밝혔다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "OpenAI에 따르면 CRITTERZ 팀은 영화 영상과 콘셉트 아트를 바탕으로 캐릭터의 3D 형상, 질감, 동작과 섬 환경을 만들었다. 오리지널 게임 팀은 에픽게임즈 전문가에게서 배운 내용을 활용해 수십 개의 프로토타입을 시험했고, 플레이어가 개별 제작된 물체 수백 개를 부술 수 있는 환경을 구현했다. OpenAI는 CRITTERZ에 맥과 윈도우용 약 1.8GB 연구 프리뷰를 제공했다.",
+   "upgrade_condition": "제작 발표는 최고 등급이다. 2주에 포함된 작업과 인력 및 비용 절감 규모는 제작 기록이나 비교 자료가 공개되면 확인할 수 있다."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "9ba6278b6e9b344f9d68cdba",
+   "sources": [
+    {
+     "title": "GPT-Ada helps physicists make progress on decades-old problems | OpenAI",
+     "url": "https://openai.com/index/gpt-ada-physics/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-11-24T13:00+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(GPT-Ada helps physicists make progress on decades-old proble): OpenAI는 GPT-Ada를 활용해 물리학자들이 M이론의 가속 팽창 우주 모델과 표준모형 입자 시뮬레이션 관련 오랜 문제에서 진전을 이뤘다고 소개했다.",
+   "occurred_at": null,
+   "reported_at": "2026-11-24T13:00:00+09:00",
+   "recorded_at": "2026-12-21T23:18:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-11-24",
+   "recorded_on": "2026-12-21",
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "68e855c652f4cb5d3710a37a",
+   "sources": [
+    {
+     "title": "The next generation of game development",
+     "url": "https://openai.com/index/next-generation-game-development",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-21T14:44+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(The next generation of game development | OpenAI): OpenAI는 Voyager 프로그램을 통해 GPT-Ada를 일부 기업·연구기관에 제공하고, 이 모델로 2주 동안 CRITTERZ 기반 게임과 Unreal Engine 오리지널 게임을 제작했다고 발표했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-21T14:44:00+09:00",
+   "recorded_at": "2026-12-21T23:20:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-21",
+   "recorded_on": "2026-12-21",
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "911616bac3564671b80a30b8",
+   "sources": [
+    {
+     "title": "The next generation of game development",
+     "url": "https://openai.com/index/next-generation-game-development",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-21T14:44+09:00"
+    }
+   ],
+   "text": "OpenAI는 GPT-Ada를 활용해 2주 동안 장편 애니메이션 CRITTERZ 기반 게임과 언리얼 엔진 오리지널 게임을 제작했다고 발표했다. CRITTERZ는 맥과 윈도우용 약 1.8GB 연구 프리뷰로 공개했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-21T14:44:00+09:00",
+   "recorded_at": "2026-12-21T23:20:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-21",
+   "recorded_on": "2026-12-21",
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "8464830b20d64eca73c0b2ad",
+   "sources": [
+    {
+     "title": "GPT-Ada helps physicists make progress on decades-old problems | OpenAI",
+     "url": "https://openai.com/index/gpt-ada-physics/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-11-24T13:00+09:00"
+    }
+   ],
+   "text": "OpenAI가 Voyager의 첫 모델 GPT-Ada를 활용한 물리학 프리프린트 두 편을 소개했다. 두 연구는 M이론의 가속 팽창 모형에서 여분 차원의 안정성을 수치로 점검하고, 표준모형 격자 계산에서 원치 않는 짝입자의 영향을 줄이는 방법을 각각 다뤘다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-21T15:00:00+09:00",
+   "recorded_at": "2026-12-21T23:18:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-21",
+   "recorded_on": "2026-12-21",
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "443f08c70dd015c41e9a911d",
+   "sources": [
+    {
+     "title": "Introducing OpenAI Voyager | OpenAI",
+     "url": "https://openai.com/index/voyager/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-21T23:00+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(Introducing OpenAI Voyager | OpenAI): OpenAI가 기업·연구기관에 새로운 AI 역량을 제공하고 파트너와 함께 맞춤형 역량도 개발하는 프로그램 ‘OpenAI Voyager’를 발표했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-21T23:00:00+09:00",
+   "recorded_at": "2026-12-21T23:16:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-21",
+   "recorded_on": "2026-12-21",
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "6746e875d9ddbae96adc565e",
+   "sources": [
+    {
+     "title": "Introducing OpenAI Voyager | OpenAI",
+     "url": "https://openai.com/index/voyager/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-21T23:00+09:00"
+    },
+    {
+     "title": "OpenAI | Research & Deployment",
+     "url": "https://openai.com/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "OpenAI는 기업·연구기관과 개발 중인 AI 역량을 시험하고 공동 개발하는 Voyager를 발표하고 GPT-Ada를 첫 제공 모델로 소개했다.",
+   "occurred_at": "2026-12-21T23:00:00+09:00",
+   "reported_at": "2026-12-21T23:00:00+09:00",
+   "recorded_at": "2026-12-21T23:16:00+09:00",
+   "occurred_on": "2026-12-21",
+   "reported_on": "2026-12-21",
+   "recorded_on": "2026-12-21",
+   "grade": "A",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "Introducing OpenAI Voyager | OpenAI",
+   "url": "https://openai.com/index/voyager/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-21T23:00+09:00"
+  },
+  {
+   "title": "OpenAI | Research & Deployment",
+   "url": "https://openai.com/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "OpenAI Voyager Initiative Gives Select Researchers Access to Advanced Internal AI Models",
+   "url": "https://stratnewsglobal.com/technology/openai-voyager-initiative-gpt-ada-internal-ai-models/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T15:13+09:00"
+  },
+  {
+   "title": "GPT-Ada helps physicists make progress on decades-old problems | OpenAI",
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-11-24T13:00+09:00"
+  },
+  {
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-21T14:44+09:00"
+  },
+  {
+   "title": "OpenAI, 'Voyager' 프로그램 발표…기업·연구기관에 차세대 AI 역량 개방",
+   "url": "https://www.panewslab.com/ko/articles/01a298e1-c910-76cc-8331-704bb0a72a0d",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T14:53+09:00"
+  },
+  {
+   "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+   "url": "https://www.msn.com/en-us/news/other/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script/ar-AA2k3mAd",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T14:54+09:00"
+  },
+  {
+   "title": "OpenAI opens its unreleased GPT-Ada model to select partners via Voyager",
+   "url": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T15:03+09:00"
+  }
+ ],
+ "news_summary": {
+  "editorial": false,
+  "headline": "OpenAI, GPT-Ada로 2주간 제작한 게임 두 편 소개",
+  "text": "OpenAI는 2026년 12월 21일자 글에서 일부 기업과 연구기관에 먼저 제공하는 Voyager의 첫 모델 GPT-Ada로 2주 동안 게임 두 편을 제작했다고 밝혔다. OpenAI는 Native Foreign 및 Amersia와 함께 제작 중인 장편 애니메이션 CRITTERZ의 영상과 콘셉트 아트를 플레이 가능한 게임으로 옮겼고, 사내 소규모 팀은 언리얼 엔진에서 오리지널 게임을 만들며 수십 개의 프로토타입을 시험했다. OpenAI는 게임 아이디어를 더 빠르게 시험하는 데 모델을 활용할 수 있는지 살폈으며, CRITTERZ를 맥과 윈도우용 약 1.8GB 연구 프리뷰로 공개했다.",
+  "sources": [
+   {
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "kind": "official",
+    "tier": "primary",
+    "published_at": "2026-12-21T14:44+09:00"
+   }
+  ]
+ },
+ "verdict": {
+  "label": "사실",
+  "line": "OpenAI의 게임 개발 발표에 두 게임의 제작 과정과 2주 일정이 명시돼 있으며, CRITTERZ 연구 프리뷰 다운로드가 안내됐다.",
+  "at": "2026-12-21T23:20+09:00"
+ },
+ "say": {
+  "ok": [
+   "OpenAI는 GPT-Ada를 일부 기업과 연구기관에 먼저 제공하고, 이 모델로 2주 동안 CRITTERZ 기반 게임과 언리얼 엔진 오리지널 게임을 만들었다고 밝혔다."
+  ],
+  "not_yet": [
+   "GPT-Ada를 쓰면 다른 스튜디오도 같은 규모의 게임을 2주 만에 만들 수 있다.",
+   "GPT-Ada를 일반 이용자가 쓸 수 있거나 언리얼 엔진 오리지널 게임도 공개 다운로드할 수 있다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "OpenAI는 편집 가능한 3D 요소를 제작에 활용한 과정을 설명하고 플레이 가능한 프리뷰를 배포했다. 이 사례는 게임 프로토타입에 GPT-Ada를 적용할 수 있음을 보여주지만, 다른 스튜디오에서도 같은 속도로 제작할 수 있는지는 투입 인력과 기존 자산의 범위에 달려 있다.",
+  "scenarios": [],
+  "watch_points": [
+   "OpenAI가 Voyager 참여 조직과 GPT-Ada 접근 조건을 추가로 공개하는지",
+   "Native Foreign이나 Amersia가 CRITTERZ 제작에 사용한 기존 자산과 인력 투입 내역을 공개하는지",
+   "CRITTERZ 프리뷰의 지원 기기와 알려진 실행 문제가 배포 문서에 추가되는지"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "OpenAI의 다음 Voyager 안내에서 게임 스튜디오의 GPT-Ada 이용 조건과 추가 적용 사례를 확인한다."
+   },
+   {
+    "date": null,
+    "what": "CRITTERZ의 다음 배포 안내나 제작진 발표에서 지원 기기와 작업 시간 산정 범위를 확인한다."
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "일반 이용자"
+ ]
+}

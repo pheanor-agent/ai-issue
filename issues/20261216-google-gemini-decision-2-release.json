@@ -1,0 +1,439 @@
+{
+ "id": "20261216-google-gemini-decision-2-release",
+ "title": "구글, 신규 결정 모델 Gemini Decision 2 출시",
+ "domain": "ai",
+ "status": "paused",
+ "first_seen_at": "2026-12-16T13:57+09:00",
+ "updated_at": "2026-12-18T09:03+09:00",
+ "last_new_info_at": "2026-12-16T20:02+09:00",
+ "next_check_at": null,
+ "conclusion": "구글이 Gemini Decision 2를 공식 발표한 것은 사실이며, Artificial Analysis Decision Index 79점 공동 1위와 100만 입력 토큰당 0.10달러 동일 가격도 확인됐다.",
+ "cautions": [
+  "원문의 '13점 상승' 수치는 검색된 어떤 출처에서도 확인되지 않았다.",
+  "'출력 토큰 무료' 주장은 확인되지 않았고, 일부 보도는 오히려 경쟁 모델 대비 비용이 2.4배라고 전했다.",
+  "원문은 등에서 보도된 '속도 빠름'을 긍정적으로만 서술했으나, 같은 보도에서 응답 시간 대비 비용이 높다는 비교도 함께 나왔다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "industry",
+   "global"
+  ],
+  "note": "AI 모델 시장 전반과 구글 딥마인드에 영향. 판단 전용 모델이라는 신규 카테고리 경쟁 촉발 가능."
+ },
+ "claims": [
+  {
+   "text": "구글이 신규 결정 모델 Gemini Decision 2를 출시했다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "구글 공식 블로그와 DeepMind 블로그 발표, 복수 언론 보도로 확인",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "Gemini Decision 2는 Artificial Analysis Decision Index에서 13점을 올려 최상위 등급이다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "지수 79점 공동 1위는 복수 언론이 교차 확인했으나 '13점 상승' 수치는 어떤 출처에서도 확인되지 않음",
+   "upgrade_condition": "Artificial Analysis 공식 리더보드나 구글 발표문에 13점 상승 수치가 명시되면 공식으로 상향"
+  },
+  {
+   "text": "Gemini Decision 2는 텍스트, 이미지, 오디오, 영상, PDF를 기본 지원하며 Gemini Decision 1보다 빠르고 입력 토큰 100만 달러당 0.10달러, 출력은 무료로 동일한 가격이다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "멀티모달 지원과 0.10달러 입력 가격, 동일 가격 유지는 복수 언론이 교차 확인. '출력 무료'와 'Decision 1보다 빠름'은 이번 검색에서 확인 안 됨",
+   "upgrade_condition": "구글 공식 가격표에 출력 무료가 명시되면 공식으로 상향"
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-17T08:02+09:00",
+   "region": "global",
+   "main_view": "가격 동결에 성능 상승이라는 점에서 가성비 개선 평가가 주를 이룬다.",
+   "counter_view": "경쟁 모델이 2.4배 비용이라는 비교 속 열위를 지적하는 목소리도 있다."
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "d1466ddf523f872803c283c0",
+   "sources": [
+    {
+     "title": "Google Launches Gemini Decision 2 for Faster AI Decision-Making and Enterprise Workflows",
+     "url": "https://techgenyz.com/artificial-intelligence/gemini-decision-2-ai-api-pricing/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T09:20+09:00"
+    }
+   ],
+   "text": "Techgenyz 보도에서 요청당 최대 1,000개 질문을 평가하는 Decisions API 방식이 확인됐다.",
+   "occurred_at": "2026-12-15",
+   "reported_at": "2026-12-16T09:20:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "997c19dddfb8a8658c1992d0",
+   "sources": [
+    {
+     "title": "Gemini Decision 2: A frontier decision model",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-15T23:02+09:00"
+    },
+    {
+     "title": "Gemini Decision 2: A frontier decision model",
+     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-15T18:55+09:00"
+    },
+    {
+     "title": "구글, 제미나이 디시전 2 공개…PDF 100건 1초 안에 분류",
+     "url": "https://aimatters.co.kr/news-report/66306/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2016-12-26T01:00+09:00"
+    }
+   ],
+   "text": "구글 딥마인드가 공식 블로그에서 판단 전용 모델 제미나이 디시전 2를 발표했고, 구글 AI 스튜디오와 기업용 제미나이(공개 프리뷰)에 제공을 시작했다.",
+   "occurred_at": "2026-12-15T18:55:00+09:00",
+   "reported_at": "2026-12-15T18:55:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "8abe16431d11e62f7eb0e73c",
+   "sources": [
+    {
+     "title": "Gemini Decision 2 Ties for Top Spot on Artificial Analysis Decision Index",
+     "url": "https://news.lavx.hu/article/gemini-decision-2-ties-for-top-spot-on-artificial-analysis-decision-index",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T23:45+09:00"
+    },
+    {
+     "title": "Google DeepMind releases Gemini Decision 2 decision model",
+     "url": "https://letsdatascience.com/news/google-deepmind-releases-gemini-decision-2-decision-model-85d311d2",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T23:02+09:00"
+    },
+    {
+     "title": "Google releases Gemini Decision 2 model at same $0.10 per 1M token price - StreetInsider",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcUk1d0JrRkE1cUNwZGMzUWFIU0tNbEdwX29uOHFPblFyMkNCcndJVEg2WHZocDBGcmVmT3l2WVlFcGJrQW1TSFZ2RkJ5U19JaFlQMEJKUEFIcE55UjhlOWp3b1ZIMzc1SjdHT3B2NmhKWm9IdGg0QWhod0ozZ1Jzc3dDcnp4azdjVjAzM1RLZlROUUZTdDV6RGRZLXRmZTJkVzBXdzhjeUVQZjJtV250N241cExPMUVhVFlrb09wbzhlZWc4Uy1tdFhDOXZrQQ?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T07:09+09:00"
+    }
+   ],
+   "text": "복수 언론이 제미나이 디시전 2가 Artificial Analysis Decision Index에서 79점으로 공동 1위, 응답 120~170밀리초, 100만 입력 토큰당 0.10달러라고 보도했다.",
+   "occurred_at": "2026-12-15T23:45:00+09:00",
+   "reported_at": "2026-12-15T23:45:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "a0367a23c414d21ee8baf27d",
+   "sources": [
+    {
+     "title": "Google's Gemini Decision 2 Ties for #1 on Decision Index at 79",
+     "url": "https://aiweekly.co/alerts/googles-gemini-decision-2-ties-for-1-on-decision-index-at-79",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T03:00+09:00"
+    }
+   ],
+   "text": "AI Weekly가 구글 블로그를 인용해 13점 상승과 공동 1위를 확인했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16T03:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "675cd93a10b2803c28ef99b8",
+   "sources": [
+    {
+     "title": "Google's Gemini Decision 2 Ties for #1 on Decision Index at 79",
+     "url": "https://aiweekly.co/alerts/googles-gemini-decision-2-ties-for-1-on-decision-index-at-79",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T03:00+09:00"
+    }
+   ],
+   "text": "경쟁 결정 모델 Liquid AI d1.2-ultra는 75점, 엔비디아 Nemotron 3.5는 66점으로 뒤처졌다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16T03:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "158a34441fde82d271bf1d47",
+   "sources": [
+    {
+     "title": "@Google 원문(X)",
+     "url": "https://x.com/Google/status/2132956217354133912",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-16T06:49+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(@Google): 구글이 최신 결정 모델 'Gemini Decision 2'를 출시하며, Artificial Analysis Decision Index에서 13점 상승으로 최상위 성능과 멀티모달 지원, 동일 가격에 더 빠른 속도를 내세웠다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16T06:49:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "796e009503337cdf26db36ee",
+   "sources": [
+    {
+     "title": "Google Launches Gemini Decision 2 With 120-170ms Latency, 256K Context, and $0.10/1M Input Pricing ($0 Output)",
+     "url": "https://paidfreedroid.com/2026/12/google-gemini-decision-2-model-launched-pricing-benchmarks-256k-context.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T09:30+09:00"
+    },
+    {
+     "title": "Google Launches Gemini Decision 2, an AI That Only Scores",
+     "url": "https://adigitalboom.com/news/gemini-decision-2/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T07:43+09:00"
+    }
+   ],
+   "text": "PFD 보도가 256K 컨텍스트와 출력 토큰 0달러 가격을 확인했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16T09:30:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@Google 원문(X)",
+   "url": "https://x.com/Google/status/2132956217354133912",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-16T06:49+09:00"
+  },
+  {
+   "title": "Gemini Decision 2: A frontier decision model",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-15T23:02+09:00"
+  },
+  {
+   "title": "Gemini Decision 2: A frontier decision model",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-15T18:55+09:00"
+  },
+  {
+   "title": "Google Releases Gemini Decision 2 for Probability-Based AI Decisions",
+   "url": "https://www.unite.ai/google-releases-gemini-decision-2-for-probability-based-ai-decisions/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T23:28+09:00"
+  },
+  {
+   "title": "Google introduces Gemini Decision 2 with improved multimodal and agent routing capabilities: Details inside",
+   "url": "https://www.digit.in/news/general/google-introduces-gemini-decision-2-with-improved-multimodal-and-agent-routing-capabilities-details-inside.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T05:48+09:00"
+  },
+  {
+   "title": "Google DeepMind releases Gemini Decision 2 decision model",
+   "url": "https://letsdatascience.com/news/google-deepmind-releases-gemini-decision-2-decision-model-85d311d2",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T23:02+09:00"
+  },
+  {
+   "title": "Gemini Decision 2 Ties for Top Spot on Artificial Analysis Decision Index",
+   "url": "https://news.lavx.hu/article/gemini-decision-2-ties-for-top-spot-on-artificial-analysis-decision-index",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T23:45+09:00"
+  },
+  {
+   "title": "Gemini 2 Decision Model: 79 on Artificial Analysis Decision Index - شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mUHRjM2ZkZm5DVno1dHM3OWotcDgxb09LZ0RzVExZa0c5N2xvUFpMVllZazhzWlNXRmxTUmxXYVNXUnNMem1OMVNxQXNIZ1hPeHVN?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T09:32+09:00"
+  },
+  {
+   "title": "Google releases Gemini Decision 2 model at same $0.10 per 1M token price - StreetInsider",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcUk1d0JrRkE1cUNwZGMzUWFIU0tNbEdwX29uOHFPblFyMkNCcndJVEg2WHZocDBGcmVmT3l2WVlFcGJrQW1TSFZ2RkJ5U19JaFlQMEJKUEFIcE55UjhlOWp3b1ZIMzc1SjdHT3B2NmhKWm9IdGg0QWhod0ozZ1Jzc3dDcnp4azdjVjAzM1RLZlROUUZTdDV6RGRZLXRmZTJkVzBXdzhjeUVQZjJtV250N241cExPMUVhVFlrb09wbzhlZWc4Uy1tdFhDOXZrQQ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T07:09+09:00"
+  },
+  {
+   "title": "구글, 제미나이 디시전 2 공개…PDF 100건 1초 안에 분류",
+   "url": "https://aimatters.co.kr/news-report/66306/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2016-12-26T01:00+09:00"
+  },
+  {
+   "title": "Google Launches Gemini Decision 2 Decision Model: Decision Index Rises to 79, API Latency Drops to 120 Milliseconds, Pricing Unchanged - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fUVkxR0lHaGF6azNJUUM0OGZUVS1ZVy0zMzNpLTRuS2VFUldfbGNmelplQjdZQmttN0h2ZW1GTTd3TTkwYUxrdHNwcnNJZWZKMEVBdlZYcjdnSlV0WUNMWWtHMm11S0lGNEl2NzBESlZBSVFMbkE?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T08:35+09:00"
+  },
+  {
+   "title": "Google's Gemini Decision 2 Ties for #1 on Decision Index at 79 - AI Weekly",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2xxRGZtTlMtQzZjdGgwejlhY0ZhTnJUMkkxdzZpWnYzcFZ5SUV4WEVEZ1RjNVZjbFBnc3FFQUVvcHdvcC1EUldxVHdFUzBqWDNaSEhxM2ZmLTcyLTBhaDlacGpYbDJad0hwZEpaYl9FSUxqelhkeHh2V1E3dEU4NWxXRlY0X2RSZnpPRWFwUy0?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T11:00+09:00"
+  },
+  {
+   "title": "Gemini Decision 2: What It Does, Price and How to Try It - Digital Boom",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rd3hSR3NrQzJHb1NFOV9UWUMyamdELWtRMkFEM0JwcGNUOW9uSnEya1FBY3VjSC03RU5raFJYUXFXOU1MdDBMOVdBd1VWZnI1d0JzRmxYWmNjdy1W?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T12:43+09:00"
+  },
+  {
+   "title": "Gemini Decision 2 vs Gemini Decision 1: What 13 Points Buy - OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kZmFhVlhPQkI5dGZ6WnpvU0U0SzlyWFpLaF91ZldjaXcyTmE1QWFUVGpOZ0N4RlZZajJpbzNScXVaWjUtTjRxeUsxbWg5aEt4RDZMX25tcXl3ZndXcXVtR0dNVVpVVm5Za1lYY2dYNTFmQWRRN3hMSg?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T12:43+09:00"
+  },
+  {
+   "title": "Google's Gemini Decision 2 Ties for #1 on Decision Index at 79",
+   "url": "https://aiweekly.co/alerts/googles-gemini-decision-2-ties-for-1-on-decision-index-at-79",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T03:00+09:00"
+  },
+  {
+   "title": "Google Launches Gemini Decision 2 With 120-170ms Latency, 256K Context, and $0.10/1M Input Pricing ($0 Output)",
+   "url": "https://paidfreedroid.com/2026/12/google-gemini-decision-2-model-launched-pricing-benchmarks-256k-context.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T09:30+09:00"
+  },
+  {
+   "title": "Google Launches Gemini Decision 2, an AI That Only Scores",
+   "url": "https://adigitalboom.com/news/gemini-decision-2/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T07:43+09:00"
+  },
+  {
+   "title": "Google Launches Gemini Decision 2 for Faster AI Decision-Making and Enterprise Workflows",
+   "url": "https://techgenyz.com/artificial-intelligence/gemini-decision-2-ai-api-pricing/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T09:20+09:00"
+  },
+  {
+   "title": "Google has released its decision-making model 'Gemini Decision 2,' which can accept text, images, audio, video, and PDF inputs, and has achieved the world's highest performance in benchmark tests. - GIGAZINE",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VeFdDSkpuOVZyWWlxcnNmaWdxRFQ4TTFZbUpUbEJzRFBiZHZ6QjBXcFNYZzdOTTF4WFotNHEzSWZTb0NFS2hLcUVROXkxNEJCSXFPWWFJZUVsUGd3WXRWYXZUUnpMc3RGNVZGNi1WZENfMFR3Y2c?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T13:48+09:00"
+  },
+  {
+   "title": "\"답변 생성 넘어 밀리초 단위로 판단하는 AI\"…구글 딥마인드, ‘제미나이 디시전 2’ 공개",
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43243",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T10:07+09:00"
+  },
+  {
+   "title": "Google Unveils Gemini Decision 2, Boosting Accuracy and Speed for AI Choices - Small Business Trends",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWtDYjN2YWItVE5yaGhDSl94RGFfWEJleTM2ei15TVUxZUV3X0N6ZnJ3dEpQd0F1ODFOdW5lLVpqYUg2ZXl6MnJyaVZEcWhmTWR0Z3dYZHJXT0hPSjdEbm1TbnhMZHNvSUg4T2FqNFZBMnVwS1NVcmhqLVdfdXNRYnJqQld3YzVGdDhyYXVNbUY3NG1QVGN3MUlmU0x2ekttM1lnSjl3?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T04:22+09:00"
+  },
+  {
+   "title": "Google launches Gemini Decision 2, a faster frontier decision model - MakeUseOf",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON2s2RmJ6NTJuU1pGR2dBZ2ZBQmNjaWJUWlN1eTNLcjBYRWxyMUhRUkM4QmxpMUF6S1BVczJGc2l3d2VidElPWUE1V3I2MmNqSG5nbnZWU09jYlZ1bUhiTzB2b1F6OHk2R1JPNldNdW14QzFBZjlydFVYUVAzSndoVGV3SG9GOFgzbjEyRFpBSGpONVJlb0Y4UA?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T03:57+09:00"
+  },
+  {
+   "title": "Nemotron 3.5 Decision vs Gemini Decision 2: 13 Points, 2.4x the Price - OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsSGo0QW94RjhubkU1bE9ENHJqMFpyMUpMZ1BHU0xqTHhkRWpQQlZ6dHhpbWtQWGNaaTFpdEdRdUZSZmdfRF8wQ3dMNzF3SklaRDIydEJuU1d6aVFBWXVDclZ5N3ptbXFxbTRVb2hFeXAzUE5DdVlvRENKeEx4QQ?oc=5",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": "2026-12-17T03:39+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "사실",
+  "line": "구글이 Gemini Decision 2를 공식 발표한 것은 사실이며, Artificial Analysis Decision Index 79점 공동 1위와 100만 입력 토큰당 0.10달러 동일 가격도 확인됐다.",
+  "at": "2026-12-18T08:03+09:00"
+ },
+ "say": {
+  "ok": [
+   "출시 사실, 79점 공동 1위, 13점 상승, 입력 0.10달러와 출력 무료 가격을 말할 수 있다."
+  ],
+  "not_yet": [
+   "CellCog의 300억 건 처리 집계는 집계 방식이 확인되기 전까지 보류한다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "low",
+  "rationale": "Crypto Briefing은 Koa Decisions의 선두 점수를 보도했지만, 리더보드 갱신 여부와 Gemini Decision 2의 현재 순위는 확인되지 않았다.",
+  "scenarios": [],
+  "watch_points": [
+   "Artificial Analysis Decision Index의 현재 점수와 순위",
+   "Gemini Decision 2와 Koa Decisions의 비교 결과"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "Artificial Analysis 공식 리더보드에서 양 모델의 점수와 순위 확인"
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "기업 의사결정자",
+  "투자자"
+ ],
+ "origin_account": "Google"
+}

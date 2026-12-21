@@ -1,0 +1,202 @@
+{
+ "id": "20261222-anthropic-rattle-antt-release",
+ "title": "Anthropic 연구진, Rattle과 AnTT 공개",
+ "domain": "ai",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-22T05:47+09:00",
+ "updated_at": "2026-12-22T06:12+09:00",
+ "last_new_info_at": "2026-12-22T05:47+09:00",
+ "next_check_at": "2026-12-22T11:47+09:00",
+ "conclusion": "Anthropic은 AI 작성 코드 검증용 Rattle과 AnTT를 연구판으로 공개했다. 깃허브 문서의 Rust 대비 디버그 빌드 10배는 목표치다.",
+ "cautions": [
+  "Help Net Security가 전한 약 1.5배는 전체 파일의 압축 해제 수치다. X 사용기는 4KB 입력에서 더 낮은 수치를 적었고 스트리밍 API도 없다고 밝혔다.",
+  "Anthropic 깃허브 문서는 디버그 빌드 10배와 증분 빌드 100밀리초 미만을 목표로 제시한다. X 작성자가 소개한 빌드 수치와는 비교 조건이 구분된다.",
+  "X 작성자가 빌드했다고 밝힌 대상은 AnTT 검사기다. Rattle의 검증 백엔드는 x86 리눅스 실행 파일을 대상으로 하며, Help Net Security는 이 검증이 프런트엔드와 증명 검사기 및 실행 환경 모델에 의존한다고 설명했다.",
+  "공동 제작자는 사용 의견을 요청했고, Anthropic 깃허브 문서는 연구판을 유지보수하지 않고 코드 기여를 받지 않는다고 안내한다. 보안 감사도 거치지 않았다."
+ ],
+ "impact": {
+  "level": "low",
+  "scope": [
+   "industry"
+  ],
+  "note": "Anthropic 연구판은 개발자에게 x86 리눅스 실행 파일 검증 예제를 제공한다."
+ },
+ "claims": [
+  {
+   "text": "Rattle 공동 제작자들은 도구를 공개하고 커뮤니티 피드백을 요청했다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "Anthropic 깃허브에 연구판이 올라왔고, 공동 제작자는 인용 글에서 사용 의견을 요청했다.",
+   "upgrade_condition": "공동 제작자의 공식 공개 기록에 의견 접수 범위가 나오면"
+  },
+  {
+   "text": "Anthropic의 Benjamin Driscoll, AnTT 제작·Rattle 공동 제작",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "Benjamin Driscoll은 개인 소개에 Anthropic 소속과 두 도구의 제작 역할을 적었다.",
+   "upgrade_condition": "Anthropic의 공식 프로젝트 기여자 명단이 나오면"
+  },
+  {
+   "text": "작성자는 Rattle의 증명 검사·컴파일 성능과 검증 사례를 소개했다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "작성자는 X에서 AnTT 빌드 경험과 디버그 5~7배·증분 빌드 2~5밀리초 수치를 소개했다.",
+   "upgrade_condition": "같은 빌드와 검사 조건을 쓴 독립 재현 보고서가 나오면"
+  },
+  {
+   "text": "작성자는 Rattle이 Rust를 대체한다는 반응에 동의하지 않는다고 밝혔다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "작성자는 X에서 Rust 대체론을 다른 이들의 반응으로 인용하고 자신의 빌드 경험을 소개했다.",
+   "upgrade_condition": "작성자가 Rust 대체론에 대한 입장을 직접 밝히면"
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "15cbffbd32a348542f6ce4cf",
+   "sources": [
+    {
+     "title": "@harsh_ps2003 원문(X)",
+     "url": "https://x.com/harsh_ps2003/status/2134380303196037177",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-20T05:08+09:00"
+    }
+   ],
+   "text": "Anthropic 연구진이 Rattle과 AnTT를 공개하고, 정형 증명 기반 최적화와 검증된 컴파일 성능을 소개했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-20T05:08:00+09:00",
+   "recorded_at": "2026-12-22T05:47:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-20",
+   "recorded_on": "2026-12-22",
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "8c3a6a833dc8ba7870d84cf1",
+   "sources": [
+    {
+     "title": "@harsh_ps2003 원문(X)",
+     "url": "https://x.com/harsh_ps2003/status/2134380303196037177",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-20T05:08+09:00"
+    }
+   ],
+   "text": "X 작성자가 AnTT 빌드 경험을 공유하며 4KB 입력의 비교 성능을 0.2~0.36배로 소개했다.",
+   "occurred_at": "2026-12-20T05:08:00+09:00",
+   "reported_at": "2026-12-20T05:08:00+09:00",
+   "recorded_at": "2026-12-22T05:47:00+09:00",
+   "occurred_on": "2026-12-20",
+   "reported_on": "2026-12-20",
+   "recorded_on": "2026-12-22",
+   "grade": "C",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@harsh_ps2003 원문(X)",
+   "url": "https://x.com/harsh_ps2003/status/2134380303196037177",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-20T05:08+09:00"
+  },
+  {
+   "title": "rattle/README.md at 3237c1496bb7566637d2bacf51c67d8c984d4e56 · anthropics/rattle · GitHub",
+   "url": "https://github.com/anthropics/rattle/blob/3237c14/README.md",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-17"
+  },
+  {
+   "title": "Just now, Anthropic open-sourced the programming language Rattle! Is Rust at risk?",
+   "url": "https://eu.36kr.com/en/p/4118320614428935",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-18T18:27+09:00"
+  },
+  {
+   "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T00:12+09:00"
+  }
+ ],
+ "news_summary": {
+  "editorial": false,
+  "headline": "Rattle 연구판 사용기, 파일 크기에 따라 달라지는 압축 성능 소개",
+  "text": "12월 20일 X에 올라온 사용기에서 작성자는 애플 M5 Pro에서 Rattle의 증명 검사기 AnTT를 소스로 빌드했다고 밝히고 프로젝트의 성능 사례를 소개했다. Anthropic은 AI가 작성한 코드도 함수 계약에 맞는지 실행 파일 수준까지 검증하는 방법을 연구하기 위해 Rattle과 AnTT를 공개했다. Help Net Security가 전한 예비 실험에서 zlib의 전체 파일 압축 해제는 libdeflate의 약 1.5배였으며, X 작성자는 4KB 입력에서는 비교 성능이 0.2~0.36배였고 스트리밍 API는 없다고 적었다. Anthropic의 깃허브 문서는 Rust 대비 디버그 빌드 10배를 목표로 제시한다.",
+  "sources": [
+   {
+    "title": "@harsh_ps2003 원문(X)",
+    "url": "https://x.com/harsh_ps2003/status/2134380303196037177",
+    "kind": "x",
+    "tier": "secondary",
+    "published_at": "2026-12-20T05:08+09:00"
+   },
+   {
+    "title": "rattle/README.md at 3237c1496bb7566637d2bacf51c67d8c984d4e56 · anthropics/rattle · GitHub",
+    "url": "https://github.com/anthropics/rattle/blob/3237c14/README.md",
+    "kind": "official",
+    "tier": "primary",
+    "published_at": "2026-12-17"
+   },
+   {
+    "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+    "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-21T00:12+09:00"
+   }
+  ]
+ },
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "Anthropic 깃허브에 연구판이 공개됐고, X에 소개된 빌드 수치의 독립 재현은 미확인이다.",
+  "at": "2026-12-22T05:47+09:00"
+ },
+ "say": {
+  "ok": [
+   "Anthropic은 깃허브에 Rattle과 AnTT를 연구판으로 공개했고, 공동 제작자는 공개 취지를 설명하며 사용 의견을 요청했다.",
+   "Help Net Security는 프로젝트의 예비 실험에서 전체 파일 압축 해제가 libdeflate의 약 1.5배였다고 전했다."
+  ],
+  "not_yet": [
+   "X 작성자가 소개한 디버그 빌드 5~7배와 증분 빌드 2~5밀리초를 일반적인 성능으로 단정하기는 이르다.",
+   "AnTT 검사 사례가 일반화 리만 가설의 증명에 대한 학계 검토를 마쳤거나 Rattle이 Rust를 대체한다는 뜻은 아니다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "Anthropic이 공개한 코드와 검증 예제는 개발자가 실험을 이어갈 기반이 된다. 실제 도입 논의로 이어지려면 입력 크기별 성능과 검증이 의존하는 구성 요소를 재현 자료로 비교할 필요가 있다.",
+  "scenarios": [],
+  "watch_points": [
+   "깃허브에서 Rust와 비교한 디버그·증분 빌드의 버전, 작업 부하, 측정 절차가 공개되는지 본다.",
+   "전체 파일과 4KB 입력의 압축 해제 결과를 같은 장비에서 비교한 독립 실험이 나오는지 본다.",
+   "프로젝트 문서에서 프런트엔드, 증명 검사기, x86·리눅스 모델의 검증 범위가 어떻게 명시되는지 본다."
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "다음 깃허브 문서나 릴리스가 올라오면 빌드 성능 재현 절차와 검증 범위 변경을 확인한다."
+   },
+   {
+    "date": null,
+    "what": "독립 벤치마크가 공개되면 전체 파일과 4KB 입력에서 사용한 데이터와 libdeflate 비교 조건을 확인한다."
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "보안 담당",
+  "연구자"
+ ],
+ "origin_account": "harsh_ps2003"
+}

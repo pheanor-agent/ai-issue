@@ -1,0 +1,239 @@
+{
+ "id": "20261218-linux-dirty-wrap",
+ "title": "리눅스 커널 더티 랩 취약점 보도, 로컬 권한 상승과 조건부 도커 컨테이너 탈출",
+ "domain": "security",
+ "status": "paused",
+ "first_seen_at": "2026-12-18T00:03+09:00",
+ "updated_at": "2026-12-21T14:20+09:00",
+ "last_new_info_at": "2026-12-19T01:18+09:00",
+ "next_check_at": null,
+ "conclusion": "도커 환경에서 호스트 루트 권한을 얻었다는 결과는 특정 우분투 시험 환경에서 나왔다.",
+ "cautions": [
+  "로컬 권한 상승에는 대상에서 코드를 실행할 수 있는 접근이 선행돼야 한다. 호스트 루트 권한 결과는 기사에 명시된 우분투 시험 환경에 한정된다.",
+  "안정판 5개 계열은 리눅스 커널 프로젝트의 릴리스 기준이다. 배포판별 수정 반영 여부는 별도로 확인해야 하며, 이전 버전에도 취약 코드나 수정 코드가 이식됐을 수 있다.",
+  "더해커뉴스에 따르면 취약 코드는 2018년부터 존재했고 관련 패치는 2026년 10월 30일부터 공개됐다. 약 8년은 코드가 존재한 기간으로, 미공개 기간과 구분해야 한다.",
+  "더해커뉴스는 2024년의 관련 kTLS 수정 이후에도 결함이 남았다고 전했다. 카피 페일과 더티 프래그는 별개 취약점이며 대응책을 서로 대체할 수 없다.",
+  "더해커뉴스가 인용한 7.8점은 레드햇의 예비 평가다. 공개 악용 보고가 없었다는 기사 내용은 실제 공격이 없었다는 결론을 뒷받침하지 않는다."
+ ],
+ "impact": {
+  "level": "high",
+  "scope": [
+   "global",
+   "industry"
+  ],
+  "note": "신뢰 수준이 다른 사용자가 코드를 실행하는 공유 리눅스 서버, 빌드 실행기, 클라우드 컨테이너 호스트가 직접 영향을 받는다. 운영 환경의 노출 여부는 커널 구성과 배포판의 수정 반영 상태에 달려 있다."
+ },
+ "claims": [
+  {
+   "text": "더해커뉴스는 리눅스 커널의 kTLS 취약점이 CVE-2026-145930으로 공개됐으며, 영향받는 시스템에서 이미 로컬 코드를 실행할 수 있는 일반 사용자가 루트 권한을 얻을 수 있다고 보도했다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": true,
+   "basis": "NVD는 리눅스 커널 TLS 결함의 수정 사실을 기록했다. 더해커뉴스와 데일리시큐는 로컬 코드 실행을 전제로 한 루트 권한 상승을 보도했다. 실제 노출은 커널 빌드와 배포판의 수정 반영 상태에 따라 달라진다.",
+   "upgrade_condition": "리눅스 커널 프로젝트나 배포판의 공식 권고가 로컬 루트 권한 상승과 적용 조건을 명시하면 A로 올릴 수 있다."
+  },
+  {
+   "text": "보안 연구원 후안 아구스틴 니콜리니는 우분투, 데비안, 레드햇 엔터프라이즈 리눅스, 페도라를 포함한 주요 배포판 6개 계열의 기본 구성에서 루트 권한을 얻었다고 보고했다.",
+   "grade": "D",
+   "stage": "보도",
+   "core": false,
+   "basis": "더해커뉴스가 니콜리니의 시험 결과를 전했다. 기사에서 이름을 밝힌 배포판 계열은 4개이며, 6개 계열 각각의 시험 대상 버전과 기본 구성은 확인되지 않았다.",
+   "upgrade_condition": "연구자의 공개 시험 보고서나 배포판 보안팀의 공식 자료에서 6개 계열과 시험 구성을 명시하면 A로 올릴 수 있다."
+  },
+  {
+   "text": "니콜리니는 호스트에 kTLS 모듈이 이미 로드된 우분투 22.04와 24.04 환경에서 추가 권한을 부여하지 않은 기본 도커 컨테이너로부터 호스트 루트 권한을 얻었다고 보고했다.",
+   "grade": "D",
+   "stage": "보도",
+   "core": false,
+   "basis": "더해커뉴스는 우분투 22.04와 24.04에서 시험했으며, 호스트가 kTLS 모듈을 이미 로드한 상태였고 컨테이너에 추가 권한을 부여하지 않았다고 전했다. 데일리시큐는 특정 환경의 컨테이너 격리 위험을 보도했으나 해당 조건에서의 호스트 루트 권한 획득까지 명시하지 않았다.",
+   "upgrade_condition": "연구자의 공개 권고나 우분투 보안팀의 공식 보고서에 해당 환경과 호스트 루트 권한 획득 결과가 명시되면 A로 올릴 수 있다."
+  },
+  {
+   "text": "더해커뉴스는 2026년 12월 14일에 배포된 리눅스 커널 안정판 5개 계열에 수정이 반영됐으며, 배포판별 수정 패키지의 제공 시점은 다르다고 보도했다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "더해커뉴스와 데일리시큐가 제시한 수정 안정판은 6.1.195, 6.6.165, 6.12.122, 6.18.68, 7.3.9로 일치한다. 더해커뉴스가 별도로 언급한 7.4-rc6은 개발판이다. 기사 발행 당시 더해커뉴스는 데비안 트릭시 보안 업데이트에 수정이 반영됐고 북웜은 취약 상태로 표시됐다고 전했다.",
+   "upgrade_condition": "리눅스 커널 프로젝트의 릴리스 기록에서 안정판 5개 계열의 최초 수정 버전과 배포일을 확인하고 배포판별 보안 권고에서 패키지 상태를 확인하면 A로 올릴 수 있다."
+  },
+  {
+   "text": "더해커뉴스는 2026년 12월 16일 기사 발행 시점까지 공개적으로 보고된 실제 악용 사례가 없었다고 전했다.",
+   "grade": "D",
+   "stage": "보도",
+   "core": false,
+   "basis": "더해커뉴스는 기사 발행 시점까지 공개 악용 보고를 찾지 못했다고 전했고 데일리시큐도 실제 악용 여부가 확인되지 않았다고 보도했다. 두 보도는 각 발행 시점에 공개된 정보의 범위를 보여준다.",
+   "upgrade_condition": "보안기관이나 배포판 보안팀이 조사 기간과 관측 범위를 명시해 악용 관측 여부를 공개하면 그 범위의 판정을 A로 올릴 수 있다."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "75c94d9ee9f0e5f2524f91a7",
+   "sources": [
+    {
+     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+     "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "처음 알려진 글(New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain ): 더해커뉴스는 리눅스 커널 취약점 더티 랩으로 주요 배포판에서 일반 사용자가 루트 권한을 얻을 수 있고, 특정 환경에서는 도커 컨테이너에서 호스트 루트 권한까지 얻을 수 있으며, 커널 안정판 5개 계열에 수정이 반영됐다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "26a540b1a2483e87f58877b2",
+   "sources": [
+    {
+     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+     "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "더해커뉴스는 2026년 10월 30일부터 관련 리눅스 커널 패치가 공개됐다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "f7dfeabe0a4d728544ae185a",
+   "sources": [
+    {
+     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+     "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "2026년 12월 더해커뉴스는 니콜리니가 특정 우분투 환경의 기본 도커 컨테이너에서 호스트 루트 권한을 얻었다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "9732c87754a8d731f2664023",
+   "sources": [
+    {
+     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+     "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "8년간 숨어 있던 리눅스 커널 취약점…일반 사용자도 최고 관리자 권한 획득 가능",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210293",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-17T13:49+09:00"
+    }
+   ],
+   "text": "더해커뉴스와 데일리시큐는 2026년 12월 14일 리눅스 커널 안정판 5개 계열에 수정이 배포됐다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-17T13:49:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-17",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "NVD 공식 취약점: CVE-2026-145930",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145930",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-16T16:19+09:00"
+  },
+  {
+   "title": "8년간 숨어 있던 리눅스 커널 취약점…일반 사용자도 최고 관리자 권한 획득 가능",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210293",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T13:49+09:00"
+  },
+  {
+   "title": "CloudLinux Flags Dirty Wrap Files on Shared Hosts",
+   "url": "https://www.techbarrista.com/cloudlinux-dirty-wrap-shared-hosting/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-18T03:47+09:00"
+  },
+  {
+   "title": "Linux ‘Dirty Wrap’ Exploit Roots Kernels Back to 2018, and RHEL, Ubuntu and SUSE Have No Fix Yet",
+   "url": "https://www.cyberkendra.com/2026/12/dirty-wrap-cve-2026-145930-linux-kernel-root.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-18T16:49+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "리눅스 kTLS 취약점과 로컬 루트 권한 상승은 공식 기록과 복수 보도로 뒷받침되며, 안정판 5개 계열의 수정도 교차 보도됐다. 도커에서 호스트 루트 권한을 얻었다는 결과는 특정 우분투 시험 환경에 한정된 연구자 보고다.",
+  "at": "2026-12-19T01:18+09:00"
+ },
+ "say": {
+  "ok": [
+   "NVD는 리눅스 kTLS 결함 수정을 기록했고, 더해커뉴스와 데일리시큐는 영향받는 시스템에서 이미 코드를 실행할 수 있는 사용자가 루트 권한을 얻을 수 있다고 보도했다.",
+   "두 매체는 커널 안정판 5개 계열에 수정이 반영됐으며 배포판별 수정 패키지 제공 시점은 다르다고 전했다."
+  ],
+  "not_yet": [
+   "기본 도커 컨테이너라면 호스트 구성에 관계없이 루트 권한을 얻을 수 있다는 주장",
+   "실제 공격에 악용된 적이 없다는 단정"
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "커널 수정 보도와 별도로 공유 호스팅 악용 파일 발견 주장이 나왔지만, 실제 침해와 배포판별 패키지 상태는 확인되지 않았다.",
+  "scenarios": [],
+  "watch_points": [
+   "데비안 보안 추적기의 북웜 수정 패키지 등재 여부",
+   "우분투와 레드햇 보안 권고의 영향 범위와 수정 패키지",
+   "공유 호스팅 악용 파일의 실제 침해 연관성"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "데비안, 우분투, 레드햇 공식 공지에서 지원 릴리스별 수정 상태 확인"
+   },
+   {
+    "date": null,
+    "what": "CloudLinux 또는 호스팅 사업자가 악용 파일 발견과 실제 침해 연관성을 확인했는지 점검"
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "보안 담당",
+  "기업 의사결정자"
+ ]
+}

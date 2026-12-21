@@ -1,0 +1,31 @@
+{
+ "id": "20261201-schedule-test",
+ "title": "Sample agent",
+ "domain": "ai",
+ "status": "closed",
+ "first_seen_at": "2026-11-21T20:43+09:00",
+ "updated_at": "2026-12-26T20:43+09:00",
+ "last_new_info_at": "2026-11-21T20:43+09:00",
+ "next_check_at": null,
+ "conclusion": "",
+ "cautions": [],
+ "impact": {
+  "level": "mid",
+  "scope": [],
+  "note": ""
+ },
+ "claims": [],
+ "reactions": [],
+ "timeline": [],
+ "sources": [],
+ "verdict": {
+  "label": "미확인",
+  "line": "확인된 내용이 아직 많지 않다.",
+  "at": null
+ },
+ "resolution": {
+  "outcome": "판정 불가",
+  "at": "2026-12-26T20:43+09:00",
+  "note": "7일 무소식으로 자동 종료"
+ }
+}

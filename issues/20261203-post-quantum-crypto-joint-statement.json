@@ -1,0 +1,237 @@
+{
+ "id": "20261203-post-quantum-crypto-joint-statement",
+ "title": "아마존·앤스로픽 등 빅테크, 포스트양자 암호 전환 공동성명",
+ "domain": "security",
+ "status": "closed",
+ "first_seen_at": "2026-12-03T16:42+09:00",
+ "updated_at": "2026-12-11T16:46+09:00",
+ "last_new_info_at": "2026-12-03T16:42+09:00",
+ "next_check_at": null,
+ "conclusion": "공동성명과 NIST 전환 지침은 공식으로 확인됐다. 9개사 최종 명단과 'post-AI 표준', 브리핑 세부는 공식 출처에 아직 없다.",
+ "cautions": [
+  "공동성명 서명자 목록이 매체별로 불일치한다. X 게시물·CNBC·NIST 공식 발표는 8개사(스페이스X 제외), playciso.com은 스페이스X 추가로 9개사, 링크드인 게시물은 메타 포함·스페이스X 누락으로 보도한다. 공식 원문 확인 전 명단을 확정하면 안 된다.",
+  "플레이시소의 'AI 기업 발견이 미 정부에 보고됐다', NSA 경고, 'post-AI 표준' 표현은 단일·간접 보도에 기반한 미확인 세부다.",
+  "작성자의 '브리핑 수령' 주장은 본인 발언 외 독립 확인이 없고, 세부 비공개라 검증 불가하다.",
+  "미래 날짜로 보여 날짜 검증이 필요하다."
+ ],
+ "impact": {
+  "level": "high",
+  "scope": [],
+  "note": "빅테크와 미 정부가 NIST PQC 전환을 공식화하며 표준 적용 일정 논의가 앞당겨진다."
+ },
+ "claims": [
+  {
+   "text": "아마존 등 8개 기업과 스페이스X가 포스트양자 암호 전환 공동성명을 발표했다.",
+   "grade": "C",
+   "stage": null,
+   "core": false,
+   "basis": "8개사 성명은 CNBC 보도로 확인되나 스페이스X 포함 명단은 커뮤니티·X 게시물에만 있다.",
+   "upgrade_condition": "언론사 명단 공식 원문이 나오면 공식, 언론 보도만이면 보도로 올린다."
+  },
+  {
+   "text": "미국 정부는 조직들이 포스트양자 암호 알고리즘으로 전환하도록 권고하는 지침을 발표했다.",
+   "grade": "A",
+   "stage": null,
+   "core": false,
+   "basis": "NIST 공식 페이지에서 NISTIR 8547 발표와 연방 전환 지침을 확인했다.",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "작성자 측은 관련 사안에 대해 브리핑을 받았지만 세부 내용은 아직 공개할 수 없다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "원문 작성자 본인의 주장과 이를 인용한 플레이시소 외에, 브리핑 수령 사실이나 주체·내용을 독립 확인할 자료가 없다.",
+   "upgrade_condition": "브리핑 주체·내용이 공식 기록이나 언론 2곳으로 확인되면 C/B."
+  },
+  {
+   "text": "암호화 시스템을 포스트양자(또는 포스트AI) 표준으로 전환하는 것이 시급하다.",
+   "grade": "C",
+   "stage": null,
+   "core": false,
+   "basis": "전환 가속 촉구는 NIST 보도가 있으나 'post-AI 표준'은 링크드인 단일 발언이고 공식 용어가 아니다.",
+   "upgrade_condition": "공식 문서에서 'post-AI' 표현 확인과 언론 2곳 이상 동일 보도 시 B."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "11c032026d810256e6e9cbae",
+   "sources": [
+    {
+     "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards | NIST",
+     "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography?ref=unhyd.com",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "NIST가 NISTIR 8547 지침을 발표하고 키 설정 2030년·전자서명 2031년 전환 일정을 제시했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "6dd6de81c4d8f1fa898a6290",
+   "sources": [
+    {
+     "title": "In a joint statement, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have urged companies and governments to transition to post-quantum cryptography \"as soon as… | Fernando Figueiredo",
+     "url": "https://www.linkedin.com/posts/fernando-figueiredo-1b80433b_in-a-joint-statement-amazon-anthropic-activity-7534167811204517889-zdWq",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Anthropic, OpenAI, Google Urge Fast Post-Quantum Move | CellCog",
+     "url": "https://cellcog.ai/blog/post-quantum-joint-statement",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Anthropic, Microsoft and others urge post-quantum encryption push",
+     "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "공동성명은 NIST PQC 표준 전환 가속을 다뤘다.",
+   "occurred_at": "2026-12-03T12:18:00+09:00",
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": "2026-12-03",
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "38d12bd8d5a715d0d3a991cd",
+   "sources": [
+    {
+     "title": "@eastdakota 원문(X)",
+     "url": "https://x.com/eastdakota/status/2128329678633287903",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-03T12:25+09:00"
+    }
+   ],
+   "text": "클라우드플레어 CEO가 8개 기업의 포스트양자 암호 전환 공동성명을 공유하고 전환 시급성을 강조했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-03T12:25:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-03",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@eastdakota 원문(X)",
+   "url": "https://x.com/eastdakota/status/2128329678633287903",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-03T12:25+09:00"
+  },
+  {
+   "title": "Post-Quantum Joint Statement: What Amazon, Google, Apple Say",
+   "url": "https://playciso.com/blog/post-quantum-joint-statement-rsa-elliptic-curve",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "In a joint statement, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have urged companies and governments to transition to post-quantum cryptography \"as soon as… | Fernando Figueiredo",
+   "url": "https://www.linkedin.com/posts/fernando-figueiredo-1b80433b_in-a-joint-statement-amazon-anthropic-activity-7534167811204517889-zdWq",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Anthropic, Microsoft and others urge post-quantum encryption push",
+   "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards | NIST",
+   "url": "https://www.nist.gov/news-events/news/2026/10/nist-report-provides-guidelines-transition-post-quantum-cryptography?ref=unhyd.com",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Anthropic, OpenAI, Google Urge Fast Post-Quantum Move | CellCog",
+   "url": "https://cellcog.ai/blog/post-quantum-joint-statement",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+   "url": "https://blog.cloudflare.com/project-quantum-leap",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-07"
+  },
+  {
+   "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-07"
+  },
+  {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-08"
+  },
+  {
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-10"
+  }
+ ],
+ "verdict": {
+  "label": "핵심 미확인",
+  "line": "공동성명과 NIST 전환 지침은 공식으로 확인됐다. 9개사 최종 명단과 'post-AI 표준', 브리핑 세부는 공식 출처에 아직 없다.",
+  "at": null
+ },
+ "related_insight": [
+  {
+   "url": "https://insight.pheanor.com/blogs/2026-12-07-cloudflare-quantum-leap.html",
+   "title": "클라우드플레어, 양자내성 시한 2년 당기지만 인증서는 아직",
+   "report_date": null
+  },
+  {
+   "url": "https://insight.pheanor.com/blogs/2026-12-08-ai-labs-crypto-oversight.html",
+   "title": "OpenAI·Anthropic, 모델 시험 중 인터넷 암호 약점 찾았다",
+   "report_date": null
+  }
+ ],
+ "insight_links": [
+  {
+   "title": "OpenAI·Anthropic, 모델 시험 중 인터넷 암호 약점 찾았다",
+   "url": "https://ai.pheanor.com/insight/blogs/2026-12-08-ai-labs-crypto-oversight.html",
+   "reason": "같은 출처 / 겹친 낱말: anthropic, openai, 암호 / 날짜 근접"
+  },
+  {
+   "title": "클라우드플레어, 양자내성 시한 2년 당기지만 인증서는 아직",
+   "url": "https://ai.pheanor.com/insight/blogs/2026-12-07-cloudflare-quantum-leap.html",
+   "reason": "같은 출처 / 날짜 근접"
+  }
+ ]
+}

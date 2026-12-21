@@ -1,0 +1,599 @@
+{
+ "id": "20261203-pickle-privacy-law-security-controversy",
+ "title": "피클, 개인정보보호법 우회·비밀번호 보안 논란",
+ "domain": "kr_controversy",
+ "status": "closed",
+ "first_seen_at": "2026-12-03T05:32+09:00",
+ "updated_at": "2026-12-16T10:01+09:00",
+ "last_new_info_at": "2026-12-07T23:30+09:00",
+ "next_check_at": null,
+ "conclusion": "50일 70만 사용자 발언과 차단·보안 논란 답변은 확인됐고, 한국법 우회와 AWS 격리 주장은 공식 검증이 아직 없다.",
+ "cautions": [
+  "70만 사용자 수치는 대표 인터뷰의 자체 발표로, 독립 감사나 공식 통계로 확인되지 않았다.",
+  "",
+  "유튜브의 365일 보관·삭제 논란과 X 게시물의 법 우회 의혹은 관련되지만 별개 주장이므로 법 위반 확정으로 해석하면 안 된다.",
+  "AWS 격리 컴퓨터/독방 컴퓨터 설명은 인터뷰 요약·인용에 기반하며, 피클 공식 보안 문서 원문으로 교차 확인되지 않았다.",
+  "카카오·코레일 등 플랫폼 차단과 개인정보보호 논란을 하나의 사건으로 뭉뚱그리지 말아야 한다."
+ ],
+ "impact": {
+  "level": "high",
+  "scope": [],
+  "note": "법 위반 여부는 공식 판정 전이며 이용자와 개인정보보호, AI 에이전트 차단 관련 영향이 예상된다."
+ },
+ "claims": [
+  {
+   "text": "피클은 50일 만에 70만 사용자를 확보했다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": true,
+   "basis": "피클 박채근 대표가 공개 인터뷰에서 출시 약 50일, 이용자 70만 명이라고 직접 발언했고 영상 제목도 동일하다.",
+   "upgrade_condition": "피클 공식 보도자료나 감사된 지표 확인 시 A, 자체 발표뿐이면 B"
+  },
+  {
+   "text": "피클 대표는 대기업 차단과 비밀번호 보안 논란에 직접 답했다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "인터뷰 영상 제목과 본문, 커뮤니티 요약에서 박채근 대표가 대기업 차단과 비밀번호 보안 논란에 직접 답했다고 확인된다.",
+   "upgrade_condition": "원문 타임스탬프와 질의응답 전문 확인 시 A, 요약뿐이면 B"
+  },
+  {
+   "text": "피클은 한국 기업이 아니다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "",
+   "upgrade_condition": "법인 등기·회사 정보 공식 자료나 독립 언론 보도 2곳이 나오면 공식."
+  },
+  {
+   "text": "피클이 개인정보를 받는 이유는 보안이 아니라 한국 개인정보보호법을 패스하기 때문이다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "",
+   "upgrade_condition": "개인정보보호위원회 판정이나 언론 2곳 법 위반 보도가 나오면 보도·공식으로 봄."
+  },
+  {
+   "text": "피클 측은 아마존 클라우드에서 사용자별로 격리된 컴퓨터에 저장한다는 취지로 설명했다.",
+   "grade": "C",
+   "stage": "보도",
+   "core": false,
+   "basis": "X 게시물과 아이뉴스24 영상이 AWS 기반 격리 설계를 언급하지만 공식 보안 문서나 원문은 아직 없다.",
+   "upgrade_condition": "피클 공식 보안 문서나 인터뷰 원문 타임스탬프 확인이 나오면 공식으로 말한다."
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-09T01:30+09:00",
+   "region": "kr",
+   "main_view": "더쿠 등에서 해외 플랫폼 차단과 판매 채널 논란이 소개되며 AI·사람 상담 비교 반응이 확산 중이다.",
+   "counter_view": ""
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "0190d9998678b0ba31828b36",
+   "sources": [
+    {
+     "title": "전화·예약 대신해 50일 만에 70만 유저. 대기업 차단과 비번 보안 논란에 직접 답했다 (피클 박채근 대표) - YouTube",
+     "url": "https://youtu.be/WVe21W9arZk?si=M_VyQ5tG5WGtwpq8",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "전화·예약 대신해 50일 만에 70만 유저. 대기업 차단과 비번 보안 논란에 직접 답했다 (피클 박채근 대표)",
+     "url": "https://www.youtube.com/watch?v=WVe21W9arZk",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "피클 박채근 대표가 인터뷰에서 출시 약 50일 만에 이용자 70만 명 확보를 밝히고 차단·보안 논란에 답했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "f77e88a5ebcdf77167d40806",
+   "sources": [
+    {
+     "title": "박채근 피클 대표, 개인정보 1년 보관에 \"서버에서도 삭제된다\"",
+     "url": "http://m.inews24.com/v/2034125",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "아이뉴스24가 365일 보관 정책, 개인정보보호위원회 입장, 삭제 시 서버에서도 삭제된다는 대표 답변을 보도했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "b6f1f4954a749bac8aa2eee5",
+   "sources": [
+    {
+     "title": "50일 만에 70만 유저 '피클 (Pickle)' 박채근 대표 정면 돌파: 하네스 엔지니어링·Nitro TEE 보안·플랫폼 ...",
+     "url": "https://ai-update.tistory.com/167",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "인터뷰 정리 블로그 글이 나오며 50일 70만 사용자와 보안·차단 논란 해설이 커뮤니티에 확산되고 있다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "5c9e37e973388d59bc40682f",
+   "sources": [
+    {
+     "title": "Ai 에이전트 '피클' 차단 논란 확산…정부, 민관 협의체 확대",
+     "url": "https://www.asiae.co.kr/article/2026120417401517132",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "아시아경제가 정부의 민관 협의체 확대를 보도했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "9e4f8b03e3e339b5d2c9c29a",
+   "sources": [
+    {
+     "title": "'차단 논란' 피클 대표 입 열었다…\"저희가 부족한 탓\" - 뉴스1",
+     "url": "https://www.news1.kr/it-science/internet-platform/6376702",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "'차단 논란' 피클 대표 입 열었다…\"저희가 부족한 탓\" < 인터넷/Sns < It/과학 < 기사본문 - 스포탈코리아",
+     "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553757920",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "뉴스1 등이 박채근 대표가 12월 4일 서울 회의에서 부족함을 인정하고 안정적 서비스에 집중하겠다고 밝혔다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "119c04e9163a3e8691a5e5fc",
+   "sources": [
+    {
+     "title": "21세기 기업, 20세기 정부, 19세기 정치 | 한국경제",
+     "url": "https://www.hankyung.com/article/2026120748881",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "한국경제 칼럼이 이용자 70만 돌파와 20대 개발자 중심 개발을 언급하며 논점이 정부 대응과 기업 책임으로 확장됐다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "ab1dc210a21fb9c202c22126",
+   "sources": [
+    {
+     "title": "식당 예약에 뉴스 검색까지… Ai 비서 '피클' 제미나이 제쳤다",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/03/265Z55Z32RCBXHM3SQ3QEZ5KBY/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "조선일보가 피클이 실생활 기능으로 국내 AI 앱 설치 3위에 올랐다며 플랫폼 차단과 개인정보 문제도 언급했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "94344261f72523787411fbd1",
+   "sources": [
+    {
+     "title": "57만 명 돌풍 'Ai 비서 피클' 논란: 개인정보·보안 문제부터 ...",
+     "url": "https://newneek.co/@newneek/article/49369",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "뉴스니크가 출시 두 달 만에 월간 이용자 50만 명 돌파를 보도하고 개인정보 유출과 법적 기준 마련의 시급성을 짚었다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "7b4afead14ce9c6887090d48",
+   "sources": [
+    {
+     "title": "@_boscofile_ 원문(X)",
+     "url": "https://x.com/_boscofile_/status/2127958773465854403",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-02T11:51+09:00"
+    }
+   ],
+   "text": "X 계정이 피클 대표 인터뷰를 공유하며 개인정보 설명이 황당하고 한국 개인정보보호법을 우회한다는 의혹을 제기했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-02T11:51:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-02",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "77a8c87e46a27b209869c2d8",
+   "sources": [
+    {
+     "title": "@_boscofile_ 원문(X)",
+     "url": "https://x.com/_boscofile_/status/2127958773465854403",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-02T11:51+09:00"
+    }
+   ],
+   "text": "X 이용자 Bosco가 인터뷰를 공유하며 피클의 개인정보 설명이 개인정보보호법 우회라는 의혹을 제기했다.",
+   "occurred_at": "2026-12-02T11:51:21+09:00",
+   "reported_at": "2026-12-02T11:51:21+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-02",
+   "reported_on": "2026-12-02",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "cfe0d5036eabc7d6df46f410",
+   "sources": [
+    {
+     "title": "[주간보안동향] 대신 로그인하는 AI 에이전트 ‘피클’ 차단 나선 플랫폼 外",
+     "url": "https://it.donga.com/110054",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "IT동아가 모바일인덱스 집계로 일간활성이용자가 10월 말 5천여 명에서 11월 28일 22만 명대로 급증했다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-02T17:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-02",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "ef3a818d9cd79c4463559d2c",
+   "sources": [
+    {
+     "title": "피클 차단 해결 방법, 이용자 대안과 정부·업계가 논의 중인 해법 정리",
+     "url": "https://1004777.tistory.com/entry/%ED%94%BC%ED%81%B4-%EC%B0%A8%EB%8B%A8-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95-%EC%9D%B4%EC%9A%A9%EC%9E%90-%EB%8C%80%EC%95%88-%EC%A0%95%EB%B6%80-%EB%85%BC%EC%9D%98",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "업계와 정부가 12월 4일 처음으로 AI 에이전트 신원 확인과 사고 책임 등 안전 기준을 논의했으나 가이드라인은 발표 전이다.",
+   "occurred_at": "2026-12-04",
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": "2026-12-04",
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "97f28043c0050e3c62d09799",
+   "sources": [
+    {
+     "title": "[주간보안동향] 대신 로그인하는 AI 에이전트 ‘피클’ 차단 나선 플랫폼 外",
+     "url": "https://it.donga.com/110054",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "쿠팡·네이버도 차단한 AI 비서 ‘피클’…문제 뭐길래 < 일반 < 컴퓨팅·AI < 기사본문 - IT조선",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002632",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "IT동아와 IT조선은 통신사와 네이버, 쿠팡 등 주요 플랫폼이 피클의 외부 AI 접속을 차단·제한했다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-04T15:42:46+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "314b122c4e31687a11b46bb2",
+   "sources": [
+    {
+     "title": "쿠팡·네이버도 차단한 AI 비서 ‘피클’…문제 뭐길래 < 일반 < 컴퓨팅·AI < 기사본문 - IT조선",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002632",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "IT조선은 쿠팡과 네이버의 접근 제한, 통신 3사 제한 등 다수 차단 사실을 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-04T15:42:46+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "a0e62c2f281c11fade5e74ff",
+   "sources": [
+    {
+     "title": "박채근 피클 대표, 개인정보 1년 보관에 \"서버에서도 삭제된다\"",
+     "url": "https://www.inews24.com/view/2034125",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "박채근 피클 대표, 개인정보 1년 보관에 \"서버에서도 삭제된다\"",
+     "url": "https://m.inews24.com/v/2034125",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "아이뉴스24가 삭제 시 서버에서도 삭제된다는 대표 답변, 약관 업데이트 설명, 서버 소재지 즉답 회피를 보도했다.",
+   "occurred_at": "2026-12-04T16:58:00+09:00",
+   "reported_at": "2026-12-04T16:58:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-04",
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@_boscofile_ 원문(X)",
+   "url": "https://x.com/_boscofile_/status/2127958773465854403",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-02T11:51+09:00"
+  },
+  {
+   "title": "전화·예약 대신해 50일 만에 70만 유저. 대기업 차단과 비번 보안 논란에 직접 답했다 (피클 박채근 대표) - YouTube",
+   "url": "https://youtu.be/WVe21W9arZk?si=M_VyQ5tG5WGtwpq8",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "전화·예약 대신해 50일 만에 70만 유저. 대기업 차단과 비번 보안 논란에 직접 답했다 (피클 박채근 대표)",
+   "url": "https://www.youtube.com/watch?v=WVe21W9arZk",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "🤖피클 박채근 대표 인터뷰, 대기업 X 차단과 비번 보안 논란에 직접 답했다 https://youtu.be/WVe21W9arZk?si=J6K51FLy8JV_cIe- -관점 : 피클 박채근 대표가 직접 돈을 내고 언더스탠딩에 출연해 각종 논란에 답했는데요. 보안 문제에 대해선 대표조차 이용자의 비밀번호에 접근할 수 없다고 설명했어요. 플랫폼 차단에 대해선 피클의 책임도 인정하면서 장기적으로 AI 비서가 기존 플랫폼을 대신해 소비자와 만나는 창구가 될 것으로 내다봤습니다.",
+   "url": "https://www.threads.com/@bong__base/post/DgbQYLpk5BE/%ED%94%BC%ED%81%B4-%EB%B0%95%EC%B1%84%EA%B7%BC-%EB%8C%80%ED%91%9C-%EC%9D%B8%ED%84%B0%EB%B7%B0-%EB%8C%80%EA%B8%B0%EC%97%85-x-%EC%B0%A8%EB%8B%A8%EA%B3%BC-%EB%B9%84%EB%B2%88-%EB%B3%B4%EC%95%88-%EB%85%BC%EB%9E%80%EC%97%90-%EC%A7%81%EC%A0%91-%EB%8B%B5%ED%96%88%EB%8B%A4httpsyoutubewve21w9arzksij6k51fly8jv_cie",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "직원 6명이 50일 만에 70만 유저를 모은 비밀 | AI 비서 피클 박채근 대표 인터뷰 핵심 분석",
+   "url": "https://www.youtube.com/watch?v=zrXwdMHaj3Y",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "박채근 피클 대표, 개인정보 1년 보관에 \"서버에서도 삭제된다\"",
+   "url": "http://m.inews24.com/v/2034125",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "[주간보안동향] 대신 로그인하는 AI 에이전트 ‘피클’ 차단 나선 플랫폼 外",
+   "url": "https://it.donga.com/110054",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "쿠팡·네이버도 차단한 AI 비서 ‘피클’…문제 뭐길래 < 일반 < 컴퓨팅·AI < 기사본문 - IT조선",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002632",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "인공지능(AI) 비서 ‘피클(Pickle)’을 둘러싼 보안 논란이 한 달 만에 업계 전반으로 번졌다. 피클은 한국인 창업자들이 미국 실리콘밸리에 세운 스타트업이 지난 10월 14일 국내에 베타 출시한 앱이다. 모바일인덱스에 따르면 피클의 일간활성이용자(DAU)는 10월 말 5000여 명에서 11월 28일 22만 명대로 급증했다. 그러나 최근 개인정보 보안 및 권한 회수 논란, 무단 전화·예약 오작동 문제가 잇따라 도마에 오르면서, 이동통신사와 네이버·쿠팡 등 주요 플랫폼 기업들이 외부 AI 접속을 차단하거나 제한하고 나섰다.",
+   "url": "https://www.threads.com/@chulsu8782/post/Dgc7iDrE9g5/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5ai-%EB%B9%84%EC%84%9C-%ED%94%BC%ED%81%B4pickle%EC%9D%84-%EB%91%98%EB%9F%AC%EC%8B%BC-%EB%B3%B4%EC%95%88-%EB%85%BC%EB%9E%80%EC%9D%B4-%ED%95%9C-%EB%8B%AC-%EB%A7%8C%EC%97%90-%EC%97%85%EA%B3%84-%EC%A0%84%EB%B0%98%EC%9C%BC%EB%A1%9C-%EB%B2%88%EC%A1%8C%EB%8B%A4-%ED%94%BC%ED%81%B4%EC%9D%80-%ED%95%9C%EA%B5%AD%EC%9D%B8-%EC%B0%BD%EC%97%85%EC%9E%90%EB%93%A4%EC%9D%B4-%EB%AF%B8%EA%B5%AD-%EC%8B%A4%EB%A6%AC%EC%BD%98%EB%B0%B8%EB%A6%AC%EC%97%90-%EC%84%B8%EC%9A%B4-%EC%8A%A4%ED%83%80%ED%8A%B8",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "박채근 피클 대표, 개인정보 1년 보관에 \"서버에서도 삭제된다\"",
+   "url": "https://www.inews24.com/view/2034125",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "박채근 피클 대표, 개인정보 1년 보관에 \"서버에서도 삭제된다\"",
+   "url": "https://m.inews24.com/v/2034125",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "50일 만에 70만 유저 '피클 (Pickle)' 박채근 대표 정면 돌파: 하네스 엔지니어링·Nitro TEE 보안·플랫폼 ...",
+   "url": "https://ai-update.tistory.com/167",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Ai 에이전트 '피클' 차단 논란 확산…정부, 민관 협의체 확대",
+   "url": "https://www.asiae.co.kr/article/2026120417401517132",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "'차단 논란' 피클 대표 입 열었다…\"저희가 부족한 탓\" - 뉴스1",
+   "url": "https://www.news1.kr/it-science/internet-platform/6376702",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "'차단 논란' 피클 대표 입 열었다…\"저희가 부족한 탓\" < 인터넷/Sns < It/과학 < 기사본문 - 스포탈코리아",
+   "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553757920",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "21세기 기업, 20세기 정부, 19세기 정치 | 한국경제",
+   "url": "https://www.hankyung.com/article/2026120748881",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "식당 예약에 뉴스 검색까지… Ai 비서 '피클' 제미나이 제쳤다",
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/03/265Z55Z32RCBXHM3SQ3QEZ5KBY/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "57만 명 돌풍 'Ai 비서 피클' 논란: 개인정보·보안 문제부터 ...",
+   "url": "https://newneek.co/@newneek/article/49369",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "피클 차단 해결 방법, 이용자 대안과 정부·업계가 논의 중인 해법 정리",
+   "url": "https://1004777.tistory.com/entry/%ED%94%BC%ED%81%B4-%EC%B0%A8%EB%8B%A8-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95-%EC%9D%B4%EC%9A%A9%EC%9E%90-%EB%8C%80%EC%95%88-%EC%A0%95%EB%B6%80-%EB%85%BC%EC%9D%98",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "이용자 수·답변은 확인됐으나 법 우회 주장은 미확인이다.",
+  "at": "2026-12-15T05:36+09:00"
+ },
+ "say": {
+  "ok": [
+   "50일 70만 사용자 수치와 대표의 직접 답변은 보도로 확인된다.",
+   "AWS 격리 저장 취지의 피클 측 설명이 보도됐다."
+  ],
+  "not_yet": [
+   "한국 개인정보보호법 우회 목적 주장은 단정하면 안 된다.",
+   "한국 기업 여부에 대한 소문은 아직 근거가 부족하다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "인터뷰·이용자 수치는 확인되나 법 우회·법인 관련 핵심 주장은 1차 공식 자료와 독립 검증이 없다.",
+  "scenarios": [],
+  "watch_points": [
+   "피클의 법인 등록지·운영 주체 공시",
+   "개인정보보호위원회의 조사·입장 여부",
+   "AWS 저장 구조에 대한 1차 기술 자료"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "피클 측 공식 입장문 및 사업자·법인 정보 공시 확인"
+   },
+   {
+    "date": null,
+    "what": "개인정보보호위원회 조사 착수 여부 확인"
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "보안 담당",
+  "일반 이용자",
+  "정책 담당"
+ ],
+ "resolution": {
+  "outcome": "판정 불가",
+  "at": "2026-12-16T10:01+09:00",
+  "note": "7일 무소식으로 자동 종료"
+ }
+}

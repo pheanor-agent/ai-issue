@@ -1,0 +1,93 @@
+{
+ "id": "20261218-audit-science-flagged-findings",
+ "title": "Audit Science, 논문 27만 3천 편의 AI 점검 결과 발표",
+ "domain": "science",
+ "status": "paused",
+ "first_seen_at": "2026-12-18T07:30+09:00",
+ "updated_at": "2026-12-19T01:48+09:00",
+ "last_new_info_at": "2026-12-18T07:30+09:00",
+ "next_check_at": null,
+ "conclusion": "Marcus Buffett은 Audit Science가 논문 27만 3천 편을 점검해 결론에 영향을 줄 수 있는 새 발견 4,046건을 찾았다고 발표했다.",
+ "cautions": [
+  "사이트의 현재 집계는 수치와 항목 이름이 다를 수 있다. 초기 X 수치와 동일한 기준으로 직접 비교하기 어렵다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "industry"
+  ],
+  "note": "4,046건은 운영자 집계다. 의심 항목 건수와 영향을 받은 논문 수, 검증된 오류나 연구 부정 건수를 구분해야 한다."
+ },
+ "claims": [
+  {
+   "text": "Marcus Buffett은 Audit Science가 논문 27만 3천 편을 점검해 결론에 영향을 줄 수 있는 새 발견 4,046건을 찾았다고 발표했다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "4,046건은 운영자 집계다. 의심 항목 건수와 영향을 받은 논문 수, 검증된 오류나 연구 부정 건수를 구분해야 한다.",
+   "upgrade_condition": "원자료와 독립 검증 결과가 판단 근거다."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "b732adcce56448c169de7ca6",
+   "sources": [
+    {
+     "title": "등록 X 게시물",
+     "url": "https://x.com/MarcusBuffett/status/2133238076612739526",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-17T01:29+09:00"
+    },
+    {
+     "title": "Audit Science 공개 플랫폼",
+     "url": "https://audit.science/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "Marcus Buffett은 Audit Science가 논문 27만 3천 편을 점검해 결론에 영향을 줄 수 있는 새 발견 4,046건을 찾았다고 발표했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-17T01:29:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-17",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "등록 X 게시물",
+   "url": "https://x.com/MarcusBuffett/status/2133238076612739526",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-17T01:29+09:00"
+  },
+  {
+   "title": "Audit Science 공개 플랫폼",
+   "url": "https://audit.science/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "사실",
+  "line": "4,046건은 운영자 집계다. 의심 항목 건수와 영향을 받은 논문 수, 검증된 오류나 연구 부정 건수를 구분해야 한다.",
+  "at": "2026-12-18T07:30+09:00"
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "4,046건은 운영자 집계다. 의심 항목 건수와 영향을 받은 논문 수, 검증된 오류나 연구 부정 건수를 구분해야 한다.",
+  "scenarios": [],
+  "watch_points": [
+   "원출처의 후속 설명과 독립 검증 또는 정정"
+  ],
+  "next_check": []
+ },
+ "origin_account": "MarcusBuffett"
+}

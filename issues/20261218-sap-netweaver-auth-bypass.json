@@ -1,0 +1,242 @@
+{
+ "id": "20261218-sap-netweaver-auth-bypass",
+ "title": "SAP 넷위버 최고 심각도 인증 우회 취약점 악용 보도",
+ "domain": "security",
+ "status": "paused",
+ "first_seen_at": "2026-12-18T00:08+09:00",
+ "updated_at": "2026-12-20T13:31+09:00",
+ "last_new_info_at": "2026-12-18T00:08+09:00",
+ "next_check_at": null,
+ "conclusion": "미국 사이버보안·인프라보안국은 특정 구성에서 관리자 계정 사칭이 가능한 SAP 넷위버 취약점 CVE-2026-120017을 실제 악용 목록에 올렸으며, 피해 조직 수와 개별 공격의 성공 여부는 공개 자료에서 확인되지 않았다.",
+ "cautions": [
+  "최고 심각도는 취약점의 위험도를 뜻한다. 영향은 SAML 2.0 싱글 사인온을 사용하는 특정 구성에 해당하며, 자동화 요청을 관측했다는 보도만으로 개별 침해 성공이나 피해 규모를 단정할 수 없다.",
+  "기사의 랜섬웨어 악용 3건은 과거에 등재된 SAP 취약점에 관한 집계다. 이 취약점의 랜섬웨어 연계 여부는 공개되지 않았다.",
+  "기사에 함께 나온 ICM2SHELL과 PROXYGATE는 같은 달에 수정된 별개 취약점이다. 토요일 조치 기한은 기사에서 미국 연방 민간 행정기관 대상으로 제시됐다."
+ ],
+ "impact": {
+  "level": "high",
+  "scope": [
+   "global",
+   "industry"
+  ],
+  "note": "SAML 2.0 싱글 사인온을 사용하는 SAP 넷위버 AS ABAP과 ABAP 플랫폼 운영 조직이 직접 영향을 받는다. 악용에 성공하면 시스템 전체가 침해되고 연결된 시스템에도 피해가 미칠 수 있다. 기사에 나온 조치 기한은 미국 연방 민간 행정기관에 적용된다."
+ },
+ "claims": [
+  {
+   "text": "기사에 따르면 CVE-2026-120017은 SAP 넷위버 AS ABAP과 ABAP 플랫폼의 싱글 사인온에 영향을 미치며, 공격자가 인증을 우회해 관리자 권한이 있는 계정으로 접속할 수 있다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "미국 사이버보안·인프라보안국은 특정 구성에서 인증되지 않은 공격자가 권한 계정을 사칭할 수 있다고 밝혔다. Help Net Security는 SAML 2.0 싱글 사인온이 활성화된 환경에서 문제가 발생한다고 설명했다.",
+   "upgrade_condition": "최고 등급이다. 영향받는 세부 구성과 버전은 SAP 보안 공지 원문으로 확정할 수 있다."
+  },
+  {
+   "text": "기사에 따르면 SAP는 2026년 11월 보안 업데이트에서 이 취약점을 수정했다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "Help Net Security는 패치 배포일을 11월 10일로 보도했다. 블리핑컴퓨터도 이 수정이 다른 보안 문제 34건과 함께 11월 업데이트에 포함됐다고 전했다.",
+   "upgrade_condition": "SAP 보안 공지 3849308 원문이나 공식 릴리스 기록에서 해당 취약점의 수정과 배포일을 확인하면 공식 등급으로 올릴 수 있다."
+  },
+  {
+   "text": "블리핑컴퓨터는 오냅시스가 패치 공개 약 한 달 뒤 이 취약점을 겨냥한 자동화된 공격 요청을 관측했다고 전했다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "Help Net Security와 블리핑컴퓨터는 오냅시스가 맞춤형 사용자 에이전트를 사용한 자동화 요청을 관측했다고 전했다. Help Net Security는 첫 관측 시기를 12월 둘째 주로 전했다. 오냅시스는 범용 스캔보다 해당 취약점을 겨냥한 도구일 가능성을 제시했다.",
+   "upgrade_condition": "오냅시스의 원본 관측 보고서에는 관측 시기와 자동화 판단의 근거가 적혀 있다."
+  },
+  {
+   "text": "기사에 따르면 미국 사이버보안·인프라보안국은 이 취약점을 실제 악용이 확인된 취약점 목록에 추가하고 해당 연방기관에 기한 내 보안 조치를 지시했다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "미국 사이버보안·인프라보안국의 공식 항목은 12월 16일 등재를 확인한다. 블리핑컴퓨터는 연방 민간 행정기관에 토요일까지 조치하라는 지시가 내려졌다고 전했다. 정확한 기한은 제공된 공식 항목에서 확인되지 않는다.",
+   "upgrade_condition": "등재는 최고 등급이다. 구체적인 조치 기한은 미국 사이버보안·인프라보안국의 해당 항목이나 지시 원문에서 확인할 수 있다."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "32f592cb6d8420d3ad73d3b1",
+   "sources": [
+    {
+     "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "블리핑컴퓨터는 SAP 넷위버의 최고 심각도 인증 우회 취약점이 실제 공격에 악용되기 시작했다고 전했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "4b9f613ad93cb9213e20af13",
+   "sources": [
+    {
+     "title": "CISA KEV 등재: CVE-2026-120017 (SAP NetWeaver AS ABAP and ABAP Platform)",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120017",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-16"
+    }
+   ],
+   "text": "미국 사이버보안·인프라보안국이 2026년 12월 16일 이 취약점을 실제 악용 목록에 등재했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "a3329c4697d0c788b106e5ba",
+   "sources": [
+    {
+     "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+     "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T16:04+09:00"
+    },
+    {
+     "title": "Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins",
+     "url": "https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T15:54+09:00"
+    }
+   ],
+   "text": "Help Net Security는 자동화된 공격 요청이 12월 둘째 주에 관측됐다고 전했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16T15:54:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "28bb32aebf390e9d3ec050cc",
+   "sources": [
+    {
+     "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    },
+    {
+     "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+     "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T16:04+09:00"
+    },
+    {
+     "title": "Attackers Target Critical SAP NetWeaver Login Flaw After November Patch",
+     "url": "https://www.techbooky.com/attackers-target-critical-sap-netweaver-login-flaw-after-november-patch/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T15:56+09:00"
+    }
+   ],
+   "text": "SAP는 2026년 11월 보안 업데이트에서 취약점을 수정했다. Help Net Security가 보도한 배포일은 11월 10일이다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16T15:56:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "CISA KEV 등재: CVE-2026-120017 (SAP NetWeaver AS ABAP and ABAP Platform)",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120017",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-16"
+  },
+  {
+   "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+   "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T16:04+09:00"
+  },
+  {
+   "title": "Attackers Target Critical SAP NetWeaver Login Flaw After November Patch",
+   "url": "https://www.techbooky.com/attackers-target-critical-sap-netweaver-login-flaw-after-november-patch/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T15:56+09:00"
+  },
+  {
+   "title": "Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins",
+   "url": "https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T15:54+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "사실",
+  "line": "실제 악용은 미국 사이버보안·인프라보안국 목록에서 공식 확인됐으며, 피해 규모는 공개되지 않았다.",
+  "at": "2026-12-18T00:08+09:00"
+ },
+ "say": {
+  "ok": [
+   "미국 사이버보안·인프라보안국은 특정 구성에서 관리자 계정 사칭이 가능한 SAP 넷위버 취약점 CVE-2026-120017을 실제 악용 목록에 등재했다.",
+   "Help Net Security와 블리핑컴퓨터는 SAP가 11월에 패치를 배포한 뒤 약 한 달 만에 오냅시스가 자동화된 공격 요청을 관측했다고 전했다."
+  ],
+  "not_yet": [
+   "개별 공격에서 실제로 관리자 계정 접속이나 시스템 침해에 성공했다는 단정",
+   "피해 조직 수와 이 취약점의 랜섬웨어 연계 여부"
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "미국 사이버보안·인프라보안국이 실제 악용을 공식 확인했고, 오냅시스가 패치 배포 약 한 달 뒤 자동화된 요청을 관측했다고 보도됐다. 이 두 근거를 종합하면 취약한 구성을 유지한 조직의 대응 부담이 커질 가능성이 높다.",
+  "scenarios": [],
+  "watch_points": [
+   "오냅시스 후속 보고에 인증 성공이나 후속 활동이 기록되는지",
+   "미국 사이버보안·인프라보안국이 등재 항목에 랜섬웨어 연계 여부를 공개하는지",
+   "SAP 보안 공지 3849308에 영향받는 구성이나 완화책이 추가되는지"
+  ],
+  "next_check": [
+   {
+    "date": "2026-12-19T00:00+09:00",
+    "what": "기사에서 토요일로 제시한 연방기관 조치 기한과 적용 대상을 미국 사이버보안·인프라보안국 등재 원문에서 확인"
+   },
+   {
+    "date": null,
+    "what": "오냅시스 후속 보고나 피해 조직 공지에서 침해 성공 사례와 피해 범위가 공개되는지 확인"
+   }
+  ]
+ },
+ "affects": [
+  "보안 담당",
+  "기업 의사결정자"
+ ]
+}

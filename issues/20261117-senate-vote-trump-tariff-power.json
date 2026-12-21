@@ -1,0 +1,178 @@
+{
+ "id": "20261117-senate-vote-trump-tariff-power",
+ "title": "미 상원, 캐나다 관세 무효화 결의 50대 46 통과",
+ "domain": "other",
+ "status": "closed",
+ "first_seen_at": "2026-11-17T13:25+09:00",
+ "updated_at": "2026-11-17T13:25+09:00",
+ "last_new_info_at": "2026-11-17T13:25+09:00",
+ "next_check_at": null,
+ "conclusion": "미 상원이 캐나다 관세 무효화 결의를 50대 46으로 통과시켰다. 이 표결만으로 대통령의 관세 부과 권한이 사라진 것은 아니다.",
+ "cautions": [
+  "'관세 부과 권한 박탈'은 실제 법적 효력이 있는 전면 권한 회수·시행이 아니다. 상원 결의안은 하원 표결 불발 및 대통령 거부권 가능성으로 효력이 제한적이다(BNN Bloomberg·인도 투데이·보도).",
+  "관세 무효화 결의에 관한 것이다. 원문 작성 시각(2026-11-17)과 시점이 불일치하며, 해당 시점의 신규 표결은 확인되지 않았다.",
+  "'이틀 연속'과 '당 장악력 실시간 약화'는 원문·소셜 주장 또는 해석으로, 독립 교차 확인이 부족하다.",
+  "야후는 원문과 같은 주장의 소셜 미러로 독립 출처로 보지 않았다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [],
+  "note": "상원 결의는 정치적 반발 신호이나 법적 효력은 제한적이다."
+ },
+ "claims": [
+  {
+   "text": "미 상원이 캐나다 관세 무효화 결의를 50대 46으로 통과시켰다.",
+   "grade": "B",
+   "stage": null,
+   "core": true,
+   "basis": "BNN 블룸버그가 상원 50-46 관세 무효화 결의 통과와 공화당 4명 이탈을 보도했다.",
+   "upgrade_condition": "상원 공식 roll call이나 하원 가결 등 법적 효력 확인 시 A."
+  },
+  {
+   "text": "여러 공화당 의원이 민주당과 함께 트럼프를 제압했다.",
+   "grade": "B",
+   "stage": null,
+   "core": false,
+   "basis": "BNN 블룸버그 등이 공화당 4명의 50-46 표결 참여를 보도했으며 초당적 이탈은 확인된다.",
+   "upgrade_condition": "상원 공식 roll call에서 의원 명단과 표결이 확인되면 A."
+  },
+  {
+   "text": "공화당이 트럼프에게 반기를 든 것은 이틀 연속이었다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "검색된 독립 보도는 같은 주 연속 표결만 언급하며, '이틀 연속'은 원문과 동일한 야후 소셜 게시물에만 있다.",
+   "upgrade_condition": "독립 언론 또는 상원 의사록이 연속 2일 표결을 확인하면 공식으로 올라간다."
+  },
+  {
+   "text": "트럼프의 자기 당 장악력이 실시간으로 약화되고 있다.",
+   "grade": "C",
+   "stage": null,
+   "core": false,
+   "basis": "BNN 블룸버그와 보도들은 공화당 내 관세정책 이탈·재검토 정황을 보도하지만, '실시간으로 약화'는 해석·전망이다.",
+   "upgrade_condition": "추가 이탈 표결·여론조사 등 지속 약화 증거가 독립 출처로 축적되면 B."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "d29b0975f49cc8c2c64c71f9",
+   "sources": [
+    {
+     "title": "Trump news: U.S. Senate votes to nullify tariffs on Canada",
+     "url": "https://www.bnnbloomberg.ca/tariffs/2025/10/30/us-senate-votes-50-46-to-nullify-trump-tariffs-on-canada-with-four-republicans-crossing-aisle",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Four Senate Republicans vote with Democrats in effort to end Trump tariffs on Canada",
+     "url": "https://ground.news/article/four-senate-republicans-vote-with-democrats-in-effort-to-end-trump-tariffs-on-canada_ed7dc8",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "US Senate votes 50–46 to roll back Trump’s tariffs on Canada - India Today",
+     "url": "https://www.indiatoday.in/world/us-news/story/us-senate-repeals-trump-tariffs-on-canada-trade-war-gop-split-2810500-2025-10-30",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "House Republicans break with Trump, blocking a bid to protect tariff authority",
+     "url": "https://www.yahoo.com/news/articles/house-republicans-break-trump-blocking-031654978.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "미국 상원이 캐나다산 관세 무효화 결의안을 50-46으로 통과시켰으나 하원 불발과 거부권 가능성으로 효력은 제한적이다.",
+   "occurred_at": null,
+   "reported_at": "2025-10-30T10:11:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2025-10-30",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "a3c5682c1325dbe58275dbfe",
+   "sources": [
+    {
+     "title": "@mjfree 원문(X)",
+     "url": "https://x.com/mjfree/status/2122403605579722943",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-11-17T03:57+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(@mjfree): 상원이 50-46 표결로 트럼프의 관세 부과 권한을 박탈했다는 주장이다.",
+   "occurred_at": null,
+   "reported_at": "2026-11-17T03:57:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-11-17",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@mjfree 원문(X)",
+   "url": "https://x.com/mjfree/status/2122403605579722943",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-11-17T03:57+09:00"
+  },
+  {
+   "title": "Trump news: U.S. Senate votes to nullify tariffs on Canada",
+   "url": "https://www.bnnbloomberg.ca/tariffs/2025/10/30/us-senate-votes-50-46-to-nullify-trump-tariffs-on-canada-with-four-republicans-crossing-aisle",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Four Senate Republicans vote with Democrats in effort to end Trump tariffs on Canada",
+   "url": "https://ground.news/article/four-senate-republicans-vote-with-democrats-in-effort-to-end-trump-tariffs-on-canada_ed7dc8",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "US Senate votes 50–46 to roll back Trump’s tariffs on Canada - India Today",
+   "url": "https://www.indiatoday.in/world/us-news/story/us-senate-repeals-trump-tariffs-on-canada-trade-war-gop-split-2810500-2025-10-30",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "House Republicans break with Trump, blocking a bid to protect tariff authority",
+   "url": "https://www.yahoo.com/news/articles/house-republicans-break-trump-blocking-031654978.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "⚡️BREAKING: The Senate just voted 50-46 to strip Trump of his power to impose tariffs. Multiple Republicans joined Democrats to shut him down, second night in a row the GOP has turned on him. Trump’s grip on his own party is vanishing in real time.",
+   "url": "https://www.threads.com/@mjfre/post/Df0DpL5z4UJ/video-breaking-the-senate-just-voted-to-strip-trump-of-his-power-to-impose-tariffs",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Republicans rethink tariffs, giving Democrats an opening to challenge Trump - ABC News",
+   "url": "https://abcnews.com/amp/Business/wireStory/republicans-rethink-tariffs-giving-democrats-opening-challenge-trump-138479009",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "표결은 캐나다 관세에 관한 결의였으며 대통령의 관세 권한은 그대로였다.",
+  "at": null
+ }
+}

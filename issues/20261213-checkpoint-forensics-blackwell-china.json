@@ -1,0 +1,561 @@
+{
+ "id": "20261213-checkpoint-forensics-blackwell-china",
+ "title": "중국 AI 실험실 Blackwell GPU 사용 지문 적발 의혹",
+ "domain": "security",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-13T20:39+09:00",
+ "updated_at": "2026-12-21T03:46+09:00",
+ "last_new_info_at": "2026-12-20T00:18+09:00",
+ "next_check_at": "2026-12-22T03:46+09:00",
+ "conclusion": "전 OpenAI 연구자 Will DePue가 이끄는 Unemployment Labs의 분석에서 중국 AI 기업 4곳의 공개 모델 6개에서 수출 금지 NVIDIA Blackwell 칩의 수치적 지문이 발견됐다는 것은 여러 독립 언론이 확인했으나, 12만 6천 장 GPU 규모 추산과 개별 모델별 GPU 사양 일치, 흔적 은폐 시도 등 세부 주장은 연구 보고서 단일 출처 위주라 아직 교차 확인이 부족하다.",
+ "cautions": [
+  "12만 6천 장 규모 추산은 연구진의 추정치이며 공식 물량 확인이 아니다.",
+  "가중치 초기화 지문 분석은 강한 정황 증거이지 칩 사용의 직접 물증이 확정된 것은 아니며, 일부 매체는 '훈련됐다'로 단정해 과장 소지가 있다.",
+  "",
+  ""
+ ],
+ "impact": {
+  "level": "high",
+  "scope": [
+   "industry",
+   "kr"
+  ],
+  "note": "미중 반도체 수출통제 실효성 쟁점으로 NVIDIA와 중국 AI 실험실에 직접 영향을 준다."
+ },
+ "claims": [
+  {
+   "text": "중국 AI 실험실 6곳이 Blackwell GPU에서 프론티어 모델을 초기화했다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": true,
+   "basis": "언임플로이먼트 랩스 보고서를 인도 익스프레스·아웃룩 인디아·사이언티픽 아메리칸 등이 보도했다.",
+   "upgrade_condition": "언임플로이먼트 랩스 원보고서 공식 발표나 별도 검증 자료가 나오면"
+  },
+  {
+   "text": "데이터센터급 Blackwell 약 12만 6천 장 중 본토는 2만 7천~4만 장이다.",
+   "grade": "C",
+   "stage": "정황",
+   "core": false,
+   "basis": "12만 6천 장 규모 추산은 원 보고서 기반의 FourWeekMBA 보도에서만 확인된다.",
+   "upgrade_condition": "원 보고서 전문 공개 또는 둘 이상 독립 매체가 동일 수치를 확인하면 B"
+  },
+  {
+   "text": "모델 지문이 B·GB 시리즈와 일치하고 알리바바 UUID 121개가 나왔다.",
+   "grade": "C",
+   "stage": "정황",
+   "core": false,
+   "basis": "모델별 GPU 일치와 알리바바 UUID 121개는 보고서 세부 내용으로 독립 확인이 안 된다.",
+   "upgrade_condition": "원 보고서 공개 또는 독립 매체가 개별 모델 사양 일치를 재확인하면 B"
+  },
+  {
+   "text": "일부 실험실은 초기화 방식 변경과 저장소 삭제로 흔적을 은폐했다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "",
+   "upgrade_condition": "독립 언론이 은폐 시도 사례를 별도 확인하면 B"
+  },
+  {
+   "text": "화웨이 전면 국산 시스템도 NVIDIA Mellanox 장비를 썼다.",
+   "grade": "C",
+   "stage": "정황",
+   "core": false,
+   "basis": "",
+   "upgrade_condition": "독립 매체나 화웨이 문서로 Mellanox 장비 사용이 확인되면 B"
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-15T16:01+09:00",
+   "region": "kr",
+   "main_view": "AI타임스가 텐센트·알리바바 등 6곳 사용 흔적을 소개하며 국내에도 관심이 확산됐다.",
+   "counter_view": "지문 분석 방법론 검증이 없어 수치를 그대로 받아들이긴 어렵다는 반응이 있다."
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "ec9bb14247506b4eaebad3e7",
+   "sources": [
+    {
+     "title": "Some of China’s top AI models may have been born on banned Nvidia chips",
+     "url": "https://www.scientificamerican.com/article/chinese-ai-models-reveal-clues-pointing-to-restricted-blackwell-chips/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-11-19T19:20+09:00"
+    }
+   ],
+   "text": "Unemployment Labs가 중국 공개 모델 6개에서 수출 금지 Blackwell 칩 지문을 발견한 보고서를 발표했다.",
+   "occurred_at": "2026-11-12",
+   "reported_at": "2026-11-19T19:20:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-11-12",
+   "reported_on": "2026-11-19",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "ed72d8650d5761dedc272b3a",
+   "sources": [
+    {
+     "title": "“젠슨 황 떠난 엔비디아에 또 악재?”…중국 AI 모델 6개서 블랙웰 ‘지문’",
+     "url": "https://sports.donga.com/Inter/article/all/20261113/135019354/2",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-11-13T12:34+09:00"
+    }
+   ],
+   "text": "스포츠동아가 중국 기업 4곳 공개 모델 6개에서 블랙웰 GPU 일치 지문이 발견됐다고 보도했다.",
+   "occurred_at": "2026-11-13T11:34:00+09:00",
+   "reported_at": "2026-11-13T11:34:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-11-13",
+   "reported_on": "2026-11-13",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "f18433b8d1c7e18edbcd0942",
+   "sources": [
+    {
+     "title": "U.S. lab says Chinese AI models trained on Nvidia Blackwell chips despite sanctions",
+     "url": "https://biz.chosun.com/en/en-international/2026/11/15/B6R7HRHBHFD3NLPWEC2VJK6DLY/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-11-15T00:08+09:00"
+    }
+   ],
+   "text": "조선비즈 영문판 등이 중국 AI 모델의 Blackwell 훈련 정황을 보도했다.",
+   "occurred_at": "2026-11-15",
+   "reported_at": "2026-11-15T00:08:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-11-15",
+   "reported_on": "2026-11-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "7c2865e82def6b3467036bc5",
+   "sources": [
+    {
+     "title": "Did China use export-banned Nvidia chips to train its most advanced AI models?",
+     "url": "https://indianexpress.com/article/explained/explained-ai/china-ai-models-nvidia-blackwell-chips-us-export-curbs-10964842/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-11-16T06:39+09:00"
+    },
+    {
+     "title": "Nvidia Blackwell Chips, Chinese AI Models And A $12 Billion Supply Network",
+     "url": "https://www.outlookindia.com/international/china-nvidia-blackwell-ai-chips-us-export-restrictions",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-11-16T19:57+09:00"
+    }
+   ],
+   "text": "인도 익스프레스와 아웃룩 인디아가 4개 기업 6개 모델의 Blackwell 지문을 보도했다.",
+   "occurred_at": "2026-11-16",
+   "reported_at": "2026-11-16T06:39:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-11-16",
+   "reported_on": "2026-11-16",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "fe3aef2a674c453be70e248f",
+   "sources": [
+    {
+     "title": "Report: Chinese Operators Can Use 126,000 Nvidia Blackwells - FourWeekMBA",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGRlMDVXMVBJNWN1b0EzVUthc1lmaXZkcUx0dlhXcl9KME14bzk4MnR4dWlNWVVKUWdYbTMwVHJjTXJrZk91dGVvWXhKR1ZPSllxYlZNVW9OSHNnSnBTM0F0V2ZhXzRpaXJPNnJ3NFBrc2JKN3FjMGNFY3o3dlVnaXY0Yk0tVGVoZjU5QWFR?oc=5",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": "2026-12-13T09:25+09:00"
+    }
+   ],
+   "text": "FourWeekMBA가 중국 운영자가 접근 가능한 Blackwell 약 12만 6천 장 추산을 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-13T09:25:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-13",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "f6e128379787b91e6613081e",
+   "sources": [
+    {
+     "title": "@NFT_Chen 원문(X)",
+     "url": "https://x.com/NFT_Chen/status/2131962568017346871",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-13T13:01+09:00"
+    }
+   ],
+   "text": "Will DePue의 포렌식 업데이트가 중국 모델 지문으로 Blackwell GPU 사용 증거를 제시했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-13T13:01:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-13",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "95c7a92030a7165897e6e89b",
+   "sources": [
+    {
+     "title": "중국 기업, 동남아 봉쇄 뒤 '한국·폴란드 등 동유럽' 경유 엔비디아 칩 밀반입 새 경로 — 텐센트·알리바바는 미국 데이터센터 원격 임대도 (직전 회차 누락)",
+     "url": "https://www.etnews.com/20261218000068",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "로이터는 한국·폴란드 경유 반입과 미국 데이터센터 원격 임대 검토를 보도했으며, 실제 물량은 남아 있다.",
+   "occurred_at": "2026-12-17",
+   "reported_at": "2026-12-18T08:10:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-17",
+   "reported_on": "2026-12-18",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "b2e533cbd7c74a565e9b13df",
+   "sources": [
+    {
+     "title": "중국, AI 칩 규제 피해 한국·유럽 경유 밀반입로 뚫었다",
+     "url": "https://news.jkn.co.kr/post/1174765",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-18T05:53+09:00"
+    }
+   ],
+   "text": "재경일보는 한국·폴란드 경유 반입과 해외 연산 임대 보도를 전했지만 실제 거래량은 공개되지 않았다.",
+   "occurred_at": "2026-12-18T05:53:00+09:00",
+   "reported_at": "2026-12-18T05:53:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-18",
+   "reported_on": "2026-12-18",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@NFT_Chen 원문(X)",
+   "url": "https://x.com/NFT_Chen/status/2131962568017346871",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-13T13:01+09:00"
+  },
+  {
+   "title": "How Nvidia’s export-banned Blackwell chips are showing up in Chinese AI models",
+   "url": "https://indianexpress.com/article/technology/artificial-intelligence/nvidia-banned-gpus-training-chinese-ai-models-key-findings-10964970/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-18T04:48+09:00"
+  },
+  {
+   "title": "Did China use export-banned Nvidia chips to train its most advanced AI models?",
+   "url": "https://indianexpress.com/article/explained/explained-ai/china-ai-models-nvidia-blackwell-chips-us-export-curbs-10964842/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-16T06:39+09:00"
+  },
+  {
+   "title": "Nvidia’s export-restricted chips, China’s AI rise: What a new investigation has found",
+   "url": "https://www.financialexpress.com/life/technology-nvidias-export-restricted-chips-chinas-ai-rise-what-a-new-investigation-has-found-4386889/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-17T12:18+09:00"
+  },
+  {
+   "title": "Nvidia Blackwell Chips, Chinese AI Models And A $12 Billion Supply Network",
+   "url": "https://www.outlookindia.com/international/china-nvidia-blackwell-ai-chips-us-export-restrictions",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-16T19:57+09:00"
+  },
+  {
+   "title": "U.S. lab says Chinese AI models trained on Nvidia Blackwell chips despite sanctions",
+   "url": "https://biz.chosun.com/en/en-international/2026/11/15/B6R7HRHBHFD3NLPWEC2VJK6DLY/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-15T00:08+09:00"
+  },
+  {
+   "title": "Some of China’s top AI models may have been born on banned Nvidia chips",
+   "url": "https://www.scientificamerican.com/article/chinese-ai-models-reveal-clues-pointing-to-restricted-blackwell-chips/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-19T19:20+09:00"
+  },
+  {
+   "title": "Report: Chinese Operators Can Use 126,000 Nvidia Blackwells - FourWeekMBA",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGRlMDVXMVBJNWN1b0EzVUthc1lmaXZkcUx0dlhXcl9KME14bzk4MnR4dWlNWVVKUWdYbTMwVHJjTXJrZk91dGVvWXhKR1ZPSllxYlZNVW9OSHNnSnBTM0F0V2ZhXzRpaXJPNnJ3NFBrc2JKN3FjMGNFY3o3dlVnaXY0Yk0tVGVoZjU5QWFR?oc=5",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": "2026-12-13T09:25+09:00"
+  },
+  {
+   "title": "Nvidia’s China Dilemma: Research Reveals Widespread Use of Restricted Blackwell Chips by Chinese AI Labs - Vocal",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcC1RNkZBTkgwbXYzQjB3bWRRNTUwdEYxbElWeGNheDJ6ZkdzN3VSd3pib083TnRuam9LaVRqN2lFbXdBc2NJazN2bE5JSHdxZ2dYVVowRWw0eFZjbVFWYVlxZWpxLXU3NV9TT0d4UVpwbGVEWmdORXM3OVZYZHlBS0JHdVVqN1h1bU51WUFZNHJwRkxoSHRRRjlOcURVY0tRcXUwNXNET3FIWmlSa2o2LWtpWmQ4U3ZRYjBhczlnTVVPMW8?oc=5",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": "2026-12-11T14:46+09:00"
+  },
+  {
+   "title": "Will DePue reports evidence of Nvidia Blackwell GPU clusters inside China - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03b01Mdmh0OS02S1pyZ3pudGRfeGIyY1JPMjk5ZmhCcDJVTE1LTm1qZjdZX1VrVXlxN1ZRcnZHMEZvekdpR0stMC1lVkdwWWRxamhXb0YweVl2Vjh6M0hIdlAwUW93YTd2anNqcEpETVktanhs?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-13T08:32+09:00"
+  },
+  {
+   "title": "Forensic analysis suggests DeepSeek, Moonshot, MiniMax used banned Nvidia Blackwell chips - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHktdGJkV0lyMXJmTEhYQVNuWG9HejY5b1JFVFZTZUo0NVpwVnNnZzN2SGR2Tm5kR19QMkdHYWw4aDBjYS1yajB6YWdHRmdrNGNTLUVoczZmd2Nvc29IYU5WWGJyWkpRWHVrYUl0YjRua0RfNDhBZEhJd1dFTElJcVRn?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-12T09:48+09:00"
+  },
+  {
+   "title": "Will DePue reports evidence of Nvidia Blackwell GPU clusters inside China",
+   "url": "https://cryptobriefing.com/will-depue-nvidia-blackwell-gpus-china/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-13T00:26+09:00"
+  },
+  {
+   "title": "Blackwell GPUs in China: DePue’s reported estimate - NeoTeo",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYms0NFJ4NkhIMVpuNElHbWtIM292MGlpbE4wcU50eG94c3dtZmVkVkp6YjAtdHlvTnJCTk1VcTdzTlpaN2RUZ1ZzWHh5bG9sSFVSdkVoZmxtLS1kZnEzSlVLRGFNOVF1MWpZUmNzS2RQcGlKdmJJS2gyWkFNNjFvLVBQQ2luTTA?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-13T10:38+09:00"
+  },
+  {
+   "title": "“젠슨 황 떠난 엔비디아에 또 악재?”…중국 AI 모델 6개서 블랙웰 ‘지문’",
+   "url": "https://sports.donga.com/Inter/article/all/20261113/135019354/2",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-13T12:34+09:00"
+  },
+  {
+   "title": "'美제재' 중국 AI업체 즈푸, 엔비디아 칩 의존 정황",
+   "url": "https://www.newsis.com/view/NISX20261207_0003897792",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-07T07:56+09:00"
+  },
+  {
+   "title": "美 제재 받은 中 AI 즈푸, 엔비디아 반도체로 모델 키웠나",
+   "url": "https://www.hankookilbo.com/news/article/A2026120709380002393",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-07T12:04+09:00"
+  },
+  {
+   "title": "US Lab: China's DeepSeek and Kimi Trained on Nvidia's Most Advanced Chips",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008846128",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-15T10:22+09:00"
+  },
+  {
+   "title": "\"GPU 우회반출 증거 없다\"던 젠슨 황... 중국서 'GB300' 발견",
+   "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EB%B0%8F-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4/gpu-%EC%9A%B0%ED%9A%8C%EB%B0%98%EC%B6%9C-%EC%A6%9D%EA%B1%B0-%EC%97%86%EB%8B%A4-%EB%8D%98-%EC%A0%A0%EC%8A%A8-%ED%99%A9-%EC%A4%91%EA%B5%AD%EC%84%9C-gb300-%EB%B0%9C%EA%B2%AC/ar-AA2irHWB",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-29T10:12+09:00"
+  },
+  {
+   "title": "美 은행위, 엔비디아 이사회·행정부로 조사 확대 추진",
+   "url": "https://www.msn.com/ko-kr/news/techandscience/%E7%BE%8E-%EC%9D%80%ED%96%89%EC%9C%84-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84-%EC%9D%B4%EC%82%AC%ED%9A%8C-%ED%96%89%EC%A0%95%EB%B6%80%EB%A1%9C-%EC%A1%B0%EC%82%AC-%ED%99%95%EB%8C%80-%EC%B6%94%EC%A7%84/ar-AA2iOTSF",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-04T08:06+09:00"
+  },
+  {
+   "title": "Will DePue Identifies Blackwell GPU Traces Linked to China - www.tokenpost.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NcGhoSW13bXp1Y3o3enpvcWRjUGpCTGpndUZkcW0wLUVUZ2dwZ2pMNmcxZ1VGcy1xU0x0bUctNklvNmJ6a0twbVpGS0FRa1BXaU83dTVHdFdFcFE?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-13T08:31+09:00"
+  },
+  {
+   "title": "DeepSeek And Moonshot AI Models Appear To Carry Hidden NVIDIA Blackwell Fingerprints In Their Starting Weights, Pointing To Training Clusters Of 3,000 To 4,500 GPUs",
+   "url": "https://wccftech.com/deepseek-and-moonshot-ai-models-appear-to-carry-hidden-nvidia-blackwell-fingerprints-in-their-starting-weights-pointing-to-training-clusters-of-3000-to-4500-gpus/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-13T16:09+09:00"
+  },
+  {
+   "title": "中 우회수출 의혹에…엔비디아, GPU 관리 강화",
+   "url": "https://www.msn.com/ko-kr/news/other/%E4%B8%AD-%EC%9A%B0%ED%9A%8C%EC%88%98%EC%B6%9C-%EC%9D%98%ED%98%B9%EC%97%90-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84-gpu-%EA%B4%80%EB%A6%AC-%EA%B0%95%ED%99%94/ar-AA2iAjPg",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-01T14:08+09:00"
+  },
+  {
+   "title": "젠슨 황, 中 반도체 우회 반출 인정⋯美 의회 조사 트럼프 행정부로 확대",
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%A0%A0%EC%8A%A8-%ED%99%A9-%E4%B8%AD-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%9A%B0%ED%9A%8C-%EB%B0%98%EC%B6%9C-%EC%9D%B8%EC%A0%95-%E7%BE%8E-%EC%9D%98%ED%9A%8C-%EC%A1%B0%EC%82%AC-%ED%8A%B8%EB%9F%BC%ED%94%84-%ED%96%89%EC%A0%95%EB%B6%80%EB%A1%9C-%ED%99%95%EB%8C%80/ar-AA2iJeqn",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-03T07:59+09:00"
+  },
+  {
+   "title": "美 은행위, 엔비디아 이사회·행정부로 조사 확대 추진",
+   "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%E7%BE%8E-%EC%9D%80%ED%96%89%EC%9C%84-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84-%EC%9D%B4%EC%82%AC%ED%9A%8C-%ED%96%89%EC%A0%95%EB%B6%80%EB%A1%9C-%EC%A1%B0%EC%82%AC-%ED%99%95%EB%8C%80-%EC%B6%94%EC%A7%84/ar-AA2iOTSF",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-03T23:06+09:00"
+  },
+  {
+   "title": "3시간 청문회에도 엔비디아 반도체 우회수출 의혹 여전",
+   "url": "https://www.msn.com/ko-kr/news/techandscience/3%EC%8B%9C%EA%B0%84-%EC%B2%AD%EB%AC%B8%ED%9A%8C%EC%97%90%EB%8F%84-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%9A%B0%ED%9A%8C%EC%88%98%EC%B6%9C-%EC%9D%98%ED%98%B9-%EC%97%AC%EC%A0%84/ar-AA2iOF6s",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-04T07:43+09:00"
+  },
+  {
+   "title": "美 의회, 러트닉 수출통제 권한 박탈 경고…엔비디아 조사 확대",
+   "url": "https://www.g-enews.com/article/World/2026/12/2026120709105444299a1f309431_1",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-07T10:12+09:00"
+  },
+  {
+   "title": "美 수출통제 책임론 확산…공화당에서도 러트닉 퇴진 요구",
+   "url": "https://www.asiae.co.kr/article/2026120304341458634",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-03T05:34+09:00"
+  },
+  {
+   "title": "러트닉 美상무 의회 증언 비공개 전환에 공화당도 반발",
+   "url": "https://news.jkn.co.kr/post/1141289",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-02T21:51+09:00"
+  },
+  {
+   "title": "'엔비디아 의혹' 러트닉 美상무, 17일 상원 비공개 증언 합의",
+   "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553751923",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-03T18:58+09:00"
+  },
+  {
+   "title": "쿤스, 러트닉 해임 요구…상원 소환 권한 승인",
+   "url": "https://www.tokenpost.kr/news/policy/448836",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-04T06:55+09:00"
+  },
+  {
+   "title": "Baidu B30Z: 6,144 B300 GPUs? What We Can Verify - explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVXBhOXYzQjI4WEZTUjFOajlwaEFqYmZoU21nS0R1a2Fzd3BpeW45Y1VnRll4LXJWMzJKOXp0WjU3NktDOG80VlJNcGlhX3QxX3pBWVY2LTRLcG1JYUs1X2RueUI5WXlvWkNFZjFmZVpYSDkwWmc5T015VzlIdV9fZXNSNDhocVVucTNDb3FKQXAyTkhiMGk3VkVaR1dwWjlsTndGVjBwR3BqZ3B6SkIwOEtwQXduZWhJcWZXOWNVZFRRd1U?oc=5",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": "2026-12-14T09:00+09:00"
+  },
+  {
+   "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the chips DeepSeek used for V3 - Tom's Hardware",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-13T21:05+09:00"
+  },
+  {
+   "title": "Baidu may have trained ERNIE on 6,144 Nvidia B300 GPUs, records suggest",
+   "url": "https://en.cryptonomist.ch/2026/12/13/baidu-nvidia-b300-gpus/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-13T14:59+09:00"
+  },
+  {
+   "title": "중국 기업, 동남아 봉쇄 뒤 '한국·폴란드 등 동유럽' 경유 엔비디아 칩 밀반입 새 경로 — 텐센트·알리바바는 미국 데이터센터 원격 임대도 (직전 회차 누락)",
+   "url": "https://www.etnews.com/20261218000068",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "\"중국 기업, 엔비디아 칩 '한국 경유' 밀반입 경로 개척\"",
+   "url": "https://www.mbn.co.kr/news/world/5237023",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-18T08:53+09:00"
+  },
+  {
+   "title": "로이터 “中 기업, 엔비디아 AI 칩 밀반입 경로 한국까지 확대”",
+   "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EA%B8%B0%EC%88%A0-%ED%9A%8C%EC%82%AC/%EB%A1%9C%EC%9D%B4%ED%84%B0-%E4%B8%AD-%EA%B8%B0%EC%97%85-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84-ai-%EC%B9%A9-%EB%B0%80%EB%B0%98%EC%9E%85-%EA%B2%BD%EB%A1%9C-%ED%95%9C%EA%B5%AD%EA%B9%8C%EC%A7%80-%ED%99%95%EB%8C%80/ar-AA2jP8Yx",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-18T12:38+09:00"
+  },
+  {
+   "title": "\"中기업, 엔비디아칩 동남아밀반입 막자 '한국 경유' 경로 개척\"",
+   "url": "https://www.msn.com/ko-kr/news/other/%E4%B8%AD%EA%B8%B0%EC%97%85-%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%EC%B9%A9-%EB%8F%99%EB%82%A8%EC%95%84%EB%B0%80%EB%B0%98%EC%9E%85-%EB%A7%89%EC%9E%90-%ED%95%9C%EA%B5%AD-%EA%B2%BD%EC%9C%A0-%EA%B2%BD%EB%A1%9C-%EA%B0%9C%EC%B2%99/ar-AA2jOfiX",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T20:46+09:00"
+  },
+  {
+   "title": "중국, AI 칩 규제 피해 한국·유럽 경유 밀반입로 뚫었다",
+   "url": "https://news.jkn.co.kr/post/1174765",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-18T05:53+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "전 OpenAI 연구자 Will DePue가 이끄는 Unemployment Labs의 분석에서 중국 AI 기업 4곳의 공개 모델 6개에서 수출 금지 NVIDIA Blackwell 칩의 수치적 지문이 발견됐다는 것은 여러 독립 언론이 확인했으나, 12만 6천 장 GPU 규모 추산과 개별 모델별 GPU 사양 일치, 흔적 은폐 시도 등 세부 주장은 연구 보고서",
+  "at": "2026-12-20T00:18+09:00"
+ },
+ "say": {
+  "ok": [
+   "공개 모델 6개에서 Blackwell 수치적 지문이 발견됐다는 분석이 독립 언론에 확인됐다",
+   "지문 분석 방법론의 신뢰성 논쟁이 진행 중이라는 점"
+  ],
+  "not_yet": [
+   "12만 6천 장 GPU 규모 추산의 정확성",
+   "개별 모델별 GPU 사양 일치 주장의 사실 여부"
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "재경일보는 한국·폴란드 경유와 해외 연산 임대 경로를 보도했지만 실제 물량과 지문 분석의 독립 검증은 확인되지 않았다.",
+  "scenarios": [],
+  "watch_points": [
+   "한국·동유럽 경유 물량의 추가 확인",
+   "지문 분석 방법론의 독립 검증 여부",
+   "미 상무부와 의회의 공식 조사 여부"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "한국·폴란드 경유 물량과 실제 단속 사례 확인"
+   },
+   {
+    "date": null,
+    "what": "지문 분석의 독립 검증 또는 반박 확인"
+   }
+  ]
+ },
+ "affects": [
+  "보안 담당",
+  "기업 의사결정자",
+  "정책 담당",
+  "투자자"
+ ]
+}

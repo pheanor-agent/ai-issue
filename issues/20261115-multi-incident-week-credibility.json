@@ -1,0 +1,262 @@
+{
+ "id": "20261115-multi-incident-week-credibility",
+ "title": "동일 주간 다국가 장애·사이버 공격 목록의 신빙성 논란",
+ "domain": "incident",
+ "status": "closed",
+ "first_seen_at": "2026-11-15T22:20+09:00",
+ "updated_at": "2026-11-15T22:20+09:00",
+ "last_new_info_at": "2026-11-15T22:20+09:00",
+ "next_check_at": null,
+ "conclusion": "FAA 전국 지상정지 약 4시간 21분과 Microsoft 365 74개국 장애는 보도로 확인됐다. 도코모 등 나머지는 확인이 남았다.",
+ "cautions": [
+  "이 주장의 4,042대와 '공중에 있었다'는 표현은 보도별로 3,500여 편, 4,042편, 지상정지/항공편 등 표현이 엇갈려 공식 원자료 확인 전 단정은 주의해야 한다.",
+  "원문 주장의 '완전 중단'과 700만 건은 다운디텍터 신고 수 기준이며 실제 전체 사용자 장애 수와 동일하지 않다. Microsoft가 74개국 목록을 공식 발표한 것도 아니다.",
+  "원문의 '한 주 동안 동시 발생' 및 '당국 무연관성'은 사건 간 인과관계를 뒷받침하지 않는다."
+ ],
+ "impact": {
+  "level": "high",
+  "scope": [],
+  "note": "FAA 지상정지와 Microsoft 장애는 영향이 크고, 사건 간 연관성은 아직 확인된 바 없다."
+ },
+ "claims": [
+  {
+   "text": "미국 전 공항 출발 항공편이 4시간 이상 중단됐고 9·11 이후 최장이었다.",
+   "grade": "B",
+   "stage": null,
+   "core": false,
+   "basis": "X 등이 전국 지상정지, 4시간 이상, 9·11 이후 최장을 보도하나 4,042대 수치는 엇갈린다.",
+   "upgrade_condition": "FAA 사후보고서로 편수와 기준이 확인되면 A."
+  },
+  {
+   "text": "도코모 5G가 전국 약 9시간 단절돼 통화·데이터·문자가 중단됐다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "일본 도코모 5G의 전국적 9시간 단절과 1주 내 두 번째 장애 관련 보도가 없다.",
+   "upgrade_condition": "도코모 공식 발표나 NHK·로이터 보도가 나오면 소문을 넘어선다."
+  },
+  {
+   "text": "Outlook·Teams가 74개국에서 중단되고 신고 700만 건 이상이었다.",
+   "grade": "B",
+   "stage": null,
+   "core": false,
+   "basis": "폭스웨더 등이 74개국 확산과 다운디텍터 740만 건 이상을 보도하나 완전 중단은 과장 가능성이 있다.",
+   "upgrade_condition": "Microsoft 공식 보고서로 범위·신고 수가 확인되면 A."
+  },
+  {
+   "text": "방글라데시 RTGS 동결, 랜섬웨어, 항만 공격 등 다수 사이버 사건 발생.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "RTGS 동결부터 홍콩 은행권 사건까지 해당 주장들은 공식 발표나 보도가 없다.",
+   "upgrade_condition": "관련 당국 공식 발표나 로이터·BBC 등 보도가 나오면 소문을 넘어선다."
+  },
+  {
+   "text": "당국은 연관성을 찾지 못했고 영국은 3일분 식량·물 비축을 요청했다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "당국이 연관성을 못 찾았다는 결론과 영국의 3일분 비축 권고는 공식 발표가 없다.",
+   "upgrade_condition": "관계 당국 공식 발표 또는 복수 독립 언론 보도가 확인되면 A 또는 B."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "9da98301d8930720d7226048",
+   "sources": [
+    {
+     "title": "Microsoft Outage Cause: Outlook, Teams Timeline Explained",
+     "url": "https://consensusdaily.com/post/microsoft-outage-outlook-teams-what-happened-cause-timeline",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "The Microsoft Outage: How One Change Broke Outlook & Teams",
+     "url": "https://www.youtube.com/watch?v=9KecqfKKT_4",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Microsoft outage: 74 countries reported problems",
+     "url": "https://www.nacionale.com/en/articles/which-countries-affected-by-microsoft-outage-74-countries-list-outlook-teams",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Microsoft struggles to restore Outlook, Teams and Copilot as global outage drags on",
+     "url": "https://www.nationalheraldindia.com/international/microsoft-struggles-to-restore-outlook-teams-and-copilot-as-global-outage-drags-on",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Microsoft 365 Outage Over: Outlook, Teams Restored After 24+ Hours — Methodical Millions",
+     "url": "https://www.methodicalmillions.com/read/microsoft-365-outage-restored-outlook-teams-74-countries",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "Microsoft 365 장애가 2026-11-12 런던시간 16시경 시작, 74개국 신고 후 11-14 복구 발표됐다.",
+   "occurred_at": "2026-11-13T01:00:00+09:00",
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": "2026-11-13",
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "027db747535ea20dc000d290",
+   "sources": [
+    {
+     "title": "How One Router Grounded 4,042 Flights: the 4-Hour 21-Minute Collapse of American Airspace [라우터 하나가 멈춘 미국의 하늘] | 세상소리",
+     "url": "https://www.doignite.com/2026/11/faa-ground-stop-one-router-4042-flights-copper-fiber.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "FAA Ground Stop: One Router Halted U.S. Flights, the Longest Pause Since 9/11",
+     "url": "https://www.youtube.com/watch?v=l0iBYtgIh4M",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Why Are All US Flights Grounded? FAA Ground Stop Explained",
+     "url": "https://cosanalyst.com/articles/why-are-all-flights-grounded-faa-nationwide-ground-stop-airline-stocks-2026-11-13",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "FAA expects 'full recovery' by Sunday as thousands of flights feel impact of historic ground stop | Fox Weather",
+     "url": "https://www.foxweather.com/weather-news/flights-canceled-delayed-us-ground-stop-november-2026",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "FAA가 2026-11-13 16:00 ET경 전국 출발 지상정지를 시작해 20:15 ET경 해제했다.",
+   "occurred_at": "2026-11-14T06:00:00+09:00",
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": "2026-11-14",
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "b1b1f662a1ba23c2a30fb862",
+   "sources": [
+    {
+     "title": "@SalmanAlNahyan 원문(X)",
+     "url": "https://x.com/SalmanAlNahyan/status/2121566782464954535",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-11-14T20:31+09:00"
+    }
+   ],
+   "text": "미국 항공 중단, 도코모·Microsoft 장애, 방글라데시 RTGS 중단 등이 한 주간 동시 발생했다는 글.",
+   "occurred_at": null,
+   "reported_at": "2026-11-14T20:31:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-11-14",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@SalmanAlNahyan 원문(X)",
+   "url": "https://x.com/SalmanAlNahyan/status/2121566782464954535",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-11-14T20:31+09:00"
+  },
+  {
+   "title": "How One Router Grounded 4,042 Flights: the 4-Hour 21-Minute Collapse of American Airspace [라우터 하나가 멈춘 미국의 하늘] | 세상소리",
+   "url": "https://www.doignite.com/2026/11/faa-ground-stop-one-router-4042-flights-copper-fiber.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "FAA Ground Stop: One Router Halted U.S. Flights, the Longest Pause Since 9/11",
+   "url": "https://www.youtube.com/watch?v=l0iBYtgIh4M",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "FAA grounds 4,042 airborne flights after nationwide comms failure | Portland Herald",
+   "url": "https://portlandorherald.com/article/faa-grounds-4-042-airborne-flights-after-nationwide-comms-failure",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Why Are All US Flights Grounded? FAA Ground Stop Explained",
+   "url": "https://cosanalyst.com/articles/why-are-all-flights-grounded-faa-nationwide-ground-stop-airline-stocks-2026-11-13",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "FAA expects 'full recovery' by Sunday as thousands of flights feel impact of historic ground stop | Fox Weather",
+   "url": "https://www.foxweather.com/weather-news/flights-canceled-delayed-us-ground-stop-november-2026",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Microsoft Outage Cause: Outlook, Teams Timeline Explained",
+   "url": "https://consensusdaily.com/post/microsoft-outage-outlook-teams-what-happened-cause-timeline",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "The Microsoft Outage: How One Change Broke Outlook & Teams",
+   "url": "https://www.youtube.com/watch?v=9KecqfKKT_4",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Microsoft outage: 74 countries reported problems",
+   "url": "https://www.nacionale.com/en/articles/which-countries-affected-by-microsoft-outage-74-countries-list-outlook-teams",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Microsoft struggles to restore Outlook, Teams and Copilot as global outage drags on",
+   "url": "https://www.nationalheraldindia.com/international/microsoft-struggles-to-restore-outlook-teams-and-copilot-as-global-outage-drags-on",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Microsoft 365 Outage Over: Outlook, Teams Restored After 24+ Hours — Methodical Millions",
+   "url": "https://www.methodicalmillions.com/read/microsoft-365-outage-restored-outlook-teams-74-countries",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "FAA 전국 지상정지 약 4시간 21분과 Microsoft 365 74개국 장애는 보도로 확인됐다. 도코모 등 나머지는 확인이 남았다.",
+  "at": null
+ }
+}

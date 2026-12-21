@@ -1,0 +1,176 @@
+{
+ "id": "20261215-harari-ft-ai-agent-coordination-risk",
+ "title": "하라리, FT 기고서에서 AI 상호 조직화 위험과 검증 연구 촉구",
+ "domain": "ai",
+ "status": "closed",
+ "first_seen_at": "2026-12-15T06:33+09:00",
+ "updated_at": "2026-12-15T06:33+09:00",
+ "last_new_info_at": "2026-12-15T06:33+09:00",
+ "next_check_at": null,
+ "conclusion": "하라리가 2026년 12월 12일자 FT에 AI 안전성 판별 관련 기고를 실었다.",
+ "cautions": [
+  "X 원문 요약의 구체적 경고 문구는 FT 기고 전문이 확인되지 않아 사실과 다를 수 있다.",
+  "하라리의 과거 인터뷰들(, , )은 유사한 주제를 다루지만 이번 FT 기고와는 별개 발언이다.",
+  "S24의 앤트로픽 '가베릭 언어' 관련 보도는 이번 이슈와 직접 관련 없는 별개 사건이다."
+ ],
+ "impact": {
+  "level": "low",
+  "scope": [
+   "industry"
+  ],
+  "note": "하라리 개인 기고 기반 의견으로 AI 안전성 논의에는 영향을 주지만 즉각적 산업 변화는 없다."
+ },
+ "claims": [
+  {
+   "text": "하라리가 FT 기고에서 AI 에이전트의 상호 조직화를 경고했다.",
+   "grade": "C",
+   "stage": "보도",
+   "core": true,
+   "basis": "",
+   "upgrade_condition": "FT 기고문 전문 또는 2개 이상 독립 언론이 기고 내용을 인용 보도하면 B"
+  },
+  {
+   "text": "하라리는 진짜 위험은 단일 AI가 아니라 수십억 개 AI의 상호작용이라고 주장한다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "",
+   "upgrade_condition": "FT 본문 또는 ynet, MSN 등이 해당 발언을 인용하면 B"
+  },
+  {
+   "text": "하라리는 검증 방법을 모른다면 개발보다 검증 개발에 자원을 배분해야 한다고 주장한다.",
+   "grade": "C",
+   "stage": "정황",
+   "core": false,
+   "basis": "",
+   "upgrade_condition": "FT 본문 또는 ynet, BusinessToday 등이 기고 내용을 인용하면 B"
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "0797bd4cf585f385c936563a",
+   "sources": [
+    {
+     "title": "How to tell whether AI is safe",
+     "url": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-12T00:59+09:00"
+    }
+   ],
+   "text": "기고의 제목은 'AI 안전성을 어떻게 판별할 것인가'다.",
+   "occurred_at": "2026-12-12T00:59:00+09:00",
+   "reported_at": "2026-12-12T00:59:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-12",
+   "reported_on": "2026-12-12",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "5a27d5e00fb974ba23c16f92",
+   "sources": [
+    {
+     "title": "@drderyahekim 원문(X)",
+     "url": "https://x.com/drderyahekim/status/2132335448756253120",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-14T13:42+09:00"
+    }
+   ],
+   "text": "하라리가 FT 기고에서 AI 에이전트 상호 조직화 위험을 지적하고 안전성 검증 연구에 자원 배분을 촉구한다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-14T13:42:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@drderyahekim 원문(X)",
+   "url": "https://x.com/drderyahekim/status/2132335448756253120",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-14T13:42+09:00"
+  },
+  {
+   "title": "AI is making reality harder to trust: Yuval Noah Harari warns of a threat to humanity",
+   "url": "https://www.msn.com/en-in/technology/artificial-intelligence/ai-is-making-reality-harder-to-trust-yuval-noah-harari-warns-of-a-threat-to-humanity/ar-AA2fySbt",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-10-19T10:20+09:00"
+  },
+  {
+   "title": "‘We are the cows of the future’: Yuval Noah Harari warns AI could take over financial systems",
+   "url": "https://www.ynetnews.com/tech-and-digital/article/rjzvkfq2fg",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-10-19T12:20+09:00"
+  },
+  {
+   "title": "Sapiens author warns: 'AI's biggest danger isn't killer robots but collective dementia'",
+   "url": "https://www.businesstoday.in/technology/story/sapiens-author-warns-ais-biggest-danger-isnt-killer-robots-but-collective-dementia-562643-2026-10-20",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-10-20T15:43+09:00"
+  },
+  {
+   "title": "How to tell whether AI is safe",
+   "url": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-12T00:59+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "미확인",
+  "line": "하라리가 2026년 12월 12일자 FT에 AI 안전성 판별 관련 기고를 실었다.",
+  "at": "2026-12-15T06:33+09:00"
+ },
+ "say": {
+  "ok": [
+   "하라리가 2026년 12월 12일자 파이낸셜타임스에 'AI 안전성을 어떻게 판별할 것인가'라는 제목으로 기고한 것으로 확인된다."
+  ],
+  "not_yet": [
+   "기고문에서 AI 에이전트들이 인간이 이해할 수 없는 언어로 상호 조직화한다고 구체적으로 경고했는지",
+   "'수십억 개 AI의 상호작용이 진짜 위험'이라는 표현을 사용했는지"
+  ]
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "하라리가 FT 기고와 여러 인터뷰에서 AI가 인간이 이해할 수 없는 체계를 만들 수 있다고 경고해온 것은 여러 언론에서 확인된다.",
+  "scenarios": [],
+  "watch_points": [
+   "글로벌 기술 언론(FT 외)이 하라리 FT 기고를 인용 보도하는지",
+   "AI 개발사나 연구자가 기고 내용에 공개적으로 반응하는지",
+   "AI 안전성 평가 관련 정책 논의(예: 국내 MOU 사례 확산)와의 연동 여부"
+  ],
+  "next_check": [
+   {
+    "date": "2026-12-20T00:00+09:00",
+    "what": "FT 기고문 전문 또는 주요 언론의 상세 요약 보도 확인"
+   },
+   {
+    "date": null,
+    "what": "하라리의 추가 인터뷰나 강연에서 동일 논조 재확인 여부"
+   }
+  ]
+ },
+ "affects": [
+  "정책 담당",
+  "연구자",
+  "기업 의사결정자"
+ ],
+ "resolution": {
+  "outcome": "판정 불가",
+  "at": "2026-12-15T06:33+09:00",
+  "note": "풍자·일회성 글로 판단해 모니터링하지 않음"
+ },
+ "origin_account": "drderyahekim"
+}

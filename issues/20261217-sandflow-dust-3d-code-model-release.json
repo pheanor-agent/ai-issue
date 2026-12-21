@@ -1,0 +1,317 @@
+{
+ "id": "20261217-sandflow-dust-3d-code-model-release",
+ "title": "Sandflow, 코드로 3D 에셋 생성하는 소형 오픈 모델 Dust 공개",
+ "domain": "ai",
+ "status": "paused",
+ "first_seen_at": "2026-12-17T05:33+09:00",
+ "updated_at": "2026-12-21T17:40+09:00",
+ "last_new_info_at": "2026-12-17T11:47+09:00",
+ "next_check_at": "2026-12-22T09:00+09:00",
+ "conclusion": "샌드플로우가 코드 형태 3D 에셋을 생성하는 오픈 소소 모델 Dust(2B~9B)를 공개했다는 핵심 주장은 복수 매체 보도로 확인되지만, 벤치마크 수위, 라이선스, 코퍼스 규모 등 세부 주장은 검색으로 확인되지 않았다.",
+ "cautions": [
+  ""
+ ],
+ "impact": {
+  "level": "low",
+  "scope": [
+   "industry"
+  ],
+  "note": "3D 생성 AI 오픈소스 생태계 관련. 소형 모델로 로컬 3D 에셋 생성이 가능해지면 게임·그래픽 개발 워크플로에 영향 가능."
+ },
+ "claims": [
+  {
+   "text": "Sandflow가 2B, 4B, 9B 규모의 오픈 웨이트 모델 Dust를 공개했으며, 이미지나 텍스트를 파이썬 코드 형태의 3D 에셋으로 변환한다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": true,
+   "basis": "3Druck.com, GameDev.net, explainx.ai 등 서로 다른 매체가 Dust 2B~9B 공개와 코드 기반 3D 에셋 생성을 보도했다.",
+   "upgrade_condition": "샌드플로우 공식 발표나 Hugging Face 모델 카드가 확인되면 A."
+  },
+  {
+   "text": "Dust 9B는 3D 생성 벤치마크에서 평가된 모든 오픈 모델을 능가하고, 3DCodeBench에서는 일부 프론티어 모델과 통계적으로 구분되지 않는 성능을 낸다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "",
+   "upgrade_condition": "논문이나 3DCodeBench 결과 원문으로 성능 수치가 확인되면 상향."
+  },
+  {
+   "text": "Dust는 단일 GPU에서 구동 가능하며, int8과 w4a8 양자화 버전으로 ComfyUI에서 로컬 3D 에셋 대량 생성이 가능하다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "단일 GPU 구동과 ComfyUI 양자화 지원은 보도 본문에서 확인되지 않았다.",
+   "upgrade_condition": "공식 모델 카드나 ComfyUI 통합 문서로 확인되면 상향."
+  },
+  {
+   "text": "Sandflow가 사전학습 코퍼스 11만6천 프로그램과 논문을 함께 공개했고, 가중치는 CC BY-NC 4.0 라이선스다.",
+   "grade": "C",
+   "stage": "정황",
+   "core": false,
+   "basis": "코퍼스 11만6천 프로그램과 CC BY-NC 4.0 라이선스는 검색으로 확인되지 않았다.",
+   "upgrade_condition": "논문과 가중치 저장소의 라이선스 표기가 확인되면 상향."
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-17T11:47+09:00",
+   "region": "global",
+   "main_view": "코드로 3D를 편집하는 방식이 소형 모델로 가능해진 점에 주목한다.",
+   "counter_view": "벤치마크 수치가 Sandflow 자체 발표라는 점을 지적하며 독립 검증을 기다렸다."
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "5932fee9d453d04c315f45cf",
+   "sources": [
+    {
+     "title": "Sandflow 开源 Dust 系列模型，以代码方式构建三维物体",
+     "url": "https://news.qq.com/rain/a/20261216A0CN2O00",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T18:27+09:00"
+    }
+   ],
+   "text": "DoNews는 Dust가 Qwen3.5 기반이며 11만6천여 건의 Sand3D 데이터셋과 논문이 공개됐다고 전했다.",
+   "occurred_at": "2026-12-15",
+   "reported_at": "2026-12-16T18:27:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "2ae8121fd150cf22514bb498",
+   "sources": [
+    {
+     "title": "프랑스 스타트업 Sandflow는 12월 15일 오픈 웨이트 모델 Dust를 공개했습니다. 이미지나 문장을 받으면 3D 물체를 만드는 Python 프로그램을 써 주는 모델입니다. 치수 값을 바꿔 다시 돌리면 부품 모양도 따라 바뀝니다. 3D 코드 생성",
+     "url": "https://sandflow.ai/press/dust-9b/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-15"
+    }
+   ],
+   "text": "샌드플로우가 3D 에셋을 코드로 만드는 공개 가중치 모델 Dust 9B를 출시했다.",
+   "occurred_at": "2026-12-15",
+   "reported_at": "2026-12-15",
+   "recorded_at": "2026-12-21T17:33:00+09:00",
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": "2026-12-21",
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "757a33825e2da16385cf8d12",
+   "sources": [
+    {
+     "title": "Dust 2B-9B: Open 3D Models That Write Code - explainx.ai",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMnRJUF9zUGdDUmtNRjlWa3RhbXVCRFZvVmF2cVo0SjFla0ZMcEdwMi1ZbzBLY3ZYVW5fcFo0M3I5aU9wUW5qRnY2TUpLWnpSQVFvanphMThGLWlPa0NESTd2X3M5NnlVd3NGVlFoXzZ5ZUxfaDZ1eVpqckZoeHJZVlZsbk51eklyVGpROXNmaEdXT3ZQT3JHc3dnTmVHRDJWM0N6UXhVXzVHRVVGVWc?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T09:00+09:00"
+    }
+   ],
+   "text": "explainx.ai가 샌드플로우의 오픈 3D 생성 모델 Dust 2B~9B 공개를 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T09:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "9f32055e02c831455a651b1f",
+   "sources": [
+    {
+     "title": "Sandflow, le petit français qui voulait devenir le roi de l'IA pour la modélisation 3D",
+     "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/sandflow-le-petit-francais-qui-voulait-devenir-le-roi-de-lia-pour-la-modelisation-3d-2267966",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T14:00+09:00"
+    }
+   ],
+   "text": "Les Echos가 3D 모델링 AI 시장에 진출하는 프랑스 스타트업 Sandflow를 소개하는 기사를 실었다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T14:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "28b12f7130cbb67be4cc203f",
+   "sources": [
+    {
+     "title": "@ThiboNeveu 원문(X)",
+     "url": "https://x.com/ThiboNeveu/status/2132813383783141429",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-15T21:21+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(@ThiboNeveu): 샌드플로우가 이미지나 텍스트를 코드 형태 3D 에셋으로 변환하는 소형 오픈 웨이트 모델 Dust(2B·4B·9B)를 공개하고, 논문과 11만6천 프로그램 학습 코퍼스, ComfyUI 양자화 버전을 함께 내놓았다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T21:21:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "5dad89d793e2125b9d158f4b",
+   "sources": [
+    {
+     "title": "Sandflow Releases Dust 9B: Open AI Model Generates 3D Objects as Code - 3Druck.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbzhnZF94b0JtVWE3RG02aG9abnV5QzFuSF9qWnQxVTBpQ3lmQTVvN0xLbzBQOHJmYThWZDBLeURWMW1hdVVpZ2dJWFVCNllLNThkVzZ2NUNhVnpRZzYtZG5NX2o0bEs5MVo2RVZ6dHJfYTM5eU95Si1sc2NFdm45eUpILUNXdGtNbFVoRWtUeERyT09OWlNCbkdnOGc2U0Zrc1FjenRXM184RWlrZmRFVnNYQmNEY1NfWUN6Yk1R?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T00:54+09:00"
+    }
+   ],
+   "text": "3Druck.com이 Dust 9B 공개를 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16T00:54:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "f2d867b91cac4825ae02aca9",
+   "sources": [
+    {
+     "title": "Sandflow 开源 Dust 系列模型，以代码方式构建三维物体",
+     "url": "https://news.qq.com/rain/a/20261216A0CN2O00",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T18:27+09:00"
+    }
+   ],
+   "text": "DoNews는 Dust 9B의 3DCodeBench 성적이 GPT-5.5와 Claude Opus 5.5에 근접한다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16T18:27:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@ThiboNeveu 원문(X)",
+   "url": "https://x.com/ThiboNeveu/status/2132813383783141429",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-15T21:21+09:00"
+  },
+  {
+   "title": "Sandflow Releases Dust 9B: Open AI Model Generates 3D Objects as Code - 3Druck.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbzhnZF94b0JtVWE3RG02aG9abnV5QzFuSF9qWnQxVTBpQ3lmQTVvN0xLbzBQOHJmYThWZDBLeURWMW1hdVVpZ2dJWFVCNllLNThkVzZ2NUNhVnpRZzYtZG5NX2o0bEs5MVo2RVZ6dHJfYTM5eU95Si1sc2NFdm45eUpILUNXdGtNbFVoRWtUeERyT09OWlNCbkdnOGc2U0Zrc1FjenRXM184RWlrZmRFVnNYQmNEY1NfWUN6Yk1R?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T00:54+09:00"
+  },
+  {
+   "title": "Dust: Small Open Models That Write 3D Assets as Code - GameDev.net",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTnotM1N0UGhneGFUM2Q1bWhBa3pIX24yOUFxZlhWWk50VXVta0d1bGpGR0c4aVlxN19fdXdNZE9zNThQQVNnYkpZSFVwZEZIeFZkcEhUWnFRQkJubEdYWFczWUNvaHUteFJDN1dtSTBubzhFN196amlpZjY2WXlBcWRuY2tXMk9VSEE?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T18:30+09:00"
+  },
+  {
+   "title": "Dust 2B-9B: Open 3D Models That Write Code - explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMnRJUF9zUGdDUmtNRjlWa3RhbXVCRFZvVmF2cVo0SjFla0ZMcEdwMi1ZbzBLY3ZYVW5fcFo0M3I5aU9wUW5qRnY2TUpLWnpSQVFvanphMThGLWlPa0NESTd2X3M5NnlVd3NGVlFoXzZ5ZUxfaDZ1eVpqckZoeHJZVlZsbk51eklyVGpROXNmaEdXT3ZQT3JHc3dnTmVHRDJWM0N6UXhVXzVHRVVGVWc?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T09:00+09:00"
+  },
+  {
+   "title": "Sandflow 开源 Dust 系列模型，以代码方式构建三维物体",
+   "url": "https://news.qq.com/rain/a/20261216A0CN2O00",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T18:27+09:00"
+  },
+  {
+   "title": "Sandflow, le petit français qui voulait devenir le roi de l'IA pour la modélisation 3D",
+   "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/sandflow-le-petit-francais-qui-voulait-devenir-le-roi-de-lia-pour-la-modelisation-3d-2267966",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T14:00+09:00"
+  },
+  {
+   "title": "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
+   "url": "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T18:11+09:00"
+  },
+  {
+   "title": "프랑스 스타트업 Sandflow는 12월 15일 오픈 웨이트 모델 Dust를 공개했습니다. 이미지나 문장을 받으면 3D 물체를 만드는 Python 프로그램을 써 주는 모델입니다. 치수 값을 바꿔 다시 돌리면 부품 모양도 따라 바뀝니다. 3D 코드 생성",
+   "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "프랑스 스타트업 Sandflow는 12월 15일 오픈 웨이트 모델 Dust를 공개했습니다. 이미지나 문장을 받으면 3D 물체를 만드는 Python 프로그램을 써 주는 모델입니다. 치수 값을 바꿔 다시 돌리면 부품 모양도 따라 바뀝니다. 3D 코드 생성",
+   "url": "https://sandflow.ai/press/dust-9b/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-15"
+  }
+ ],
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "샌드플로우가 코드 형태 3D 에셋을 생성하는 오픈 소소 모델 Dust(2B~9B)를 공개했다는 핵심 주장은 복수 매체 보도로 확인되지만, 벤치마크 수위, 라이선스, 코퍼스 규모 등 세부 주장은 검색으로 확인되지 않았다.",
+  "at": "2026-12-17T14:48+09:00"
+ },
+ "say": {
+  "ok": [
+   "Sandflow는 3D 에셋을 코드로 생성하는 Dust 9B를 공개했고, 가중치에 CC BY-NC 4.0을 명시했다."
+  ],
+  "not_yet": [
+   "Dust 2B·4B 가중치의 공식 공개 여부는 확인되지 않았다.",
+   "Dust 9B의 벤치마크 우위와 일부 프론티어 모델과의 통계적 차이는 논문 원문 확인이 필요하다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "Sandflow가 Dust 9B 공개를 공식 발표했고, 모델 카드에 가중치의 비상업용 라이선스를 명시했다.",
+  "scenarios": [],
+  "watch_points": [
+   "Dust 2B·4B 가중치와 모델별 라이선스",
+   "3DCodeBench 비교 수치와 통계 검정",
+   "Sand3D 공개 데이터와 사전학습 코퍼스의 범위",
+   "ComfyUI 양자화 버전과 단일 GPU 실행 재현"
+  ],
+  "next_check": [
+   {
+    "date": "2026-12-18T12:00+09:00",
+    "what": "Sandflow의 Dust 2B·4B 모델 카드, 가중치, 라이선스 확인"
+   },
+   {
+    "date": "2026-12-19T12:00+09:00",
+    "what": "arXiv 논문에서 벤치마크 비교와 코퍼스 규모 확인"
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "연구자"
+ ],
+ "origin_account": "ThiboNeveu"
+}

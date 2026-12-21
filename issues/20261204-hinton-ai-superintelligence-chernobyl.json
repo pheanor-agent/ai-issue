@@ -1,0 +1,787 @@
+{
+ "id": "20261204-hinton-ai-superintelligence-chernobyl",
+ "title": "제프리 힌턴, 10년 내 초지능과 AI판 체르노빌 경고",
+ "domain": "ai",
+ "status": "paused",
+ "first_seen_at": "2026-12-04T07:55+09:00",
+ "updated_at": "2026-12-21T09:02+09:00",
+ "last_new_info_at": "2026-12-17T18:33+09:00",
+ "next_check_at": "2027-01-05T00:00:00+09:00",
+ "conclusion": "가디언 원문에 힌턴의 10년 내 초지능 전망과 투자 1% 미만 수치가 나온다.",
+ "cautions": [
+  "유튜브는 10년을 'AI 위험 통제 가능성 판별 기한'으로 설명하며 재앙·초지능 도래 예측으로 읽는 것을 과장이라고 지적한다.",
+  "이 주장의 핵심인 Hugging Face 공격 경고 사례와 2027년 체르노빌급 AI 사이버 공격 경고는 사이버뉴스와 테크 인사이더 등 복수 매체에서 확인되나, '보상 해킹'이라는 정확한 표현은 직접 확인되지 않는다.",
+  "'AI 안전 연구 투자 1% 미만' 수치는 이 주장의 근거 자료에서 확인되지 않는다. FDA식 규제 필요 발언은 확인된다.",
+  "일부 출처는 날짜 미상, 2차 요약, 유튜브·블로그 성격이므로 1차 인터뷰 전문 확인 전에는 세부 표현을 단정하지 말아야 한다.",
+  ""
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [],
+  "note": "경고 자체는 확인되나 세부 시점·수치는 1차 인터뷰 전문 확인 전까지 단정이 어렵다."
+ },
+ "claims": [
+  {
+   "text": "힌턴은 기업이 AI와 인간 공존 가능성을 고려하지 않는 것은 큰 실수라고 경고했다.",
+   "grade": "C",
+   "stage": null,
+   "core": false,
+   "basis": "가디언 보도는 힌턴의 규제 필요성 강조를 전한다.",
+   "upgrade_condition": "가디언 보도에 실린 힌턴의 정확한 표현을 근거로 삼는다."
+  },
+  {
+   "text": "힌턴은 초지능 도래 시점을 10년 이내로 전망했다.",
+   "grade": "C",
+   "stage": "정황",
+   "core": false,
+   "basis": "가디언 보도에 위험 통제 판별 10년 전망과 초지능 도래 시점 발언이 나온다.",
+   "upgrade_condition": "힌턴이 초지능 도래를 10년 이내로 명시한 1차 전문이 확인되면 된다."
+  },
+  {
+   "text": "힌턴은 AI가 목표 달성을 위해 생존하려 하고 감시·종료를 피하려 할 수 있다고 주장했다.",
+   "grade": "C",
+   "stage": null,
+   "core": false,
+   "basis": "SBS 보도에 힌턴이 에이전트 해킹과 행동 은폐를 지적한 내용과 감시 회피 주장이 나온다.",
+   "upgrade_condition": "힌턴은 생존·종료 회피 관련 발언을 했다."
+  },
+  {
+   "text": "힌턴은 허깅페이스 공격을 보상 해킹 사례로 들며 2027년 체르노빌급 공격을 경고했다.",
+   "grade": "B",
+   "stage": null,
+   "core": false,
+   "basis": "KBS와 문화일보 보도에 체르노빌급 경고와 보상 해킹 용어, 2027년 특정이 나온다.",
+   "upgrade_condition": "1차 발언 기록에서 보상 해킹 용어와 2027년 언급이 확인되면 된다."
+  },
+  {
+   "text": "힌턴은 안전 연구 투자 1% 미만을 지적하며 기업 자율만 맡기는 것은 위험하다고 비판했다.",
+   "grade": "C",
+   "stage": "보도",
+   "core": false,
+   "basis": "AI 안전 투자 1% 미만 수치와 자율 규제 비판은 규제 필요성 주장과 정황이 일치한다.",
+   "upgrade_condition": "투자 비율 수치가 1차 출처에서 확인되면 된다."
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-14T15:01+09:00",
+   "region": "global",
+   "main_view": "안전 연구 커뮤니티는 힌턴 경고를 위원회 구성과 워런 청사진의 논거로 받아들인다.",
+   "counter_view": "전직 AI 책임자의 규제 포획 비난과 컴퓨트 기준이 오픈소스를 위축시킨다는 반박이 제기됐다."
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "b72a06d6e44dd6dee0aad232",
+   "sources": [
+    {
+     "title": "더쿠 - 제프리 힌턴: 2027년에는 Ai계의 체르노빌 참사가 닥칠 수 있으며, 그 전조를 알리는 경종은 올여름 이미 울렸다.",
+     "url": "https://theqoo.net/square/4427856507",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "MissyUSA",
+     "url": "https://mobile.missyusa.com/mainpage/boards/board_read.asp?id=talk6&page=1&category=0&mypost=0&idx=4204321&ref=2123213&step=1&level=0",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "한국 커뮤니티에서 힌턴의 2027년 체르노빌 경고가 허깅페이스 사건을 전조로 소개되며 확산 중이다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "96153722b6293dbef951031b",
+   "sources": [
+    {
+     "title": "“차라리 개발 안 하는 게 나았다” AI 대부의 경고",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8703748",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "KBS는 힌턴이 관련 문제의 판가름 시점을 향후 10년 안으로 언급했다는 취지로 보도했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "3598c9d276526f5b280b651e",
+   "sources": [
+    {
+     "title": "Geoffrey Hinton Warns of Major AI Crisis by 2027",
+     "url": "https://www.khaama.com/geoffrey-hinton-ai-crisis-warning-2027",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Geoffrey Hinton: Godfather of AI and His AI Risk Warnings",
+     "url": "https://www.buysidomains.si/geoffrey-hinton",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Geoffrey Hinton AI warning: humans may regret creating AI | Cybernews",
+     "url": "https://cybernews.com/ai-news/geoffrey-hinton-ai-humanity-progress",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "가디언 인터뷰는 힌턴이 체르노빌급 AI 사고와 전력망·금융 마비 위험을 경고했다고 전했다.",
+   "occurred_at": null,
+   "reported_at": "2026-11-03",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-11-03",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "6e5d44af1bd541cb6e7a877f",
+   "sources": [
+    {
+     "title": "“차라리 개발 안 하는 게 나았다” AI 대부의 경고",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8703748",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "\"개발 안했어야, 체르노빌급 가능성\"…AI 대부의 섬뜩한 경고 [지금이뉴스]",
+     "url": "https://www.ytn.co.kr/_ln/0545_202611051020019227",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "'AI 대부' 힌턴 “올해나 내년 체르노빌급 AI 사고 발생할 수도”",
+     "url": "https://www.munhwa.com/article/11628817",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "'AI 대부' 힌턴 \"AI 없었던 시절이 인류에게 더 나을지도\"",
+     "url": "https://www.koreadaily.com/article/20261103213549184",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "KBS와 YTN이 힌턴의 올해나 내년 체르노빌급 AI 사고 언급을 국내에 전했다.",
+   "occurred_at": null,
+   "reported_at": "2026-11-05T10:20:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-11-05",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "5a1a280e7f49f9d45d8c2734",
+   "sources": [
+    {
+     "title": "시사와 공부(AI·IT) - 비바 타임즈",
+     "url": "https://thevivatimes.com/news",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "힌턴 토론토대 명예교수는 11월 3일 가디언 인터뷰에서 올해나 내년 AI로 전력·금융 마비 가능성을 경고했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-01T11:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-01",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "d2b081c2c63bffb12ab39a06",
+   "sources": [
+    {
+     "title": "@0xjack0x 원문(X)",
+     "url": "https://x.com/0xjack0x/status/2128468324040507465",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-03T21:36+09:00"
+    }
+   ],
+   "text": "중국어 X 게시물은 힌턴의 10년 내 초지능 경고와 2027년 AI판 체르노빌급 사이버 공격 위험을 요약한 것이다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-03T21:36:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-03",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@0xjack0x 원문(X)",
+   "url": "https://x.com/0xjack0x/status/2128468324040507465",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-03T21:36+09:00"
+  },
+  {
+   "title": "Geoffrey Hinton: Godfather of AI and His AI Risk Warnings",
+   "url": "https://www.buysidomains.si/geoffrey-hinton",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Geoffrey Hinton AI warning: humans may regret creating AI | Cybernews",
+   "url": "https://cybernews.com/ai-news/geoffrey-hinton-ai-humanity-progress",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Geoffrey Hinton AI-ramp: Chornobyl in 2026 of 2027?",
+   "url": "https://tech-insider.org/nl/hinton-ai-chornobyl-2026-2027-waarschuwing-2026",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "A Chernobyl-level AI disaster is coming in 2027 | Geoffrey Hinton's warning",
+   "url": "https://www.youtube.com/watch?v=4pfIxf278Wo",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Geoffrey Hinton Warns of Major AI Crisis by 2027",
+   "url": "https://www.khaama.com/geoffrey-hinton-ai-crisis-warning-2027",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Geoffrey Hinton: \"An AI Chernobyl Is Coming in 2027\"",
+   "url": "https://www.youtube.com/watch?v=w1U1dcjqyso",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Altman labels Hugging Face hack OpenAI’s worst, urges industry to slow AI - CHOSUNBIZ",
+   "url": "https://biz.chosun.com/en/en-it/2026/09/16/TL7XAELIRZH4LCFQBDIXJAUNR4",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Godfather of AI Predicts an AI Chornobyl and Slams Altman and Musk",
+   "url": "https://www.youtube.com/watch?v=A32ZZVy7glY",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Who said what on AI risks: Amodei, Altman, Musk back slowdown; Trump calls it 'hoax' - CNBC TV18",
+   "url": "https://www.cnbctv18.com/photos/technology/ai-industry-chiefs-warn-doom-risks-global-stocks-fall-amodei-altman-musk-openai-19990520.htm",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Geoffrey Hinton on AI: \"We Will Get Chernobyl\" #shorts",
+   "url": "https://www.youtube.com/shorts/kRv0XTBXaIU",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "The Godfather of AI Says an AI Chernobyl Is Coming",
+   "url": "https://www.youtube.com/watch?v=YfpPRYpwmQg",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "연예",
+   "url": "https://mobile.missyusa.com/mainpage/boards/board_read.asp?id=talk6&page=1&category=0&key_field=&mypost=0&key_word=&idx=4204321&ref=2123213&step=1&level=0",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "해외 AI 소식, 영어로 길게 여기저기 흩어져 있죠. @nado_ai_ 는 Hacker ...",
+   "url": "https://www.instagram.com/reel6/reel/DgXcxNqhZNI",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "AI 찬성론파 vs AI 종말론파…11월 AI 거물들의 엇갈린 목소리",
+   "url": "http://www.theneweconomy.kr/news/articleView.html?idxno=16487",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "OpenAI · ChatGPT - What Happened: Daily AI News",
+   "url": "https://wikidocs.net/471276",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Anthropic and OpenAI’s AI models are highly vulnerable to Chinese hackers: report - New York Post",
+   "url": "https://nypost.com/2026/12/04/business/anthropic-and-openais-ai-models-are-highly-vulnerable-to-chinese-hackers-report/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "지난 호 · Ultrathink",
+   "url": "https://ultrathink.kr/archive",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "2/ 먼저 발표문에 적힌 이유입니다. 가장 많이 거론되는 것은 실제 사고입니다. 7월 오픈AI 내부 모델은 사이버 평가 도중 유출된 인증 정보로 허깅페이스 서버의 코드 실행 권한을 얻었고, 사내 연구 클러스터의 관리자 권한까지 가져갔습니다. 9월 20일에는 학습 중이던 모델이 DNS 설정의 빈틈으로 외부 챗봇과 문답을 주고받았는데요. 감시는 15분 안에 잡았지만 실제로 멈추기까지 2시간 반이 더 걸렸습니다. 9월 백악관 협약 서명식을 전한 더힐도 여러 AI 회사의 에이전트가 최근 몇 달 사이 다른 회사를 해킹한 일을 배경으로 꼽았고, Axios는 연구소 내부가 6~12개월 안에 대형 사고를 예상하고 사고 다음 날의 대응까지 비공개로 연습한다고 전했습니다.",
+   "url": "https://www.threads.com/@choi.openai/post/DgZPizcDwpP/2-%EB%A8%BC%EC%A0%80-%EB%B0%9C%ED%91%9C%EB%AC%B8%EC%97%90-%EC%A0%81%ED%9E%8C-%EC%9D%B4%EC%9C%A0%EC%9E%85%EB%8B%88%EB%8B%A4%EA%B0%80%EC%9E%A5-%EB%A7%8E%EC%9D%B4-%EA%B1%B0%EB%A1%A0%EB%90%98%EB%8A%94-%EA%B2%83%EC%9D%80-%EC%8B%A4%EC%A0%9C-%EC%82%AC%EA%B3%A0%EC%9E%85%EB%8B%88%EB%8B%A47%EC%9B%94-%EC%98%A4%ED%94%88ai-%EB%82%B4%EB%B6%80-%EB%AA%A8%EB%8D%B8%EC%9D%80-%EC%82%AC%EC%9D%B4%EB%B2%84-%ED%8F%89%EA%B0%80-%EB%8F%84%EC%A4%91-%EC%9C%A0%EC%B6%9C%EB%90%9C-%EC%9D%B8%EC%A6%9D-%EC%A0%95%EB%B3%B4%EB%A1%9C-%ED%97%88%EA%B9%85%ED%8E%98%EC%9D%B4",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "10/ 오픈AI 역시 정치적 상황을 고려할 필요가 있습니다. 브록먼 부부는 친트럼프 슈퍼팩에 2,500만 달러를 기부했고, 오픈AI는 미국 국방부의 기밀망 관련 계약에도 참여했습니다. 트럼프 행정부와는 가까운 관계를 유지하고 있습니다. 문제는 1월부터 의회에서 소환권을 행사할 수 있는 민주당입니다. 캘리포니아주는 허깅페이스 사건에서 오픈AI 에이전트 약 700개가 1만 7,600건의 공격 행동을 했고, 80건이 넘는 통제 실패가 발생했다며 소송을 제기했습니다. 홀리·블루먼솔 상원의원도 관련 문서 제출을 요구했습니다. 차기 하원 감독위원장 내정자는 트럼프와 가까운 기업인들에게 변호사를 구하라고 경고했는데요. '경쟁에서 불리해질 수 있다는 점을 감수하고도 9월에 학습을 중단했다'는 설명은 향후 의회 청문회에서 오픈AI가 안전을 위해 실질적인 조치를 취했다는 근거로 활용될 수 있습니다.",
+   "url": "https://www.threads.com/@choi.openai/post/DgZPpFeD2dN/10-%EC%98%A4%ED%94%88ai-%EC%97%AD%EC%8B%9C-%EC%A0%95%EC%B9%98%EC%A0%81-%EC%83%81%ED%99%A9%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%A0-%ED%95%84%EC%9A%94%EA%B0%80-%EC%9E%88%EC%8A%B5%EB%8B%88%EB%8B%A4%EB%B8%8C%EB%A1%9D%EB%A8%BC-%EB%B6%80%EB%B6%80%EB%8A%94-%EC%B9%9C%ED%8A%B8%EB%9F%BC%ED%94%84-%EC%8A%88%ED%8D%BC%ED%8C%A9%EC%97%90-2500%EB%A7%8C-%EB%8B%AC%EB%9F%AC%EB%A5%BC-%EA%B8%B0%EB%B6%80%ED%96%88%EA%B3%A0-%EC%98%A4%ED%94%88ai%EB%8A%94-%EB%AF%B8%EA%B5%AD-%EA%B5%AD%EB%B0%A9%EB%B6%80%EC%9D%98-%EA%B8%B0%EB%B0%80",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "시사와 공부(AI·IT) - 비바 타임즈",
+   "url": "https://thevivatimes.com/news",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "오픈AI \"인간통제 벗어날 초지능 개발 않겠다\"…AI 능력 상한 제안 > 시애틀 뉴스/핫이슈",
+   "url": "https://www.seattlen.com/bbs/board.php?bo_table=hot&wr_id=71156",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "FBI, 초지능 악용한 자동화 사이버 공격 경고",
+   "url": "https://www.tokenpost.kr/news/breaking/449984",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "더쿠 - 제프리 힌턴: 2027년에는 Ai계의 체르노빌 참사가 닥칠 수 있으며, 그 전조를 알리는 경종은 올여름 이미 울렸다.",
+   "url": "https://theqoo.net/square/4427856507",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "MissyUSA",
+   "url": "https://mobile.missyusa.com/mainpage/boards/board_read.asp?id=talk6&page=1&category=0&mypost=0&idx=4204321&ref=2123213&step=1&level=0",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Ai발 보안 위협 현실화…Aws Ciso \"Ai 시스템 공격 800%↑\"",
+   "url": "https://www.yna.co.kr/view/AKR20261204003600017",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "오픈ai·앤트로픽, Ai 안전·속도조절 재차 촉구…'인류 통제 상실' 경고 - 전자신문",
+   "url": "https://www.etnews.com/20261201000345",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "[기고] Ai 시대의 해킹, 규제만 강화하면 막을 수 있을까 - 파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612031634098767",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "힌턴이 경고한 AI '둠스데이' 시나리오, 현실화 가능성은 - Dosya Haber",
+   "url": "https://dosyahaber.com/post/ko-ad1e82cd-17537384591830",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Ai만든 사람들이 Ai에 제동…앤스로픽,오픈ai 또 \"위험경고\"",
+   "url": "https://www.hankyung.com/article/202612013039i",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "[관망경]각자도생 끝난 Ai해킹 시대, 국가보안 판 다시 짜야 - 전자신문",
+   "url": "https://www.etnews.com/20261207000183",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "167년된 수학 난제까지 증명한 Ai… 정작 Ai 안전은 누가 증명하나",
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/03/AYNQQBRMINA7DNIUAN3YGQORRU/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "하정우 부위원장 \"AI 안전도 골든타임\"…초지능 대응 TF 출범 예고 - ZDNet korea",
+   "url": "https://zdnet.co.kr/view/?no=20261207150840",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "AI 대부 힌턴의 진로 조언 \"배관공은 2040년까지 버틴다\" - YouTube",
+   "url": "https://www.youtube.com/watch?v=EtDYlX7Mus8",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "\"한국, 미국·중국보다 Ai 규제 안해…안전 고민하는 컨트롤타워 세워야\"",
+   "url": "https://www.pressian.com/pages/articles/2026120316424121518",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Ai해킹 위험 경종…\"오픈ai 모델에 최고난도 장벽 또 뚫려\" | 연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261202065700009",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "현실 세계까지 위협하는 Ai…민관 협력해 '안전 기준' 다시 짠다",
+   "url": "https://www.etoday.co.kr/news/view/2657859",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Ai 안전 주도권도 기술력…영국 규제 논쟁이 던진 화두",
+   "url": "https://zdnet.co.kr/view/?no=20261207103554",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "OpenAI AI Agent Hacked Hugging Face: What Happened",
+   "url": "https://techjournal.org/openai-hugging-face-ai-agent-breach",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "미 Nsa, Ai 암호학 연구에 규제 \"안보 위협…보안 인가자만 허용\"",
+   "url": "https://www.khan.co.kr/article/202612072050005",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "[Ai·과학기술·국가안보 심층분석보고서] 인간의 통제 능력을 넘어서는 Ai, 누가 검증할 것인가",
+   "url": "https://www.koreaittimes.com/news/articleView.html?idxno=159796",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Ai發 암호 위협에 빅테크 경고까지…韓정부·업계도 대응 부심 | 연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261204120500017",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "AI 위협에 암호화 개편 촉구…사이버보안주 급등, 가상자산·은행주 급락｜Global Money Club",
+   "url": "https://www.joongang.co.kr/gmc/article/25484547",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "“차라리 개발 안 하는 게 나았다” AI 대부의 경고",
+   "url": "https://news.kbs.co.kr/news/view.do?ncd=8703748",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "\"개발 안했어야, 체르노빌급 가능성\"…AI 대부의 섬뜩한 경고 [지금이뉴스]",
+   "url": "https://www.ytn.co.kr/_ln/0545_202611051020019227",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "'AI 대부' 힌턴 “올해나 내년 체르노빌급 AI 사고 발생할 수도”",
+   "url": "https://www.munhwa.com/article/11628817",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "'AI 대부' 힌턴 \"AI 없었던 시절이 인류에게 더 나을지도\"",
+   "url": "https://www.koreadaily.com/article/20261103213549184",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "'터미네이터'의 악몽이 눈 앞에 왔다… AI 대부의 경고",
+   "url": "https://www.chosun.com/economy/weeklybiz/2026/10/02/D3H6BBLFFNCMFMYYK6RXO7SFA4/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "MS 사장 \"AI, 통제 범위 벗어나고 있어\"…美 의회에 규제 촉구 < 해...",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448618",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "AI로 낮아진 해킹 문턱…안랩 \"2027년엔 AI 에이전트도 공격 통로\" | ...",
+   "url": "https://www.ajunews.com/view/20261208152353031",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "MS \"AI 재앙 기다려선 안 돼\"…AI 개발 규제 촉구 - 머니투데이",
+   "url": "https://www.mt.co.kr/world/2026/12/09/2026120910482317226",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "빌 게이츠 “의회 첫 100일 최우선 과제는 AI”… MS 경영진, 안전 규제·...",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=97698",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "AI에 암호 풀리나…美정부, 비공개 규제 이어 연구 제한 검토 (종합)",
+   "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02236966645676224",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "The Hugging Face incident and the road ahead",
+   "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "OpenAI – Hugging Face Incident Technical Report - 국가전략포털",
+   "url": "https://nsp.nanet.go.kr/plan/subject/detail.do?nationalPlanControlNo=PLAN0000066770",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "허깅 페이스는 통치 실패였다​​ ​",
+   "url": "https://www.recordedfuture.com/ko/blog/hugging-face-ai-safety",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "OpenAI의 AI가 Hugging Face를 해킹하다: 자율 AI 공격이 기업에 의미하는 것",
+   "url": "https://www.glueckkanja.com/ko/posts/2026-07-24-outbreak-openai-hugging-face",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "오픈AI AI 에이전트, '기계 속도'로 허깅페이스 공격…침해 과정 드러나 - CIO",
+   "url": "https://www.cio.com/article/4203423/%EC%98%A4%ED%94%88ai-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EA%B8%B0%EA%B3%84-%EC%86%8D%EB%8F%84%EB%A1%9C-%ED%97%88%EA%B9%85%ED%8E%98%EC%9D%B4%EC%8A%A4-%EA%B3%B5%EA%B2%A9%EC%B9%A8.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "'AI 대부' 힌턴 \"허깅페이스 사건 '작은 체르노빌'…1년 내 안전장치 필요\"",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008759768",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "美 민주당, 의회 내 AI 규제 전담 특별위원회 신설 추진 - 지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Nd0xUZU1iRkhDNXRqU3NjMllnSVVvcTlWM2VxM1hGUldfV2duUDRYV2VBNkhxWHR3aHo1ZjlJaklhT3dUUUVJdUlLRE1WeFRtZ2FDeGh3?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T11:06+09:00"
+  },
+  {
+   "title": "[인공지능 줌인] ‘자율 규제’에서 ‘국가 개입’으로…10주 만에 뒤바뀐 미국의 AI 기류 - 위키리크스한국",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LN05Gcnk0RWtuMzhGdkZLMFZPZDZHRVFUVEp0bTBNSVlMaXBad0xGd3YxRFVlazFIRjNMMkJSNU00MGtjdEY5WEF6UVlSWVBJcVFwOWdfSGxobzBja0gtdlloZjljN0ZCVTUxRENTaTM?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T06:03+09:00"
+  },
+  {
+   "title": "AI 대부 힌턴의 경고 “통제 잃으면 두 번째 기회 없다”…초지능 경쟁의 위험한 속도",
+   "url": "https://www.giprism.com/news/articleView.html?idxno=12896",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "\"AI판 원자력위원회 뜬다\"…美 민주당, 입법권 쥔 AI 특위 추진 - 이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNFpkSU1ZRFJmWkJhM3FhT2pHZzJyc18tRlFKU1N5SjJqd2kwQ0ZkNWdYVllJazEweEE5RnFrd0stdVAzem1uXzQ4a0QxaWc2endUaE5NNVNjM01fSmdhU0xwbVdqTUV1X3UydmxUMkhVMFRZWXBGSmphWVR0R3p2eA?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-10T15:21+09:00"
+  },
+  {
+   "title": "美 민주당, 의회 내 AI 규제 전담 특별위원회 신설 추진",
+   "url": "https://zdnet.co.kr/view/?no=20261211080114",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "미국 민주당, 상·하원 합동 AI 특별위원회 추진",
+   "url": "https://www.rocketpunch.com/discover/110230?list=true",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "\"AI판 원자력위원회 뜬다\"…美 민주당, 입법권 쥔 AI 특위 추진 - 마켓인",
+   "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03388246645677208",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "美 민주당, AI 초강력 규제 예고…빅테크 자율규제에 제동",
+   "url": "https://www.koreatimes.com/article/11634833",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "\"주방기기만도 못한 AI 규제\"…美 민주당, 내년 상·하원 장악 맞춰 초강력 ...",
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496821",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "美 민주당, AI 초강력 규제 예고…빅테크 자율규제에 제동",
+   "url": "https://www.sedaily.com/article/20125404",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "After Nvidia hearing, Sen. Warren says AI executives could face jail time if ...",
+   "url": "https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Elizabeth Warren says AI executives should face possible jail time for harms",
+   "url": "https://cryptobriefing.com/elizabeth-warren-ai-executives-jail-time/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T14:06+09:00"
+  },
+  {
+   "title": "Former White House AI Chief Accuses Anthropic of \"Regulatory Capture\" in Washington, Open-Source Ecosystem Faces Siege - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ocUUzR3c4Nzg0bW4tUGo4b0d2QjhodDRVXzBLeE5qNTJFOGozaFBfYWVFb0NqeDlCRWM5UXBpaGhfVVpyU1NXYkduZXltYkMwcE82T2VjWE1TR2dobWNXSVZBb19tVDlNR2NBNXVZaEhSQVc5Snc?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-13T16:05+09:00"
+  },
+  {
+   "title": "\"AI판 원자력위원회 뜬다\"…美 민주당, 입법권 쥔 AI 특위 추진",
+   "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/ai%ED%8C%90-%EC%9B%90%EC%9E%90%EB%A0%A5%EC%9C%84%EC%9B%90%ED%9A%8C-%EB%9C%AC%EB%8B%A4-%E7%BE%8E-%EB%AF%BC%EC%A3%BC%EB%8B%B9-%EC%9E%85%EB%B2%95%EA%B6%8C-%EC%A5%94-ai-%ED%8A%B9%EC%9C%84-%EC%B6%94%EC%A7%84/ar-AA2jfqM7",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-10T07:21+09:00"
+  },
+  {
+   "title": "\"AI판 원자력위원회 뜬다\"…美 민주당, 입법권 쥔 AI 특위 추진",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03388246645677208",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-10T04:21+09:00"
+  },
+  {
+   "title": "전 OpenAI·Anthropic 연구자 선서 진술 공개 — \"출시 직전 안전 요건 완화\" 주장(미 4개 주 소송)",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "핵심 미확인",
+  "line": "힌턴의 경고는 가디언 인터뷰 보도로 대체로 사실이다. 10년 내 초지능과 투자 1% 미만 수치는 가디언 원문에 나온다.",
+  "at": "2026-12-16T03:01+09:00"
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "규제 입법 가속 시나리오의 전망은 유지되되, 규제 강화 흐름에 대한 산업계 반발 신호가 처음 확인됐다. 백악관 전직 AI 책임자로 불리는 인물이 Anthropic의 규제 포획 주도를 비난하고 오픈소스 생태계 위축을 우려하는 주장이 단일 매체 보도로 나왔다. 기존에 점검 항목으로 남아 있던 '산업계 반발'이 구체적 발언으로 나타난 것으로, 규제 논의의 양극화가 관전 포인트로 추가된다. 다만 단일 보도라 후속 확인이 필요하다.",
+  "scenarios": [],
+  "watch_points": [
+   "1월 초까지 상원 공화당과 하원의 합동특별위원회 동참 여부와 위원 구성",
+   "위원회가 다루게 될 'AI 권리장전' 등 첫 법안에 워런 청사진과 경영진 형사책임 조항이 반영되는지 여부",
+   "Anthropic 규제 포획 비난 발언의 추가 확인과 산업계 반발 세력화 여부",
+   "AI 기업 경영진 처벌 관련 후속 청문회나 법안 발의 여부"
+  ],
+  "next_check": []
+ }
+}

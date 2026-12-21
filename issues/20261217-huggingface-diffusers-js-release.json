@@ -1,0 +1,222 @@
+{
+ "id": "20261217-huggingface-diffusers-js-release",
+ "title": "Hugging Face, 브라우저 로컬 확산 모델 라이브러리 Diffusers.js 공개",
+ "domain": "ai",
+ "status": "paused",
+ "first_seen_at": "2026-12-17T00:02+09:00",
+ "updated_at": "2026-12-20T02:16+09:00",
+ "last_new_info_at": "2026-12-17T00:02+09:00",
+ "next_check_at": "2026-12-22T09:00+09:00",
+ "conclusion": "Hugging Face가 2026년 12월 15일 공식 블로그로 Diffusers.js를 공개했으며, 브라우저 WebGPU 기반 로컬 이미지·영상·음악 생성은 여러 독립 언론이 교차 확인했다. 세부 수치(모델 8개 계열, 257개 커널, 완전 로컬 처리)도 복수 언론이 전했으나 일부는 회사 발표 인용 수준이다.",
+ "cautions": [
+  "'8개 모델 계열, 257개 커널, 최대 1.18배 속도' 같은 수치는 회사 자체 벤치마크 인용이며 독립 검증은 없다.",
+  "일부 지원 모델은 비상업 라이선스로 제한되며 라이브러리는 preview 상태라 API가 변경될 수 있다.",
+  "완전 로컬 처리 주장은 회사 발표 수준으로 네트워크 통신 여부의 독립 검증은 아직 없다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "industry",
+   "self"
+  ],
+  "note": "브라우저 로컬 확산 모델 실행이라는 새 배포 방식을 Hugging Face가 공식화해 웹 개발자·생성 AI 생태계에 영향. 일반 이용자는 수 GB 모델 다운로드 부담이 있음"
+ },
+ "claims": [
+  {
+   "text": "Hugging Face가 Diffusers.js라는 자바스크립트 라이브러리를 공개했으며, 이미지·짧은 영상·음악을 브라우저에서 로컬로 생성·편집·업스케일할 수 있다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "Hugging Face 공식 블로그 게시물이 1차 출처이며, 독립 언론 다수가 같은 내용을 보도했다.",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "Diffusers.js는 8개 모델 계열(Qwen-Image 2.1, FLUX.3 Klein, Ideogram 4.6, DreamLite, Wan 2.1, ACE-Step 1.5 등)을 지원하고 Hugging Face Hub에서 safetensors·GGUF·MLX 등 원본 형식 그대로 모델을 불러온다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "여러 독립 언론이 이 주장을 각각 보도했다.",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "Diffusers.js는 변환 과정 없이 PyTorch와 동일한 체크포인트를 읽으며, Hugging Face가 최적화한 257개 WebGPU 커널(@huggingface/kernels) 위에서 동작한다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "PyTorch 체크포인트 무변환 로딩과 @huggingface/kernels의 257개 WebGPU 커널은 복수 언론이 회사 발표를 인용해 보도했다.",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "모든 생성이 기기에서만 처리되어 프롬프트나 결과물이 서버로 전송되지 않는다.",
+   "grade": "B",
+   "stage": "공식",
+   "core": false,
+   "basis": "입력과 결과가 기기를 벗어나지 않는다는 점은 회사 주장을 복수 언론이 전했으나 독립 검증은 없다.",
+   "upgrade_condition": ""
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-17T10:32+09:00",
+   "region": "global",
+   "main_view": "브라우저에서 API 키 없이 이미지·영상·음악 생성이 가능해 개발자 관심이 컸다.",
+   "counter_view": "비 Apple 하드웨어 WebGPU 호환성과 preview 상태의 API 변경을 우려한다."
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "7c499932b14515bb31329181",
+   "sources": [
+    {
+     "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+     "url": "https://huggingface.co/blog/diffusersjs",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-05-01T09:36+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(Introducing Diffusers.js: local image, video and music gener): Hugging Face가 Diffusers.js를 공개했다. WebGPU 커널 기반으로 이미지·영상·음악 생성 확산 모델을 서버나 API 키 없이 브라우저에서 로컬로 실행하는 자바스크립트 라이브러리다.",
+   "occurred_at": null,
+   "reported_at": "2026-05-01T09:36:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-05-01",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "2a686a2a68ebe48c5ac4b160",
+   "sources": [
+    {
+     "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+     "url": "https://huggingface.co/blog/diffusersjs",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-05-01T09:36+09:00"
+    },
+    {
+     "title": "Hugging Face Releases Diffusers.js for Local Browser Image, Video and Music Generation",
+     "url": "https://letsdatascience.com/news/hugging-face-releases-diffusersjs-for-local-browser-image-vi-8abbda0c",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T07:08+09:00"
+    },
+    {
+     "title": "Hugging Face научила браузер генерировать картинки и видео без сервера",
+     "url": "https://tproger.ru/news/hugging-face-nauchila-brauzer-generirovat-kartinki-i-video-bez-s",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T14:46+09:00"
+    },
+    {
+     "title": "Diffusers.js im Browser: Hugging Face erreicht 1,18-fache Geschwindigkeit",
+     "url": "https://borncity.com/news/diffusers-js-im-browser-hugging-face-erreicht-118-fache-geschwindigkeit/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T07:35+09:00"
+    }
+   ],
+   "text": "다음 날 여러 언론이 보도했다.",
+   "occurred_at": "2026-12-15",
+   "reported_at": "2026-12-15T07:08:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-05-01T09:36+09:00"
+  },
+  {
+   "title": "Hugging Face Releases Diffusers.js for Local Browser Image, Video and Music Generation",
+   "url": "https://letsdatascience.com/news/hugging-face-releases-diffusersjs-for-local-browser-image-vi-8abbda0c",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T07:08+09:00"
+  },
+  {
+   "title": "Hugging Face научила браузер генерировать картинки и видео без сервера",
+   "url": "https://tproger.ru/news/hugging-face-nauchila-brauzer-generirovat-kartinki-i-video-bez-s",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T14:46+09:00"
+  },
+  {
+   "title": "Diffusers.js im Browser: Hugging Face erreicht 1,18-fache Geschwindigkeit",
+   "url": "https://borncity.com/news/diffusers-js-im-browser-hugging-face-erreicht-118-fache-geschwindigkeit/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T07:35+09:00"
+  },
+  {
+   "title": "Hugging Face Launches Diffusers.js for Local Image, Video and Music Generation in Browsers",
+   "url": "https://www.konsulteer.com/article/hugging-face-launches-diffusers-js-for-local-image-video-and-music-generation-in-browsers",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T13:00+09:00"
+  },
+  {
+   "title": "You Can Now Make AI Images, Videos and Music Right in Your Browser",
+   "url": "https://propakistani.pk/2026/12/17/you-can-now-make-ai-images-videos-and-music-right-in-your-browser/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T23:59+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "사실",
+  "line": "Hugging Face 공식 블로그 발표와 복수 독립 언론 교차 보도로 라이브러리 공개 자체는 확인됨",
+  "at": "2026-12-17T00:02+09:00"
+ },
+ "say": {
+  "ok": [
+   "Hugging Face가 2026년 12월 15일 브라우저에서 WebGPU로 이미지·영상·음악 생성 모델을 로컬 실행하는 자바스크립트 라이브러리 Diffusers.js를 공개했다고 공식 블로그와 여러 언론을 통해 보도됐다.",
+   "8개 모델 계열 지원, 변환 없이 원본 체크포인트 로딩 등이 언론 보도로 함께 전해졌다."
+  ],
+  "not_yet": [
+   "프롬프트와 결과물이 어떤 조건에서도 기기를 절대 떠나지 않는다는 점은 회사 주장 인용 수준이므로 독립 검증 전까지 단정하면 안 된다.",
+   "비 Apple 하드웨어에서의 실제 성능은 아직 독립 벤치마크가 없어 단정하면 안 된다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "회사 공식 블로그 발표이며 npm 패키지(@huggingface/diffusers@preview)와 독립 언론 보도가 다수 확인된 실제 출시 사건이다.",
+  "scenarios": [
+   {
+    "name": "정식 릴리스",
+    "condition": "Hugging Face가 preview 상태를 벗어난 정식 버전을 npm에 배포하면",
+    "impact": "웹 서비스 개발자가 상용 환경에서 브라우저 로컬 생성 모델을 통합할 수 있게 된다",
+    "probability": null
+   }
+  ],
+  "watch_points": [
+   "npm 패키지 정식 버전(-preview 탈출) 출시 여부",
+   "주요 웹 서비스·데모에서 Diffusers.js 도입 사례",
+   "모델별 WebGPU 브라우저 호환성(특히 비 Apple 하드웨어) 벤치마크 결과"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "Hugging Face 블로그·GitHub에서 Diffusers.js 정식 릴리스 및 모델 계열 추가 공지 확인"
+   },
+   {
+    "date": null,
+    "what": "npm @huggingface/diffusers 버전 업데이트 및 API 변경 이력"
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "보안 담당",
+  "일반 이용자"
+ ]
+}

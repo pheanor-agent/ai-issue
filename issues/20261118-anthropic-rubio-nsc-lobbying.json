@@ -1,0 +1,183 @@
+{
+ "id": "20261118-anthropic-rubio-nsc-lobbying",
+ "title": "앤스로픽, 루비오 전 비서실장 회사 74만 달러 지급·NSC 로비 의혹",
+ "domain": "other",
+ "status": "closed",
+ "first_seen_at": "2026-11-18T11:37+09:00",
+ "updated_at": "2026-11-18T11:37+09:00",
+ "last_new_info_at": "2026-11-18T11:37+09:00",
+ "next_check_at": null,
+ "conclusion": "앤스로픽이 루비오 전 비서실장 측 로비회사에 74만 달러를 지급하고 NSC를 로비 대상으로 신고했다는 보도가 확인됐다.",
+ "cautions": [
+  "74만 달러는 Continental Strategy 한 곳에 대한 금액이며, 두 로비회사 합계 1억6300만 달러와 혼동하면 안 된다.",
+  "NSC 로비의 구체적 담당자·대화 내용·정책 결과는 공개되지 않았다.",
+  "동일 기사 AMP/중복 링크(CNBC TV18·허깅뉴스, 인디아타임스·보도)는 독립 출처로 중복 계산하지 않았다.",
+  ""
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [],
+  "note": "복수 보도로 이슈화됐으나 원문 자료와 정책 결과가 확인 전이라 영향은 제한적·잠재적이다."
+ },
+ "claims": [
+  {
+   "text": "앤스로픽이 루비오 전 비서실장의 회사에 74만 달러를 지급했다.",
+   "grade": "B",
+   "stage": null,
+   "core": false,
+   "basis": "로비 공개자료의 74만 달러 지급 기재를 근거로 한다.",
+   "upgrade_condition": "로비 공개자료 원문이나 관계사 공식 확인이 나오면 보도를 공식으로 올린다."
+  },
+  {
+   "text": "젠슨 메모 이후 해당 회사 또는 앤스로픽이 루비오의 NSC를 상대로 로비했다.",
+   "grade": "B",
+   "stage": null,
+   "core": false,
+   "basis": "ZeroHedge·HuggingNews·IndiaTimes가 NSC 로비 기재와 젠슨 메모 이후라는 연결 보도를 전했다.",
+   "upgrade_condition": ""
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "793841cb2d48cce7a6eba2df",
+   "sources": [
+    {
+     "title": "Anthropic Paid Rubio's Ex-Chief Of Staff's Firm $740,000. After The Jensen Memo, It Lobbied His NSC<!-- --> | ZeroHedge",
+     "url": "https://www.zerohedge.com/political/anthropic-paid-rubios-ex-chief-staffs-firm-740000-after-jensen-memo-it-lobbied-his-nsc",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Did Anthropic pay $740,000 to Rubio's ex-chief of staff's firm to lobby his NSC? Jensen Huang's statement draws scrutiny",
+     "url": "https://www.indiatimes.com/trending/did-anthropic-pay-740000-to-rubios-ex-chief-of-staffs-firm-to-lobby-his-nsc-jensen-huangs-statement-draws-scrutiny/articleshow/135940193.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Anthropic pays $740,000 to lobbying firm linked to Marco Rubio’s former aide: Report - CNBC TV18",
+     "url": "https://www.cnbctv18.com/world/anthropic-pays-740000-to-lobbying-firm-linked-to-marco-rubio-former-aide-report-20036544.htm",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "Anthropic이 2025년 4월 이후 Continental Strategy에 74만 달러를 지급한 것으로 보도됐다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "ab25a970c3c9bce8b1a72433",
+   "sources": [
+    {
+     "title": "Anthropic Paid Rubio's Ex-Chief Of Staff's Firm $740,000. After The Jensen Memo, It Lobbied His NSC<!-- --> | ZeroHedge",
+     "url": "https://www.zerohedge.com/political/anthropic-paid-rubios-ex-chief-staffs-firm-740000-after-jensen-memo-it-lobbied-his-nsc",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Anthropic Paid $740,000 to Former Rubio Aide's Firm to Lobby NSC | HuggingNews",
+     "url": "https://huggingnews.com/us-politics/anthropic-paid-740000-to-former-rubio-aides-firm-to-lobby-nsc-49d5f9c8",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Did Anthropic pay $740,000 to Rubio's ex-chief of staff's firm to lobby his NSC? Jensen Huang's statement draws scrutiny",
+     "url": "https://www.indiatimes.com/trending/did-anthropic-pay-740000-to-rubios-ex-chief-of-staffs-firm-to-lobby-his-nsc-jensen-huangs-statement-draws-scrutiny/amp_articleshow/135940193.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "Continental Strategy의 2026년 2분기 로비 자료에 NSC가 기재됐고 젠슨 메모 이후 활동과 연결됐다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "e06ab2e1f4e63da54114b125",
+   "sources": [
+    {
+     "title": "@zerohedge 원문(X)",
+     "url": "https://x.com/zerohedge/status/2122709959641059589",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-11-18T00:14+09:00"
+    }
+   ],
+   "text": "제로헤지 보도: 앤스로픽이 루비오 측 회사에 74만 달러 지급, 젠슨 메모 이후 NSC 로비 의혹 제기.",
+   "occurred_at": null,
+   "reported_at": "2026-11-18T00:14:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-11-18",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@zerohedge 원문(X)",
+   "url": "https://x.com/zerohedge/status/2122709959641059589",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-11-18T00:14+09:00"
+  },
+  {
+   "title": "Anthropic Paid Rubio's Ex-Chief Of Staff's Firm $740,000. After The Jensen Memo, It Lobbied His NSC<!-- --> | ZeroHedge",
+   "url": "https://www.zerohedge.com/political/anthropic-paid-rubios-ex-chief-staffs-firm-740000-after-jensen-memo-it-lobbied-his-nsc",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Did Anthropic pay $740,000 to Rubio's ex-chief of staff's firm to lobby his NSC? Jensen Huang's statement draws scrutiny",
+   "url": "https://www.indiatimes.com/trending/did-anthropic-pay-740000-to-rubios-ex-chief-of-staffs-firm-to-lobby-his-nsc-jensen-huangs-statement-draws-scrutiny/articleshow/135940193.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Anthropic pays $740,000 to lobbying firm linked to Marco Rubio’s former aide: Report - CNBC TV18",
+   "url": "https://www.cnbctv18.com/world/anthropic-pays-740000-to-lobbying-firm-linked-to-marco-rubio-former-aide-report-20036544.htm",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Anthropic Paid $740,000 to Former Rubio Aide's Firm to Lobby NSC | HuggingNews",
+   "url": "https://huggingnews.com/us-politics/anthropic-paid-740000-to-former-rubio-aides-firm-to-lobby-nsc-49d5f9c8",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Did Anthropic pay $740,000 to Rubio's ex-chief of staff's firm to lobby his NSC? Jensen Huang's statement draws scrutiny",
+   "url": "https://www.indiatimes.com/trending/did-anthropic-pay-740000-to-rubios-ex-chief-of-staffs-firm-to-lobby-his-nsc-jensen-huangs-statement-draws-scrutiny/amp_articleshow/135940193.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "사실",
+  "line": "앤스로픽이 루비오 전 비서실장 측 로비회사에 74만 달러를 지급하고 NSC를 로비 대상으로 신고했다는 보도가 확인됐다.",
+  "at": null
+ }
+}

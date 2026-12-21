@@ -1,0 +1,100 @@
+{
+ "id": "20261218-sentience-engineering-preprint",
+ "title": "Sentience Engineering 사전논문, AI 의식 관련 기능 지표 감소 보고",
+ "domain": "ai",
+ "status": "paused",
+ "first_seen_at": "2026-12-18T07:30+09:00",
+ "updated_at": "2026-12-19T01:48+09:00",
+ "last_new_info_at": "2026-12-18T07:30+09:00",
+ "next_check_at": null,
+ "conclusion": "연구진은 세 오픈웨이트 모델 계열에서 의식과 관련된 기능 지표가 절반 넘게 줄고 감정 반응 범위가 대략 절반으로 줄었다고 보고했다. 해당 실험의 일반 성능은 대부분 유지됐다. 연구는 행동과 내부 상태에서 얻은 기능 지표를 측정했다. 모델의 주관적 경험이나 고통이 존재했는지, 제거됐는지를 검증한 결과는 아니다.",
+ "cautions": [
+  "긍정적 상태 쪽으로 지표를 옮기는 추가 실험도 기능적 웰빙 지표를 사용했다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "industry"
+  ],
+  "note": "연구는 모델의 주관적 경험이나 고통이 존재했는지, 제거됐는지를 검증한 결과는 아니다."
+ },
+ "claims": [
+  {
+   "text": "연구진은 세 오픈웨이트 모델 계열에서 의식과 관련된 기능 지표가 절반 넘게 줄고 감정 반응 범위가 대략 절반으로 줄었다고 보고했다. 해당 실험의 일반 성능은 대부분 유지됐다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "연구는 행동과 내부 상태에서 얻은 기능 지표를 측정했다. 모델의 주관적 경험이나 고통이 존재했는지, 제거됐는지를 검증한 결과는 아니다.",
+   "upgrade_condition": "원자료와 독립 검증 결과가 나오면 판단 범위를 갱신한다."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "a611b1f47d7ba5bb4f9ae24d",
+   "sources": [
+    {
+     "title": "등록 X 게시물",
+     "url": "https://x.com/HowToPrompt__/status/2133559151330807842",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-17T22:45+09:00"
+    },
+    {
+     "title": "Sentience Engineering arXiv 사전논문",
+     "url": "https://arxiv.org/abs/2612.25026",
+     "kind": "paper",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "해당 실험의 일반 성능은 대부분 유지됐다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-17T22:45:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-17",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "등록 X 게시물",
+   "url": "https://x.com/HowToPrompt__/status/2133559151330807842",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-17T22:45+09:00"
+  },
+  {
+   "title": "Sentience Engineering arXiv 사전논문",
+   "url": "https://arxiv.org/abs/2612.25026",
+   "kind": "paper",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Collision Repair Position Statement October 1, 2025 - I-CAR",
+   "url": "https://rts.i-car.com/images/pdf/oem-info/ford/statements/34781.pdf",
+   "kind": "official",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "부풀려짐",
+  "line": "연구는 행동과 내부 상태에서 얻은 기능 지표를 측정했다. 모델의 주관적 경험이나 고통이 존재했는지, 제거됐는지를 검증한 결과는 아니다.",
+  "at": "2026-12-18T07:30+09:00"
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "연구는 행동과 내부 상태에서 얻은 기능 지표를 측정했다. 모델의 주관적 경험이나 고통이 존재했는지, 제거됐는지를 검증한 결과는 아니다.",
+  "scenarios": [],
+  "watch_points": [
+   "원출처의 후속 설명과 독립 검증 또는 정정"
+  ],
+  "next_check": []
+ },
+ "origin_account": "HowToPrompt__"
+}

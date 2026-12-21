@@ -1,0 +1,75 @@
+{
+ "id": "20261221-rattle-lean-debate",
+ "title": "Rattle과 Lean 논쟁",
+ "domain": "ai",
+ "status": "closed",
+ "first_seen_at": "2026-12-21T09:42+09:00",
+ "updated_at": "2026-12-21T23:02+09:00",
+ "last_new_info_at": "2026-12-21T09:42+09:00",
+ "next_check_at": null,
+ "conclusion": "RattleClient는 X에서 Rattle과 Lean의 논쟁이 끝나길 바란다는 소감을 남겼다.",
+ "cautions": [
+  "논쟁이 끝나기를 바란다는 표현을 논쟁의 종결이나 어느 한쪽의 우위 선언으로 해석하면 과장이다."
+ ],
+ "impact": {
+  "level": "low",
+  "scope": [],
+  "note": "RattleClient의 X 게시물은 논쟁에 대한 개인 소감 한 문장이다."
+ },
+ "claims": [
+  {
+   "text": "Rattle과 Lean의 논쟁이 이 글로 끝나길 바란다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": true,
+   "basis": "RattleClient의 X 글에는 논쟁이 끝나기를 바란다는 소감 한 문장이 담겼다.",
+   "upgrade_condition": "양측의 공식 문서에 비교 기준과 결과가 나오면"
+  }
+ ],
+ "reactions": [],
+ "timeline": [],
+ "sources": [
+  {
+   "title": "@RattleClient 원문(X)",
+   "url": "https://x.com/RattleClient/status/2134353543389925866",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-20T03:21+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "미확인",
+  "line": "RattleClient는 논쟁이 끝나길 바란다고 썼다.",
+  "at": "2026-12-21T09:42+09:00"
+ },
+ "say": {
+  "ok": [
+   "RattleClient는 X에서 이 글로 Rattle과 Lean의 논쟁이 끝나길 바란다고 썼다."
+  ],
+  "not_yet": [
+   "Rattle과 Lean을 비교한 새 결과가 발표됐다는 말",
+   "두 도구의 우열이 결정됐거나 논쟁이 끝났다는 말"
+  ]
+ },
+ "outlook": {
+  "plausibility": "low",
+  "rationale": "게시물은 논쟁이 끝나기를 바란다는 표현에 그친다. 비교 결과나 당사자의 결정으로 이어질 근거는 약하다.",
+  "scenarios": [],
+  "watch_points": [
+   "RattleClient가 게시물에서 가리킨 자료를 공개하는지",
+   "Rattle과 Lean의 비교를 다룬 프로젝트 문서에 평가 기준과 결과가 추가되는지"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "RattleClient의 후속 게시물이나 답글에서 비교 자료의 제목과 링크 확인"
+   }
+  ]
+ },
+ "resolution": {
+  "outcome": "판정 불가",
+  "at": "2026-12-21T09:42+09:00",
+  "note": "공개 비교 자료와 후속 전개가 확인되지 않아 추적을 종료했다."
+ },
+ "origin_account": "RattleClient"
+}

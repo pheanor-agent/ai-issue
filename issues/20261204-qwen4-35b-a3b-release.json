@@ -1,0 +1,1338 @@
+{
+ "id": "20261204-qwen4-35b-a3b-release",
+ "title": "Qwen4-35B-A3B 오픈 웨이트 공개와 로컬 셋업 문의",
+ "domain": "ai",
+ "status": "closed",
+ "first_seen_at": "2026-12-04T11:34+09:00",
+ "updated_at": "2026-12-09T11:32+09:00",
+ "last_new_info_at": "2026-12-08T09:45+09:00",
+ "next_check_at": null,
+ "conclusion": "공개와 사양은 확인됐으나 모바일 실행 수치와 16GB GPU 주장은 상충하는 상태다.",
+ "cautions": [
+  "삼성 갤럭시 울트라와 Honor MagicPad 3 Pro의 실행 수치, SGLang 조건별 속도, 16GB NVIDIA GPU Paged Experts 주장이 한 사건처럼 섞여 있으나 서로 다른 기기·조건의 주장이다.",
+  "Qwen3.8-27B 능가·Flash-Next 동등·에이전트 강화는 Qwen 자체 발표와 이를 인용한 보도에 기반하며 독립 검증이 없다.",
+  "Qwen4-35B-A3B의 35B·3B는 주 파라미터이고, 추가 n-gram 테이블과 MTP 모듈 때문에 실제 파일·메모리 요구량은 더 커진다.",
+  "LLM Hub의 8GB phone 플래시 스트리밍 기사는 26B MoE 일반 사례로, Qwen4-35B-A3B나 갤럭시 울트라 실행을 직접 검증한 자료가 아니다.",
+  "localmodel.run의 양자화 크기 목록은 Q4_K_M이 Q5_K_M보다 큰 등 내부 불일치가 있어 메모리 수치 인용에 주의해야 한다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "global",
+   "industry"
+  ],
+  "note": "공개와 사양은 확인됐지만 모바일 실행 수치는 서로 상충한다."
+ },
+ "claims": [
+  {
+   "text": "Qwen4-35B-A3B는 Apache 2.0 오픈 웨이트로 공개되었다.",
+   "grade": "B",
+   "stage": null,
+   "core": false,
+   "basis": "Neowin 등 여러 매체가 Apache 2.0 공개를 전했다.",
+   "upgrade_condition": "공식 모델 카드와 저장소 라이선스 원문을 근거로 A다."
+  },
+  {
+   "text": "35B 총, 3B 활성 멀티모달 MoE이며 1M 컨텍스트를 지원한다.",
+   "grade": "B",
+   "stage": null,
+   "core": false,
+   "basis": "여러 매체가 사양과 1M 토큰 컨텍스트를 보도했다.",
+   "upgrade_condition": "공식 모델 카드와 설정 파일에서 확인되면 A."
+  },
+  {
+   "text": "dense 이전 모델을 능가하고 동등 성능을 1/3 크기로 달성한다.",
+   "grade": "C",
+   "stage": null,
+   "core": false,
+   "basis": "자체 발표 인용 보도만 있고 독립 검증은 없다.",
+   "upgrade_condition": "독립 기관이 비교를 재현하면 B."
+  },
+  {
+   "text": "Qwen4-35B-A3B는 양자화 시 단일 GPU에서 실행 가능하다.",
+   "grade": "C",
+   "stage": null,
+   "core": false,
+   "basis": "Apidog, DEV Community, Unsloth 문서가 양자화 로컬 실행을 설명하지만 언론 보도는 아니다.",
+   "upgrade_condition": "언론 보도가 나오면 소문에서 보도로, 공식 문서 확인 시 공식으로 말한다."
+  },
+  {
+   "text": "장문 분석, 기업 지식 베이스, 엣지 배포에 적합하다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "Apidog가 장문 문서와 지식 베이스에 저렴한 선택지라고 소개했지만, '특히 적합'은 홍보성 평가로 독립 검증이 없다.",
+   "upgrade_condition": "독립 사례나 벤치마크가 입증하면 C나 B."
+  },
+  {
+   "text": "이전 플래그십의 QSA + HC + PLE 아키텍처를 계승한다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "Qwen3.8-Flash-Next와의 성능 비교만 있고 QSA·HC·PLE 계승 설명은 없다.",
+   "upgrade_condition": "공식 아키텍처 문서에서 계승이 확인되면 A."
+  },
+  {
+   "text": "SGLang 디코드 속도는 RTX 5090 512.1 tok/s 등이다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "다른 조건 수치만 있고 제시 조건 수치는 공식 발표에 없다.",
+   "upgrade_condition": "같은 조건과 수치가 공개되면 C나 B."
+  },
+  {
+   "text": "Paged Experts로 16GB GPU에서도 실행 가능하다고 주장된다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "Qualcomm 설명은 있으나 16GB 102 tok/s 주장은 다른 출처가 없다.",
+   "upgrade_condition": "NVIDIA GPU 독립 재현에서 16GB, 102 tok/s 확인 시 B"
+  },
+  {
+   "text": "12GB RAM의 삼성 갤럭시 울트라에서 Q4_0로 실행됐다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "호환성 페이지는 사용 가능 메모리가 부족해 주장과 맞지 않는다.",
+   "upgrade_condition": "실행 로그와 메모리 사용량이 공개되면 C나 B."
+  },
+  {
+   "text": "해당 셋업은 5.8 t/s 생성과 8K 컨텍스트를 보였다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "해당 속도와 캐시 수치는 공식 자료에 없다.",
+   "upgrade_condition": "실기기 측정 로그와 재현 가능한 설정이 공개되면 보도로 말한다."
+  },
+  {
+   "text": "Honor MagicPad 3 Pro에서 9.5~11.1 t/s 생성을 기록했다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "Honor MagicPad 3 Pro에서의 혼합 양자화와 생성·프리필 속도는 보도가 없다.",
+   "upgrade_condition": "실행 로그와 측정값이 공개되면 C나 B."
+  },
+  {
+   "text": "전문가는 저장소 스트리밍과 Hexagon NPU 활용을 적용했다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "일반 기술 설명만 있고 해당 실행 주장은 공식 자료에 없다.",
+   "upgrade_condition": "개발자의 실행 로그와 코드, 기기 정보가 공개되면 보도로 말한다."
+  },
+  {
+   "text": "Qwen4는 20.5B n-gram 임베딩 파라미터를 포함하면 약 56B 파라미터다.",
+   "grade": "C",
+   "stage": null,
+   "core": false,
+   "basis": "추가 파라미터 언급은 있으나 정확한 집계는 공식 발표에 없다.",
+   "upgrade_condition": "모델 카드에서 집계가 확인되면 B."
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-08T09:45+09:00",
+   "region": "global",
+   "main_view": "스마트폰 실행 주장과 최초 오픈 웨이트 설명에 관심이 모인다.",
+   "counter_view": "구체적인 스마트폰과 태블릿 실행 속도 수치는 독립 확인이 없어 회의적인 반응도 있다."
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "6b6df7a3e6f9b2a878d833b9",
+   "sources": [
+    {
+     "title": "GitHub - rnijhara/qwen4-35b-a3b-dgx-spark: SGLang + DFlash2 + NVFP4 recipe for Qwen4-35B-A3B (~100 tok/s, ~1M lossless BF16 KV) on a single NVIDIA DGX Spark (GB10) · GitHub",
+     "url": "https://github.com/rnijhara/qwen4-35b-a3b-dgx-spark",
+     "kind": "official",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Qwen4-35B-A3B in one click on a Spark: 136.7 tok/s on math, 106.5 on code, the full 1M context - DGX Spark / GB10 - NVIDIA Developer Forums",
+     "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-in-one-click-on-a-spark-136-7-tok-s-on-math-106-5-on-code-the-full-1m-context/391154",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "사용자들이 DGX Spark에서 약 101~102 tok/s 구동을 보고했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "d588f3eb77bc0041c5564395",
+   "sources": [
+    {
+     "title": "Can I run Qwen4 35B-A3B on Samsung Galaxy S25 Ultra (16GB, 1TB config only)?",
+     "url": "https://localmodel.run/can-i-run/qwen4-35b-a3b/samsung-s25-ultra-16gb",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Can I run Qwen4 35B-A3B on Samsung Galaxy S26 Ultra (16GB, 1TB config)?",
+     "url": "https://localmodel.run/can-i-run/qwen4-35b-a3b/samsung-s26-ultra",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "호환성 페이지는 울트라에서 Q2_K도 예산을 넘는다고 안내했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "401f51f19d23517da4acee43",
+   "sources": [
+    {
+     "title": "Qwen4-35B-A3B 공개 — 3B만 켜고 100만 토큰 쓰는 오픈 웨이트 | 토리스 블로그",
+     "url": "https://toris.kr/posts/qwen4-35b-a3b-open-weight-local-guide",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "토리스 블로그는 B300 기준 초당 514토큰을 기록했다고 전했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "c198c3eaf8a8715199ae4c99",
+   "sources": [
+    {
+     "title": "Qwen4-35B-A3B: Benchmarks, API Pricing and Local Setup",
+     "url": "https://neurohive.io/en/news/qwen4-35b-a3b-open-model",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "Neurohive가 Qwen4-35B-A3B 공개와 벤치마크, API 가격, 로컬 셋업 정보를 정리 보도했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "fc04701256e9611b1e9622f3",
+   "sources": [
+    {
+     "title": "Qwen4-35B-A3B is here and it can run locally on your PC - Neowin",
+     "url": "https://www.neowin.net/news/qwen4-35b-a3b-is-here-and-it-can-run-locally-on-your-pc",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "Neowin이 총 35B, 토큰당 3B 활성 파라미터의 MoE 모델로서 PC 로컬 실행이 가능하다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "4e50b4e20583073e271b47ae",
+   "sources": [
+    {
+     "title": "Latest DGX Spark / GB10 User Forum topics",
+     "url": "https://forums.developer.nvidia.com/c/accelerated-computing/dgx-spark-gb10/719",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "NVIDIA 포럼에 Spark 원클릭 실행과 속도 주장 글이 올라왔다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "82fdc21b62a215083e2bb735",
+   "sources": [
+    {
+     "title": "Qwen4-35B-A3B 분석, 로컬에서 실행하기 전 확인할 구조와 조건",
+     "url": "https://devconq.tistory.com/518",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Qwen4 로컬 실행 총정리: Qwen4-35B-A3B 24GB 그래픽카드 대 올라마 37GB, RTX 5090·맥 속도와 언어 ...",
+     "url": "https://wikidocs.net/blog/@ai_agent_skill/39778/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Qwen4-35B-A3B: 1M 컨텍스트 MoE 양자화, 사이징, 로컬 설정 - Tokios",
+     "url": "https://docs.tokios.com/ko/models/qwen4",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Qwen 4 총정리: 35B·100만 토큰 온디바이스 모델",
+     "url": "https://mrkayhyun.tistory.com/91",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "국내 블로그에서 공개일과 라이선스, 배포처가 정리됐다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "6650ae51d346171f8bf93dd8",
+   "sources": [
+    {
+     "title": "Qwen4 로컬 실행 총정리: Qwen4-35B-A3B 24GB 그래픽카드 대 올라마 37GB, RTX 5090·맥 속도와 언어 ...",
+     "url": "https://wikidocs.net/blog/@ai_agent_skill/39778/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "올라마 표기 크기와 24GB 카드 안내 간 혼동이 지적됐다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "a338914601f82fd20b3b0172",
+   "sources": [
+    {
+     "title": "Qwen4-35B-A3B, 24GB GPU 구동 무료 로컬 AI로 부상 - 디지털포커스",
+     "url": "https://www.digitalfocus.news/news/articleView.html?idxno=25913",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "디지털포커스가 프랑스 매체 Frandroid의 독립 벤치마크를 인용해 전작 대비 크게 높은 점수를 보도했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "559a409df1e3b707751d4bed",
+   "sources": [
+    {
+     "title": "Qwen4-35B-A3B 공개: 100만 토큰 오픈 웨이트, 24GB GPU에서 실행",
+     "url": "https://www.lainyzine.com/ko/@lznews/qwen4-35b-a3b-open-weights-release/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "레이니진 리눅스가 공개를 보도하고 RTX 4090 수치를 소개했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "ad16d6a9a0abfcddf7ad905b",
+   "sources": [
+    {
+     "title": "Qwen4-35B-A3B Model Runs on Smartphones and Everyday GPUs",
+     "url": "https://x.com/i/trending/2129744479175463177",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "X 집계에서 최초 오픈 웨이트 MoE라는 설명이 확산됐다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "9434d2e9f5c60d433da6c28a",
+   "sources": [
+    {
+     "title": "Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks!",
+     "url": "https://www.youtube.com/watch?v=Q33awtD7yh8",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "Qwen 공식 홍보 영상이 사양과 단일 GPU 실행 가능성을 제시했다.",
+   "occurred_at": "2026-12-03T09:00:00+09:00",
+   "reported_at": "2026-12-03T09:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-03",
+   "reported_on": "2026-12-03",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "5a1e9bf6fd9293a1a4833474",
+   "sources": [
+    {
+     "title": "[정보] Qwen4-35B-A3B 공개 - 인공지능 AI",
+     "url": "https://www.fmkorea.com/10623582037",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "국내 정리글이 전문가 256개 중 8+1 활성 구조라고 소개했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-03T15:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-03",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "bec3601bd481a4da7b611e5a",
+   "sources": [
+    {
+     "title": "Qwen4 35B-A3B Tested Locally: VRAM, Coding, Vision Results",
+     "url": "https://www.mindstudio.ai/blog/qwen4-35b-a3b-local-test",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "MindStudio 블로그가 토큰당 3B 활성 MoE 구조로 설명했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-04",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "7cedbc75369f1b2cc356b65b",
+   "sources": [
+    {
+     "title": "Qwen4-35B-A3B, 로컬 기기에 100만 토큰 멀티모달 AI 제공 – Unite.AI",
+     "url": "https://www.unite.ai/ko/qwen4-35b-a3b-brings-1m-token-multimodal-ai-to-local-machines",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context - MarkTechPost",
+     "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Alibaba releases open Qwen4-35B-A3B model that can run on a 24 GB Mac | MLQ.ai",
+     "url": "https://mlq.ai/news/alibaba-releases-open-qwen4-35b-a3b-model-that-can-run-on-a-24-gb-mac",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "1M 토큰 컨텍스트를 지원한다.",
+   "occurred_at": "2026-12-04",
+   "reported_at": "2026-12-04T19:50:28+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-04",
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "15d63eacf61e83eeb5fd96dc",
+   "sources": [
+    {
+     "title": "Qwen4: Alibaba's free AI model runs locally on 18 GB of memory - Notebookcheck News",
+     "url": "https://www.notebookcheck.net/Qwen4-Alibaba-s-free-AI-model-runs-locally-on-18-GB-of-memory.1469041.0.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "노트북체크는 Qwen4 계열 최초 공개 웨이트 모델이라 보도했다.",
+   "occurred_at": "2026-12-04",
+   "reported_at": "2026-12-05T17:01:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-04",
+   "reported_on": "2026-12-05",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "cd9e113a99b80668a32b5224",
+   "sources": [
+    {
+     "title": "Qwen4 35B A3B Uncensored: open weights on Hugging Face and live on our API",
+     "url": "https://huggingface.co/blog/OpenUncensored/qwen4-35b-a3b-uncensored",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    },
+    {
+     "title": "OpenUncensored/Qwen4-35B-A3B-Uncensored · Hugging Face",
+     "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "OpenUncensored가 비검열 변형 가중치와 GGUF를 공개했다.",
+   "occurred_at": "2026-12-04T07:00:00+09:00",
+   "reported_at": "2026-12-04T14:26:16+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-04",
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "f3dda19cabf33573f74c4cbe",
+   "sources": [
+    {
+     "title": "AI 트렌드 숏 on Instagram: \"Qwen4-35B-A3B 공개, 알리바바 Qwen 팀이 새 오픈 모델을 무료로 내려받게 풀었습니다 로컬에서 쓸 코딩·에이전트 모델을 고르는 중이라면 카드로 확인하세요. 모델 구조,…\"",
+     "url": "https://www.instagram.com/p/DghIK7UJRU1",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "국내 채널이 모델 카드를 근거로 56B급 가중치와 로컬 실행을 정리했다.",
+   "occurred_at": "2026-12-04T07:05:54+09:00",
+   "reported_at": "2026-12-04T07:05:54+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-04",
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "7a58255d583fa2b02427ad3f",
+   "sources": [
+    {
+     "title": "Qwen4-35B-A3B Breakdown: 3B Active Open-Weights, DeepSWE 61.8 | Running Locally on 24GB & Perform...",
+     "url": "https://www.youtube.com/watch?v=h7RkjtDI8cU",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "리뷰에서 DeepSWE 점수 61.8로 이전 모델보다 높다고 소개했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-04T09:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "35658aca145a56d49bbc270a",
+   "sources": [
+    {
+     "title": "Qwen4-35B-A3B: The Best Local Model? Performance Check!",
+     "url": "https://www.youtube.com/watch?v=OWPjNoD9HeY",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "리뷰에서 RTX 5070 Ti와 M5 Ultra 실행 결과가 공유됐다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-04T09:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "0a64f7128ac9851ca6821b8b",
+   "sources": [
+    {
+     "title": "Qwen4-35B-A3B: The First Open-Weight Qwen4 Model | CellCog",
+     "url": "https://cellcog.ai/blog/qwen4-35b-a3b",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "허깅페이스에 본체와 FP8이 Apache 2.0으로 공개됐다.",
+   "occurred_at": "2026-12-04T11:00:00+09:00",
+   "reported_at": "2026-12-04T11:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-04",
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "59d3fa09a86daca71378fac0",
+   "sources": [
+    {
+     "title": "갑오징어 on X: \"Qwen4-35B-A3B 오픈 웨이트 공개, 집 컴퓨터로 돌릴 크기가 나온 근황 1. 알리바바 Qwen이 4일 오전 Qwen4-35B-A3B를 오픈 웨이트로 풀었음. Apache …\"",
+     "url": "https://x.com/koreabuldak/status/2128680079496810800",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Qwen4-35B-A3B — open-weight multimodal MoE with… | AI/TLDR",
+     "url": "https://ai-tldr.dev/releases/qwen-qwen4-35b-a3b",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "주요 실행 도구의 day 0 지원으로 바로 내려받아 쓸 수 있다.",
+   "occurred_at": "2026-12-04T11:00:00+09:00",
+   "reported_at": "2026-12-04T11:37:34+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-04",
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "c2e5a38c57db1f32c04f87ae",
+   "sources": [
+    {
+     "title": "@sgl_project 원문(X)",
+     "url": "https://x.com/sgl_project/status/2128676813497135222",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-04T11:24+09:00"
+    },
+    {
+     "title": "Qwen4-35B-A3B released: native 1 million context window, focused on long sequences and local inference – WentuoAI API",
+     "url": "https://blog.wentuo.ai/en/qwen4-35b-a3b-release-1m-context-local-inference-en.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "t1의 '처음 알려진 글(@Alibaba_Qwen)'는 원문 링크와 불일치한다. 원문 링크는 SGLang(@sgl_project)의 2026-12-04T11:24+09:00 게시물이고, Qwen 공식 발표는 t2의 2026-12-04T11:06+09:00이다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-04T11:06:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false,
+   "corrected_at": "2026-12-04T11:38+09:00"
+  },
+  {
+   "event_key": "939aff0f5783a02a8aef7056",
+   "sources": [
+    {
+     "title": "@Alibaba_Qwen 원문(X)",
+     "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-04T11:06+09:00"
+    },
+    {
+     "title": "Alibaba releases \"Qwen4-35B-A3B\" weights under Apache 2.0; a 35B MoE that runs 3B at a time with a context of about 1 million tokens, on Hugging Face and ModelScope and via API, the same day its name leaked | ORIENS",
+     "url": "https://ai-oriens.com/en/news/qwen4-35b-a3b-official",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "Qwen 공식 X가 Qwen4-35B-A3B 공개를 발표했다.",
+   "occurred_at": "2026-12-04T11:06:00+09:00",
+   "reported_at": "2026-12-04T11:06:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-04",
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "264d116e5cba234a711ab727",
+   "sources": [
+    {
+     "title": "@sgl_project 원문(X)",
+     "url": "https://x.com/sgl_project/status/2128676813497135222",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-04T11:24+09:00"
+    }
+   ],
+   "text": "SGLang 계정이 QSA+HC+PLE 계승 구조를 소개했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-04T11:24:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "a9d15b919a29c7244d50d99f",
+   "sources": [
+    {
+     "title": "@sgl_project 원문(X)",
+     "url": "https://x.com/sgl_project/status/2128676813497135222",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-04T11:24+09:00"
+    }
+   ],
+   "text": "SGLang이 RTX 5090 512.1 tok/s 등 기기별 디코드 속도를 게시했다.",
+   "occurred_at": "2026-12-04T11:24:00+09:00",
+   "reported_at": "2026-12-04T11:24:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-04",
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "81ee944fdf501966ec9b251d",
+   "sources": [
+    {
+     "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops | VentureBeat",
+     "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "AMD가 day 0 지원을 발표했고 추가 실행 경로가 제공됐다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-04T19:44:49+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "20bce42c2529a0592bd0fe57",
+   "sources": [
+    {
+     "title": "wowITNews on Instagram: \"350억 중 30억만 쓴다, 내 PC용 Qwen4 Qwen4-35B-A3B, 30억만 켜는 개인 PC용 오픈 모델 매일 AI 뉴스 · @wowitnews 팔로우 [AI] 알리바바,…\"",
+     "url": "https://www.instagram.com/reel/DgivLhPqDi9",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "국내 쇼츠 채널이 개인 PC용 오픈 모델이라고 다뤘다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-04T22:06:11+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "9650eacfd4e4a5f22fd71fcc",
+   "sources": [
+    {
+     "title": "알리바바 Qwen4-35B-A3B 공개, 100만 컨텍스트에 일반 노트북에서도 구동 - 인공지능 AI",
+     "url": "https://www.fmkorea.com/10626817102",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "에펨코리아에서 양자화 시 18~25GB 메모리로 구동 가능하다고 정리됐다.",
+   "occurred_at": "2026-12-05",
+   "reported_at": "2026-12-05",
+   "recorded_at": null,
+   "occurred_on": "2026-12-05",
+   "reported_on": "2026-12-05",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "ced631dfccbc42c806e8c63c",
+   "sources": [
+    {
+     "title": "Qwen4, 내 GPU로 돌아가나 — 35B-A3B 실제 용량과 VRAM별 판정 | KWT 블로그",
+     "url": "https://blog.kwt.co.kr/qwen4-35b-a3b-vram-gpu-verdict-2026-12",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "국내 블로그가 24GB에서 4비트 권장 등 메모리 판정을 냈다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-05T01:04:44+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-05",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "15cff41376fae9961b575150",
+   "sources": [
+    {
+     "title": "@TeksEdge 원문(X)",
+     "url": "https://x.com/TeksEdge/status/2129728847792791960",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-07T09:05+09:00"
+    }
+   ],
+   "text": "갤럭시 울트라 등 Android에서 로컬 실행됐다는 사례가 공유됐다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-07T09:05:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-07",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@Alibaba_Qwen 원문(X)",
+   "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-04T11:06+09:00"
+  },
+  {
+   "title": "Alibaba releases \"Qwen4-35B-A3B\" weights under Apache 2.0; a 35B MoE that runs 3B at a time with a context of about 1 million tokens, on Hugging Face and ModelScope and via API, the same day its name leaked | ORIENS",
+   "url": "https://ai-oriens.com/en/news/qwen4-35b-a3b-official",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen has now released open weights for Qwen4-35B-A3B under Apache 2.0",
+   "url": "https://www.techcityauthority.com/2026/12/qwen-releases-open-weights-for-qwen4-35b-a3b.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context - MarkTechPost",
+   "url": "https://marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Alibaba's Qwen4-35B-A3B Packs a 1M-Token Window Into One GPU",
+   "url": "https://alphasignal.ai/news/alibaba-s-qwen4-35b-a3b-packs-a-1m-token-window-into-one-gpu",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "@sgl_project 원문(X)",
+   "url": "https://x.com/sgl_project/status/2128676813497135222",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-04T11:24+09:00"
+  },
+  {
+   "title": "Qwen4-35B-A3B released: native 1 million context window, focused on long sequences and local inference – WentuoAI API",
+   "url": "https://blog.wentuo.ai/en/qwen4-35b-a3b-release-1m-context-local-inference-en.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B：阿里开源 35B MoE，1M 上下文，基准测试、硬件、定价与运行方法",
+   "url": "https://agentpedia.codes/zh/blog/qwen4-35b-a3b-guide",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B: Alibaba’s Open Qwen 4 Model, 1M Context",
+   "url": "https://ailerondaily.com/alibaba-releases-qwen4-35b-a3b-an-open-qwen-4-model-that-reads-text-images-and-video-across-a-million-tokens",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Alibaba released Qwen4-35B-A3B, the first open Qwen4 model, under Apache 2.0 with a 1M-token context · Pyyan",
+   "url": "https://pyyan.com/news/alibaba-qwen4-35b-a3b-open-weights-apache",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B 로컬 무료 실행 방법 총정리 - DEV Community",
+   "url": "https://dev.to/rihpig/qwen4-35b-a3b-rokeol-muryo-silhaeng-bangbeob-congjeongri-hia",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B 로컬 코딩 에이전트: 팀 GPU 서버 한 대로 서빙하기 - DEV Community",
+   "url": "https://dev.to/rihpig/qwen4-35b-a3b-rokeol-koding-eijeonteu-tim-gpu-seobeo-han-daero-seobinghagi-54oa",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "GitHub - rnijhara/qwen4-35b-a3b-dgx-spark: SGLang + DFlash2 + NVFP4 recipe for Qwen4-35B-A3B (~100 tok/s, ~1M lossless BF16 KV) on a single NVIDIA DGX Spark (GB10) · GitHub",
+   "url": "https://github.com/rnijhara/qwen4-35b-a3b-dgx-spark",
+   "kind": "official",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B in one click on a Spark: 136.7 tok/s on math, 106.5 on code, the full 1M context - DGX Spark / GB10 - NVIDIA Developer Forums",
+   "url": "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-in-one-click-on-a-spark-136-7-tok-s-on-math-106-5-on-code-the-full-1m-context/391154",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B: The First Open-Weight Qwen4 Model | CellCog",
+   "url": "https://cellcog.ai/blog/qwen4-35b-a3b",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "갑오징어 on X: \"Qwen4-35B-A3B 오픈 웨이트 공개, 집 컴퓨터로 돌릴 크기가 나온 근황 1. 알리바바 Qwen이 4일 오전 Qwen4-35B-A3B를 오픈 웨이트로 풀었음. Apache …\"",
+   "url": "https://x.com/koreabuldak/status/2128680079496810800",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B — open-weight multimodal MoE with… | AI/TLDR",
+   "url": "https://ai-tldr.dev/releases/qwen-qwen4-35b-a3b",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B is here and it can run locally on your PC - Neowin",
+   "url": "https://www.neowin.net/news/qwen4-35b-a3b-is-here-and-it-can-run-locally-on-your-pc",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B Breakdown: 3B Active Open-Weights, DeepSWE 61.8 | Running Locally on 24GB & Perform...",
+   "url": "https://www.youtube.com/watch?v=h7RkjtDI8cU",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B: The Best Local Model? Performance Check!",
+   "url": "https://www.youtube.com/watch?v=OWPjNoD9HeY",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "what's out, what it runs on, and why the download size looks wrong : r/hermesagent",
+   "url": "https://www.reddit.com/r/hermesagent/comments/1ych5yi/qwen435ba3b_dayone_megathread_whats_out_what_it",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4 35B-A3B Tested Locally: VRAM, Coding, Vision Results",
+   "url": "https://www.mindstudio.ai/blog/qwen4-35b-a3b-local-test",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops | VentureBeat",
+   "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B: Benchmarks, API Pricing and Local Setup",
+   "url": "https://neurohive.io/en/news/qwen4-35b-a3b-open-model",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4, 내 GPU로 돌아가나 — 35B-A3B 실제 용량과 VRAM별 판정 | KWT 블로그",
+   "url": "https://blog.kwt.co.kr/qwen4-35b-a3b-vram-gpu-verdict-2026-12",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "AI 속보 | 매일 AI 뉴스 카드 on Instagram: \"⚡ 알리바바 Qwen4-35B-A3B, Apache 2.0 오픈웨이트로 공개 @Alibaba_Qwen이 12/4 11:06(KST) X에 발표했어요. 네이티브 멀티모달 MoE(총 …\"",
+   "url": "https://www.instagram.com/reel/DghnBfjRaQF",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "제임스의 AI 실전 노트",
+   "url": "https://fornewchallenge.tistory.com",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B, 로컬 기기에 100만 토큰 멀티모달 AI 제공 – Unite.AI",
+   "url": "https://www.unite.ai/ko/qwen4-35b-a3b-brings-1m-token-multimodal-ai-to-local-machines",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context - MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Alibaba releases open Qwen4-35B-A3B model that can run on a 24 GB Mac | MLQ.ai",
+   "url": "https://mlq.ai/news/alibaba-releases-open-qwen4-35b-a3b-model-that-can-run-on-a-24-gb-mac",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4: Alibaba's free AI model runs locally on 18 GB of memory - Notebookcheck News",
+   "url": "https://www.notebookcheck.net/Qwen4-Alibaba-s-free-AI-model-runs-locally-on-18-GB-of-memory.1469041.0.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "AI 트렌드 숏 on Instagram: \"Qwen4-35B-A3B 공개, 알리바바 Qwen 팀이 새 오픈 모델을 무료로 내려받게 풀었습니다 로컬에서 쓸 코딩·에이전트 모델을 고르는 중이라면 카드로 확인하세요. 모델 구조,…\"",
+   "url": "https://www.instagram.com/p/DghIK7UJRU1",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "[정보] Qwen4-35B-A3B 공개 - 인공지능 AI",
+   "url": "https://www.fmkorea.com/10623582037",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "wowITNews on Instagram: \"350억 중 30억만 쓴다, 내 PC용 Qwen4 Qwen4-35B-A3B, 30억만 켜는 개인 PC용 오픈 모델 매일 AI 뉴스 · @wowitnews 팔로우 [AI] 알리바바,…\"",
+   "url": "https://www.instagram.com/reel/DgivLhPqDi9",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks!",
+   "url": "https://www.youtube.com/watch?v=Q33awtD7yh8",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4 35B A3B Uncensored: open weights on Hugging Face and live on our API",
+   "url": "https://huggingface.co/blog/OpenUncensored/qwen4-35b-a3b-uncensored",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "OpenUncensored/Qwen4-35B-A3B-Uncensored · Hugging Face",
+   "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "알리바바 Qwen4-35B-A3B 공개, 100만 컨텍스트에 일반 노트북에서도 구동 - 인공지능 AI",
+   "url": "https://www.fmkorea.com/10626817102",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "@TeksEdge 원문(X)",
+   "url": "https://x.com/TeksEdge/status/2129728847792791960",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-07T09:05+09:00"
+  },
+  {
+   "title": "Qwen4-35B-A3B 공개, 활성 3B 오픈 웨이트 모델 100만 토큰 지원 | LUCAS AI News",
+   "url": "https://lucasainews.com/news/alibaba-qwen4-35b-a3b-open-weights",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B 공개 — 3B만 켜고 100만 토큰 쓰는 오픈 웨이트 | 토리스 블로그",
+   "url": "https://toris.kr/posts/qwen4-35b-a3b-open-weight-local-guide",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B란? 알리바바의 첫 오픈 웨이트 Qwen4 모델 총정리",
+   "url": "https://apidog.com/kr/blog/what-is-qwen-4-35b-a3b",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4 35B-A3B: How to Run Locally | Unsloth Documentation",
+   "url": "https://unsloth.ai/docs/models/qwen4",
+   "kind": "official",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "DavidAU/Qwen4-35B-A3B · Hugging Face",
+   "url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Qualcomm’s New Hexagon NPU Tackles Phone AI’s Memory Wall First",
+   "url": "https://gadgetsnow.indiatimes.com/tech-news/qualcomms-new-hexagon-npu-tackles-phone-ais-memory-wall-first/articleshow/134132961.cms",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Can I run Qwen4 35B-A3B on Samsung Galaxy S25 Ultra (16GB, 1TB config only)?",
+   "url": "https://localmodel.run/can-i-run/qwen4-35b-a3b/samsung-s25-ultra-16gb",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Can I run Qwen4 35B-A3B on Samsung Galaxy S26 Ultra (16GB, 1TB config)?",
+   "url": "https://localmodel.run/can-i-run/qwen4-35b-a3b/samsung-s26-ultra",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Flash Streaming: Run 26B MoE Models on an 8GB Phone | LLM Hub Blog | LLM Hub",
+   "url": "https://www.llm-hub.app/blog/flash-streaming-run-26b-moe-models-8gb-phone",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Why agentic AI needs a completely different mobile architecture: the Qualcomm Hexagon NPU",
+   "url": "https://www.qualcomm.com/news/onq/2026/09/hexagon-npu-agentic-ai-architecture",
+   "kind": "official",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Latest DGX Spark / GB10 User Forum topics",
+   "url": "https://forums.developer.nvidia.com/c/accelerated-computing/dgx-spark-gb10/719",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "알리바바 Qwen4-35B-A3B 공개, 30억 활성 파라미터와 100만 토큰 컨텍스트의 의미",
+   "url": "https://cerulean85.tistory.com/765",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B 등장. 24GB급 PC에서 구동되는 로컬 AI가 지능과 속도를 모두 잡게 되었다",
+   "url": "https://note.com/miccell/n/n1fe52ca7fa0d?hl=ko",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B 분석, 로컬에서 실행하기 전 확인할 구조와 조건",
+   "url": "https://devconq.tistory.com/518",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4 로컬 실행 총정리: Qwen4-35B-A3B 24GB 그래픽카드 대 올라마 37GB, RTX 5090·맥 속도와 언어 ...",
+   "url": "https://wikidocs.net/blog/@ai_agent_skill/39778/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B: 1M 컨텍스트 MoE 양자화, 사이징, 로컬 설정 - Tokios",
+   "url": "https://docs.tokios.com/ko/models/qwen4",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen 4 총정리: 35B·100만 토큰 온디바이스 모델",
+   "url": "https://mrkayhyun.tistory.com/91",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B, 24GB GPU 구동 무료 로컬 AI로 부상 - 디지털포커스",
+   "url": "https://www.digitalfocus.news/news/articleView.html?idxno=25913",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B 공개: 100만 토큰 오픈 웨이트, 24GB GPU에서 실행",
+   "url": "https://www.lainyzine.com/ko/@lznews/qwen4-35b-a3b-open-weights-release/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B 오픈소스 분석: 로컬 실행에 필요한 VRAM과 시도할 가치가 있을까",
+   "url": "https://toolnavs.com/ko/article/4007-qwen4-35b-a3b-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EB%B6%84%EC%84%9D-%EB%A1%9C%EC%BB%AC",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4-35B-A3B Model Runs on Smartphones and Everyday GPUs",
+   "url": "https://x.com/i/trending/2129744479175463177",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Alibaba Releases Qwen4-35B-A3B: What It Takes to Run It Locally",
+   "url": "https://www.eweek.com/news/alibaba-qwen4-35b-a3b-local-pc-requirements/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen4–35B-A3B: Alibaba's Open Multimodal MoE Model for 1M-Context Local AI | by Sai Dheeraj Gummadi | Data Science in Your Pocket",
+   "url": "https://medium.com/@gsaidheeraj/qwen4-35b-a3b-alibabas-open-multimodal-moe-model-for-1m-context-local-ai-d7f5ea7c6857",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen/Qwen4-35B-A3B 모델 카드",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-05"
+  }
+ ],
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "공개와 사양은 확인됐으나 모바일 실행 수치와 16GB GPU 주장은 상충하는 상태다.",
+  "at": null
+ },
+ "resolution": {
+  "outcome": "판정 불가",
+  "at": "2026-12-16T09:45+09:00",
+  "note": "7일 무소식으로 자동 종료"
+ },
+ "related_insight": [
+  {
+   "url": "https://insight.pheanor.com/blogs/2026-12-05-qwen4-35b-open-weights.html",
+   "title": "알리바바 Qwen4 첫 공개 모델, 적은 계산으로 100만 토큰 문맥",
+   "report_date": null
+  }
+ ],
+ "insight_links": [
+  {
+   "title": "알리바바 Qwen4 첫 공개 모델, 적은 계산으로 100만 토큰 문맥",
+   "url": "https://ai.pheanor.com/insight/blogs/2026-12-05-qwen4-35b-open-weights.html",
+   "reason": "같은 출처 / 겹친 낱말: qwen4 / 날짜 근접"
+  }
+ ]
+}

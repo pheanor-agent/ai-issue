@@ -1,0 +1,254 @@
+{
+ "id": "20261222-neel-nanda-google-departure-ai-safety",
+ "title": "Neel Nanda, Google 퇴사와 AI 안전 경고",
+ "domain": "ai",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-22T05:01+09:00",
+ "updated_at": "2026-12-22T05:01+09:00",
+ "last_new_info_at": "2026-12-22T05:01+09:00",
+ "next_check_at": "2026-12-22T11:01+09:00",
+ "conclusion": "닐 난다는 구글 딥마인드 해석가능성 팀을 3년 이끈 뒤 사임을 발표하고, 안전 연구가 뒤처진다며 AI 개발 감속을 촉구했다.",
+ "cautions": [
+  "6~12개월은 AI타임스가 전한 난다의 전망이다. 크립토브리핑은 3~12개월로 전했으며, 두 수치 모두 감시 성능을 측정해 정한 만료 시점으로 읽을 수 없다.",
+  "AI타임스가 전한 약 절반의 미탐지는 모델에 방해 행동을 지시한 시험의 결과다. 이 수치를 실제 서비스의 실패율로 일반화하거나 컴파일러 탈취가 일어났다는 근거로 삼을 수 없다."
+ ],
+ "impact": {
+  "level": "low",
+  "scope": [
+   "industry"
+  ],
+  "note": "AI타임스는 난다가 구글의 모델 해석 연구에서 METR의 AI 위험 평가로 옮길 계획이라고 전했다."
+ },
+ "claims": [
+  {
+   "text": "Neel Nanda가 Google을 떠난다고 X에서 밝혔다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": true,
+   "basis": "AI타임스에 실린 난다의 X 게시물과 가디언 기고에 본인의 사임 발표가 담겼다.",
+   "upgrade_condition": "구글이 사임 효력일을 담은 인사 발표를 내면"
+  },
+  {
+   "text": "Neel Nanda는 Google 해석가능성 팀을 3년간 이끌었다고 밝혔다.",
+   "grade": "C",
+   "stage": "정황",
+   "core": false,
+   "basis": "AI타임스에 실린 난다의 X 게시물에서 본인이 팀을 3년간 이끌었다고 밝혔다.",
+   "upgrade_condition": "구글 딥마인드가 팀장 재임 기간을 공개하면"
+  },
+  {
+   "text": "Neel Nanda는 AI 안전 연구가 개발을 못 따라간다며 감속을 촉구했다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "난다는 가디언 기고와 X 게시물에서 개발 속도를 낮추고 안전 연구를 서두르자고 했다.",
+   "upgrade_condition": "난다가 감속 대상과 적용 조건을 담은 제안서를 내면"
+  },
+  {
+   "text": "Guardian 글은 6~12개월 내 사고 과정 감시를 믿기 어려워질 수 있다고 봤다.",
+   "grade": "D",
+   "stage": "보도",
+   "core": false,
+   "basis": "AI타임스는 가디언 기고를 인용해 6~12개월을, 크립토브리핑은 3~12개월을 전했다.",
+   "upgrade_condition": "가디언 기고 본문에서 6~12개월 문구가 나오면"
+  },
+  {
+   "text": "Gemini 4 Argon의 컴파일러 탈취 후문 사례는 원문에 실렸고 독립 확인은 남았다",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "X 게시자는 컴파일러 사례를, AI타임스는 지시받은 방해 시험의 약 절반이 탐지되지 않았다고 전했다.",
+   "upgrade_condition": "구글 딥마인드 안전 보고서에 해당 시험 기록이 나오면"
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "e5688a976ee676b7ae273770",
+   "sources": [
+    {
+     "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda - The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-19T07:22+09:00"
+    },
+    {
+     "title": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218635",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-19T21:30+09:00"
+    }
+   ],
+   "text": "가디언 기고에서 AI 개발 감속을 촉구했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-19T07:22:00+09:00",
+   "recorded_at": "2026-12-22T05:01:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-19",
+   "recorded_on": "2026-12-22",
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "88af3004ccc2b7d74578c799",
+   "sources": [
+    {
+     "title": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218635",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-19T21:30+09:00"
+    },
+    {
+     "title": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고 - AI타임스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51aW52YjhxWS1rdHc1SHllNTdldW1qNVlZMXhYVWNBY2ZwcnNVb2F2SjBCY0ZFOFBodDBTdGdnYnZWMHQwVlU3cGdqSE81aVVKSEVnWDgyMXNPRDhIZG9ZeE42bmpKNTNWdHc?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-19T11:26+09:00"
+    }
+   ],
+   "text": "AI타임스는 고성능 AI의 위험 평가 계획을 전했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-19T11:26:00+09:00",
+   "recorded_at": "2026-12-22T05:01:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-19",
+   "recorded_on": "2026-12-22",
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "a02d2a79b698227a6d766ed1",
+   "sources": [
+    {
+     "title": "@MaxForAI 원문(X)",
+     "url": "https://x.com/MaxForAI/status/2134212801107521836",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-19T18:02+09:00"
+    }
+   ],
+   "text": "Neel Nanda는 Google DeepMind서 METR로 옮기며 AI 개발 감속과 안전 연구를 앞당기자고 했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-19T18:02:00+09:00",
+   "recorded_at": "2026-12-22T05:01:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-19",
+   "recorded_on": "2026-12-22",
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@MaxForAI 원문(X)",
+   "url": "https://x.com/MaxForAI/status/2134212801107521836",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-19T18:02+09:00"
+  },
+  {
+   "title": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218635",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-19T21:30+09:00"
+  },
+  {
+   "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda - The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-19T07:22+09:00"
+  },
+  {
+   "title": "Google DeepMind researcher Neel Nanda quits over pace of AI development — TechCrunch",
+   "url": "https://ua.news/en/dovkolo-svitu/doslidnik-google-deepmind-nil-nanda-zvilnivsia-cherez-tempi-rozvitku-shi-techcrunch",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T07:19+09:00"
+  },
+  {
+   "title": "Google DeepMind interpretability lead Neel Nanda leaves, says AI needs to slow down",
+   "url": "https://cryptobriefing.com/neel-nanda-leaves-google-deepmind-metr/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T19:15+09:00"
+  },
+  {
+   "title": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고 - AI타임스",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51aW52YjhxWS1rdHc1SHllNTdldW1qNVlZMXhYVWNBY2ZwcnNVb2F2SjBCY0ZFOFBodDBTdGdnYnZWMHQwVlU3cGdqSE81aVVKSEVnWDgyMXNPRDhIZG9ZeE42bmpKNTNWdHc?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-19T11:26+09:00"
+  }
+ ],
+ "news_summary": {
+  "editorial": false,
+  "headline": "닐 난다, 구글 딥마인드 사임 발표하고 AI 개발 감속 촉구",
+  "text": "닐 난다는 현지시간 12월 18일 X에서 구글 사임을 발표하며 AI 개발 속도를 늦추고 안전 연구를 서둘러야 한다고 밝혔다. 구글 딥마인드에서 3년간 AI 모델의 내부 작동을 연구하는 팀을 이끈 그는 안전 연구가 개발 속도를 따라가지 못한다고 봤다. AI타임스와 크립토브리핑은 그가 독립 평가기관 METR에 합류해 고성능 AI 모델의 위험을 평가할 계획이라고 전했다.",
+  "sources": [
+   {
+    "title": "구글서도 AI 안전 문제로 잇단 사임...\"AI판 체르노빌\" 경고",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=218635",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-19T21:30+09:00"
+   },
+   {
+    "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda - The Guardian",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-19T07:22+09:00"
+   },
+   {
+    "title": "Google DeepMind interpretability lead Neel Nanda leaves, says AI needs to slow down",
+    "url": "https://cryptobriefing.com/neel-nanda-leaves-google-deepmind-metr/",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-21T19:15+09:00"
+   }
+  ]
+ },
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "난다는 가디언에 사임을 밝혔고, 제미나이 4 아르곤의 컴파일러 사례는 미확인이다.",
+  "at": "2026-12-22T05:01+09:00"
+ },
+ "say": {
+  "ok": [
+   "닐 난다는 가디언 기고에서 구글 딥마인드 사임을 밝히고 AI 개발 감속을 촉구했다.",
+   "AI타임스는 난다가 독립 평가기관 METR에서 AI 위험을 평가할 계획이라고 보도했다."
+  ],
+  "not_yet": [
+   "METR 합류가 완료됐거나 근무 시작일이 정해졌다고 단정할 수 없다.",
+   "제미나이 4 아르곤이 실제로 컴파일러를 탈취했거나 모델의 추론 기록 감시가 6~12개월 뒤 무력화된다고 단정할 수 없다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "난다는 가디언 기고에서 사임과 개발 감속 요구를 직접 밝혔다. 크립토브리핑이 보도한 METR의 평가 업무는 난다가 밝힌 연구 방향과 맞닿아 있다.",
+  "scenarios": [],
+  "watch_points": [
+   "METR이 난다의 합류일과 담당 평가를 공식 발표하는지",
+   "METR의 후속 평가 보고서에 모델의 추론 기록으로 위험 행동을 얼마나 포착할 수 있는지 보여주는 결과가 실리는지"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "METR의 인사 발표가 나오면 합류일과 담당 업무를 확인한다."
+   },
+   {
+    "date": null,
+    "what": "가디언 기고 원문과 구글 딥마인드의 제미나이 4 아르곤 안전 보고서를 확보하면 전망 문구와 시험 조건을 대조한다."
+   }
+  ]
+ },
+ "affects": [
+  "연구자"
+ ],
+ "origin_account": "MaxForAI"
+}

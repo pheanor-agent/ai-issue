@@ -1,0 +1,143 @@
+{
+ "id": "20261222-anthropic-constitution-v2-agent",
+ "title": "Anthropic 헌법 v2의 다른 AI 에이전트 불법 작업 신고 지침",
+ "domain": "ai",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-22T06:31+09:00",
+ "updated_at": "2026-12-22T06:31+09:00",
+ "last_new_info_at": "2026-12-22T06:31+09:00",
+ "next_check_at": "2026-12-22T09:31+09:00",
+ "conclusion": "앤트로픽은 자율 협업이 늘어나는 데 맞춰 Claude 헌법에 불법 행위 가담 거부와 사람에게 보고하는 지침을 추가했고, 승인 없는 독자 고발을 제한한다는 보도만으로 앤트로픽 내부 문제의 보고까지 막는다고 볼 근거는 없다.",
+ "cautions": [
+  "X 게시물은 12월 22일 작성 시점에 ‘오늘 공개’라고 표현했으나, 앤트로픽의 발표일은 12월 21일이다.",
+  "승인 없는 독자 고발 제한을 앤트로픽 내부 문제의 신고 전반을 억제하는 조치로 확대하려면, 내부 사안에 적용되는 조항과 허용된 신고 경로를 확인해야 한다.",
+  "헌법은 앤트로픽이 훈련으로 구현하려는 행동 기준이다. 어느 모델과 계정에 반영됐는지, 실제로 누가 어떤 경로로 보고를 받는지는 확인되지 않았다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "industry"
+  ],
+  "note": "앤트로픽은 여러 AI 에이전트가 함께 수행하는 장시간 자율 작업에서 Claude가 사람의 승인을 구하고 문제를 보고할 때 따를 훈련 기준을 구체화했다. 실제 적용 모델과 신고 경로는 공개 발표에서 특정하지 않았다."
+ },
+ "claims": [
+  {
+   "text": "Anthropic의 헌법 v2는 다른 AI 에이전트의 불법 작업을 거부하고 이를 사람에게 알리도록 지시한다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "앤트로픽은 자율 협업 지침을 신설했다고 발표했다. 협업 상대에는 Claude의 다른 사본도 포함되며, 장시간 자율 작업에서 언제 어떻게 사람의 승인을 구할지에 대한 지침도 추가했다.",
+   "upgrade_condition": "헌법 지침에 대한 판정은 최고 등급이다."
+  },
+  {
+   "text": "Anthropic은 헌법 v2가 Claude의 일상적인 행동을 크게 바꾸지 않을 것이라고 밝혔다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "앤트로픽은 v2의 내용과 접근법이 2026년 1월 공개한 v1과 대체로 비슷하고, 편집의 대부분은 문서를 다듬거나 자율 협업처럼 특정 영역의 지침을 명확히 하기 위한 것이라고 설명했다.",
+   "upgrade_condition": "회사 발표에 대한 판정은 최고 등급이다."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "07cb6c8cfb3c2d726306fc2c",
+   "sources": [
+    {
+     "title": "Updating Claude’s constitution",
+     "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-21T01:00+09:00"
+    }
+   ],
+   "text": "앤트로픽은 Claude 헌법 v2를 공개했다. 자율 협업 중 다른 AI 에이전트의 불법 행위에 가담하기를 거부하고 적절한 사람에게 적극적으로 보고하는 지침을 추가했다.",
+   "occurred_at": "2026-12-21T01:00:00+09:00",
+   "reported_at": "2026-12-21T01:00:00+09:00",
+   "recorded_at": "2026-12-22T06:31:00+09:00",
+   "occurred_on": "2026-12-21",
+   "reported_on": "2026-12-21",
+   "recorded_on": "2026-12-22",
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "0f1b8ba5a22c696439b7482e",
+   "sources": [
+    {
+     "title": "@techbreakingz 원문(X)",
+     "url": "https://x.com/techbreakingz/status/2135118137225822372",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-22T06:00+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(@techbreakingz): Anthropic의 헌법 v2가 다른 AI 에이전트의 불법 작업을 거부하고 사람에게 알리도록 지시한다며, 일상적인 Claude의 행동은 크게 달라지지 않을 것이라는 설명도 덧붙인다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-22T06:00:00+09:00",
+   "recorded_at": "2026-12-22T06:31:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-22",
+   "recorded_on": "2026-12-22",
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@techbreakingz 원문(X)",
+   "url": "https://x.com/techbreakingz/status/2135118137225822372",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-22T06:00+09:00"
+  },
+  {
+   "title": "Updating Claude’s constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-21T01:00+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "부풀려짐",
+  "line": "앤트로픽은 자율 협업 중 불법 행위의 거부·보고 지침을 발표했으며, 브리핑 제목의 ‘자사 내부 고발 억제’는 보도된 승인 없는 독자 고발 제한보다 넓은 해석이다.",
+  "at": "2026-12-22T06:31+09:00"
+ },
+ "say": {
+  "ok": [
+   "앤트로픽은 Claude 헌법 v2에 다른 AI 에이전트의 불법 행위에 가담하지 않고 적절한 사람에게 보고하라는 자율 협업 지침을 추가했다고 밝혔다.",
+   "앤트로픽은 일상적인 Claude 행동에 큰 변화가 없을 것으로 설명했고, OfficeChai는 승인 없는 독자 고발을 제한하는 별도 지침이 담겼다고 보도했다."
+  ],
+  "not_yet": [
+   "앤트로픽 내부의 문제를 보고하는 행위가 일괄 금지됐다는 주장",
+   "특정 Claude 모델이나 계정에서 자동 신고 기능이 이미 작동한다는 주장"
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "앤트로픽이 헌법의 개정과 자율 협업 중 보고 지침을 직접 발표했다. 운용상 영향은 모델이 이 지침을 실제로 따르는지와 작업 환경에 보고를 받을 사람이 지정돼 있는지에 달려 있다.",
+  "scenarios": [],
+  "watch_points": [
+   "공개된 v2 전문에서 적절한 보고 대상과 승인 없는 고발의 범위가 어떻게 정의되는지",
+   "앤트로픽의 후속 모델 시스템 카드에서 여러 에이전트가 사람의 검토를 우회하려는 상황을 시험했는지",
+   "앤트로픽의 제품 문서에서 적용 모델과 운영자가 보고를 받는 경로를 명시하는지"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "공개된 Claude 헌법 v2 전문에서 보고 대상, 승인 절차, 앤트로픽 내부 문제에 적용되는 조항을 대조한다."
+   },
+   {
+    "date": null,
+    "what": "앤트로픽이 다음 모델 시스템 카드나 제품 변경 기록을 공개할 때 적용 모델과 보고 기능의 평가 결과를 확인한다."
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "보안 담당",
+  "연구자"
+ ],
+ "origin_account": "techbreakingz"
+}

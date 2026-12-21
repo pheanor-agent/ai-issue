@@ -1,0 +1,851 @@
+{
+ "id": "20261203-lumine2-game-agent",
+ "title": "Lumine 2, Qwen3.5-9B 기반 게임 자율 에이전트 공개",
+ "domain": "ai",
+ "status": "closed",
+ "first_seen_at": "2026-12-03T16:48+09:00",
+ "updated_at": "2026-12-16T09:02+09:00",
+ "last_new_info_at": "2026-12-10T23:00+09:00",
+ "next_check_at": null,
+ "conclusion": "Lumine 2의 공개와 RTX 5090 단일 동작은 공식 자료로 확인된다. 게임별 완료 시간 등 수치는 자체 보고 중심이라 독립 검증이 부족하다.",
+ "cautions": [
+  "Phantom Liberty 무학습 클리어는 X 게시물에서만 확인되고, 원신 몬드 14.3시간은 AIWeekly 계열 단일 도메인 보도라 교차 확인이 부족하다.",
+  "허깅페이스의 동일 도메인 중복 보도는 독립 출처 2곳으로 계산하지 않았다.",
+  "추론 코드는 Hugging Face 페이지에서 GitHub로 연결된 것으로 보도되어, 코드 자체가 Hugging Face에 호스팅됐다는 표현은 확인이 필요하다.",
+  "",
+  ""
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [],
+  "note": "모델·데이터·코드가 공개되어 재현 가능성이 있으나 성능 수치는 자체 보고 중심이다."
+ },
+ "claims": [
+  {
+   "text": "Lumine 2는 Qwen3.5-9B 기반의 로컬 LLM 게임 조작 특화 AI 에이전트다.",
+   "grade": "C",
+   "stage": null,
+   "core": false,
+   "basis": "공식 Hugging Face 모델 카드가 기반 모델과 단일 RTX 5090 실시간 동작을 명시한다.",
+   "upgrade_condition": "기반 모델이나 실행 조건이 정정되면 하향한다."
+  },
+  {
+   "text": "Cyberpunk 2077 본편을 23.7시간에, 미학습 확장팩도 클리어했다.",
+   "grade": "B",
+   "stage": null,
+   "core": false,
+   "basis": "23.7시간 클리어는 X 게시물, 공식 발표, AI위크리에 나오며 확장팩 무학습 클리어는 X 게시물에만 나온다.",
+   "upgrade_condition": "공식 자료에 두 클리어가 함께 명시되면 A; 독립 재현이 추가되면 보강."
+  },
+  {
+   "text": "Spider-Man 2를 약 23시간, 원신 몬드 편을 14.3시간에 클리어했다.",
+   "grade": "B",
+   "stage": null,
+   "core": false,
+   "basis": "23시간은 공식 발표와 explainx.ai에서, 14.3시간은 단일 도메인 보도로만 확인된다.",
+   "upgrade_condition": "원신 14.3시간이 독립 언론 보도로 나오면 A, 단일 출처면 B 이하."
+  },
+  {
+   "text": "Lumine 2는 RTX 5090 D v2 1장에서 원신과 동시 동작 시 최대 VRAM 14.1GB, 평균 추론 136ms/step으로 동작한다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "aiweekly.co는 단일 RTX 5090에서 평균 136ms/step, 최대 14.1GB VRAM을 보도하고, techorcoffee.com은 단일 RTX 5090 동작만 확인한다.",
+   "upgrade_condition": "공식 카드나 독립 벤치마크가 조건과 수치를 확인하면 B, 공식 1차 출처면 A."
+  },
+  {
+   "text": "Lumine 2의 가중치, 학습 데이터, 추론 코드는 Hugging Face에 공개됐다.",
+   "grade": "B",
+   "stage": null,
+   "core": false,
+   "basis": "공식 모델·데이터 페이지가 공개를 뒷받침하며 추론 코드는 GitHub 링크로 보도된다.",
+   "upgrade_condition": "공식 릴리스 노트가 HF 호스팅을 명시하면 A; GitHub 링크뿐이면 B 유지."
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-12T09:00+09:00",
+   "region": "global",
+   "main_view": "범용 게임 에이전트 계열(딥마인드 SIMA 등)의 흐름 속에서 오픈 소스 공개 자체를 주목하는 분위기다.",
+   "counter_view": ""
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "0f3b7e6a6d7fafdace35e7c2",
+   "sources": [
+    {
+     "title": "LumineResearch/Lumine2 · Hugging Face",
+     "url": "https://huggingface.co/LumineResearch/Lumine2",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    },
+    {
+     "title": "LumineResearch/Lumine2-data · Datasets at Hugging Face",
+     "url": "https://huggingface.co/datasets/LumineResearch/Lumine2-data",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "Hugging Face에서 Lumine 2와 Lumine2-data(8,788시간, 134개 게임) 공개가 확인됐다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "118e7c509d779d2d9f75e52c",
+   "sources": [
+    {
+     "title": "GitHub - LumineResearch/Lumine2",
+     "url": "https://github.com/LumineResearch/Lumine2",
+     "kind": "official",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "GitHub 저장소 공개로 오픈소스 범용 게임 에이전트임과 720p 초당 5회 관찰, 초당 30회 입력 출력이 확인됐다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "5900b24d6ef87c12ce02d6e6",
+   "sources": [
+    {
+     "title": "README.md · LumineResearch/Lumine2 at main - Hugging Face",
+     "url": "https://huggingface.co/LumineResearch/Lumine2/blob/main/README.md",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "공식 모델 카드에서 단일 RTX 5090 실시간 동작이 확인됐으나 원신 동시 수치는 없었다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "788a8a43942fc46246ea5a7b",
+   "sources": [
+    {
+     "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+     "url": "https://www.airadar.tv/ai-radar/papers/zz-papers-2026-12-05-2",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Lumine 2: A Generalist Agent for AAA Game Campaigns - CCTest",
+     "url": "https://cctest.ai/en/articles/lumine-2-takes-on-full-length-aaa-game-campaigns",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "해외 매체 두 곳이 128K 문맥의 이중 시간척도 메모리인 SASH 구조를 소개하고 장기 기억과 복구가 과제라고 지적했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "c452443b8446bac069ae1f8b",
+   "sources": [
+    {
+     "title": "Lumine 2 : 오픈 AI 에이전트, 풀 길이 AAA 게임을 완료하다 - Blockchain.News",
+     "url": "https://blockchain.news/ko/news/lumine-2-ai-agent-completes-aaa-games-ko",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "Blockchain.News가 단일 GPU로 학습에 없던 타이틀을 포함한 AAA 게임 스토리라인을 완료한다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "b92683d8867f9d60f3245605",
+   "sources": [
+    {
+     "title": "Lumine 2: Apache 2.0 10B Agent Finishes Full AAA Games",
+     "url": "https://ashutoshai.com/ai-compass/2026/12/02/lumine-research-lumine-2-aaa-game-agent/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "AI 뉴스 블로그는 약 8,788시간 데이터 학습 뒤 단일 RTX 5090에서 두 게임을 실시간 클리어했다고 소개했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "846995ae7dd38cd22105c20f",
+   "sources": [
+    {
+     "title": "Lumine 2 Agent Completes Full AAA Game Storylines From Pixels",
+     "url": "https://letsdatascience.com/news/lumine-2-agent-completes-full-aaa-game-storylines-from-pixel-34583683",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "letsdatascience가 17명 공동저자 논문을 인용해 두 게임 클리어와 RTX 5090 실시간 동작을 보도했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "0e8f0ba33772deae27e0fcee",
+   "sources": [
+    {
+     "title": "Did an AI beat Cyberpunk 2077? An open model finished the main story in 23.7 hours, its makers say",
+     "url": "https://www.nacionale.com/en/articles/did-ai-beat-cyberpunk-2077-lumine-2-open-model-finished-main-story-23-hours",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "나시오날레가 논문에서 사이버펑크 2077을 23.7시간에 클리어했다는 팀 주장을 보도했으나 독립 검증은 없었다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "341cd67689c749f3dc63f13a",
+   "sources": [
+    {
+     "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+     "url": "https://arxiv.org/html/2612.02332v1",
+     "kind": "paper",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "Lumine 2 논문이 arXiv에 게시되어 Qwen3.5-9B 기반 구조와 이중 시간척도 메모리 등 설계 세부가 공개됐다.",
+   "occurred_at": "2026-12-02T17:00:00+09:00",
+   "reported_at": "2026-12-02T17:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-02",
+   "reported_on": "2026-12-02",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "a68f631082d686b52dae0b8a",
+   "sources": [
+    {
+     "title": "@rS_alonewolf 원문(X)",
+     "url": "https://x.com/rS_alonewolf/status/2128060726149525921",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-02T18:36+09:00"
+    }
+   ],
+   "text": "보낸 링크 글이 Lumine 2의 Cyberpunk 2077 자율 클리어와 모델·코드 공개를 전했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-02T18:36:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-02",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "7bf9ddd116ecc72b89d97149",
+   "sources": [
+    {
+     "title": "QWEN 4? New Gaming Model Lumine 2, Working, Chatting, etc.",
+     "url": "https://www.youtube.com/watch?v=1gVwSnxiBoI",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "유튜브 리뷰에서 게임별 키 바인딩 입력 방식을 소개하고 실사용 시연도 보여줬다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-03T09:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-03",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "a7cc4fc8a6595f3f0c61654d",
+   "sources": [
+    {
+     "title": "Lumine2 Game Agent Clears Cyberpunk 2077 in 23.7 Hours",
+     "url": "https://emergent.sh/news/lumine2-game-agent-clears-cyberpunk-2077-23-7",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "Emergent가 공식 모델 카드를 인용해 Cyberpunk 2077을 23.7시간에 완료해 평균 인간보다 빠르다고 보도했다.",
+   "occurred_at": "2026-12-03T15:00:00+09:00",
+   "reported_at": "2026-12-03T15:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-03",
+   "reported_on": "2026-12-03",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "1dde9d3c5629d88f8db9bf4e",
+   "sources": [],
+   "text": "영문 변형 모델 Lumine2-EN이 함께 공개되었다는 보도가 나왔다.",
+   "occurred_at": "2026-12-03T22:13:27+09:00",
+   "reported_at": "2026-12-03T22:13:27+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-03",
+   "reported_on": "2026-12-03",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "016d20b81520c598f26e84f0",
+   "sources": [
+    {
+     "title": "AI가 사람의 개입 없이 AAA급 게임의 엔딩까지 도달했습니다. Weihao Tan 연구팀이 공개한 Lumine 2는 화면을 보고 키보드와 마우스를 직접 조작하는 범용 AI 에이전트인데요. Cyberpunk 2077의 메인 스토리를 23.7시간, Spider-Man 2를 23.1시간 만에 완료했습니다. Qwen3.5-9B 기반으로, RTX 5090 한 장에서 게임 실행과 AI 추론을 동시에 수행합니다. 134개 게임의 8,788시간 분량 플레이 데이터와 모델 가중치, 학습 코드까지 공개했습니다.",
+     "url": "https://www.threads.com/@choi.openai/post/DgfPd6dgsaK/video-ai%EA%B0%80-%EC%82%AC%EB%9E%8C%EC%9D%98-%EA%B0%9C%EC%9E%85-%EC%97%86%EC%9D%B4-aaa%EA%B8%89-%EA%B2%8C%EC%9E%84%EC%9D%98-%EC%97%94%EB%94%A9%EA%B9%8C%EC%A7%80-%EB%8F%84%EB%8B%AC%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4weihao-tan-%EC%97%B0%EA%B5%AC%ED%8C%80%EC%9D%B4-%EA%B3%B5%EA%B0%9C%ED%95%9C-lumine-2%EB%8A%94-%ED%99%94%EB%A9%B4%EC%9D%84-%EB%B3%B4%EA%B3%A0-%ED%82%A4%EB%B3%B4%EB%93%9C%EC%99%80-%EB%A7%88%EC%9A%B0%EC%8A%A4%EB%A5%BC",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "Threads는 Cyberpunk 2077 23.7시간 완주와 RTX 5090에서 게임·AI 추론 동시 동작을 전했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-03T22:30:55+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-03",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "1d66f513b4d33fb8d13b1720",
+   "sources": [],
+   "text": "Lumine 2가 가중치·데이터·레시피·RTX 5090 실시간 추론 엔진과 함께 공개된 오픈 에이전트라는 소개가 확인됐다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-04T10:08:44+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-04",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "f8c52d442f6117333d8518b5",
+   "sources": [
+    {
+     "title": "Hand-Eye Coordination Is No Longer the Bottleneck: What ...",
+     "url": "https://yage.ai/share/lumine-2-aaa-game-agent-en-20261207.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "yage.ai 분석 글은 기술 보고서와 코드 공개를 정리하고 강화학습 없이 화면 관찰에서 조작으로 이어진다고 설명했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-07",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-07",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "fcab5aa261b9ec6377f3f610",
+   "sources": [
+    {
+     "title": "Lumine 2 Beats Cyberpunk 2077 Main Story, Authors Say | NeoTeo",
+     "url": "https://www.neoteo.com/en/lumine-2-beats-cyberpunk-2077s-main-story-its-authors-report",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "NeoTeo가 이지 난이도 23.7시간, 퀘스트 43개, 24회 사망 등 저자 자체 보고임을 명시하며 전했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-07",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-07",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "517318d6f4667ca9a8cfc354",
+   "sources": [
+    {
+     "title": "[논문 리뷰] Lumine 2: 화면만 보고 AAA 게임 스토리를 완주한 AI 에이전트",
+     "url": "https://www.youtube.com/watch?v=RnuY2gylW1Y",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "알파시그널은 데이터셋이 CC BY 4.0으로 공개됐고 24초 프레임과 15개 에피소드의 이중 시간규모 메모리를 쓴다고 전했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-07",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-07",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "d97d2f9a2e302f410266a833",
+   "sources": [],
+   "text": "Superpowerdaily가 1만 시간 이상 데이터로 학습됐다고 보도해 8,788시간과 불일치가 확인됐다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-07T06:40:10+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-07",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "694f0b1c0128ff7105463c71",
+   "sources": [],
+   "text": "Superpowerdaily가 미학습 확장팩 팬텀 리버티 본편 스토리 클리어 보고를 이름과 미학습 상태를 명시해 전했다.",
+   "occurred_at": "2026-12-07T06:40:10+09:00",
+   "reported_at": "2026-12-07T06:40:10+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-07",
+   "reported_on": "2026-12-07",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "d847a12afbf19e81cd884e87",
+   "sources": [
+    {
+     "title": "Lumine 2 uses the screen to play video games with a mouse and ...",
+     "url": "https://www.ilpunto-ai.it/en/news/lumine-2-uses-the-screen-to-play-video-games-with-a-mouse-and-keyboard",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "IlPunto.AI가 Apache-2.0 별 1,120개 저장소를 전하며 성능 수치에 독립 검증이 없다고 지적했다.",
+   "occurred_at": "2026-12-07T16:17:00+09:00",
+   "reported_at": "2026-12-07T16:17:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-07",
+   "reported_on": "2026-12-07",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "e1368c95272fda5d04b6b2b0",
+   "sources": [
+    {
+     "title": "9B 소형 모델이 24시간 만에 '사이버펑크 2077' 클리어, 게임 대리 육...",
+     "url": "https://nexduck.com/news/lumine-2-ai-agent-cyberpunk-2077-clear-game-boosting",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "넥덕이 인간 평균보다 빠른 23.7시간, 초당 5장 관찰 30회 입력, 워크래프트 31레벨, PvP 불가 한계를 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-09T12:27:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-09",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "d8de142d62f59c3af6b80ea7",
+   "sources": [
+    {
+     "title": "9B 소형 모델이 24시간 만에 '사이버펑크 2077' 클리어, 게임 대리 육...",
+     "url": "https://nexduck.com/news/lumine-2-ai-agent-cyberpunk-2077-clear-game-boosting",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "Lumine 2가 워크래프트에서 새 계정 21시간 만에 31레벨에 도달했다는 수치가 국내 보도로 전해졌다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-09T12:27:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-09",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "54a6519cdff625adcf16c690",
+   "sources": [
+    {
+     "title": "Lumine 2: 사이버펑크 2077을 혼자 끝까지 깬 오픈 게임 에이전트",
+     "url": "https://escape-engineering.tistory.com/entry/Lumine-2-%EC%82%AC%EC%9D%B4%EB%B2%84%ED%8E%91%ED%81%AC-2077%EC%9D%84-%ED%98%BC%EC%9E%90-%EB%81%9D%EA%B9%8C%EC%A7%80-%EA%B9%AC-%EC%98%A4%ED%94%88-%EA%B2%8C%EC%9E%84-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "국내 블로그가 23.7시간 기록이 쉬움 난이도와 원격 H100 조건이라고 논문 리뷰에서 밝혔다.",
+   "occurred_at": "2026-12-09T17:30:00+09:00",
+   "reported_at": "2026-12-09T17:30:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-09",
+   "reported_on": "2026-12-09",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "2a373074372dc932ec7a000f",
+   "sources": [
+    {
+     "title": "Qwen/Qwen3.5-9B",
+     "url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "논문은 RTX 3060과 원격 H100을 썼고 RTX 5090 D v2 테스트에서 136밀리초 지연이 측정됐다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-10T08:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-10",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@rS_alonewolf 원문(X)",
+   "url": "https://x.com/rS_alonewolf/status/2128060726149525921",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-02T18:36+09:00"
+  },
+  {
+   "title": "LumineResearch/Lumine2 · Hugging Face",
+   "url": "https://huggingface.co/LumineResearch/Lumine2",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "LumineResearch/Lumine2-EN · Hugging Face",
+   "url": "https://huggingface.co/LumineResearch/Lumine2-EN",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine 2 论文：开放 9B 智能体通关 Cyberpunk 2077 和 Spider-Man 2 · AIHOT",
+   "url": "https://aihot.news/items/rjwxqr7t8ugfin9i4vyqqkj3u",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine2 opens 10B game agent that beats Cyberpunk in 23.7h | AI Weekly",
+   "url": "https://aiweekly.co/alerts/lumine2-opens-10b-game-agent-that-beats-cyberpunk-in-237h",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine2 AI Agent Beats Cyberpunk 2077 in 23.7 Hours",
+   "url": "https://techorcoffee.com/blog/lumine2-open-source-ai-agent-finishes-cyberpunk-2077-in-23-7-hours",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine 2 — open game agent that plays Cyberpunk… | AI/TLDR",
+   "url": "https://ai-tldr.dev/releases/lumineresearch-lumine-2",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine 2 Agent: Cyberpunk 2077 Full Story on One GPU | explainx.ai Blog",
+   "url": "https://explainx.ai/blog/lumine2-open-aaa-game-agent-qwen35-cyberpunk-december-2026",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "LumineResearch/Lumine2-data · Datasets at Hugging Face",
+   "url": "https://huggingface.co/datasets/LumineResearch/Lumine2-data",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+   "url": "https://arxiv.org/html/2612.02332v1",
+   "kind": "paper",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "AI가 사람의 개입 없이 AAA급 게임의 엔딩까지 도달했습니다. Weihao Tan 연구팀이 공개한 Lumine 2는 화면을 보고 키보드와 마우스를 직접 조작하는 범용 AI 에이전트인데요. Cyberpunk 2077의 메인 스토리를 23.7시간, Spider-Man 2를 23.1시간 만에 완료했습니다. Qwen3.5-9B 기반으로, RTX 5090 한 장에서 게임 실행과 AI 추론을 동시에 수행합니다. 134개 게임의 8,788시간 분량 플레이 데이터와 모델 가중치, 학습 코드까지 공개했습니다.",
+   "url": "https://www.threads.com/@choi.openai/post/DgfPd6dgsaK/video-ai%EA%B0%80-%EC%82%AC%EB%9E%8C%EC%9D%98-%EA%B0%9C%EC%9E%85-%EC%97%86%EC%9D%B4-aaa%EA%B8%89-%EA%B2%8C%EC%9E%84%EC%9D%98-%EC%97%94%EB%94%A9%EA%B9%8C%EC%A7%80-%EB%8F%84%EB%8B%AC%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4weihao-tan-%EC%97%B0%EA%B5%AC%ED%8C%80%EC%9D%B4-%EA%B3%B5%EA%B0%9C%ED%95%9C-lumine-2%EB%8A%94-%ED%99%94%EB%A9%B4%EC%9D%84-%EB%B3%B4%EA%B3%A0-%ED%82%A4%EB%B3%B4%EB%93%9C%EC%99%80-%EB%A7%88%EC%9A%B0%EC%8A%A4%EB%A5%BC",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "QWEN 4? New Gaming Model Lumine 2, Working, Chatting, etc.",
+   "url": "https://www.youtube.com/watch?v=1gVwSnxiBoI",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "README_zh.md · LumineResearch/Lumine2 at main",
+   "url": "https://huggingface.co/LumineResearch/Lumine2/blob/main/README_zh.md",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine2 Game Agent Clears Cyberpunk 2077 in 23.7 Hours",
+   "url": "https://emergent.sh/news/lumine2-game-agent-clears-cyberpunk-2077-23-7",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "GitHub - LumineResearch/Lumine2",
+   "url": "https://github.com/LumineResearch/Lumine2",
+   "kind": "official",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "README.md · LumineResearch/Lumine2 at main - Hugging Face",
+   "url": "https://huggingface.co/LumineResearch/Lumine2/blob/main/README.md",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+   "url": "https://www.airadar.tv/ai-radar/papers/zz-papers-2026-12-05-2",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine 2: A Generalist Agent for AAA Game Campaigns - CCTest",
+   "url": "https://cctest.ai/en/articles/lumine-2-takes-on-full-length-aaa-game-campaigns",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine 2 : 오픈 AI 에이전트, 풀 길이 AAA 게임을 완료하다 - Blockchain.News",
+   "url": "https://blockchain.news/ko/news/lumine-2-ai-agent-completes-aaa-games-ko",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "[2612.02332] Lumine 2: An Open Generalist Agent for Completing Full ...",
+   "url": "https://arxiv.org/abs/2612.02332",
+   "kind": "paper",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine 2: Apache 2.0 10B Agent Finishes Full AAA Games",
+   "url": "https://ashutoshai.com/ai-compass/2026/12/02/lumine-research-lumine-2-aaa-game-agent/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine 2: Open AI Agent Beats Cyberpunk 2077's Main Story - Neurohive",
+   "url": "https://neurohive.io/en/state-of-the-art/lumine-2-ai-agent-beats-cyberpunk-2077/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Open 9B Agent Beats Cyberpunk 2077 From Raw Pixels",
+   "url": "https://todayforai.com/en/items/art-2cb160f5-053",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine 2 uses the screen to play video games with a mouse and ...",
+   "url": "https://www.ilpunto-ai.it/en/news/lumine-2-uses-the-screen-to-play-video-games-with-a-mouse-and-keyboard",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Hand-Eye Coordination Is No Longer the Bottleneck: What ...",
+   "url": "https://yage.ai/share/lumine-2-aaa-game-agent-en-20261207.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine 2 Beats Cyberpunk 2077 Main Story, Authors Say | NeoTeo",
+   "url": "https://www.neoteo.com/en/lumine-2-beats-cyberpunk-2077s-main-story-its-authors-report",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine 2 Agent Completes Full AAA Game Storylines From Pixels",
+   "url": "https://letsdatascience.com/news/lumine-2-agent-completes-full-aaa-game-storylines-from-pixel-34583683",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "9B 소형 모델이 24시간 만에 '사이버펑크 2077' 클리어, 게임 대리 육...",
+   "url": "https://nexduck.com/news/lumine-2-ai-agent-cyberpunk-2077-clear-game-boosting",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine 2 - AI Wiki",
+   "url": "https://aiwiki.ai/wiki/lumine_2",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine Research's Lumine 2 Beats Cyberpunk 2077 Faster Than ...",
+   "url": "https://alphasignal.ai/paper/lumine-research-s-lumine-2-beats-cyberpunk-2077-faster-than-most-humans",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Lumine 2: 사이버펑크 2077을 혼자 끝까지 깬 오픈 게임 에이전트",
+   "url": "https://escape-engineering.tistory.com/entry/Lumine-2-%EC%82%AC%EC%9D%B4%EB%B2%84%ED%8E%91%ED%81%AC-2077%EC%9D%84-%ED%98%BC%EC%9E%90-%EB%81%9D%EA%B9%8C%EC%A7%80-%EA%B9%AC-%EC%98%A4%ED%94%88-%EA%B2%8C%EC%9E%84-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Did an AI beat Cyberpunk 2077? An open model finished the main story in 23.7 hours, its makers say",
+   "url": "https://www.nacionale.com/en/articles/did-ai-beat-cyberpunk-2077-lumine-2-open-model-finished-main-story-23-hours",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "LumineResearch/Lumine2 · Hugging Face : r/LocalLLaMA",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yasb0e/lumineresearchlumine2_hugging_face/",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Qwen/Qwen3.5-9B",
+   "url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "[논문 리뷰] Lumine 2: 화면만 보고 AAA 게임 스토리를 완주한 AI 에이전트",
+   "url": "https://www.youtube.com/watch?v=RnuY2gylW1Y",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "핵심 미확인",
+  "line": "Lumine 2의 공개와 RTX 5090 단일 동작은 공식 자료로 확인된다. 게임별 완료 시간 등 수치는 자체 보고 중심이라 독립 검증이 부족하다.",
+  "at": null
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "기반 모델과 공개 자산의 존재는 공식·논문 근거로 확인되지만, 핵심 성능 수치는 팀 측 보고와 논문 재전달에 머물러 있다. 논문 리뷰 콘텐츠가 늘면서 조건(난이도, 하드웨어) 정보는 점차 명확해지는 추세다.",
+  "scenarios": [],
+  "watch_points": [
+   "독립 재현 시도 여부와 결과",
+   "Hugging Face 저장소의 실제 가중치·데이터 다운로드 규모",
+   "다른 하드웨어(RTX 40 시리즈 등)에서의 커뮤니티 재현 보고",
+   "원신 등 온라인 게임 운영사의 대응 여부"
+  ],
+  "next_check": []
+ },
+ "resolution": {
+  "outcome": "판정 불가",
+  "at": "2026-12-18T23:00+09:00",
+  "note": "7일 무소식으로 자동 종료"
+ }
+}

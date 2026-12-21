@@ -1,0 +1,235 @@
+{
+ "id": "20261116-comac-ce-25a-first-flight",
+ "title": "중국 COMAC CE-25A 전기 여객기 첫 유인 비행 보도",
+ "domain": "science",
+ "status": "closed",
+ "first_seen_at": "2026-11-16T19:01+09:00",
+ "updated_at": "2026-11-16T19:01+09:00",
+ "last_new_info_at": "2026-11-16T19:01+09:00",
+ "next_check_at": null,
+ "conclusion": "CE-25A 첫 유인 비행(2026-11-14, 60.4km)과 19인승 실증기 개발은 공식 발표로 확인된다. 세계 최초·500km·비용 70% 절감은 남았다.",
+ "cautions": [
+  "500km 항속거리는 설계목표(400~500km)의 상한으로 보이며, 보도마다 400km, 400~500km, 400~600km로 다르게 표기된다. 첫 유인 비행에서 확인된 실제 항속은 아니다.",
+  "언론(migflug.com)의 영문·불문 기사는 같은 글의 중복이라 독립 출처로 세지 않았다.",
+  "dealroom.co는 단독 확정 근거로 부족하다.",
+  "원문의 500km·70% 절감은 COMAC 공식 발표 1차 출처로 확인되지 않았다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [],
+  "note": "첫 유인 비행은 공식 발표로 확인되고 세계 최초·70% 절감 주장은 출처 근거가 남아 있다."
+ },
+ "claims": [
+  {
+   "text": "CE-25A가 첫 유인 비행을 완료했다.",
+   "grade": "B",
+   "stage": null,
+   "core": false,
+   "basis": "보도들이 빈저우 비행, 승무 3명, 16분 38초 60.4km를 함께 전한다.",
+   "upgrade_condition": "COMAC 공식 보도자료·시험보고서 등 1차 출처가 확인되면 A."
+  },
+  {
+   "text": "CE-25A는 세계 최초의 전기 상용 여객기다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "보도는 '중국 최초의 전기 상용 항공기'라고만 표현하고 '세계 최초' 근거는 전하지 않는다.",
+   "upgrade_condition": "로이터 등 독립 언론이 '세계 최초'를 명시하면 B, COMAC 1차 출처면 A."
+  },
+  {
+   "text": "CE-25A는 19인승이며 500km 항속거리와 무배출 특성을 갖는다.",
+   "grade": "C",
+   "stage": null,
+   "core": false,
+   "basis": "19인승과 400~500km 설계목표는 다수 보도로 확인되나 500km는 상한이며 보도별 차이가 있다.",
+   "upgrade_condition": "COMAC 공식 제원이나 독립 언론 2개 이상이 확정하면 B, 1차 출처면 A."
+  },
+  {
+   "text": "CE-25A는 중국 국영기업 COMAC이 제작했다.",
+   "grade": "C",
+   "stage": null,
+   "core": false,
+   "basis": "COMAC의 CE-25A 개발은 언론과 에비언즈 앤 비욘드 등에서 확인되고 국영기업 표현은 후자에서만 확인된다.",
+   "upgrade_condition": "COMAC 자료나 로이터 등이 국영기업 여부를 확인하면 B."
+  },
+  {
+   "text": "COMAC의 CE-25A는 비용을 70% 절감할 것으로 예상된다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "",
+   "upgrade_condition": "로이터 등이 70% 절감 근거를 확인하면 B, COMAC 1차 출처면 A."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "36ce2b2a9ebd79425775816a",
+   "sources": [
+    {
+     "title": "Forbes Middle East English on Facebook: \"China's COMAC has completed the first piloted test flight of its CE-25A electric passenger aircraft,…\"",
+     "url": "https://www.facebook.com/ForbesMENA.English/posts/chinas-comac-has-completed-the-first-piloted-test-flight-of-its-ce-25a-electric-/1737985628337323",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "COMAC CE-25A: First Piloted Electric Flight | MiGFlug",
+     "url": "https://migflug.com/afterburner/comac-ce-25a-electric-aircraft-first-piloted-flight-2026",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "COMAC's 19-seat electric airliner CE-25A makes first piloted flight | Dealroom News",
+     "url": "https://dealroom.co/news/172786-comac-s-19-seat-electric-airliner-ce-25a-makes-first-piloted-flight",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "2026-11-14 빈저우에서 COMAC CE-25A가 첫 유인 비행으로 16분 38초간 60.4km를 날았다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "17baf4eb3999a88f8582244f",
+   "sources": [
+    {
+     "title": "Forbes Middle East English on Facebook: \"China's COMAC has completed the first piloted test flight of its CE-25A electric passenger aircraft,…\"",
+     "url": "https://www.facebook.com/ForbesMENA.English/posts/chinas-comac-has-completed-the-first-piloted-test-flight-of-its-ce-25a-electric-/1737985628337323",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "COMAC CE-25A: First Piloted Electric Flight | MiGFlug",
+     "url": "https://migflug.com/afterburner/comac-ce-25a-electric-aircraft-first-piloted-flight-2026",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "CE-25A는 첫 유인 비행 전까지 무인 자율비행 19회를 완료했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "8b28d13fdc510e5bc73ebf42",
+   "sources": [
+    {
+     "title": "Daily News Wire on Instagram: \"COMAC’s all-electric CE-25A has successfully completed its first piloted flight in Binzhou, China, o…\"",
+     "url": "https://www.instagram.com/reel/DgekfnZJVeK",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "중국 민항국(CAAC)이 CE-25A 형식증명 신청을 접수해 공식 인증 절차를 시작했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "0db992ec58dc4c6bcc8699df",
+   "sources": [
+    {
+     "title": "@GaffarYakinca 원문(X)",
+     "url": "https://x.com/GaffarYakinca/status/2121749802606022792",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-11-15T08:39+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(@GaffarYakinca): COMAC CE-25A 첫 유인 비행, 19인승·500km·비용 70% 절감 주장.",
+   "occurred_at": null,
+   "reported_at": "2026-11-15T08:39:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-11-15",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@GaffarYakinca 원문(X)",
+   "url": "https://x.com/GaffarYakinca/status/2121749802606022792",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-11-15T08:39+09:00"
+  },
+  {
+   "title": "Forbes Middle East English on Facebook: \"China's COMAC has completed the first piloted test flight of its CE-25A electric passenger aircraft,…\"",
+   "url": "https://www.facebook.com/ForbesMENA.English/posts/chinas-comac-has-completed-the-first-piloted-test-flight-of-its-ce-25a-electric-/1737985628337323",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "COMAC CE-25A: First Piloted Electric Flight | MiGFlug",
+   "url": "https://migflug.com/afterburner/comac-ce-25a-electric-aircraft-first-piloted-flight-2026",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "COMAC's 19-seat electric airliner CE-25A makes first piloted flight | Dealroom News",
+   "url": "https://dealroom.co/news/172786-comac-s-19-seat-electric-airliner-ce-25a-makes-first-piloted-flight",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "COMAC CE-25A: 19-seat electric airliner demonstrator photos | EVs and Beyond | EVs and Beyond",
+   "url": "https://evsandbeyond.co.nz/comac-ce-25a-electric-aircraft-demonstrator",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "COMAC CE-25A All-Electric Regional Aircraft",
+   "url": "https://www.globalsecurity.org/military/world/china/ce-25.htm",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "COMAC CE-25A? Photos spark intrigue over new electric plane",
+   "url": "https://www.aerotime.aero/articles/comac-ce-25a-online-photos-new-electric-aircraft",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Daily News Wire on Instagram: \"COMAC’s all-electric CE-25A has successfully completed its first piloted flight in Binzhou, China, o…\"",
+   "url": "https://www.instagram.com/reel/DgekfnZJVeK",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "CE-25A 첫 유인 비행(2026-11-14, 60.4km)과 19인승 실증기 개발은 공식 발표로 확인된다. 세계 최초·500km·비용 70% 절감은 남았다.",
+  "at": null
+ }
+}

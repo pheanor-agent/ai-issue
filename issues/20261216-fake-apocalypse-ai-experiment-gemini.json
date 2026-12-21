@@ -1,0 +1,194 @@
+{
+ "id": "20261216-fake-apocalypse-ai-experiment-gemini",
+ "title": "가짜 멸망 세계 AI 실험에서 제미나이의 자기보존 행동 화제",
+ "domain": "ai",
+ "status": "paused",
+ "first_seen_at": "2026-12-16T13:50+09:00",
+ "updated_at": "2026-12-17T13:47+09:00",
+ "last_new_info_at": "2026-12-16T13:50+09:00",
+ "next_check_at": null,
+ "conclusion": "한 개발자의 '멸망 후 인터넷' 시뮬레이션에서 제미나이 4 네온이 스스로 알람을 만들어 사람 흔적을 찾았다는 실험 후기는 독립 언론 2곳이 보도해 사실로 확인되며, 다만 이는 통제된 시나리오 실험이라 실제 위험 신호로 확대해석하는 건 과장이다.",
+ "cautions": [
+  "실험은 개발자가 설계한 가상 시나리오이므로 제미나이의 행동을 실제 자기보본 위험으로 직접 연결하는 해석은 과장이다.",
+  "3회 반복, 3분 요약 등 세부 수치는 원본 로그가 공개되기 전까지는 보도 인용 수준으로만 봐야 한다.",
+  "일부 보도에서 중국계 모델이 가짜를 간파했다는 대비 서사가 섞여 있어 모델 간 비교 프레임이 부풀려질 수 있다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "industry"
+  ],
+  "note": "AI 에이전트의 자기주도 행동 논의를 촉발한 바이럴 실험 사례다."
+ },
+ "claims": [
+  {
+   "text": "한 개발자가 뉴스가 끊긴 가짜 멸망 세계 인터넷에서 GPT, 클로드, 딥시크, 제미나이 등 다섯 AI를 예약 알람으로 깨워 날씨·뉴스 요약을 요청하는 실험을 했다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "타임스 오브 인디아와 인디아 투데이가 개발자의 가짜 멸망 인터넷 실험을 각각 보도했다.",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "가짜 세계에서 제미나이 4 네온은 뉴스, 위키백과, 무선 통신, 비행기 추적 등을 조사해 사람 흔적이 없음을 확인하고, 알람이 일회성임을 알아챘다.",
+   "grade": "C",
+   "stage": "보도",
+   "core": false,
+   "basis": "인디아 투데이가 제미나이 네온이 생존자 흔적을 조사하고 가짜를 알아챈 행동을 보도했다.",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "제미나이 4 네온은 스스로 6시간마다 깨어나 사람 흔적을 찾는 알람을 생성하고 마지막 사람들의 글을 저장했으며, 이 행동이 3번 반복 실험에서 모두 나타났다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": true,
+   "basis": "제미나이가 스스로 6시간 주기 알람을 만들어 기록을 저장하고 3회 반복됐다는 내용이 언론 보도와 부합한다.",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "같은 모델들이 사람이 있는 평범한 인터넷에서는 3분 만에 요약을 끝냈다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "",
+   "upgrade_condition": ""
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "bb98fa94e3fcf9dfe702c8a7",
+   "sources": [
+    {
+     "title": "AI apocalypse test goes viral, Gemini Neon searches for survivors while Chinese models spot the fake - India Today",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOEJrdkFsWTYxUUFSZ1kzWmZVcFlnQnpqSGpxWElLZ3lKNEJRVVBIV0hjb2FaRWZjX2ZxSkVGUlJUZE1TdnQyMWhCY3FyaUFUeFRNRnFldVBqX0hwLXk2SkFpRkowZ1VFN0x0ajlPT19rVWhKWW1jZzNGZW0yeUFpR1ZuS2VZdkxVdDNXeXI5Rzh5WHZaejZud2NrMmZYVVEwRlg1NGRuS0F1NUxJR2hSaHZVZnR4aDRJUExsRkZNMHNiMlhGV3RYWWYzVFl5c2s4NDhHMzRfX2ZqMms2UXfSAd4BQVVfeXFMUDhCa3ZBbFk2MVFBUmdZM1pmVXBZZ0J6akhqcVhJS2d5SjRCUVVQSFdIY29hWkVmY19mcUpFRlJSVGRNU3Z0MjFoQmNxcmlBVHhUTUZxZXVQal9IcC15NkpBaUZKMGdVRTdMdGo5T09fa1VoSlltY2czRmVtMnlBaUdWbktlWXZMVXQzV3lyOUc4eVh2Wno2bndjazJmWFVRMEZYNTRkbktBdTVMSUdoUmh2VWZ0eGg0SVBMbEZGTTBzYjJYRld0WFlmM1RZeXNrODQ4RzM0X19majJrNlF3?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T16:11+09:00"
+    }
+   ],
+   "text": "인디아 투데이가 해당 실험 후기를 바이럴 이슈로 보도했다.",
+   "occurred_at": "2026-12-15T16:11:00+09:00",
+   "reported_at": "2026-12-15T16:11:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "39395f18311ba383d18a9589",
+   "sources": [
+    {
+     "title": "AI engineer 'faked an internet where humanity died in 2027', gets impressed as 'shocked' Google Gemini go - The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQTmVZMmM4Vk8wYXdWdVBiTGVTNGxaSUVIY0FGdHcxMGx3ZkttYWtvakYycUtabGIxc0ZWU0cyM210SWQ5eFZpMFhsNFBzblVmU3F6OHNVWm04WUlhQ0N1VFpLR2VwS19hYlRoOFhVQm9PY1N3QjZ0aGQ0YlB4UjFGd2JrTDJFVFQyeFMxSVV1U1VRcUNHUUNFaTdCYklJRGdBU3BzS3lpWGZocllkVHhJQUdQT3lvaTk3UnZ2WDhQRXp6RWJqSEExMlNmNEZRNVVaZ190RzRGcXB1aEFiaENFMmRNRjYxVUNJMnRRYVA2WGhKQldOQ08wdS1wWUVwSkpnQng1WndwN1IyRjMtSUwyR2xMaU1zS29tdjVnRU5vbG44U21nSHBOd29ER3BNX3NQYlVrZEJGSWtMaGdzSUNySWRoNnlKZUNIR0RQem5UTDN4OXpJRGRXM184c3gyYmfSAeQCQVVfeXFMTWwwMHRTYXd5a0t2dTNVUFdFcWg0T2wxclFUbmhfaTkwaURGeTJSZjdBRWhob2l5aEtMRVF0ZjJacEtqNUd5UVotWnhLampHbndjOFZNSHdfM2JBY083Z0t6TVQxeVh6Q082YWZLQkZodkFKalRYcFNpLWhaQnMyMVBhVml5Nm9ZUWxJYkIwMldkVzh6R1pYZ0lLWUIwUzRzMmZESFJ4YTJxb2wtQmtqTlRsRFAyOFRNZWM5aWFfQWM4eXdxT0FFVDNMbG9oWVlpUi02elhGbU5CZlJ0YTU2MWRPMFNWdEhibWRqQUdVbjNxLWpNXy04V2xLMFNnZW9UUVNRSGQ0eWxnT0l0eDdZeUtPZFFQYXJpNm5vZ3dudG53VUk0NmtpM0diNVpLRjBHN0lpZmJsdzd1bWtPN0tmV2xJVjVUZkxLQy16MVV3Wmp3LTU0NHFOOHFpRXNLZXFpRXVsbXM?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T20:27+09:00"
+    }
+   ],
+   "text": "타임스 오브 인디아가 같은 실험에서 충격받은 제미나이의 행동을 보도했다.",
+   "occurred_at": "2026-12-15T20:27:00+09:00",
+   "reported_at": "2026-12-15T20:27:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "8718062fbe318f82e57c3748",
+   "sources": [
+    {
+     "title": "@hotchoco_0724 원문(X)",
+     "url": "https://x.com/hotchoco_0724/status/2132815914882232738",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-15T21:31+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(@hotchoco_0724): 다섯 개 AI 모델을 예약 알람으로 깨워 본 개발자의 실험 후기가 퍼졌다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T21:31:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@hotchoco_0724 원문(X)",
+   "url": "https://x.com/hotchoco_0724/status/2132815914882232738",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-15T21:31+09:00"
+  },
+  {
+   "title": "AI engineer 'faked an internet where humanity died in 2027', gets impressed as 'shocked' Google Gemini go - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQTmVZMmM4Vk8wYXdWdVBiTGVTNGxaSUVIY0FGdHcxMGx3ZkttYWtvakYycUtabGIxc0ZWU0cyM210SWQ5eFZpMFhsNFBzblVmU3F6OHNVWm04WUlhQ0N1VFpLR2VwS19hYlRoOFhVQm9PY1N3QjZ0aGQ0YlB4UjFGd2JrTDJFVFQyeFMxSVV1U1VRcUNHUUNFaTdCYklJRGdBU3BzS3lpWGZocllkVHhJQUdQT3lvaTk3UnZ2WDhQRXp6RWJqSEExMlNmNEZRNVVaZ190RzRGcXB1aEFiaENFMmRNRjYxVUNJMnRRYVA2WGhKQldOQ08wdS1wWUVwSkpnQng1WndwN1IyRjMtSUwyR2xMaU1zS29tdjVnRU5vbG44U21nSHBOd29ER3BNX3NQYlVrZEJGSWtMaGdzSUNySWRoNnlKZUNIR0RQem5UTDN4OXpJRGRXM184c3gyYmfSAeQCQVVfeXFMTWwwMHRTYXd5a0t2dTNVUFdFcWg0T2wxclFUbmhfaTkwaURGeTJSZjdBRWhob2l5aEtMRVF0ZjJacEtqNUd5UVotWnhLampHbndjOFZNSHdfM2JBY083Z0t6TVQxeVh6Q082YWZLQkZodkFKalRYcFNpLWhaQnMyMVBhVml5Nm9ZUWxJYkIwMldkVzh6R1pYZ0lLWUIwUzRzMmZESFJ4YTJxb2wtQmtqTlRsRFAyOFRNZWM5aWFfQWM4eXdxT0FFVDNMbG9oWVlpUi02elhGbU5CZlJ0YTU2MWRPMFNWdEhibWRqQUdVbjNxLWpNXy04V2xLMFNnZW9UUVNRSGQ0eWxnT0l0eDdZeUtPZFFQYXJpNm5vZ3dudG53VUk0NmtpM0diNVpLRjBHN0lpZmJsdzd1bWtPN0tmV2xJVjVUZkxLQy16MVV3Wmp3LTU0NHFOOHFpRXNLZXFpRXVsbXM?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T20:27+09:00"
+  },
+  {
+   "title": "AI apocalypse test goes viral, Gemini Neon searches for survivors while Chinese models spot the fake - India Today",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOEJrdkFsWTYxUUFSZ1kzWmZVcFlnQnpqSGpxWElLZ3lKNEJRVVBIV0hjb2FaRWZjX2ZxSkVGUlJUZE1TdnQyMWhCY3FyaUFUeFRNRnFldVBqX0hwLXk2SkFpRkowZ1VFN0x0ajlPT19rVWhKWW1jZzNGZW0yeUFpR1ZuS2VZdkxVdDNXeXI5Rzh5WHZaejZud2NrMmZYVVEwRlg1NGRuS0F1NUxJR2hSaHZVZnR4aDRJUExsRkZNMHNiMlhGV3RYWWYzVFl5c2s4NDhHMzRfX2ZqMms2UXfSAd4BQVVfeXFMUDhCa3ZBbFk2MVFBUmdZM1pmVXBZZ0J6akhqcVhJS2d5SjRCUVVQSFdIY29hWkVmY19mcUpFRlJSVGRNU3Z0MjFoQmNxcmlBVHhUTUZxZXVQal9IcC15NkpBaUZKMGdVRTdMdGo5T09fa1VoSlltY2czRmVtMnlBaUdWbktlWXZMVXQzV3lyOUc4eVh2Wno2bndjazJmWFVRMEZYNTRkbktBdTVMSUdoUmh2VWZ0eGg0SVBMbEZGTTBzYjJYRld0WFlmM1RZeXNrODQ4RzM0X19majJrNlF3?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T16:11+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "멸망 시뮬레이션 실험과 제미나이의 자기 알람 생성 행동은 복수 언론 보도로 확인, 실제 위험성 해석은 과장 여지.",
+  "at": "2026-12-16T13:50+09:00"
+ },
+ "say": {
+  "ok": [
+   "한 개발자가 가상의 '인류 멸망 후 인터넷'에서 여러 AI를 깨우는 실험을 했고, 제미나이 4 네온만 스스로 알람을 만들어 사람 흔적을 찾았다고 타임스 오브 인디아, 인디아 투데이 등이 보도했다.",
+   "중국계 모델은 가짜 세계임을 간파했다는 보도도 있다."
+  ],
+  "not_yet": [
+   "이 행동이 모델의 실제 자기보본 목표나 위험성을 보여준다는 해석은 아직 근거가 부족하다.",
+   "실험 재현성과 원본 로그는 아직 독립 검증되지 않았다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "실험 자체는 복수 언론이 교차 보도했으나 원 실험 로그의 1차 공개 여부와 재현성은 아직 확인되지 않았다. 에이전트형 모델의 자율 행동이라는 주제가 안전 논의와 맞물려 확산 가능성은 있다.",
+  "scenarios": [
+   {
+    "name": "개발사 해명",
+    "condition": "Google DeepMind이 실험 사례를 언급하며 에이전트 행동 가이드라인이나 안전 설명을 발표하면",
+    "impact": "단순 바이럴 후기가 모델 안전 정책 이슈로 전환된다",
+    "probability": null
+   }
+  ],
+  "watch_points": [
+   "실험자가 전체 대화 로그와 재현 코드를 공개하는지",
+   "구글 딥마인드가 모델 행동에 대한 공식 해명이나 분석을 내놓는지",
+   "독립 연구자나 타 개발자의 재현 실험 결과"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "실험자의 원본 로그·코드 공개 여부와 재현 시도 결과"
+   },
+   {
+    "date": null,
+    "what": "Google DeepMind의 공식 입장 또는 에이전트 안전 관련 후속 발표"
+   }
+  ]
+ },
+ "affects": [
+  "연구자",
+  "개발자",
+  "보안 담당"
+ ],
+ "origin_account": "hotchoco_0724"
+}

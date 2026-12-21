@@ -1,0 +1,73 @@
+{
+ "id": "20261213-reddit-llamam-anthropic-openai-trust",
+ "title": "Reddit서 Anthropic·OpenAI 발표 신뢰성 비판 여론 확산",
+ "domain": "ai",
+ "status": "closed",
+ "first_seen_at": "2026-12-13T02:45+09:00",
+ "updated_at": "2026-12-13T02:45+09:00",
+ "last_new_info_at": "2026-12-13T02:45+09:00",
+ "next_check_at": null,
+ "conclusion": "r/LocalLLaMA에 Anthropic과 OpenAI 발표를 신뢰할 수 없다는 비판 글이 올라왔다.",
+ "cautions": [
+  "본문이 차단되어 글이 실제로 어떤 구체적 주장을 하는지 알 수 없으며, 제목만으로 내용을 단정하면 안 됨.",
+  "댓글 1·점수 1로 커뮤니티 반향이 미미해 '여론'이나 '논쟁'으로 확대 해석하지 말 것.",
+  ""
+ ],
+ "impact": {
+  "level": "low",
+  "scope": [
+   "self"
+  ],
+  "note": "댓글 1·점수 1의 단일 게시물로 확산 흔적이 거의 없고 확인된 주장도 없다."
+ },
+ "claims": [],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "a169e557371c9abdc50cca4d",
+   "sources": [
+    {
+     "title": "reddit.com",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yj8ecs/do_you_believe_these_liars_a_letter_to_anthropic/",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "reddit.com",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yj8ecs/do_you_believe_these_liars_a_letter_to_anthropic/",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "미확인",
+  "line": "r/LocalLLaMA에 Anthropic과 OpenAI 발표를 신뢰할 수 없다는 비판 글이 올라왔다.",
+  "at": null
+ },
+ "outlook": {
+  "plausibility": "low",
+  "rationale": "AI 기업 발표에 대한 커뮤니티 불신은 반복적 정서이지만, 이 글은 본문 확인이 불가하고 반향(댓글 1·점수 1)이 미미해 독립적 이슈로 성장할 근거가 부족하다. 본문이 공개되거나 유력 매체가 후속 보도하는 경우에만 개연성이 재평가될 수 있다.",
+  "scenarios": [],
+  "watch_points": [
+   "동일 주제 게시물이 다른 서브레딧·SNS로 확산되는지 여부",
+   "원문 본문이 공개되거나 아카이브되어 구체적 주장이 드러나는지",
+   "Anthropic·OpenAI가 관련해 공식 해명이나 데이터 공개를 하는지"
+  ],
+  "next_check": []
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "id": "20261115-musk-terafab-ceo-joke-posting",
+ "title": "머스크의 테라팹 CEO 농담 구인글·젠슨 황 사임설",
+ "domain": "other",
+ "status": "closed",
+ "first_seen_at": "2026-11-15T12:23+09:00",
+ "updated_at": "2026-11-15T12:23+09:00",
+ "last_new_info_at": "2026-11-15T12:23+09:00",
+ "next_check_at": null,
+ "conclusion": "엔비디아 젠슨 황 CEO 사임 보도와 머스크의 'That would be an honor' 답글만 공식·보도로 남는다. 나머지 주장과 조건은 소문 단계다.",
+ "cautions": [
+  "",
+  "머스크 답글은 엔비디아 사임 발표 전으로 보도되어, '사임 후 구인글'이라는 서술과 순서가 맞지 않는다.",
+  "X 게시물은 AI 내레이션 영상으로, '11월 23일 엔비디아가 황을 복직시켰다'고 주장하지만 다른 매체에서 교차 확인되지 않는다.",
+  "동일 게시물의 중복 링크는 독립 출처로 세지 않았다."
+ ],
+ "impact": {
+  "level": "high",
+  "scope": [],
+  "note": "테라팹 CEO 구인글은 소문 단계며, 엔비디아 CEO 사임은 업계 전반에 영향을 준다."
+ },
+ "claims": [
+  {
+   "text": "젠슨 황이 사임했다.",
+   "grade": "B",
+   "stage": null,
+   "core": false,
+   "basis": "언론 보도로 젠슨 황의 CEO 사임이 전해졌으나 엔비디아 공식 발표 원문은 없어 A가 아니다.",
+   "upgrade_condition": "엔비디아 공식 보도자료·공시 또는 젠슨 황 본인 발표 원문이 확보되면 A."
+  },
+  {
+   "text": "일론 머스크가 젠슨 황 사임 후 테라팹 CEO 농담 구인글을 게시한 것으로 알려졌다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "머스크의 답글은 보도됐지만 구인글 게시와 채용 합의는 X 게시물 등에서 나타나지 않는다고 명시된다.",
+   "upgrade_condition": "머스크 본인 또는 테라팹 공식 계정의 구인글 원문·아카이브가 확인되면 재평가."
+  },
+  {
+   "text": "직속 부하 60명 이상을 1on1 없이 관리하고 타이베이 출장이 많다는 조건이 담겼다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "업무 조건을 담은 구인글 원문이나 보도가 없으며 실제 구인 공고는 나타나지 않는다.",
+   "upgrade_condition": "해당 조건이 적힌 구인글 원문이나 신뢰 언론의 캡처·보도가 확인되면 재평가."
+  },
+  {
+   "text": "반도체 기업을 시가총액 수조 달러로 키운 경력, 가죽 재킷 지참 등이 조건이다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "가죽 재킷, 데니스 접시닦이 경력 우대 등 지원 조건은 보도된 바 없다.",
+   "upgrade_condition": "구인글 원문이나 해당 조건을 인용한 신뢰 보도가 확인되면 재평가."
+  },
+  {
+   "text": "해당 구인글은 매우 웃기다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "주관적 평가이며 해커 뉴스는 커뮤니티 반응 수준이다.",
+   "upgrade_condition": "원문 구인글과 객관적 평가 기준이 확인되면 재평가."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "662be3fe3e4309f04bdc1ccb",
+   "sources": [
+    {
+     "title": "Could Jensen Huang Join Elon Musk's Terafab? What We Know | BlackBox Blog",
+     "url": "https://inside.blackboxlearning.in/blog/jensen-huang-terafab",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Elon Musk hints at hiring Jensen Huang for Terafab | Jeff Lewis posted on the topic | LinkedIn",
+     "url": "https://www.linkedin.com/posts/jefferydlewis_terrafab-ex-machina-that-was-my-reaction-activity-7526680000033464320-F2J5",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Teslarati on Facebook: \"Elon Musk says hiring Jensen Huang \"would be an honor.\" Musk replied to a ZeroHedge post urging \"Elo…\"",
+     "url": "https://www.facebook.com/Teslarati/posts/elon-musk-says-hiring-jensen-huang-would-be-an-honor-musk-replied-to-a-zerohedge/1551376633679330",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Terafab 記事一覧 - 風傳媒日本語版",
+     "url": "https://japan.storm.mg/keyword/Terafab",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "ジョブズ、マスク、アルトマンも…自ら築いた帝国を追放されたテック企業創業者11人 | Business Insider Japan",
+     "url": "https://www.businessinsider.jp/article/2611-ousted-tech-founders-jensen-huang-nvidia-elon-musk-steve-jobs",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "イーロン・マスクの〈超巨大AI半導体工場〉計画で大注目の「日本企業」の実名 | 今週のキーワード 真壁昭夫 | ダイヤモンド・オンライン",
+     "url": "https://diamond.jp/articles/-/403534",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "2026년 11월 12일, 엔비디아가 젠슨 황 사임을 발표하고 콜레트 크레스 CFO를 임시 CEO로 임명했다는 보도가 나왔다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "37a35e3b45e26304f877b0bd",
+   "sources": [
+    {
+     "title": "Elon Musk Said 4 Words. Hours Later, Nvidia’s CEO Was Gone.",
+     "url": "https://www.youtube.com/watch?v=o7FTqSONAAM",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Could Jensen Huang Join Elon Musk's Terafab? What We Know | BlackBox Blog",
+     "url": "https://inside.blackboxlearning.in/blog/jensen-huang-terafab",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Elon Musk hints at hiring Jensen Huang for Terafab | Jeff Lewis posted on the topic | LinkedIn",
+     "url": "https://www.linkedin.com/posts/jefferydlewis_terrafab-ex-machina-that-was-my-reaction-activity-7526680000033464320-F2J5",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Teslarati on Facebook: \"Elon Musk says hiring Jensen Huang \"would be an honor.\" Musk replied to a ZeroHedge post urging \"Elo…\"",
+     "url": "https://www.facebook.com/Teslarati/posts/elon-musk-says-hiring-jensen-huang-would-be-an-honor-musk-replied-to-a-zerohedge/1551376633679330",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "머스크는 요청 글에 'That would be an honor'라고 답했으나 정식 채용 제안은 보도되지 않았다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "e012b7f905e0e789720caae3",
+   "sources": [
+    {
+     "title": "@ddkun_ 원문(X)",
+     "url": "https://x.com/ddkun_/status/2121509539770224731",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-11-14T16:44+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(@ddkun_): 젠슨 황 사임 후 일론 머스크가 테라팹 CEO를 위한 농담성 구인글을 게시했다는 내용의 글이다.",
+   "occurred_at": null,
+   "reported_at": "2026-11-14T16:44:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-11-14",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@ddkun_ 원문(X)",
+   "url": "https://x.com/ddkun_/status/2121509539770224731",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-11-14T16:44+09:00"
+  },
+  {
+   "title": "Terafab 記事一覧 - 風傳媒日本語版",
+   "url": "https://japan.storm.mg/keyword/Terafab",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "ジョブズ、マスク、アルトマンも…自ら築いた帝国を追放されたテック企業創業者11人 | Business Insider Japan",
+   "url": "https://www.businessinsider.jp/article/2611-ousted-tech-founders-jensen-huang-nvidia-elon-musk-steve-jobs",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "イーロン・マスクの〈超巨大AI半導体工場〉計画で大注目の「日本企業」の実名 | 今週のキーワード 真壁昭夫 | ダイヤモンド・オンライン",
+   "url": "https://diamond.jp/articles/-/403534",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Elon Musk Said 4 Words. Hours Later, Nvidia’s CEO Was Gone.",
+   "url": "https://www.youtube.com/watch?v=o7FTqSONAAM",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Could Jensen Huang Join Elon Musk's Terafab? What We Know | BlackBox Blog",
+   "url": "https://inside.blackboxlearning.in/blog/jensen-huang-terafab",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Elon Musk hints at hiring Jensen Huang for Terafab | Jeff Lewis posted on the topic | LinkedIn",
+   "url": "https://www.linkedin.com/posts/jefferydlewis_terrafab-ex-machina-that-was-my-reaction-activity-7526680000033464320-F2J5",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Teslarati on Facebook: \"Elon Musk says hiring Jensen Huang \"would be an honor.\" Musk replied to a ZeroHedge post urging \"Elo…\"",
+   "url": "https://www.facebook.com/Teslarati/posts/elon-musk-says-hiring-jensen-huang-would-be-an-honor-musk-replied-to-a-zerohedge/1551376633679330",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Meanwhile, twitter is all up on Elon hiring Jensen as CEO of Terafab! | Hacker News",
+   "url": "https://news.ycombinator.com/item?id=50467704",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "엔비디아 젠슨 황 CEO 사임 보도와 머스크의 'That would be an honor' 답글만 공식·보도로 남는다. 나머지 주장과 조건은 소문 단계다.",
+  "at": null
+ }
+}

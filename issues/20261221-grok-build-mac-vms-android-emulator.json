@@ -1,0 +1,205 @@
+{
+ "id": "20261221-grok-build-mac-vms-android-emulator",
+ "title": "Grok Build, 가상 맥·안드로이드 테스트 지원",
+ "domain": "ai",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-21T00:01+09:00",
+ "updated_at": "2026-12-21T23:22+09:00",
+ "last_new_info_at": "2026-12-21T13:19+09:00",
+ "next_check_at": "2026-12-22T05:22+09:00",
+ "conclusion": "그록은 가상 맥의 iOS 빌드·시뮬레이터와 리눅스의 안드로이드 에뮬레이터를 지원한다. 실기기 검증과 앱스토어 배포 자동화는 발표에 포함되지 않았다.",
+ "cautions": [
+  "애플 계정과 코드 서명이 필요 없다는 안내는 시뮬레이터 실행에 해당한다. Tesla North는 시뮬레이터 테스트와 실제 아이폰 테스트, 앱스토어 배포를 구분했다.",
+  "그록은 전체 이용자 대상 베타로 안내했다. iThinkDifferent와 iPhone in Canada는 Cloud Agents가 포함된 요금제가 필요하다고 보도했으며, iThinkDifferent는 Privacy Mode나 고객 관리 암호화 키를 쓰는 팀과 전용 배포 환경은 macOS 에이전트를 아직 이용할 수 없다고 전했다.",
+  "The Tech News가 적은 12월 18일 출시일은 그록 제품 공지의 12월 17일 표기와 다르다. Tesla North가 인용한 그록 빌드의 소셜 게시물은 12월 18일자로 소개됐다.",
+  "휴대전화에서 작업을 시작하고 확인하는 그록 빌드 안드로이드 앱과 리눅스 에이전트에서 앱을 테스트하는 안드로이드 에뮬레이터는 별개 기능이다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "industry"
+  ],
+  "note": "모바일 개발팀은 로컬 맥 없이 클라우드에서 iOS 앱을 빌드하고 시험한다."
+ },
+ "claims": [
+  {
+   "text": "그록은 Xcode와 iOS Simulator를 갖춘 가상 맥을 베타로 제공한다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "그록은 시뮬레이터에 계정이나 서명이 필요 없다고 밝혔으며 가상 맥은 최대 7일 실행된다.",
+   "upgrade_condition": "그록이 실기기 검증과 앱스토어 배포 지원 범위를 문서로 밝힌다."
+  },
+  {
+   "text": "리눅스 에이전트는 중첩 가상화로 안드로이드 에뮬레이터를 실행한다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "그록은 QEMU와 Firecracker, Kata Containers에서도 가속 실행을 지원한다고 밝혔다.",
+   "upgrade_condition": "그록이 지원하는 시스템 이미지와 기기 프로필을 공개한다."
+  },
+  {
+   "text": "그록은 운영체제별 에이전트에 모바일 앱 작업을 나눌 수 있다고 설명했다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "그록은 풀 리퀘스트에서 화면과 녹화본을 검토하는 흐름을 소개했다.",
+   "upgrade_condition": "여러 운영체제에서의 성공률과 소요 시간 측정치가 나온다."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "37823f71b7611804e6deb3e0",
+   "sources": [
+    {
+     "title": "Grok Build adds Mac VMs and Android emulator support | Grok",
+     "url": "https://grok.com/news/grok-build-adds-mac-vms",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-17"
+    }
+   ],
+   "text": "그록은 클라우드에서 iOS와 안드로이드 앱을 빌드하고 시험할 수 있다고 발표했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-17",
+   "recorded_at": "2026-12-21T00:01:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-17",
+   "recorded_on": "2026-12-21",
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "0a6d9c2d16cce081d99084c1",
+   "sources": [
+    {
+     "title": "Grok Build adds Mac VMs and Android emulator support | Grok",
+     "url": "https://grok.com/news/grok-build-adds-mac-vms",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-17"
+    }
+   ],
+   "text": "그록은 12월 17일 가상 맥 베타와 리눅스의 하드웨어 가속 에뮬레이터 지원을 공개했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-17",
+   "recorded_at": "2026-12-21T00:01:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-17",
+   "recorded_on": "2026-12-21",
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "deaecec7e36f23887499e440",
+   "sources": [
+    {
+     "title": "그록 빌드, 클라우드 맥에서 아이폰 앱 빌드 가능",
+     "url": "https://www.digitalfocus.news/news/articleView.html?idxno=26636",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-20T23:22+09:00"
+    }
+   ],
+   "text": "디지털포커스는 클라우드 맥 베타의 월 30달러 이용 조건과 최대 7일 실행 한도를 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-21T12:22:00+09:00",
+   "recorded_at": "2026-12-21T13:19:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-21",
+   "recorded_on": "2026-12-21",
+   "grade": "C",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "Grok Build adds Mac VMs and Android emulator support | Grok",
+   "url": "https://grok.com/news/grok-build-adds-mac-vms",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-17"
+  },
+  {
+   "title": "Grok Build Agents Get Their Own Mac to Build and Test iOS Apps",
+   "url": "https://www.ithinkdiff.com/grok-build-cloud-agents-virtual-mac/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-19T18:55+09:00"
+  },
+  {
+   "title": "Grok Build Gives Developers a Virtual Mac in the Cloud for iOS Apps",
+   "url": "https://www.iphoneincanada.ca/2026/12/18/grok-build-virtual-mac-ios-apps/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-19T02:21+09:00"
+  },
+  {
+   "title": "Grok Build Gets Cloud Macs to Build and Test iPhone Apps",
+   "url": "https://teslanorth.com/2026/12/18/grok-build-mac-cloud-agents-iphone-apps/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-18T21:25+09:00"
+  },
+  {
+   "title": "그록 빌드, 클라우드 맥에서 아이폰 앱 빌드 가능",
+   "url": "https://www.digitalfocus.news/news/articleView.html?idxno=26636",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-20T23:22+09:00"
+  }
+ ],
+ "news_summary": {
+  "editorial": false,
+  "headline": "디지털포커스, 그록 빌드의 클라우드 맥 베타와 이용 조건 보도",
+  "text": "디지털포커스는 2026년 12월 21일 그록 빌드가 클라우드 가상 맥에서 아이폰 앱을 빌드하고 iOS 시뮬레이터로 테스트하는 베타 기능을 제공한다고 보도했다. 기사에 따르면 가상 맥은 월 30달러 요금제부터 이용할 수 있고 한 번에 최대 7일 실행된다. 앱스토어 제출 방법은 기사에서 확인되지 않았다.",
+  "sources": [
+   {
+    "title": "그록 빌드, 클라우드 맥에서 아이폰 앱 빌드 가능",
+    "url": "https://www.digitalfocus.news/news/articleView.html?idxno=26636",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-20T23:22+09:00"
+   }
+  ]
+ },
+ "verdict": {
+  "label": "사실",
+  "line": "그록은 가상 맥과 리눅스 에뮬레이터 지원을 발표했다.",
+  "at": "2026-12-21T13:19+09:00"
+ },
+ "say": {
+  "ok": [
+   "그록은 12월 17일 제품 공지에서 클라우드 에이전트가 가상 맥에서 iOS 앱을 빌드하고 시뮬레이터로 테스트할 수 있다고 밝혔다.",
+   "그록은 리눅스에서 중첩 가상화를 켜면 하드웨어 가속 안드로이드 에뮬레이터를 실행할 수 있다고 설명했다."
+  ],
+  "not_yet": [
+   "애플 계정이나 서명 없이 실제 아이폰에서 앱을 검증하거나 앱스토어에 배포할 수 있다는 주장.",
+   "Cloud Agents가 포함되지 않은 요금제나 모든 기업 배포 환경에서도 macOS 베타를 이용할 수 있다는 주장."
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "그록이 베타 이용 조건과 테스트 결과물의 형태를 공개해 모바일 개발 흐름에 적용할 가능성이 높다. 팀 단위 도입 범위는 실행 한도와 저장소·네트워크 제약에 좌우될 수 있다.",
+  "scenarios": [],
+  "watch_points": [
+   "그록이 macOS 에이전트의 실행 한도와 대기열 정책을 바꾸는지",
+   "그록이 Privacy Mode나 전용 배포 환경에서 macOS 에이전트를 지원하는지",
+   "개발팀이 실제 저장소에서 빌드와 시뮬레이터 테스트 결과를 공개하는지"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "그록의 모바일 개발 가이드와 릴리스 노트가 갱신되면 지원 요금제, 실행 한도, 저장소 및 네트워크 조건을 확인한다."
+   },
+   {
+    "date": null,
+    "what": "개발팀의 공개 사용 사례가 나오면 시뮬레이터 테스트와 실기기 검증의 처리 방식을 확인한다."
+   }
+  ]
+ },
+ "affects": [
+  "개발자"
+ ]
+}

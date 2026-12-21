@@ -1,0 +1,138 @@
+{
+ "id": "20261115-multi-country-outage-spread",
+ "title": "여러 국가로 확산하는 서비스 장애 원인 의문",
+ "domain": "incident",
+ "status": "closed",
+ "first_seen_at": "2026-11-15T10:40+09:00",
+ "updated_at": "2026-11-15T10:40+09:00",
+ "last_new_info_at": "2026-11-15T10:40+09:00",
+ "next_check_at": null,
+ "conclusion": "클라우드 장애가 서비스 간 의존성으로 확산돼 74개국 영향 보도가 있었다. 공식 자료로 확산 경로는 아직 연결되지 않았고 날짜와 수치는 보도마다 엇갈린다.",
+ "cautions": [
+  "일부 출처가 2026년 11월 12일 발생을 언급하나 현재 기준일(2026-05-07)보다 미래 시점이어서 날짜 신뢰도에 문제가 있음.",
+  "74개국, 12시간 이상, 13만 건 등 수치는 2차 보도에 의존하고 출처별로 완전히 일관되지 않음.",
+  "보도들은 다른 시점 또는 별개 Exchange Online 장애를 섞어 다룰 수 있어 단일 사건으로 합치면 안 됨.",
+  "페이스북 게시물은 독립 언론 교차 확인으로 보기 어려워 주요 근거에서 제외함."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [],
+  "note": "다국가 장애 가능성은 보이나 원문 미확보와 시점 불일치로 확정 영향은 제한적."
+ },
+ "claims": [],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "2644759422a692a3906248ab",
+   "sources": [
+    {
+     "title": "Microsoft 365 Outage Hits 74 Countries, Root Cause Unknown",
+     "url": "https://www.itcpeacademy.org/blog/news-microsoft-365-outage-hits-74-countries-root-cause-unknown",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Microsoft 365 outage passes 12 hours, hitting users in 74 countries",
+     "url": "https://cryptobriefing.com/microsoft-365-outage-74-countries",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Microsoft 365 Global Outage Disrupts Outlook, Teams and Copilot Across 74 Countries | ServerSideStory",
+     "url": "https://www.serversidestory.com/news/microsoft-365-global-outage-disrupts-outlook",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "f6b29c5d94cae58c1430df6b",
+   "sources": [
+    {
+     "title": "Microsoft 365 Outage 2026: What Failed and Why It Spread",
+     "url": "https://www.deis-hull.com/post/the-microsoft-365-incident-of-2026-when-a-cloud-service-outage-becomes-a-global-disruption",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Microsoft 365 Global Outage Disrupts Outlook, Teams and Copilot Across 74 Countries | ServerSideStory",
+     "url": "https://www.serversidestory.com/news/microsoft-365-global-outage-disrupts-outlook",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Microsoft 365 global outage: causes, impact, and solution",
+     "url": "https://nucleovisual.com/en/Microsoft-365-global-outage:-what-has-happened--who-is-affected--and-how-is-the-company-responding",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "Microsoft 365 Outage Hits 74 Countries, Root Cause Unknown",
+   "url": "https://www.itcpeacademy.org/blog/news-microsoft-365-outage-hits-74-countries-root-cause-unknown",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Microsoft 365 outage passes 12 hours, hitting users in 74 countries",
+   "url": "https://cryptobriefing.com/microsoft-365-outage-74-countries",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Microsoft 365 Global Outage Disrupts Outlook, Teams and Copilot Across 74 Countries | ServerSideStory",
+   "url": "https://www.serversidestory.com/news/microsoft-365-global-outage-disrupts-outlook",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Microsoft 365 Outage 2026: What Failed and Why It Spread",
+   "url": "https://www.deis-hull.com/post/the-microsoft-365-incident-of-2026-when-a-cloud-service-outage-becomes-a-global-disruption",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Microsoft 365 global outage: causes, impact, and solution",
+   "url": "https://nucleovisual.com/en/Microsoft-365-global-outage:-what-has-happened--who-is-affected--and-how-is-the-company-responding",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "미확인",
+  "line": "클라우드 장애가 서비스 간 의존성으로 확산돼 74개국 영향 보도가 있었다. 공식 자료로 확산 경로는 아직 연결되지 않았고 날짜와 수치는 보도마다 엇갈린다.",
+  "at": null
+ }
+}

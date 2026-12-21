@@ -1,0 +1,702 @@
+{
+ "id": "20261215-google-gemini-personal-proactive-agent",
+ "title": "구글, 개인화·능동형 새 Gemini 에이전트 출시 및 순차 배포 시작",
+ "domain": "ai",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-15T06:28+09:00",
+ "updated_at": "2026-12-21T17:40+09:00",
+ "last_new_info_at": "2026-12-19T10:18+09:00",
+ "next_check_at": "2026-12-22T13:59+09:00",
+ "conclusion": "새 Gemini 에이전트의 한국 포함 4개국 무료 배포와 연속 대화 지원은 공식 발표와 언론으로 확인. '큰 진전' 표현은 구글 자체 서사임.",
+ "cautions": [
+  "원문은 구글 공식 계정의 홍보 게시물이므로 '큰 진전' 같은 평가는 마케팅 서사임을 감안해야 한다.",
+  "12월 9~10일 기업용 Gemini Agent(Workspace·미니) 출시와 이번 소비자용 에이전트 배포는 별개 사건으로 혼동하지 말아야 한다.",
+  "음성 지원 세부 사항(전화 걸기·구매 대행 등)은 일부 언론 보도 기반이며 공식 블로그 전문에서 직접 확인된 부분과 구분이 필요하다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "industry",
+   "kr"
+  ],
+  "note": "한국 포함 4개국 우선 출시로 소비자용 AI 에이전트 경쟁(오픈AI·앤트로픽·메타)에 직접 영향"
+ },
+ "claims": [
+  {
+   "text": "구글이 개인화·능동형 새 Gemini 에이전트를 오늘부터 배포하기 시작했다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "구글 공식 블로그 발표와 연합뉴스·PYMNTS 보도로 한국 포함 4개국 무료 배포 시작을 확인했다.",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "새 Gemini 에이전트는 텍스트와 음성을 하나의 연속 대화로 지원한다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "구글 공식 발표와 9to5Google 보도로 연속 대화에서 텍스트·음성·작업 지원 확인.",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "이번 업데이트는 Gemini를 범용 AI 어시스턴트로 만들려는 비전의 큰 진전이다.",
+   "grade": "C",
+   "stage": "공식",
+   "core": false,
+   "basis": "PYMNTS 등이 구글이 '범용 AI 어시스턴트'에 가까워진다고 보도했으나 이는 구글 자체 서사라 독립 검증은 불가",
+   "upgrade_condition": "독립된 평가 기관·전문가 분석이 성능 개선을 실증하면 강화 가능"
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-16T21:32+09:00",
+   "region": "kr",
+   "main_view": "버드 출시로 국내 에이전트 경쟁이 실전 단계에 들었다는 평가가 우세하다.",
+   "counter_view": "체험기에서 항공 검색 지연과 비싼 상품 추천 같은 미숙함이 지적됐다."
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "a391d2ba22ac2943acf2758c",
+   "sources": [
+    {
+     "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-15T02:04+09:00"
+    },
+    {
+     "title": "구글, 개인용 AI 에이전트 무료 공개…한국 등 4개국 우선 출시",
+     "url": "https://www.fnnews.com/news/202612150200595428",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T13:01+09:00"
+    },
+    {
+     "title": "Google introduces the new proactive Gemini agent",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-14"
+    }
+   ],
+   "text": "새 Gemini 에이전트를 한국 포함 4개국에 무료 배포 시작, 구글 앱 작업을 연속 대화로 처리.",
+   "occurred_at": "2026-12-14",
+   "reported_at": "2026-12-14",
+   "recorded_at": null,
+   "occurred_on": "2026-12-14",
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "27ff3dd7111b984e75ef15c7",
+   "sources": [
+    {
+     "title": "Google Gemini Agent Launches in Four Countries to Challenge Muse and Instinct",
+     "url": "https://www.androguider.com/2026/12/google-gemini-agent-launches-in-four.html",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T00:49+09:00"
+    }
+   ],
+   "text": "배포 대상 4개국이 미국, 캐나다, 호주, 한국으로 확인됐다.",
+   "occurred_at": "2026-12-15T00:49:00+09:00",
+   "reported_at": "2026-12-15T00:49:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "90f54edef7da1c6df1a00a10",
+   "sources": [
+    {
+     "title": "Google’s New Gemini Agent Is Free in the US, Canada and More",
+     "url": "https://www.androidpure.com/gemini-agent-free-us/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T01:00+09:00"
+    }
+   ],
+   "text": "구글이 내년 초 더 많은 국가로 배포를 확대하겠다고 밝혔다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T01:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "8cfc705f4517d3067172f372",
+   "sources": [
+    {
+     "title": "@GeminiApp 원문(X)",
+     "url": "https://x.com/GeminiApp/status/2132521556450701476",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-15T02:02+09:00"
+    }
+   ],
+   "text": "구글이 개인화·능동형 새 Gemini 에이전트 배포를 시작했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T02:02:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "abaf4b39685f08932a755200",
+   "sources": [
+    {
+     "title": "Google Begins Free Gemini Agent Rollout in Four Countries - Unite.AI",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRweDZRcHpybldMVk9OYmY0WnJRMlZSR3Ywb2hLZzJ6Q2FCZzByamdhU1RvS251NmxzTlpUeDZpODh6M2haX0NaOEowLVlXcU5oR3M0QlB3WE1DeWVEaFpGMjRzb0hvbHJZUEFmQWRwTk9VZFpnUDlIM2RTSWhwYV9ha0gzdw?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T02:37+09:00"
+    }
+   ],
+   "text": "Unite.AI가 구글의 새 Gemini 에이전트 4개국 무료 배포 시작을 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T02:37:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "5a82ab1dd30801f9232b6f21",
+   "sources": [
+    {
+     "title": "오픈AI·구글, 말 한마디로 PC 조작·결제까지… ‘AI 에이전트’ 대전 - 조선일보",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRjdxYnJFVUxNTnVpRkRWOUVJaENUbUdST3pfQVdrXzVGTVFxbkRMU1FQQ0RETHFmb2RFYnpWOTlQeDVZWkNIU1d4aURpdGd0RXlwaGV0OWJ1aWtvSjFfZHowakNhRXpST3gzRFlfVm1lOWF6eThjb3ZjczNPOG1xSlFWaw?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T04:05+09:00"
+    }
+   ],
+   "text": "조선일보가 구글과 오픈AI의 에이전트 경쟁 본격화를 보도했고, 결제와 PC 조작 기능을 짚었다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T04:05:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "c5e7d9db8d0f4033f134ce3d",
+   "sources": [
+    {
+     "title": "구글, `제미나이 에이전트` 한국 등 4개국 출시…대신 예매·결제·전화까지 무료로 - 디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ILThLRFR6MURPNklUQTllUkVoVllWb0FNSkM2SE82MHVVS3M3dHVYUm95TF9YeUpqTmlCM0dDYUhVRWN2Q3hMSzZoRHgyVzhyRXo1aVZ1VUNWZkowVU96Ql9ONTM?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T06:26+09:00"
+    }
+   ],
+   "text": "디지털데일리가 제미나이 에이전트의 한국 출시와 예매, 결제, 전화 기능을 무료로 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T06:26:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "2d7ffff7d0c316441482e1a0",
+   "sources": [
+    {
+     "title": "Google rolls out new Gemini AI agent in four countries to rival Meta and OpenAI - UkrMedia News",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1MHNrUF9ZS2tqRHVfXzVZaFZINjgyeVZQSGVhdWZ3MWpsWldPcHJFVXFIdkd0eWFjTXp1OTZHcXhEZ21nVXQ0bEdhNDVzamVLTnJDNjQwSk94YXNQLXVCV0NYUll5NW5PXzhlcm5BdVd2NThaVUZwR3h3?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T05:11+09:00"
+    }
+   ],
+   "text": "UkrMedia News가 구글이 4개국에 새 Gemini 에이전트 배포를 시작했다고 보도했다.",
+   "occurred_at": "2026-12-16T05:11:00+09:00",
+   "reported_at": "2026-12-16T05:11:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-16",
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "acf6b00ca4c091e1a2cd60ae",
+   "sources": [
+    {
+     "title": "Gemini agent is widely rolling out in 4 countries for free",
+     "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-17T00:23+09:00"
+    }
+   ],
+   "text": "9to5Google은 새 Gemini 에이전트의 호주·캐나다·한국·미국 무료 배포를 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-17T00:23:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-17",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@GeminiApp 원문(X)",
+   "url": "https://x.com/GeminiApp/status/2132521556450701476",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-15T02:02+09:00"
+  },
+  {
+   "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-15T02:04+09:00"
+  },
+  {
+   "title": "구글, 개인용 AI 에이전트 무료 공개…한국 등 4개국 우선 출시",
+   "url": "https://www.fnnews.com/news/202612150200595428",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T13:01+09:00"
+  },
+  {
+   "title": "Google Expands Capabilities of AI Assistant Gemini",
+   "url": "https://www.pymnts.com/news/2026/google-expands-capabilities-of-ai-assistant-gemini/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T21:41+09:00"
+  },
+  {
+   "title": "Google Begins Free Gemini Agent Rollout in Four Countries",
+   "url": "https://www.unite.ai/google-begins-free-gemini-agent-rollout-in-four-countries/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T18:37+09:00"
+  },
+  {
+   "title": "‘Gemini agent’ in the Gemini app is a new continuous chat that proactively messages you - 9to5Google",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53bmctTUVHSC1pdTRQVnRsUGVsVDhQZDg2cXJHWEktdDdRd0dGX2dtbzd3bkJzUWh5anFVMG5Fc1JWNGJCU29pYmdBT0MtWGdUbFJWbE4tbzY3STRpN3g3aA?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T02:00+09:00"
+  },
+  {
+   "title": "구글도 AI에이전트 본격화…'제미나이 에이전트'·'미니' 출시 - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzQmZEVlRpRGNUaVRNUjhzQ2FiLVpBUXFaaUFobERGMXBrMDhDT1lGUlcyd3piT1ZvR2R3amlKdmRFT3hEbVJMTVFMRzhjOFdIVGQxTVJrVVJZRDjSAWBBVV95cUxOOVYxQlBGUkZhVUNtWXVBQXo1cUJiaWJIaFJadnR5cVZaeHBfYTZiNVlPNnVUMkV2X3ZXcmpHSGZVTlZSYU5UYkRKTC1EbEtrdjRWc0ZfNFJTTnhLYThJUTU?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-10T03:43+09:00"
+  },
+  {
+   "title": "구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218273",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-10T20:02+09:00"
+  },
+  {
+   "title": "Google Begins Free Gemini Agent Rollout in Four Countries - Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWmRweDZRcHpybldMVk9OYmY0WnJRMlZSR3Ywb2hLZzJ6Q2FCZzByamdhU1RvS251NmxzTlpUeDZpODh6M2haX0NaOEowLVlXcU5oR3M0QlB3WE1DeWVEaFpGMjRzb0hvbHJZUEFmQWRwTk9VZFpnUDlIM2RTSWhwYV9ha0gzdw?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T02:37+09:00"
+  },
+  {
+   "title": "Google Gemini Agent & Minis: AI Coworkers With Their Own IDs",
+   "url": "https://aimagazine.com/ai-assistants/articles/google-gemini-agent-minis-ai-coworkers-own-ids",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T15:05+09:00"
+  },
+  {
+   "title": "Google Launches Free Gemini Agent With One Continuous Chat, Calls and Checkout",
+   "url": "https://www.talkandroid.com/540541-google-gemini-agent-tab-free-rollout/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T01:00+09:00"
+  },
+  {
+   "title": "Google Gemini Agent & Minis: AI Coworkers With Their Own IDs - AI Magazine",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON3RoNDJtZHBiekkzYnhZemZrQWEzNjhKelF5SnNnWkdETWpoVGZzaG90REFpQm9vQUI1TmVHZElPVXRYWUlTdnlrdEpMdUUtUnlRMVFjLV9vNUNudk1DcHFFa3ZEdTMtQV9DbVAxekhGd1kyOGgyc1ZseTFoaklPTmRtV204RWlfY2pxV0hCaW5sZWNBd3Mw?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T23:05+09:00"
+  },
+  {
+   "title": "구글, `제미나이 에이전트` 한국 등 4개국 출시…대신 예매·결제·전화까지 무료로 - 디지털데일리",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ILThLRFR6MURPNklUQTllUkVoVllWb0FNSkM2SE82MHVVS3M3dHVYUm95TF9YeUpqTmlCM0dDYUhVRWN2Q3hMSzZoRHgyVzhyRXo1aVZ1VUNWZkowVU96Ql9ONTM?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T06:26+09:00"
+  },
+  {
+   "title": "Google’s New Gemini Agent Is Free in the US, Canada and More",
+   "url": "https://www.androidpure.com/gemini-agent-free-us/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T01:00+09:00"
+  },
+  {
+   "title": "Google Gemini Agent Launches in Four Countries to Challenge Muse and Instinct",
+   "url": "https://www.androguider.com/2026/12/google-gemini-agent-launches-in-four.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T00:49+09:00"
+  },
+  {
+   "title": "네이버, 이르면 16일 AI 에이전트 ‘버드’ 띄운다…검색 38.8%로 밀리자 승부수 - 위키트리",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sX1dfQ3JmVVNtUVYwZ1JsQzhEREZHQUI4ZmVRWkxQSFdKd3hJRkZhdDhpU0s1TUJkVFpYNENCU21nWHJhZTRqRVBlWHhZUGdISnpCMlRB?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T15:02+09:00"
+  },
+  {
+   "title": "Sundar Pichai confirms new Gemini agent rollout is underway",
+   "url": "https://tradersunion.com/news/billionaires/show/4701709-gemini-agent-global-rollout/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T20:54+09:00"
+  },
+  {
+   "title": "오픈AI·구글, 말 한마디로 PC 조작·결제까지… ‘AI 에이전트’ 대전 - 조선일보",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRjdxYnJFVUxNTnVpRkRWOUVJaENUbUdST3pfQVdrXzVGTVFxbkRMU1FQQ0RETHFmb2RFYnpWOTlQeDVZWkNIU1d4aURpdGd0RXlwaGV0OWJ1aWtvSjFfZHowakNhRXpST3gzRFlfVm1lOWF6eThjb3ZjczNPOG1xSlFWaw?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T04:05+09:00"
+  },
+  {
+   "title": "네이버, 이르면 다음주 AI 에이전트 '버드' 출시",
+   "url": "https://biz.chosun.com/it-science/ict/2026/12/11/RSY5X4O7GNFUREHKNFKPZ5D7DU/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-11T18:36+09:00"
+  },
+  {
+   "title": "전 국민 무료 AI 시대 개막…국내외 AI 비서 6종 써보니",
+   "url": "https://www.etnews.com/20261215000264",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T14:24+09:00"
+  },
+  {
+   "title": "Google's New Gemini Agent Launches in 4 Countries, Not Japan; New Gemini Live Features Do Reach Japan",
+   "url": "https://xenospectrum.com/en/gemini-agent-japan-not-included-live/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T00:24+09:00"
+  },
+  {
+   "title": "[특징주] '모두의AI' 참여사 주가 혼조 마감…AI에이전트주↑(종합)",
+   "url": "https://www.yna.co.kr/view/AKR20261215049351008",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T02:51+09:00"
+  },
+  {
+   "title": "무료 '모두의 AI' 써보니…에이전트 아닌 '구형 챗봇' - 경제타임스",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NSU1BZkNkVTMwMnNoUFh6eTZITFJHUktaZFNZQ1lpUl8zN0dYRlpZRmpkZUpYZ21UV3JCSnNPS2VseTZCbDRoNG5FWThVbVZOM19Z?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T14:11+09:00"
+  },
+  {
+   "title": "“모두의AI, 안정·안전 최우선”…대국민 AI에이전트 시대 개막 [종합] - 디지털데일리",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VWlJIMTNRRHktRHFFbUZqQXVRcFAyM1VEYXRDVnEwVUU5X01sNTdMay16N2JGQzdWTHZWQ1pCb0VDeU1LUUcyME93RE02UDYzNG5XWmszYUlpd2hlY0FIUDRsUUc?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T06:28+09:00"
+  },
+  {
+   "title": "Meet the new Gemini agent",
+   "url": "https://gemini.google/overview/agent/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15"
+  },
+  {
+   "title": "'AI 비서' 경쟁 가열…빅테크 상륙 속 네이버 '버드' 내일 출시 - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nTl8tNUVPVzlUSnktVG45YlFQVWxDcV9zMXp0NUdNOEVnWDh3NjE0Tkhlc0dTWHQwWk91aXVJT0NuU2ExN1UxNWN6UXY0d2lmanFRT1BwekIwMUHSAWBBVV95cUxOei1vMWlDLUpuWDh0X01HVnhCMU5HVXotaHE1b3psU3U2RXItelo1T2FrRV9Pekk4XzZib3JjdkRWZkFfSlVuVnZXN1lVOERoVHlwQjNqYUlVUXU5R2VGTVQ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T17:21+09:00"
+  },
+  {
+   "title": "'AI 비서' 경쟁 가열…빅테크 상륙 속 네이버 '버드' 내일 출시",
+   "url": "https://www.yna.co.kr/view/AKR20261215161700017",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T04:21+09:00"
+  },
+  {
+   "title": "네이버 AI 에이전트 '버드' 16일 출격…앱 심사 마치고 출시 채비",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04421446645678848",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T06:49+09:00"
+  },
+  {
+   "title": "'AI 비서' 경쟁 가열…네이버 '버드' 내일 출시 - 전파신문",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FQlFULWVtVDdlNzRmeXpYV2J2MGF0dnhYXzZMa0hreXV1cUdmZVNkVTFTNm52cEZ1SzNSVG1Vd0xQb2swZTRyWVNHNjBNSDhscHpUSWVKZ1ktZ3FESDZVMk5UeWUxemJtTmc?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T17:24+09:00"
+  },
+  {
+   "title": "한국서 먹히면 세계서 통한다...AI 에이전트 총집결 격전 - 포쓰저널",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OTm1hZFkybG85NW1mRFFaQXpyRTVHMW9KeFU3SUYzUzFiNUlqMXRGUlVYdHJNVE5ZaWxjaUtrUWtyUmpMaURFOGFZTkJsRGNPTzlhbDlMQWVwVkRKVjlZZEp0cWs?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T22:24+09:00"
+  },
+  {
+   "title": "[단독]카카오페이, 메타 AI 에이전트 '뮤즈'에 결제 연동",
+   "url": "https://www.etnews.com/20261215000399",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T16:46+09:00"
+  },
+  {
+   "title": "카카오 플레이MCP 서버 500개 돌파…AI 에이전트 생태계 확장 채비",
+   "url": "https://www.etnews.com/20261215000269",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T16:26+09:00"
+  },
+  {
+   "title": "Google rolls out new Gemini AI agent in four countries to rival Meta and OpenAI - UkrMedia News",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1MHNrUF9ZS2tqRHVfXzVZaFZINjgyeVZQSGVhdWZ3MWpsWldPcHJFVXFIdkd0eWFjTXp1OTZHcXhEZ21nVXQ0bEdhNDVzamVLTnJDNjQwSk94YXNQLXVCV0NYUll5NW5PXzhlcm5BdVd2NThaVUZwR3h3?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T05:11+09:00"
+  },
+  {
+   "title": "검색부터 예약·구매까지…네이버, AI에이전트 '버드' 공식 출시 - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03N21qSjdUNjZhV1ZfOHZ0RGF1NUdTNUo1NmFNS1VjbVJPeXJlaEZXUlJQNnd1SFVBZHUzMEZPMDkzOXdpVGRnbFNvMFRvRWRlRnNhdElOOEdEbnPSAWBBVV95cUxPRFdNRlVlWnhwcDV0NlJRVEpza1FfX3VCaVZ1WGQyVnVKWVU0ODc0QWxjdF9vX2tOVzlwSGtTN2U2YVQ4bk1rT0lrWl91S3lIMGdzRTNIbmxXSFFld2k1WU4?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T08:50+09:00"
+  },
+  {
+   "title": "네이버, AI 에이전트 ‘버드’ 출시...피클·뮤즈에 도전장 - 조선일보",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbFg5N1VXSndTRERPYVlFSnVUM2VPeEEtTnhzUmZhNVJxRVlPcU5DMXBRUFl0MjF0RFhXaWZRa1BQVnhRSEhDS1RPTkJwanc2eHNIN3M2LUhRWVA4ako2eFFYM2ZVbHZENnBwMGZMdk9VaDlabS1nU0ZJOU9CSmtONkRjOA?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T09:28+09:00"
+  },
+  {
+   "title": "네이버, AI 에이전트 '버드' 앱 출시…강점은 '네이버 생태계' - 머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HSWNEa1ZmSDg3SWszemNfaWJwLVRna1lKUDRyMnV5MXhMekdiQnhOVThDd2hjeWdqUXhoTXk5bU5PZWZIdUxyRFFLaXctbXYzLTVGSkZwVWJvM2liNlVFWXUwbkdvSXfSAWxBVV95cUxQTEczRXdDVll6V2xyaXRvTEhOMGp3SHBVcDBTOUpIU0VLSXRSSEVlbnh5RE9YVVFUY0syNE9fRTFPSUZwTDhfMkRDdHR4WXJvMlFqc0VnQlRVYUJoUlBsYzVuOHBKUkdIbmM2WjM?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T09:11+09:00"
+  },
+  {
+   "title": "네이버, '모두의AI'에 맞불…검색·쇼핑·예약 '버드' 출시 - 디일렉",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14bzVQd0p0Z3B3ZjB2dE1YakhGQ09wQ2p3SGlaWVl4ZlNWT2VDVjVvY2FvYnZuZlU2NG1Bb0pIbk92cGNxcXZETWNwRVJoOXNfZE5FRHA3WDVYbkdIME53VDlnazItQQ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T11:18+09:00"
+  },
+  {
+   "title": "'모두의 AI' 이어 네이버 '버드' 출시… 국내외 'AI비서' 총출동 - KBC광주방송",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DSmdIZGtPbndNMVJ3bXZzN3hGSDE2dzR3V1VUMWRiNklUNFROclVNYnh4S3kwSF9pNk52RTdDdUR4eG02cHBrRG9aQmZxVVB1QjZKdlZuNk5tSS1iRHRwRA?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T11:05+09:00"
+  },
+  {
+   "title": "네이버 AI 에이전트 '버드' 베일 벗었다…친구와 약속 잡고 식당 예약까지",
+   "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4/%EB%84%A4%EC%9D%B4%EB%B2%84-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EB%B2%84%EB%93%9C-%EB%B2%A0%EC%9D%BC-%EB%B2%97%EC%97%88%EB%8B%A4-%EC%B9%9C%EA%B5%AC%EC%99%80-%EC%95%BD%EC%86%8D-%EC%9E%A1%EA%B3%A0-%EC%8B%9D%EB%8B%B9-%EC%98%88%EC%95%BD%EA%B9%8C%EC%A7%80/ar-AA2jCRjP",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T00:49+09:00"
+  },
+  {
+   "title": "내 취향 기억해 예약까지…네이버 AI 비서 '버드' 출격",
+   "url": "https://www.fnnews.com/news/202612160838339314",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T19:55+09:00"
+  },
+  {
+   "title": "피클·뮤즈·모두의AI 이어 네이버도 '버드'로 참전...AI 에이전트 시장 경쟁 본격화 - 생생비즈플러스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NeEtYdTVmNGVhVHRoTmVYLUJLTm93SE9nZ0tjMmZzclBFNzNlVTZMTDliaWJVdV9pdGZYU2N6dUtQZDQ3cDItdXA0MDctY24yaHNsY2JUU1BMLTlDRDByM1Bob3hUYjRGdllCZg?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T14:22+09:00"
+  },
+  {
+   "title": "네이버, AI 에이전트 '버드' 출시... 피클·뮤즈에 도전장",
+   "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EB%84%A4%EC%9D%B4%EB%B2%84-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EB%B2%84%EB%93%9C-%EC%B6%9C%EC%8B%9C-%ED%94%BC%ED%81%B4-%EB%AE%A4%EC%A6%88%EC%97%90-%EB%8F%84%EC%A0%84%EC%9E%A5/ar-AA2jDDhy",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T01:28+09:00"
+  },
+  {
+   "title": "[체험기] 네이버 생태계 총동원한 AI 비서 ‘버드’… 예약·쇼핑은 척척, 항공권 검색 오래 걸리고 비싼 상품 추천",
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%B2%B4%ED%97%98%EA%B8%B0-%EB%84%A4%EC%9D%B4%EB%B2%84-%EC%83%9D%ED%83%9C%EA%B3%84-%EC%B4%9D%EB%8F%99%EC%9B%90%ED%95%9C-ai-%EB%B9%84%EC%84%9C-%EB%B2%84%EB%93%9C-%EC%98%88%EC%95%BD-%EC%87%BC%ED%95%91%EC%9D%80-%EC%B2%99%EC%B2%99-%ED%95%AD%EA%B3%B5%EA%B6%8C-%EA%B2%80%EC%83%89-%EC%98%A4%EB%9E%98-%EA%B1%B8%EB%A6%AC%EA%B3%A0-%EB%B9%84%EC%8B%BC-%EC%83%81%ED%92%88-%EC%B6%94%EC%B2%9C/ar-AA2jEd7K",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T09:25+09:00"
+  },
+  {
+   "title": "Google Gemini Agent rollout begins in 4 countries, can manage emails, calendars and everyday tasks - Industry Odisha",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdVY3ekVOTlotQWY5alc5V3FuVENOdExibXA0cnN0WUZ3d3NJbTlCLXE0eWw0WTVYSXl4V1Z5cVMtbHhUblJic25PZ1hGblBwNkRRZURORk9ZR0xQUHAwOU9rWnp0YnFzWG80SW9PQzE5Wkp4WEpMMDAzUGZtZzhqclZBYlZMbkRhaHhXclFKd29ha1h1S0dDaGpzaUxxR2s4VkV1REpSc3VJN19WMUxUa0s1YU8ycWVfQkdtbmdLWE04NGtadVRJb3dld2U?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T17:00+09:00"
+  },
+  {
+   "title": "쏟아지는 AI 에이전트 평가 엇갈려…AI 에이전트 ‘버드’ 출시 - 부산일보",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLM3Q4TkJmNm12ZHNBOHg2ZWZBcUZPZHdncmJUbHVhZ2NuS3d4ZFc3QzNpN0h5NEZJbzRqemlPM04xVG5lUkFIakQyYjJoWWxRdGFFU2s1S2l6YzRZWWFOcHo2UFJaWXVGeG4xVjRsVlQwcWZS?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T14:37+09:00"
+  },
+  {
+   "title": "메타, AI 에이전트 ‘뮤즈’에 카카오페이 결제 연동 - Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHJXdElIYWxRU3hwaVRJWWM0c3JhckZLazNXYlhVZUpVeW5VcERJeERIS3pGRzhJMGdVbTU4aHExcjNEZ0xISG5ZX3liTEVMT1psWkhSNnRwbmlBRld4WGlOSDAybmxaamxGZVVmbUNqXzJhTFZ3V08weFBuZ1RjRTBR0gGWAUFVX3lxTFBvYW5wOGRmY2tZbXRSZHhLaUY5NE1wQlVBMXVyVWdoZ0ZfRmg4TVRwZ25WMjRRdng2Y2JCNUJsa1FqdWRicWxDVjR2eTVpcXRzNFdTUFRHc3BwYWNXYXl2N0g3RUMwUEV4TGEwbGdQdkhhNkd2bWN5d0gtYW1EaUlXcDAzWWxDcDAzdUZnNExJckFsQ2NPdw?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T10:32+09:00"
+  },
+  {
+   "title": "메타, AI 에이전트 '뮤즈'에 카카오페이 결제 연동…결제 편의 높인다 - 머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40YnVFdWxKdXVYbExqYWhjQ0hrY05HYWswSDNDaWgySW1QOUtrTWFnMldkdHd3UVBIREN2UHMxX2hGbWZFVEZna3FZc3YzWkhhZDBPOVZCSEZXTy11anF0ZUdPRFdFTDDSAWxBVV95cUxPWmhEU1ZaRTZlb25qaGlSRU5BZWNmNS1kMnp2YWJwSk1Ob1laM0JBVXFPbVBzWl9fOVczVW5TeVlOM2tDOXYxemJOdzF2bF9UTEVONldoZ2pndHhTM3RwSG94WHY2RzVmRHhTVXQ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T09:47+09:00"
+  },
+  {
+   "title": "검색시장 지켜낸 네이버, AI에이전트서도 ‘토종 우위’ 이어갈까",
+   "url": "https://www.msn.com/ko-kr/news/other/%EA%B2%80%EC%83%89%EC%8B%9C%EC%9E%A5-%EC%A7%80%EC%BC%9C%EB%82%B8-%EB%84%A4%EC%9D%B4%EB%B2%84-ai%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%84%9C%EB%8F%84-%ED%86%A0%EC%A2%85-%EC%9A%B0%EC%9C%84-%EC%9D%B4%EC%96%B4%EA%B0%88%EA%B9%8C/ar-AA2jFTxu",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T09:53+09:00"
+  },
+  {
+   "title": "네이버 AI에이전트 ‘버드’ 띄웠다",
+   "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%B8%EA%B3%B5-%EC%A7%80%EB%8A%A5/%EB%84%A4%EC%9D%B4%EB%B2%84-ai%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EB%B2%84%EB%93%9C-%EB%9D%84%EC%9B%A0%EB%8B%A4/ar-AA2jGhRn",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T12:35+09:00"
+  },
+  {
+   "title": "관심 너무 쏠렸나…네이버 ‘버드’ 출시 첫날 한때 답변 지연",
+   "url": "https://www.kukinews.com/article/view/kuk202612160069",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T11:55+09:00"
+  },
+  {
+   "title": "[네이버 버드] AI는 나를 얼마나 알고 있을까",
+   "url": "https://www.bloter.net/news/articleView.html?idxno=681837",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-18T09:38+09:00"
+  },
+  {
+   "title": "[단독] 네이버 버드, 'AI 진짜 리뷰' 도입한다…피클과 차별화 [정지은의 테크킥]",
+   "url": "https://www.msn.com/ko-kr/news/other/%EB%8B%A8%EB%8F%85-%EB%84%A4%EC%9D%B4%EB%B2%84-%EB%B2%84%EB%93%9C-ai-%EC%A7%84%EC%A7%9C-%EB%A6%AC%EB%B7%B0-%EB%8F%84%EC%9E%85%ED%95%9C%EB%8B%A4-%ED%94%BC%ED%81%B4%EA%B3%BC-%EC%B0%A8%EB%B3%84%ED%99%94-%EC%A0%95%EC%A7%80%EC%9D%80%EC%9D%98-%ED%85%8C%ED%81%AC%ED%82%A5/ar-AA2jQo7z",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-18T17:00+09:00"
+  },
+  {
+   "title": "Gemini agent is widely rolling out in 4 countries for free",
+   "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T00:23+09:00"
+  },
+  {
+   "title": "Gemini Helium 구글 공식 발표 확인 (직전 회차 \"공식 글 못 찾음\" 후속)",
+   "url": "https://www.google.com/url?q=https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/&source=gmail&ust=1797810499047000&sa=E",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Google introduces the new proactive Gemini agent",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-14"
+  }
+ ],
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "새 Gemini 에이전트의 한국 포함 4개국 무료 배포와 연속 대화 지원은 공식 발표와 언론으로 확인. '큰 진전' 표현은 구글 자체 서사임.",
+  "at": "2026-12-19T04:18+09:00"
+ },
+ "say": {
+  "ok": [],
+  "not_yet": [
+   "뮤즈-카카오페이 연동의 공식 발표 본문과 실제 적용 시점은 아직 확인되지 않았다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "버드의 개인정보 관리와 구매 경험 기반 리뷰 계획이 보도돼 국내 에이전트 경쟁의 신뢰·쇼핑 기능이 구체화됐다.",
+  "scenarios": [],
+  "watch_points": [
+   "버드 초기 이용자 반응과 오류 여부",
+   "뮤즈·카카오페이 연동 공식 발표와 적용 시점",
+   "카카오 카나나 스페이스 공개 일정",
+   "구글 에이전트 추가 국가 확대 공지"
+  ],
+  "next_check": [
+   {
+    "date": "2026-12-20T09:00+09:00",
+    "what": "버드 개인정보 관리 기능과 리뷰 계획의 추가 확인"
+   },
+   {
+    "date": "2027-01-15T00:00+09:00",
+    "what": "카나나 스페이스 공개와 구글 에이전트 국가 확대 공지"
+   }
+  ]
+ },
+ "affects": [
+  "일반 이용자",
+  "기업 의사결정자",
+  "투자자"
+ ],
+ "origin_account": "GeminiApp",
+ "related_insight": [
+  {
+   "url": "https://insight.pheanor.com/blogs/2026-12-15-gemini-agent-rollout.html",
+   "title": "구글 무료 Gemini agent, 결제·예약 전 사람 확인을 기본으로 두다",
+   "report_date": null
+  }
+ ],
+ "insight_links": [
+  {
+   "title": "구글 무료 Gemini agent, 결제·예약 전 사람 확인을 기본으로 두다",
+   "url": "https://ai.pheanor.com/insight/blogs/2026-12-15-gemini-agent-rollout.html",
+   "reason": "같은 출처 / 겹친 낱말: gemini, 구글 / 날짜 근접"
+  }
+ ]
+}

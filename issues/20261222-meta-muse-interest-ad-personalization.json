@@ -1,0 +1,170 @@
+{
+ "id": "20261222-meta-muse-interest-ad-personalization",
+ "title": "Meta, Muse 관심사 정보의 광고 활용 계획 발표",
+ "domain": "ai",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-22T07:03+09:00",
+ "updated_at": "2026-12-22T08:01+09:00",
+ "last_new_info_at": "2026-12-22T07:03+09:00",
+ "next_check_at": "2026-12-22T08:03+09:00",
+ "conclusion": "ITmedia는 메타가 광고와 분리해 온 뮤즈 대화에서 관심사를 뽑아 광고에 활용할 계획이며, 기능을 꺼도 이미 공유한 정보는 계속 쓰일 수 있다고 보도했다.",
+ "cautions": [
+  "메타의 설명을 인용한 보도에 따르면 공유 대상은 관심사 요약으로 한정되며, 대화 전문과 정치적 신념·성적 지향 등 민감정보는 공유 대상에서 제외된다. 기능을 켜기 전에 나눈 대화도 관심사 추출에 쓰일 수 있다.",
+  "설정에서 관심사 항목을 편집하거나 삭제하는 기능과 연결을 끊어 새 공유를 중단하는 기능이 각각 제공될 예정이다. 이미 공유된 정보에 삭제가 어디까지 적용되는지는 메타의 데이터 처리 안내가 필요하다.",
+  "3월 31일은 광고 적용이 가능한 가장 이른 날이다. 메타 제품 책임자는 공유 기능을 선택 사항으로 유지하겠다고 밝혔지만, 공유를 거부한 이용자의 기능·요금·이용 한도를 앞으로도 동일하게 유지하겠다고 확약하지는 않았다고 ITmedia는 전했다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "global"
+  ],
+  "note": "ITmedia에 따르면 메타는 뮤즈의 관심사 요약을 인스타그램과 페이스북 추천에 반영할 계획이다."
+ },
+ "claims": [
+  {
+   "text": "Meta는 Muse 대화에서 뽑은 관심사를 타 서비스와 공유해 광고를 개인화할 계획이다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": true,
+   "basis": "ITmedia와 더 맥 옵서버는 대화에서 뽑은 관심사 요약을 이르면 2027년 3월 31일부터 광고에 쓴다고 보도했다.",
+   "upgrade_condition": "메타가 관심사 공유 범위와 광고 일정을 담은 공지를 내면"
+  },
+  {
+   "text": "ITmedia에 따르면 기능을 꺼도 이미 추출된 정보는 Meta가 계속 이용할 수 있다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "ITmedia는 메타 책임자의 Axios 인터뷰를 인용해 연결 해제는 새 정보의 공유를 막는다고 전했다.",
+   "upgrade_condition": "메타가 연결 해제 후 정보의 보존·이용 기준을 공개하면"
+  },
+  {
+   "text": "일본 내 기능 제공 시기는 발표되지 않았다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "ITmedia는 뮤즈가 10월 23일 일본에 출시됐으며 새 기능의 일본 제공일은 발표에서 빠졌다고 전했다.",
+   "upgrade_condition": "메타의 일본 배포 일정이나 국가별 안내문이 나오면"
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "51ece2e422cf7213f1915363",
+   "sources": [
+    {
+     "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+     "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-20T23:24+09:00"
+    },
+    {
+     "title": "Meta’s Muse AI Will Share Your Data With Facebook and Instagram for Ads",
+     "url": "https://www.macobserver.com/news/metas-muse-ai-will-share-your-data-with-facebook-and-instagram-for-ads/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-21T15:12+09:00"
+    }
+   ],
+   "text": "ITmedia는 메타가 현지 12월 18일 뮤즈 관심사 공유와 향후 광고 활용 계획을 발표했다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-21T07:25:00+09:00",
+   "recorded_at": "2026-12-22T07:03:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-21",
+   "recorded_on": "2026-12-22",
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "69f4e7e463529798e1f301eb",
+   "sources": [
+    {
+     "title": "@itmedia_news 원문(X)",
+     "url": "https://x.com/itmedia_news/status/2134778415819714887",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-21T07:30+09:00"
+    }
+   ],
+   "text": "ITmedia는 Meta가 Muse 대화에서 추출한 관심사를 다른 서비스와 공유해 광고 개인화에 쓸 계획이라고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-21T07:30:00+09:00",
+   "recorded_at": "2026-12-22T07:03:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-21",
+   "recorded_on": "2026-12-22",
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@itmedia_news 원문(X)",
+   "url": "https://x.com/itmedia_news/status/2134778415819714887",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-21T07:30+09:00"
+  },
+  {
+   "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-20T23:24+09:00"
+  },
+  {
+   "title": "Meta’s Muse AI Will Share Your Data With Facebook and Instagram for Ads",
+   "url": "https://www.macobserver.com/news/metas-muse-ai-will-share-your-data-with-facebook-and-instagram-for-ads/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T15:12+09:00"
+  },
+  {
+   "title": "Meta Can Use Your Muse Conversations To Personalize Ads On Facebook And Instagram",
+   "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-19T11:24+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "ITmedia는 메타가 광고와 분리해 온 뮤즈 대화에서 관심사를 뽑아 광고에 활용할 계획이며, 기능을 꺼도 이미 공유한 정보는 계속 쓰일 수 있다고 보도했다.",
+  "at": "2026-12-22T07:46+09:00"
+ },
+ "say": {
+  "ok": [
+   "ITmedia와 더 맥 옵서버는 메타가 뮤즈 대화에서 추린 관심사 요약을 연결된 서비스의 개인화에 쓰고, 광고에는 이르면 2027년 3월 31일부터 활용할 계획이라고 보도했다.",
+   "두 매체에 따르면 기존 뮤즈 이용자는 기능을 직접 켜야 하며, 연결된 메타 프로필이 있는 신규 이용자에게는 기본으로 켜진다."
+  ],
+  "not_yet": [
+   "2027년 3월 31일에 광고 활용이 실제로 시작된다거나 일본에서도 같은 일정으로 제공된다고 단정할 수 없다.",
+   "기능을 끄거나 관심사 항목을 삭제하면 이미 공유된 정보까지 광고 시스템에서 삭제된다고 단정할 수 없다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "Engadget은 Meta의 발표와 Axios 인터뷰를 인용해 공유 방식과 광고 활용 시점을 전했다. 일본 계정의 배포 일정과 기존 요약의 삭제 기준은 제시하지 않았다.",
+  "scenarios": [],
+  "watch_points": [
+   "Meta의 국가별 배포 공지와 일본 계정의 관심사 설정 표시 여부",
+   "Muse 도움말에서 연결 해제와 개별 관심사 삭제가 이미 공유된 요약에 미치는 효과",
+   "2027년 3월 31일 전후 Meta 광고 안내에 적힌 적용일과 대상 계정"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "Meta의 국가별 배포 안내와 Muse 도움말에서 일본 출시일 및 공유 요약의 보존·삭제 기준을 확인한다."
+   },
+   {
+    "date": "2027-03-31T00:00+09:00",
+    "what": "Meta 광고 안내에서 Muse 관심사 요약의 광고 활용 시작일과 적용 지역을 확인한다."
+   }
+  ]
+ },
+ "affects": [
+  "일반 이용자"
+ ],
+ "origin_account": "itmedia_news"
+}

@@ -1,0 +1,245 @@
+{
+ "id": "20261215-gemini-4-carbon-arena-rumor",
+ "title": "Arena, 'gemini-4-carbon' 새 Gemini 체크포인트 테스트 소문",
+ "domain": "ai",
+ "status": "paused",
+ "first_seen_at": "2026-12-15T09:01+09:00",
+ "updated_at": "2026-12-20T15:47+09:00",
+ "last_new_info_at": "2026-12-19T12:20+09:00",
+ "next_check_at": "2026-12-31T00:00+09:00",
+ "conclusion": "아레나에서 'gemini-4-carbon-high' 체크포인트 테스트는 확인되지만, 이를 'Gemini 4 Carbon' 그 자체로 보거나 'Neon 후속'이라는 해석은 커뮤니티 추정에 불과하며 언론은 이를 소문의 Gemini 4 Helium(Flash-Lite급)으로 읽고 있다.",
+ "cautions": [
+  "원문은 'gemini-4-carbon'이라고 쓰지만 실제 관측된 체크포인트 이름은 'gemini-4-carbon-high'이며, Carbon은 10월 28일 이미 정식 공개된 모델이라 신규 모델과 혼동하기 쉽다",
+  "Neon 후속이라는 해석은 원문 작성자 추정일 뿐이며 언론은 Flash-Lite급 모델로 보고 있다",
+  ""
+ ],
+ "impact": {
+  "level": "low",
+  "scope": [
+   "industry"
+  ],
+  "note": "신규 Gemini 체크포인트 아레나 테스트 관련, 미확정 모델 라인업 소문 수준"
+ },
+ "claims": [
+  {
+   "text": "Arena에서 'gemini-4-carbon'이라는 이름의 새 Gemini 모델 체크포인트를 테스트 중이다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": true,
+   "basis": "테크 전문 매체가 아레나에서 테스트 중인 'gemini-4-carbon-high' 체크포인트와 관측 기록(테스터 게시물, 탐지 봇 알림)을 보도했고 여러 테스터의 X 게시물과 교차 확인된다. 다만 구글은 이름과 라인업 위치를 확인하지 않았다.",
+   "upgrade_condition": "구글이 공식적으로 체크포인트 또는 신모델 테스트를 확인하면 A"
+  },
+  {
+   "text": "작성자 피드백에 따르면 새 모델은 Gemini Neon보다 지식과 추론 능력이 뛰어나 Neon의 후속작으로 보인다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "Neon 후속이며 지식·추론이 더 뛰어나다는 해석은 원문 작성자 추정이다.",
+   "upgrade_condition": "독립된 언론 2곳 이상이 Neon 후속 해석을 교차 보도하거나 구글이 확인하면 상향"
+  },
+  {
+   "text": "이 모델은 최근 소문난 Krypton의 후속이 아니라는 견해가 제기됐다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "",
+   "upgrade_condition": "해당 견해의 출처가 확인되면 상향"
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-19T06:18+09:00",
+   "region": "x",
+   "main_view": "삭제",
+   "counter_view": "Grok의 게시물만으로 Arena 체크포인트의 실제 정체는 판별되지 않는다."
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "200bba721ba0fe2096ade30a",
+   "sources": [
+    {
+     "title": "Early Outputs: Google is testing Gemini 4 Helium on Arena",
+     "url": "https://www.testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-01T21:47+09:00"
+    }
+   ],
+   "text": "아레나 익명 테스트에서 'gemini-4-carbon-high' 체크포인트가 관측됐고, 전문 매체는 이를 소문의 Gemini 4 Helium(Flash-Lite급) 테스트로 보도했다. 구글은 공식 확인하지 않았다.",
+   "occurred_at": "2026-11-24",
+   "reported_at": "2026-12-01T21:47:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-11-24",
+   "reported_on": "2026-12-01",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "9da4523c2df7a78296cd677a",
+   "sources": [
+    {
+     "title": "@piazzzzzz 원문(X)",
+     "url": "https://x.com/piazzzzzz/status/2132342801748853193",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-14T14:11+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(@piazzzzzz): 아레나에 'gemini-4-carbon' 이름의 새 Gemini 체크포인트가 테스트 중이며, 작성자 피드백에 따르면 Neon보다 지식과 추론이 뛰어난 Neon 후속작일 수 있다는 소문.",
+   "occurred_at": null,
+   "reported_at": "2026-12-14T14:11:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@piazzzzzz 원문(X)",
+   "url": "https://x.com/piazzzzzz/status/2132342801748853193",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-14T14:11+09:00"
+  },
+  {
+   "title": "Early Outputs: Google is testing Gemini 4 Helium on Arena",
+   "url": "https://www.testingcatalog.com/early-outputs-google-is-testing-gemini-4-helium-on-arena/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-01T21:47+09:00"
+  },
+  {
+   "title": "Google announces Gemini 4 Carbon, its new frontier AI model",
+   "url": "https://mashable.com/tech/google-gemini-4-carbon-frontier-announcement",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-10-28T21:30+09:00"
+  },
+  {
+   "title": "刚刚，谷歌Gemini 4再发新款，对标超越GPT-6.2 Sol！世界模型Genie 4也已开放",
+   "url": "https://news.qq.com/rain/a/20261119A05OHU00",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-19T11:24+09:00"
+  },
+  {
+   "title": "\"Gemini 4 Krypton, 올해엔 안 나온다\" — 12월은 Neon의 3D 업그레이드가 먼저라는 전언",
+   "url": "https://x.com/aGim_asf/status/2132479753688850927",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Google Gemini 4 Carbon is now publicly available — and it undercuts Claude Fable 5.2 and Opus 5.5 on API price",
+   "url": "https://venturebeat.com/technology/google-gemini-4-carbon-is-now-publicly-available-and-it-undercuts-claude-fable-5-2-and-opus-5-5-on-api-price",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-10T17:06+09:00"
+  },
+  {
+   "title": "Gemini 4 Carbon and Argon API Prices Double as Discounts End",
+   "url": "https://www.techrepublic.com/article/news-gemini-4-carbon-argon-api-prices/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-09T12:53+09:00"
+  },
+  {
+   "title": "Gemini 4 Pro Stealth-Tested on Arena.ai: 10-Minute Inference, 10M Context, and Unbelievable Visual Outputs",
+   "url": "https://nokiapoweruser.com/gemini-4-pro-arena-ai-test-specs-leaks/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-09-17T05:08+09:00"
+  },
+  {
+   "title": "Google announces Gemini 4 Carbon, its latest frontier AI model that you can’t use",
+   "url": "https://arstechnica.com/ai/2026/10/google-announces-gemini-4-carbon-its-latest-frontier-ai-model-that-you-cant-use/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-10-28T13:46+09:00"
+  },
+  {
+   "title": "A Second-Order Bitter Lesson, Gemini 4 Neon, and the Inklings of RSI",
+   "url": "https://divagr.com/blog/on-a-second-order-bitter-lesson-gemini-4-neon-and-the-inklings-of-rsi",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Another new Gemini 4 Carbon Checkpoint in Arena Actual Carbon ...",
+   "url": "https://x.com/LuminaBench/status/2132275203418009879",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Pranav Reddy on X: \"New Gemini 4 checkpoint appeared in Arena ...",
+   "url": "https://x.com/AI_Screening/status/2132822450958438649",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "'Gemini 4 Helium' Antigravity 인사이더 빌드 'gemini-helium-medium' 목격·API 'Max thinking' 신설설 — 공식 미등재, X에서 'gemini-4-neon-a' 회색 테스트 관측도",
+   "url": "https://x.com/grok/status/2133714749477044380",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Google DeepMind는 12월 18일 대량 실무 처리에 맞춘 고속 모델 Gemini Helium을 전 세계에 출시했습니다. 기존 Gemini 4 Hydrogen의 후속 모델입니다. Google은 Helium이 실시간 코딩 비용을 최대 30% 줄",
+   "url": "https://artificialanalysis.ai/articles/gemini-helium",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "아레나에서 'gemini-4-carbon-high' 체크포인트 테스트는 확인되지만, 이를 'Gemini 4 Carbon' 그 자체로 보거나 'Neon 후속'이라는 해석은 커뮤니티 추정에 불과하며 언론은 이를 소문의 Gemini 4 Helium(Flash-Lite급)으로 읽고 있다.",
+  "at": "2026-12-19T06:18+09:00"
+ },
+ "say": {
+  "ok": [],
+  "not_yet": [
+   "Neon 후속, Krypton 또는 Helium이라는 정체와 성능 우위는 확인되지 않았다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "low",
+  "rationale": "Carbon 체크포인트 관측은 이어졌지만 Krypton·Helium 여부와 Neon 대비 성능은 추정에 머문다.",
+  "scenarios": [
+   {
+    "name": "정체 공식 발표",
+    "condition": "구글이 Arena 테스트 모델의 정체를 발표하면 소문이 공식으로 바뀐다.",
+    "impact": "체크포인트 관측은 보강되지만 공식 정체 확인 전까지 라인업 판단은 제한된다.",
+    "probability": null
+   }
+  ],
+  "watch_points": [
+   "Arena 체크포인트 기록과 응답 특성",
+   "Google의 Helium·Krypton 발표",
+   "Neon과의 비교 근거"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "Arena 기록과 Google의 공식 모델 발표"
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "연구자"
+ ],
+ "resolution": {
+  "outcome": "부분 적중",
+  "at": "2026-12-15T13:46+09:00",
+  "note": "모델 실재 예측은 적중했으나 Neon 후속 해석은 공식 발표로 빗나갔다."
+ },
+ "origin_account": "piazzzzzz"
+}

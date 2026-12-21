@@ -1,0 +1,1134 @@
+{
+ "id": "20261215-openai-skydive-chatgpt-desktop-agent",
+ "title": "ChatGPT macOS 데스크톱에 조작 에이전트 'Skydive' 출시",
+ "domain": "ai",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-15T06:25+09:00",
+ "updated_at": "2026-12-22T03:18+09:00",
+ "last_new_info_at": "2026-12-22T00:06+09:00",
+ "next_check_at": "2026-12-22T09:00+09:00",
+ "conclusion": "중복 항목으로 삭제",
+ "cautions": [
+  "출시 후 경과 시간이 원문은 '반나절', 매체 보도는 '24시간 이내'로 표기가 달라 정확한 시간은 불명확하다",
+  "중국어 매체는 Skydive 속도를 26배, 월 100달러, 주 5시간 제한 등으로 표기해 공식 블로그의 10배 표기와 차이가 있다",
+  "'AI로 경쟁 제품을 반나절 만에 복제하는 시대'라는 문구는 해석·논평이며 Freefall은 Skydive를 역공학해 만든 것으로 완전한 기능 복제는 확인되지 않았다"
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "industry",
+   "global"
+  ],
+  "note": "AI 데스크톱 에이전트 생태계 전반에 영향. OpenAI와 오픈소스 커뮤니티 관련."
+ },
+ "claims": [
+  {
+   "text": "OpenAI가 ChatGPT macOS 앱에 컴퓨터 조작 기능 Skydive를 공개했다",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "OpenAI 공식 블로그가 macOS용 ChatGPT 데스크톱 앱의 Skydive 기능을 공개했다",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "EEA·영국·스위스 외 Pro와 전 지역 Business Premium 사용자에게 배포된다",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "OpenAI 공식 블로그에 해당 사용자 대상 당일 배포가 명시됐다.",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "OpenAI가 말로 화면을 10배 빠르게 조작하는 'Skydive'를 macOS와 ChatGPT Pro 이상 구독자 대상으로 출시했다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "OpenAI 공식 블로그가 말로 화면을 조작하며 기존 컴퓨터 사용 대비 10배 이상 빠르다고 밝혔다",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "Skydive 출시 몇 시간 만에 MIT 라이선스 무료 오픈소스 대안 Freefall과 OpenSky가 깃허브에 올라왔다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "Cybernews와 36Kr 등 서로 다른 매체가 Skydive 출시 직후 Freefall·OpenSky 오픈소스 프로젝트 등장을 보도했다",
+   "upgrade_condition": "깃허브 저장소 원문이 직접 확인되면 A"
+  },
+  {
+   "text": "Freefall은 macOS용이며 Claude, Gemini, 로컬 모델 등 원하는 모델로 교체해 쓸 수 있다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "매체 보도에서 Freefall이 ChatGPT 구독 재사용과 Ollama 로컬 모델 연결 등 모델 교체 지원으로 소개됐다",
+   "upgrade_condition": "Freefall 저장소 문서는 모델 교체 지원 내용을 담는다."
+  },
+  {
+   "text": "OpenSky는 Windows와 Linux를 지원하며 Ollama 로컬 모델, OpenRouter, API 키 연결로 음성·텍스트 데스크톱 제어가 가능하다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "매체 보도에서 OpenSky가 Mac·Windows·Linux 지원과 음성 명령 처리 방식을 소개했다.",
+   "upgrade_condition": "OpenSky 저장소에서 플랫폼·연결 방식이 직접 확인되면 A"
+  },
+  {
+   "text": "AI 에이전트로 경쟁 제품을 반나절 만에 오픈소스로 복제하는 시대가 되었고, 이 속도가 가장 놀라운 점이다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "시대 진단에 대한 논평으로 검증 대상 사실이 아니다.",
+   "upgrade_condition": "사실 주장이 아니므로 등급 상향 대상 아님"
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-17T18:20+09:00",
+   "region": "kr",
+   "main_view": "GeekNews 이용자는 OpenSky의 화면 내 검색과 오프라인 사용을 소개했다.",
+   "counter_view": "실제 동작과 성능에 관한 자료의 범위는 제시되지 않았다."
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "a2585cdd5ee7b2befb0e2ecd",
+   "sources": [
+    {
+     "title": "Using Skydive on your Mac - OpenAI Help Center",
+     "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "OpenAI 도움말 센터가 Skydive의 macOS 26 이상 요건을 명시했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "4c00621f3c8324ea3d76b851",
+   "sources": [
+    {
+     "title": "How to use OpenAI Skydive on Mac and what it costs",
+     "url": "https://kingy.ai/blog/openai-skydive/",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": "2026-12-14T20:37+09:00"
+    }
+   ],
+   "text": "라이브스트림에서 Plus·Business Standard 대상 Skydive 무료 체험 프로모션이 언급됐다",
+   "occurred_at": "2026-12-14",
+   "reported_at": "2026-12-14T20:37:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-14",
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "ca42d4f145610d9ad1ffad4b",
+   "sources": [
+    {
+     "title": "Meet Skydive",
+     "url": "https://openai.com/index/meet-skydive",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-15T03:00+09:00"
+    }
+   ],
+   "text": "중복 항목으로 삭제",
+   "occurred_at": "2026-12-14T03:00:00+09:00",
+   "reported_at": "2026-12-14T03:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-14",
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "2a2eaf731d89429d51dca6c4",
+   "sources": [
+    {
+     "title": "OpenAI on X: \"Skydive is rolling out today in the ChatGPT desktop...",
+     "url": "https://x.com/OpenAI/status/2132557299093017008",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "The Rundown AI는 Skydive 출시 소식을 전했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-14T03:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "2c6e7ea8e83768a2d9188d29",
+   "sources": [
+    {
+     "title": "Developer says he reverse-engineered OpenAI’s Skydive to build its open-source alternative - Cybernews",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VQkJGX2E2akZKWENpd0FqLVFubENiaE4yOVZ1VW01NDlQVjNmdkhJc2c3NWZ1VTYyaTRfUXNGaDNsczVxX3NrYmlNN2ozLTBfc0Z0dDJRTWFfLUl3R0pqRWhoQ0ZXWEJuWjdZ?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T23:44+09:00"
+    }
+   ],
+   "text": "Cybernews가 개발자가 Skydive를 역공학해 오픈소스 대체품을 만들었다고 보도했다",
+   "occurred_at": "2026-12-15",
+   "reported_at": "2026-12-15T23:44:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "e157343a1fe9efb63480ba5f",
+   "sources": [
+    {
+     "title": "OpenAI Skydive刚发就被逆向，GitHub光速6.3k星",
+     "url": "https://www.36kr.com/p/4114212328785665",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T05:55+09:00"
+    }
+   ],
+   "text": "36Kr이 Skydive 역공학 프로젝트가 깃허브에서 6.3k 스타를 기록했다고 보도했다",
+   "occurred_at": "2026-12-15",
+   "reported_at": "2026-12-16T05:55:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "3dd867eb09d811528efff0cc",
+   "sources": [
+    {
+     "title": "OpenAI Skydive Skips 3 Regions Despite 10x Speed Claim - shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT1A2NjZDOWJUUXIybklybkhIS0hkNTdRY3N0WTBERTR1T2dxQ043eEN6NlQzR254OVpYR2xmTTRRV1hWZUttdU1hR1ZBMlBMOUloa0I2QlAyYWxfS3ktYWFmOUs2ek1hb0NmS0RJTmhFa0hPSWxLWUMyUEVmRDBEaVQxSnBqbTNTeFpxelNSN1c?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T03:02+09:00"
+    }
+   ],
+   "text": "Hindustan Times는 Skydive 출시 소식을 전했다.",
+   "occurred_at": "2026-12-15T03:02:00+09:00",
+   "reported_at": "2026-12-15T03:02:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "1cfdf10858ecefeed25f3be2",
+   "sources": [
+    {
+     "title": "@OpenAI 원문(X)",
+     "url": "https://x.com/OpenAI/status/2132557293476823050",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-15T04:24+09:00"
+    }
+   ],
+   "text": "OpenAI가 ChatGPT macOS 앱에 Skydive를 공개하고 EEA·영국·스위스 외 Pro 사용자에게 배포를 시작했다",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T04:24:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "3b0ddf804d500759e20af6fb",
+   "sources": [
+    {
+     "title": "ChatGPT’s New Skydive Super-Fast Computer Use Feature Lets You Steer Apps by Voice - WinBuzzer",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSTdYOHBMUzRmeXJlaTVOcUdzT1VzSGJIMm56RWRqOE9YM1h2MlRCMnFxUEx2NXNmdE5HNkQ3UDQxeUhQMlFhSlNCQlY0MU41Y2ZXQ2R5amNsZkQ5Nm9yeHYwdmZLTFlfT2hhZURSS0wyVmxfczJCeFRKR0FCNGxTYW5KcjVSMjA?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T07:21+09:00"
+    }
+   ],
+   "text": "WinBuzzer는 음성 지시로 앱을 조작하는 Skydive 기능을 소개했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T07:21:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "29011fa508132c0bc1feb5df",
+   "sources": [
+    {
+     "title": "OpenAI's Skydive reverse-engineers itself to create a free, open-source alternative",
+     "url": "https://www.neowin.net/news/openais-skydive-reverse-engineers-itself-to-create-a-free-open-source-alternative/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T11:25+09:00"
+    }
+   ],
+   "text": "Neowin 역시 무료 오픈소스 대체품의 등장을 전했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T11:25:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "cc6a73869201bfb9c9a5e442",
+   "sources": [
+    {
+     "title": "OpenAI Skydive Controls a Mac by Voice, 10x Faster - shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcW5POWVrLUlKVTdtd0NCQnhqbVhEQjRVenh5Tk1MNC1hcjRUeUJzdFFLUDAxQU9VcEsxZEFtdmM2YTlocHFNcTYxZktqejR6dlBxM1RCUVAzSG9VRVlTRDVnNXg3QUZ0UUtDcWpMRTlZZ2FDN3RaQVE5aTNBVzIwRmkwLUpfVGNH?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T14:14+09:00"
+    }
+   ],
+   "text": "shattered.io가 음성으로 앱을 조작하는 방식과 10배 속도 향상을 소개했다",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T14:14:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "c44d0f842e4e577aeebd7a20",
+   "sources": [
+    {
+     "title": "OpenAI Skydive Brings 17x Faster Real-Time Screen Control To ChatGPT On MacOS + Video - Undercode Testing - Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ZaE9zREhTekRlQUtFMDN2aVFORVdZZmxiam0yYUJiekpEMFpPeWdvXzE4by1Rd3Q0VGJF?oc=5",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": "2026-12-15T15:55+09:00"
+    }
+   ],
+   "text": "Undercode Testing이 Skydive의 실시간 화면 조작 속도를 기존 대비 17배로 표기했다.",
+   "occurred_at": "2026-12-15T15:55:00+09:00",
+   "reported_at": "2026-12-15T15:55:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "f91a599b71ef2daaadc94a94",
+   "sources": [
+    {
+     "title": "Show HN: OpenDive – An open-source alternative to OpenAI's Skydive",
+     "url": "https://github.com/zicojiao/opendive",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-16T01:25+09:00"
+    }
+   ],
+   "text": "Freefall·OpenSky 외에 macOS용 오픈소스 대안 OpenDive가 깃허브에 공개되었다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T16:25:10+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "e7362ff7b2f23709836d1fcc",
+   "sources": [
+    {
+     "title": "Sam Altman Says OpenAI Just Released the Equivalent of Apple’s iPhone",
+     "url": "https://futurism.com/artificial-intelligence/sam-altman-openai-released-equivalent-iphone",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T16:57+09:00"
+    }
+   ],
+   "text": "샘 올트먼이 Skydive를 시장에 없는 아이폰급 출시라고 언급했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T16:57:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "cad8e4bc94752bac039dc6d1",
+   "sources": [
+    {
+     "title": "Opensky (An open-source alternative to OpenAI Skydive)",
+     "url": "https://github.com/saadkamal/opensky",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-15T18:09+09:00"
+    }
+   ],
+   "text": "OpenSky 깃허브 공식 저장소에서 macOS·Windows·Linux 지원과 Ollama 오프라인 실행을 명시하고 있다.",
+   "occurred_at": "2026-12-15T18:09:00+09:00",
+   "reported_at": "2026-12-15T18:09:39+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "dbab5bba044d730bc41e81f8",
+   "sources": [
+    {
+     "title": "@Che0dan 원문(X)",
+     "url": "https://x.com/Che0dan/status/2132792787724816554",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-15T20:00+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(@Che0dan): OpenAI가 macOS·ChatGPT Pro 이상 전용 화면 조작 에이전트 'Skydive'를 출시한 반나절 만에, 다양한 모델을 지원하는 무료 오픈소스 복제판 Freefall과 OpenSky가 깃허브에 등장했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T20:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "bdad87f55447e925cad57622",
+   "sources": [
+    {
+     "title": "OpenAI's Skydive lets ChatGPT run your Mac by voice, and it draws on your ChatGPT and Codex allowance - OpenTools",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmJzT0J2RWNvNy15T1N3MHcxY3hxV0NveEZ2THFfWmhNSklDOGg0SkgwUnFFWjl2dUpDLXlUd001TFJ2bFM1UFY2YkVtYzNwaGwyUlBleUplQ3hYSVdUQVk1ZEVpLTNhSHZtOVoyOGk2bm1UenFLWC14ZGJ6OFQzZ1kyMHRsRHJWQ2dsaFFLU0hiNGtZVUZV?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T21:12+09:00"
+    }
+   ],
+   "text": "OpenTools가 Skydive가 ChatGPT와 Codex 할당량을 함께 소모한다고 보도했다",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T21:12:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "6270bf278ebe4c57c7cff40e",
+   "sources": [
+    {
+     "title": "OpenAI Skydive Lets ChatGPT Control Your Computer in Real Time, Windows Support in the Works - ThePCEnthusiast",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBucmlxSWQxMUFUSGZZRkdlcTZfRkNZYVhOSE5OeGhVWkJuVFozYnItaUJ0ZWhSZGZzZnl2MFpQcTdVVG01ZEw1UlZjS2FZVmxDNWtBLWRxTFRNTHNycHZVcVIwbVZKeWxRa2puNEdFVUhUcXBTX2dj?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T21:31+09:00"
+    }
+   ],
+   "text": "ThePCEnthusiast가 Windows 지원을 준비 중이라고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T21:31:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "a6cfdb0d5db0e5c0e244c55e",
+   "sources": [
+    {
+     "title": "ChatGPT’s Skydive can operate your Mac by voice, but listening uses your allowance - MIXED News",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15aVpwbm5iVlJqS2FZVFkzN1N0eEpGbjRicjA1Wmtab1Jnb3k2ei04czIxRGpsd0VHZFRLS1RiWTVSd0R5ZGJ5YXpQRHA0dHh6RFdfNjYzR0tCT082dzRQY3dDY2h3YlZLcXZDUVJDRTVxbTNxNTYzX19B?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T22:24+09:00"
+    }
+   ],
+   "text": "MIXED News가 Skydive의 음성 인식 사용이 음성 할당량을 소모한다고 보도했다.",
+   "occurred_at": "2026-12-15T22:24:00+09:00",
+   "reported_at": "2026-12-15T22:24:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "704c3fcf5c4c387e48ecd241",
+   "sources": [
+    {
+     "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+     "url": "https://github.com/lymvista/DeskDive",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": "2026-12-15T23:07+09:00"
+    }
+   ],
+   "text": "Rust 기반 오픈소스 대안 DeskDive가 깃허브에 공개되었고 3개 OS를 지원한다.",
+   "occurred_at": "2026-12-15T23:07:37+09:00",
+   "reported_at": "2026-12-15T23:07:37+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "82a800e7f57609b779c00a0f",
+   "sources": [
+    {
+     "title": "ChatGPT Voice Agent for Mac Launches: Skydive Fastest Mode Costs 10 Times Default Rate - Tech Times",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbTJlU3hlOGVJM3RkN3BYU1Z6elhrSXZnVjFXWGNFcUJwM0pQTm9EYi1mYTNyazZEN0ppSnlDZFhya2kxUDFFNzhYMG1HYUJUTFR6SDhfVnFEQ3JFcVlRZGVzdHlabmtvaDJxS1VfRmhJU0pDbG5wV25BQ25tUTJXMFN0aVJubjVaa0Y3WUpwTW9ZZy15MnNBaEJFZ0xxeFNoU3JyWmY3ZnBuNFhNblVuZjg1MDhwUG5BaExwRGVLbUtKY3FNSktPRFFuVmdJU1RSQWc?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T23:32+09:00"
+    }
+   ],
+   "text": "Tech Times가 Skydive 최고 속도 모드가 기본 요금의 10배를 청구한다고 보도했다",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T23:32:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "dca1a0885d29dd11ffd9195e",
+   "sources": [
+    {
+     "title": "Opensky 0.8.0 launches as open-source alternative to OpenAI Skydive - MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd005NXZJcWswVHpEM04xdWt6RHJKbVg1NWUtNDQxbTZOZzJlb2Q0aVVocGR1SmVZdFIxTWlzWE5KZkZ2LXFXZHpMM3RJR1ZfdHM5X1dsNXJjcGtQcEpzcDZVMzNUSm16SExnYmhnaGhLd295Q3k1aldCWmFhbFdPT3FyVndTLS1BQlhZek1Law?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-17T02:59+09:00"
+    },
+    {
+     "title": "Open-Source Opensky Clone of OpenAI's Skydive Hits 2.5K Stars Days After Launch",
+     "url": "https://aiweekly.co/alerts/open-source-opensky-clone-of-openais-skydive-hits-25k-stars-days-after-launch",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T20:57+09:00"
+    }
+   ],
+   "text": "OpenSky 0.8.0이 정식 출시됐고 AI Weekly와 MLQ.ai가 이를 전했다.",
+   "occurred_at": "2026-12-16",
+   "reported_at": "2026-12-16T20:57:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-16",
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "5b8011565ab6dd17f7ac4900",
+   "sources": [
+    {
+     "title": "Open-Source Opensky Clone of OpenAI's Skydive Hits 2.5K Stars Days After Launch",
+     "url": "https://aiweekly.co/alerts/open-source-opensky-clone-of-openais-skydive-hits-25k-stars-days-after-launch",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T20:57+09:00"
+    }
+   ],
+   "text": "AI Weekly가 OpenSky 저장소의 스타 2.5천개, 포크 363개를 집계했다.",
+   "occurred_at": "2026-12-16",
+   "reported_at": "2026-12-16T20:57:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-16",
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "f9947d1d21941b3354f77818",
+   "sources": [
+    {
+     "title": "The Chinese version of Skydive is here: lower cost, more open source",
+     "url": "https://eu.36kr.com/en/p/4114607440856580",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T03:42+09:00"
+    }
+   ],
+   "text": "36Kr이 중국 기업 CyboPal이 Skydive 대응 무료 시험판 PauliBot을 내놨다고 보도했다.",
+   "occurred_at": "2026-12-16T18:42:00+09:00",
+   "reported_at": "2026-12-16T03:42:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-16",
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "54a0d009d906d27480863f2d",
+   "sources": [
+    {
+     "title": "Opensky - OpenAI Skydive의 오픈소스 대안",
+     "url": "https://x.com/GeekNewsHada/status/2133384496045314408",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "GeekNews는 OpenSky의 다중 운영체제 지원과 오프라인 구동을 소개했다.",
+   "occurred_at": "2026-12-17T02:11:00+09:00",
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": "2026-12-17",
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "c3e2389292749b3d4290259a",
+   "sources": [
+    {
+     "title": "OpenAI Skydive test shows Zoom call Mac control risk - Cybernews",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lOVNJOGlVUGxRX180emFHV2RZc0pESXZPZG5MZWk0WnhEVXJCQW82YkFWYmpwUFhNMVF4M25YeXVKeFJMeXQ5QXN5TkdNdENZVDRBUjVQbFlZaE1CSHpB?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-17T18:50+09:00"
+    }
+   ],
+   "text": "Cybernews가 Skydive의 Zoom 통화 중 Mac 조작 위험을 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-17T18:50:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-17",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "3bff9da467b85027420892f3",
+   "sources": [
+    {
+     "title": "OpenAI's Skydive Plays Full League of Legends Match as Riot Bans Account - BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yc2t1VEVrV1NQeno2Vm9IUlcyQ1hYZ2pRQ3lmZHFNZDhCLUM3TUFRSFVkczVvY0hlYzhLamhqa1pOcWk5dzQxUXY5R1pJQ1BzajAwbHBDRTBlTjA4bk1kaDN4dFEwMWIzV0NzYXdudWtVMmlvcVE?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-18T06:25+09:00"
+    }
+   ],
+   "text": "BigGo Finance는 Skydive가 리그 오브 레전드 경기를 했고 해당 계정이 제재됐다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-18T06:25:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-18",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "8dced43e5ca4f1721ad35c6e",
+   "sources": [
+    {
+     "title": "Axios, OpenAI 'Skydive' 보안 문제 진단 — '당신으로서' 행동해 은행·아마존·NYT를 그대로 통과",
+     "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "Axios가 Skydive의 은행·쇼핑 사이트 이용 시험과 기업 보안 우려를 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-19",
+   "recorded_at": "2026-12-22T00:06:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-19",
+   "recorded_on": "2026-12-22",
+   "grade": "C",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@OpenAI 원문(X)",
+   "url": "https://x.com/OpenAI/status/2132557293476823050",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-15T04:24+09:00"
+  },
+  {
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-15T03:00+09:00"
+  },
+  {
+   "title": "OpenAI’s New ChatGPT Feature Lets You Run Your Computer With Just Your Voice. Here’s How It Works",
+   "url": "https://www.inc.com/aaron-mok/openai-skydive-chatgpt-voice-command-how-it-works/91451051",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T20:50+09:00"
+  },
+  {
+   "title": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+   "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T20:43+09:00"
+  },
+  {
+   "title": "OpenAI Will Let Users Control Computers by Voice at Human Speed - Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMmRCTGlCRVNTUVlxbkx6OVVGb01xbF90eVdhZWFoaXRzclR4X2RYVGdpY3lTeUVuMDRseHRGSk5GZkZnNjhxSDFaQ0tYSFhpZUQ4aEM4a092MUhOMkx4dDk4aUhRQWVPRjBJcEV3TW54OG96SEtXSGJuQW9pMWtRRC01UXVHWG5tbXJnQ1RZTmJlWk5HNWVkWm5MXzU4dFZ4a1hXQWZKSURrRWg4ZGFfSDYwM0s2N0hyZWRQRHhKR05nZw?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T04:00+09:00"
+  },
+  {
+   "title": "OpenAI, macOS에서 더 빠른 컴퓨터 제어를 지원하는 Skydive 출시",
+   "url": "https://www.unite.ai/ko/openai-rolls-out-skydive-for-faster-computer-control-on-macos/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T20:18+09:00"
+  },
+  {
+   "title": "OpenAI Launches ChatGPT Skydive to Control Your Mac by Voice",
+   "url": "https://shiftdelete.net/en/chatgpt-skydive-mac-computer-use-openai",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T11:14+09:00"
+  },
+  {
+   "title": "ChatGPT’s New Skydive Super-Fast Computer Use Feature Lets You Steer Apps by Voice - WinBuzzer",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSTdYOHBMUzRmeXJlaTVOcUdzT1VzSGJIMm56RWRqOE9YM1h2MlRCMnFxUEx2NXNmdE5HNkQ3UDQxeUhQMlFhSlNCQlY0MU41Y2ZXQ2R5amNsZkQ5Nm9yeHYwdmZLTFlfT2hhZURSS0wyVmxfczJCeFRKR0FCNGxTYW5KcjVSMjA?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T07:21+09:00"
+  },
+  {
+   "title": "OpenAI's ChatGPT Hit by File-Access Delays as Skydive Desktop Rollout Begins",
+   "url": "https://finance.biggo.com/news/0b270251-96f7-48ec-a436-a89596ac922f",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T02:05+09:00"
+  },
+  {
+   "title": "How to use OpenAI Skydive on Mac and what it costs",
+   "url": "https://kingy.ai/blog/openai-skydive/",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": "2026-12-14T20:37+09:00"
+  },
+  {
+   "title": "OpenAI Skydive Skips 3 Regions Despite 10x Speed Claim - shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT1A2NjZDOWJUUXIybklybkhIS0hkNTdRY3N0WTBERTR1T2dxQ043eEN6NlQzR254OVpYR2xmTTRRV1hWZUttdU1hR1ZBMlBMOUloa0I2QlAyYWxfS3ktYWFmOUs2ek1hb0NmS0RJTmhFa0hPSWxLWUMyUEVmRDBEaVQxSnBqbTNTeFpxelNSN1c?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T03:02+09:00"
+  },
+  {
+   "title": "OpenAI launches Skydive, a new AI tool that can control your computer and perform tasks in real time",
+   "url": "https://tech.hindustantimes.com/tech/news/openai-launches-skydive-a-new-ai-tool-that-can-control-your-computer-and-perform-tasks-in-real-time-71797309511853.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T05:50+09:00"
+  },
+  {
+   "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT - 9to5Mac",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3JNTHVSNm5RVmIzVDBKeTZXZWV6cThOX2hpRFFuT2M3LUZvWlZhRThWZW9Xd29Pd05RWmhOb0NmQlRlWnRwVWxOR3lFUHE5cEN3UXRWWVpWYi11THkwbGVTaGFpaVJSdGhoSm5zVk9pYjgzSnN4N3d0OTFVZEgxVDRPbHhqSUVQTmZaWk96dkNpTmNQV0tVTUxVNExvX0VXWjlGd3dwYndkOE0?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T04:33+09:00"
+  },
+  {
+   "title": "OpenAI’s Skydive brings voice control to Mac apps",
+   "url": "https://www.therundown.ai/news/openai-skydive-mac-voice-control",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T16:20+09:00"
+  },
+  {
+   "title": "OpenAI on X: \"Skydive is the fastest way for AI to operate your...",
+   "url": "https://x.com/OpenAI/status/2132557295125139942",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "OpenAI on X: \"Skydive is rolling out today in the ChatGPT desktop...",
+   "url": "https://x.com/OpenAI/status/2132557299093017008",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "OpenAI's Skydive brings live-video Mac control, though '10x faster' needs context",
+   "url": "https://www.msn.com/en-us/news/other/openais-skydive-brings-live-video-mac-control-though-10x-faster-needs-context/ar-AA2jBjkY",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T16:11+09:00"
+  },
+  {
+   "title": "OpenAI Launches Skydive to Let Users Control Computers by Voice",
+   "url": "https://trak.in/stories/openai-launches-skydive-voice-computer-control-interface/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T04:29+09:00"
+  },
+  {
+   "title": "ChatGPT Voice Agent for Mac Launches: Skydive Fastest Mode Costs 10 Times Default Rate - Tech Times",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbTJlU3hlOGVJM3RkN3BYU1Z6elhrSXZnVjFXWGNFcUJwM0pQTm9EYi1mYTNyazZEN0ppSnlDZFhya2kxUDFFNzhYMG1HYUJUTFR6SDhfVnFEQ3JFcVlRZGVzdHlabmtvaDJxS1VfRmhJU0pDbG5wV25BQ25tUTJXMFN0aVJubjVaa0Y3WUpwTW9ZZy15MnNBaEJFZ0xxeFNoU3JyWmY3ZnBuNFhNblVuZjg1MDhwUG5BaExwRGVLbUtKY3FNSktPRFFuVmdJU1RSQWc?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T23:32+09:00"
+  },
+  {
+   "title": "OpenAI Skydive Controls a Mac by Voice, 10x Faster - shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcW5POWVrLUlKVTdtd0NCQnhqbVhEQjRVenh5Tk1MNC1hcjRUeUJzdFFLUDAxQU9VcEsxZEFtdmM2YTlocHFNcTYxZktqejR6dlBxM1RCUVAzSG9VRVlTRDVnNXg3QUZ0UUtDcWpMRTlZZ2FDN3RaQVE5aTNBVzIwRmkwLUpfVGNH?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T14:14+09:00"
+  },
+  {
+   "title": "OpenAI Skydive Lets ChatGPT Control Your Computer in Real Time, Windows Support in the Works - ThePCEnthusiast",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBucmlxSWQxMUFUSGZZRkdlcTZfRkNZYVhOSE5OeGhVWkJuVFozYnItaUJ0ZWhSZGZzZnl2MFpQcTdVVG01ZEw1UlZjS2FZVmxDNWtBLWRxTFRNTHNycHZVcVIwbVZKeWxRa2puNEdFVUhUcXBTX2dj?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T21:31+09:00"
+  },
+  {
+   "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T20:33+09:00"
+  },
+  {
+   "title": "OpenAI’s Skydive Runs Your Mac By Voice, Starting At $100 A Month - Forbes",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUDhVd1NTV3F2SEVyV1AtYTNtLUN2NEVkdFVDSklDOEc1MjBDRm0yMTFSSWRBWklyWjhmMEtwMFNLMmdwNDBMc1ZoWU0tVGpxd2tDS0dQN1MtQ0ZXREVFYnFKcnk1WGZfaFMtSm5OeXFKSnZMc1IzdnFDejlfMElETWxHdXU4X2lPVHBIeDRXaXB0enBEeFlrckt2WnpiN3ROMGhTVm5zbDJuVnJtYUFlbnczb09OdVFEYlVpQkZyLUg?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T16:18+09:00"
+  },
+  {
+   "title": "ChatGPT’s Skydive can operate your Mac by voice, but listening uses your allowance - MIXED News",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15aVpwbm5iVlJqS2FZVFkzN1N0eEpGbjRicjA1Wmtab1Jnb3k2ei04czIxRGpsd0VHZFRLS1RiWTVSd0R5ZGJ5YXpQRHA0dHh6RFdfNjYzR0tCT082dzRQY3dDY2h3YlZLcXZDUVJDRTVxbTNxNTYzX19B?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T22:24+09:00"
+  },
+  {
+   "title": "OpenAI Skydive Brings 17x Faster Real-Time Screen Control To ChatGPT On MacOS + Video - Undercode Testing - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ZaE9zREhTekRlQUtFMDN2aVFORVdZZmxiam0yYUJiekpEMFpPeWdvXzE4by1Rd3Q0VGJF?oc=5",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": "2026-12-15T15:55+09:00"
+  },
+  {
+   "title": "OpenAI Rolls Out Skydive for Faster Computer Control on macOS - Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNelREUWdjcUJld3otcnVMdXVFbWNxYWk3SGx3MkhqR3lwdVA1cFlNdTJzR1pQeFYyMmVUbUh3b3hWZVpQTDNOWlZUMXFfNnpNbXNsdkgwd0lKeHhuU1ZjbERNVnpBYUZZdlVXbGJMTllRbnlUMGRkMzNNQkNoT3IzMkktVVhUdDV1OGlB?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T04:18+09:00"
+  },
+  {
+   "title": "OpenAI's Skydive lets ChatGPT run your Mac by voice, and it draws on your ChatGPT and Codex allowance - OpenTools",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmJzT0J2RWNvNy15T1N3MHcxY3hxV0NveEZ2THFfWmhNSklDOGg0SkgwUnFFWjl2dUpDLXlUd001TFJ2bFM1UFY2YkVtYzNwaGwyUlBleUplQ3hYSVdUQVk1ZEVpLTNhSHZtOVoyOGk2bm1UenFLWC14ZGJ6OFQzZ1kyMHRsRHJWQ2dsaFFLU0hiNGtZVUZV?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T21:12+09:00"
+  },
+  {
+   "title": "OpenAI Skydive Release (Dec. 2026): 17x Faster Mac Voice Control, Pricing & Weekly Limits",
+   "url": "https://theoptimist.news/openai-skydive-chatgpt-mac/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T01:00+09:00"
+  },
+  {
+   "title": "@Che0dan 원문(X)",
+   "url": "https://x.com/Che0dan/status/2132792787724816554",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-15T20:00+09:00"
+  },
+  {
+   "title": "Developer says he reverse-engineered OpenAI’s Skydive to build its open-source alternative - Cybernews",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VQkJGX2E2akZKWENpd0FqLVFubENiaE4yOVZ1VW01NDlQVjNmdkhJc2c3NWZ1VTYyaTRfUXNGaDNsczVxX3NrYmlNN2ozLTBfc0Z0dDJRTWFfLUl3R0pqRWhoQ0ZXWEJuWjdZ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T23:44+09:00"
+  },
+  {
+   "title": "OpenAI Skydive刚发就被逆向，GitHub光速6.3k星",
+   "url": "https://www.36kr.com/p/4114212328785665",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T05:55+09:00"
+  },
+  {
+   "title": "开源替代品崛起：Skydive发布后的竞争格局",
+   "url": "https://www.sohu.com/a/1115541538_122066678",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T22:11+09:00"
+  },
+  {
+   "title": "OpenAI Skydive发布后，开源替代品迅速崛起！",
+   "url": "https://www.sohu.com/a/1115521624_122004016",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T22:11+09:00"
+  },
+  {
+   "title": "Show HN: OpenDive – An open-source alternative to OpenAI's Skydive",
+   "url": "https://github.com/zicojiao/opendive",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-16T01:25+09:00"
+  },
+  {
+   "title": "Sam Altman Says OpenAI Just Released the Equivalent of Apple’s iPhone",
+   "url": "https://futurism.com/artificial-intelligence/sam-altman-openai-released-equivalent-iphone",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T16:57+09:00"
+  },
+  {
+   "title": "OpenAI's Skydive reverse-engineers itself to create a free, open-source alternative",
+   "url": "https://www.neowin.net/news/openais-skydive-reverse-engineers-itself-to-create-a-free-open-source-alternative/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T11:25+09:00"
+  },
+  {
+   "title": "Developer claims he built an open-source Skydive rival in 30 minutes",
+   "url": "https://cybernews.com/ai-news/skydive-alternative-freefall/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T15:43+09:00"
+  },
+  {
+   "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T17:12+09:00"
+  },
+  {
+   "title": "Developer says OpenAI’s Skydive helped build its own open-source rival - Digg",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE01cmJScGlyUTd3OVN3WVIzbXBURGJRR2hSaXp5WkU5ZlRaZXhaZURfMVVRXzhBSUZSbTBvVkVZT1QwS09H?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T15:31+09:00"
+  },
+  {
+   "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-15T23:07+09:00"
+  },
+  {
+   "title": "The Chinese version of Skydive is here: lower cost, more open source",
+   "url": "https://eu.36kr.com/en/p/4114607440856580",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T03:42+09:00"
+  },
+  {
+   "title": "Opensky (An open-source alternative to OpenAI Skydive)",
+   "url": "https://github.com/saadkamal/opensky",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-15T18:09+09:00"
+  },
+  {
+   "title": "OpenAI's Skydive reverse-engineers itself to create a free, open-source alternative - Neowin",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU2tXUjhhMmtFakRXQ0dMaDlYMGpySWxiQ1dnUXpXZWFZZXJJVGtadHBfdDhWVWNNX0VMY0tQTEtXWThRbXFHRHBXWlctTkVPVzZGNWsweW1lNERBVHlJYWtVYjExRVgxNExYcXIyZ01ZSXZ1S3oyX011WGFEQThHbjg5aGlvWTlkQzljZE9Zd0tlaUlfQXEtT2szczhETlhweVJ1ejNJMlFCT1lfNnVz?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T19:24+09:00"
+  },
+  {
+   "title": "OpenAI’s Skydive Lets ChatGPT Use Your Mac Before You Finish Speaking - Medium",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRnlDVkZLRTJ4VUk5clE1bTlaV1J4eW1YMjFSbFVNUE00bWM5SGg4cGRKWUlQNE5UYVBMeXRkSFB3Q0VpUXpIRjRLVGNZVHk1QzFTdjkwUGZNUDZlbmRRXzV3UUI4Um45blplTzVnckxlY1dlaWtvZ0FoUzZ1TVlGVHIwcHVHd3FLcjRjVDAySFNGaXVBYmJYYkxrSHlwU181NTN2T1dFSG1wOXZfTk9qU1dLZXZMZkc1SnBzazZEbk83UQ?oc=5",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": "2026-12-15T23:05+09:00"
+  },
+  {
+   "title": "Opensky 0.8.0 launches as open-source alternative to OpenAI Skydive - MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd005NXZJcWswVHpEM04xdWt6RHJKbVg1NWUtNDQxbTZOZzJlb2Q0aVVocGR1SmVZdFIxTWlzWE5KZkZ2LXFXZHpMM3RJR1ZfdHM5X1dsNXJjcGtQcEpzcDZVMzNUSm16SExnYmhnaGhLd295Q3k1aldCWmFhbFdPT3FyVndTLS1BQlhZek1Law?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T02:59+09:00"
+  },
+  {
+   "title": "Open-Source Opensky Clone of OpenAI's Skydive Hits 2.5K Stars Days After Launch",
+   "url": "https://aiweekly.co/alerts/open-source-opensky-clone-of-openais-skydive-hits-25k-stars-days-after-launch",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T20:57+09:00"
+  },
+  {
+   "title": "Using Skydive on your Mac - OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "认识 Skydive - OpenAI",
+   "url": "https://openai.com/zh-Hans-CN/index/meet-skydive/",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Open-Source Opensky Clone of OpenAI's Skydive Hits 2.5K Stars Days After Launch - AI Weekly",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN0Jvby1IR3ZzOFpub1BKOE9VQWpiTmVnME1sa0FHSGZHNXFEU21kU0NJT1JpZ0hpUmdRYm84dV9ROGNZSGpYdTNvNEIxeVo4R1VEalB6aGdFN3RTS2ZyN2VpaDFsVTE0anlnTWM4UmgyV1RNeEVBSG1tbjhrOE5VWFlObU1mRjZLZy10bHZaVHFHaDltcW1QVWV5YXZTbGQtUXlsanBBRQ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T04:57+09:00"
+  },
+  {
+   "title": "OpenAI Skydive 설명: ChatGPT가 음성으로 Mac을 시간당 $4.62에 제어 - FinanceFeeds",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSGM5MkhjdUxWY0RXaElLclVVRGFQcGdMc2hDdXNHWnVJcDdFSE4zOHRZQURrZGxOSlBBazVsS0lfWmxuN0lTbmo5YXQ4TUx1ZklhWVBiSmhBRE0yaFo1ZHQ4cjlzUjVTbXpHLWx4cGVkX2pXR1J0VHRubU5MQjlCci1yMA?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T22:31+09:00"
+  },
+  {
+   "title": "OpenAI’s new Skydive offers a glimpse of a radically different way of using your computer",
+   "url": "https://www.msn.com/en-us/news/other/openai-s-new-skydive-offers-a-glimpse-of-a-radically-different-way-of-using-your-computer/ar-AA2jB440",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T13:38+09:00"
+  },
+  {
+   "title": "Opensky - OpenAI Skydive의 오픈소스 대안",
+   "url": "https://x.com/GeekNewsHada/status/2133384496045314408",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "OpenAI Skydive test shows Zoom call Mac control risk - Cybernews",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lOVNJOGlVUGxRX180emFHV2RZc0pESXZPZG5MZWk0WnhEVXJCQW82YkFWYmpwUFhNMVF4M25YeXVKeFJMeXQ5QXN5TkdNdENZVDRBUjVQbFlZaE1CSHpB?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T18:50+09:00"
+  },
+  {
+   "title": "OpenAI's Skydive Plays Full League of Legends Match as Riot Bans Account - BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yc2t1VEVrV1NQeno2Vm9IUlcyQ1hYZ2pRQ3lmZHFNZDhCLUM3TUFRSFVkczVvY0hlYzhLamhqa1pOcWk5dzQxUXY5R1pJQ1BzajAwbHBDRTBlTjA4bk1kaDN4dFEwMWIzV0NzYXdudWtVMmlvcVE?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-18T06:25+09:00"
+  },
+  {
+   "title": "Axios, OpenAI 'Skydive' 보안 문제 진단 — '당신으로서' 행동해 은행·아마존·NYT를 그대로 통과",
+   "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Skydive holiday promo - OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "OpenAI Releases GPT-Live-1.2, Letting ChatGPT See, Hear and Speak Up on Its Own",
+   "url": "https://xenospectrum.com/en/openai-gpt-live-1-2-video/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-18T23:13+09:00"
+  }
+ ],
+ "news_summary": {
+  "editorial": false,
+  "headline": "Axios, Skydive의 웹 서비스 이용과 보안 우려를 시험",
+  "text": "Axios는 2026년 12월 19일 보도에서 Skydive가 사용자의 은행 사이트에서 송금 단계를 진행하고 Amazon에서 상품을 찾는 등, 로그인된 웹 서비스와 상호작용했다고 전했다. Axios 기자의 시험에서는 은행 로그인과 송금 제출을 사용자에게 맡겼고, 구매 전에는 정보 공유와 배송비 등을 알렸지만, 회사와 온라인 사업자가 에이전트의 행동을 식별하고 통제하기 어렵다는 우려도 제기됐다.",
+  "sources": [
+   {
+    "title": "Axios, OpenAI 'Skydive' 보안 문제 진단 — '당신으로서' 행동해 은행·아마존·NYT를 그대로 통과",
+    "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": null
+   }
+  ]
+ },
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "중복 항목으로 삭제",
+  "at": "2026-12-22T00:06+09:00"
+ },
+ "say": {
+  "ok": [],
+  "not_yet": [
+   "출시 몇 시간 만에 복제됐다는 정확한 시점과 중국 PauliBot의 성능은 아직 확인되지 않았다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "low",
+  "rationale": "Axios의 시험은 웹 서비스 이용과 사용자 확인 절차를 보여주지만 기업 통제 범위와 실제 악용 규모는 제시하지 않았다.",
+  "scenarios": [],
+  "watch_points": [
+   "OpenAI의 민감 작업 확인 및 앱별 화면 제외 안내",
+   "은행·기업의 에이전트 식별과 통제 대응"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "OpenAI 보안 안내와 은행·기업의 통제 정책 변경 확인"
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "일반 이용자",
+  "기업 의사결정자"
+ ],
+ "origin_account": "OpenAI"
+}

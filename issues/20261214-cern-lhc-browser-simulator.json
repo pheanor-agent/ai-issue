@@ -1,0 +1,102 @@
+{
+ "id": "20261214-cern-lhc-browser-simulator",
+ "title": "CERN LHC 이벤트 브라우저 시뮬레이터 공개(비공식 웹 도구)",
+ "domain": "science",
+ "status": "closed",
+ "first_seen_at": "2026-12-14T14:06+09:00",
+ "updated_at": "2026-12-14T14:06+09:00",
+ "last_new_info_at": "2026-12-14T14:06+09:00",
+ "next_check_at": null,
+ "conclusion": "Bench Portal이라는 LHC Higgs 시뮬레이터 공개 소문은 확인된 출처가 없고, 물리 현상이 아닌 시뮬레이션 도구 소개 게시물에 가깝다.",
+ "cautions": [
+  "출처가 익명 개인 계정의 게시물 하나뿐이며 도구 자체의 존재가 확인되지 않았다.",
+  "시뮬레이션은 실제 충돌 데이터가 아니라 재현 그래픽일 수 있어 '실시간 검출기 이벤트'라는 표현은 과장 가능성이 있다."
+ ],
+ "impact": {
+  "level": "low",
+  "scope": [
+   "self"
+  ],
+  "note": "과학 커뮤니케이션용 웹 도구 하나에 관한 소문으로, CERN 운영이나 연구 성과에는 영향이 없다."
+ },
+ "claims": [
+  {
+   "text": "Bench Portal이 LHC 이벤트를 브라우저에서 시뮬레이션하는 도구를 공개했다.",
+   "grade": "D",
+   "stage": null,
+   "core": false,
+   "basis": "",
+   "upgrade_condition": "공식 배포 페이지나 독립 언론 보도가 확인되면 공식 단계로 옮긴다."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "452768f6c4c2498777865622",
+   "sources": [
+    {
+     "title": "@superalesha 원문(X)",
+     "url": "https://x.com/superalesha/status/2132270245905859021",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-14T09:23+09:00"
+    }
+   ],
+   "text": "Higgs 붕괴 사건 시뮬레이션 웹 도구가 공개됐다고 @superalesha가 알렸다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-14T09:23:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "38964851d1a5a66fe4f7f85f",
+   "sources": [
+    {
+     "title": "@superalesha 원문(X)",
+     "url": "https://x.com/superalesha/status/2132270245905859021",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-14T09:23+09:00"
+    }
+   ],
+   "text": "X 사용자가 CERN LHC 검출기의 Higgs 붕괴 사건을 브라우저에서 재생하는 웹 시뮬레이터가 공개됐다고 주장했다.",
+   "occurred_at": "2026-12-14T09:23:00+09:00",
+   "reported_at": "2026-12-14T09:23:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-14",
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@superalesha 원문(X)",
+   "url": "https://x.com/superalesha/status/2132270245905859021",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-14T09:23+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "미확인",
+  "line": "Bench Portal이라는 LHC Higgs 시뮬레이터 공개 소문은 확인된 출처가 없고, 물리 현상이 아닌 시뮬레이션 도구 소개 게시물에 가깝다.",
+  "at": null
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "브라우저에서 입자 충돌을 시각화하는 교육용 시뮬레이터는 기술적으로 충분히 구현 가능하며 기존 유사 프로젝트도 있어 도구 자체의 존재 가능성은 낮지 않다. 다만 공식 CERN 도구인지, 실제 검출기 데이터 기반인지는 전혀 확인되지 않았다.",
+  "scenarios": [],
+  "watch_points": [
+   "도구 실제 URL·GitHub 저장소 공개 여부",
+   "CERN 공식 채널의 언급 여부",
+   "독립 언론의 후속 보도"
+  ],
+  "next_check": []
+ }
+}

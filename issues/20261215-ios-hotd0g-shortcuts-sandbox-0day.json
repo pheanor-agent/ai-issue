@@ -1,0 +1,612 @@
+{
+ "id": "20261215-ios-hotd0g-shortcuts-sandbox-0day",
+ "title": "iOS 0-Day 취약점 'Hotd0g' 공개, 단기 검증 경유 샌드박스 우회와 패치 지연",
+ "domain": "security",
+ "status": "paused",
+ "first_seen_at": "2026-12-15T09:04+09:00",
+ "updated_at": "2026-12-20T09:02+09:00",
+ "last_new_info_at": "2026-12-16T22:47+09:00",
+ "next_check_at": "2026-12-22T09:00+09:00",
+ "conclusion": "iOS 샌드박스 탈출 취약점 'Hotd0g'의 공개와 다수 언론 보도는 확인되나, 영향 버전 범위와 무대응 140일 등 세부 수치는 연구자 주장 수준이고 애플 공식 확인은 없다.",
+ "cautions": [
+  "iOS 15.0~27.3 RC라는 영향 범위와 '5년치 시스템 전멸' 같은 표현은 연구자 주장과 제목의 과장이 섞여 있어 애플 공식 확인 전까지 그대로 받아들이면 안 된다",
+  "",
+  "",
+  "애플 공식 입장·CVE 등록은 아직 확인되지 않았다"
+ ],
+ "impact": {
+  "level": "high",
+  "scope": [
+   "industry",
+   "global"
+  ],
+  "note": "애플 iOS·iPadOS 사용자 전반과 앱 생태계(특히 암호화폐 지갑 앱)에 영향 가능성"
+ },
+ "claims": [
+  {
+   "text": "애플 단기 검증(Shortcuts) 백그라운드 서비스의 검증 오류를 악용한 0-Day 취약점 'Hotd0g'으로 탈옥 없이 앱 간 샌드박스 격리를 우회해 다른 앱의 파일·토큰·사진에 접근할 수 있다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": true,
+   "basis": "복수 독립 보안 언론(사이버인사이더, 사이버프레스, 애플인사이더 등)이 샌드박스 탈출로 다른 앱의 비공개 파일·사진 접근 가능성을 교차 보도",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "해당 취약점은 iOS 15.0부터 iOS 27.3 RC까지 최근 5년치 iPhone·iPad에 영향을 미치며, 애플 키체인 비밀번호는 아직 안전하다.",
+   "grade": "C",
+   "stage": "정황",
+   "core": false,
+   "basis": "iOS 15.0~27.3 RC 영향 범위는 연구자 주장을 토큰포스트가 인용 보도한 수준이며 애플 공식 확인 없음",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "발견자 Simon Münch가 7월 애플에 제보 후 140일간 무대응에 대해 익스플로잇 코드를 GitHub에 공개했고, 24시간 내 제3자 도구들이 이를 통합했다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "디지털포커스가 애플인사이더를 인용해 연구자 사이먼 먼치의 제보 후 약 5개월 공개 경위를 보도. 140일, 24시간 내 제3자 도구 통합 등 세부 수치는 원 보도 확인 필요",
+   "upgrade_condition": ""
+  },
+  {
+   "text": "애플은 아직 이 취약점에 대한 수정 패치를 배포하지 않았다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": false,
+   "basis": "디지털포커스와 아랍 하드웨어 보도 모두 애플 패치 미확인을 전달",
+   "upgrade_condition": "애플이 패치 배포를 공식 발표하면 해당 시점 기준으로 재판정"
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-17T14:03+09:00",
+   "region": "global",
+   "main_view": "해커뉴스 게시물이 높은 관심을 얻었다.",
+   "counter_view": ""
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "454d055583afcfa1a4e24039",
+   "sources": [
+    {
+     "title": "Apple 'hotd0g' iOS 샌드박스 탈출 0-day — iOS 27.3이 최신, HN 1,994점에도 패치·CVE 없음",
+     "url": "https://support.apple.com/en-us/100100",
+     "kind": "official",
+     "tier": "primary",
+     "published_at": null
+    }
+   ],
+   "text": "애플 공식 보안 릴리스 페이지에 iOS 27.3이 최신으로 표시되고 핫도그 관련 CVE 항목은 없다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "A",
+   "background": false
+  },
+  {
+   "event_key": "600eeb9b0e000a0f8fab81bf",
+   "sources": [
+    {
+     "title": "New iOS Zero-Day Sandbox Escape Exploit Allows Access to App Data and Private Files",
+     "url": "https://cyberpress.org/ios-zero-day-sandbox/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T10:44+09:00"
+    },
+    {
+     "title": "iOS zero-day lets apps escape sandbox and access private data",
+     "url": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T13:27+09:00"
+    },
+    {
+     "title": "Hotd0g lets malicious iPhone apps break out of Apple's sandbox",
+     "url": "https://appleinsider.com/articles/26/12/14/hotd0g-lets-malicious-iphone-apps-break-out-of-apples-sandbox",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T20:09+09:00"
+    }
+   ],
+   "text": "취약점 공개와 같은날 복수 보안 전문 언론이 이 사실을 전했다",
+   "occurred_at": "2026-12-14",
+   "reported_at": "2026-12-14T10:44:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-14",
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "91d8c62402c996c536bde5d8",
+   "sources": [
+    {
+     "title": "Binance warns iPhone users about Hotd0g iOS flaw exposing app files and photos",
+     "url": "https://cryptobriefing.com/binance-warns-hotd0g-ios-vulnerability/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T18:25+09:00"
+    }
+   ],
+   "text": "바이낸스가 Hotd0g 취약점 관련 아이폰 사용자에게 경고 공지를 내렸다",
+   "occurred_at": "2026-12-14",
+   "reported_at": "2026-12-14T18:25:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-14",
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "9d6e6333ba5fcb9b140331d0",
+   "sources": [
+    {
+     "title": "아이폰 앱 샌드박스 뚫는 'Hotd0g' 보안 결함, 애플 패치 미확인",
+     "url": "https://www.digitalfocus.news/news/articleView.html?idxno=26343",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T19:30+09:00"
+    },
+    {
+     "title": "아이폰, 앱 격리 뚫는 ‘핫도그’ 취약점 공개",
+     "url": "https://www.tokenpost.kr/news/breaking/454764",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T21:14+09:00"
+    }
+   ],
+   "text": "국내 언론이 발견자의 애플 제보 후 약 5개월 만의 연구 공개와 애플 패치 미확인 사실을 보도했다",
+   "occurred_at": "2026-12-14",
+   "reported_at": "2026-12-14T19:30:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-14",
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "6b0d85fb4e059d3d5bae16bd",
+   "sources": [
+    {
+     "title": "@wilming 원문(X)",
+     "url": "https://x.com/wilming/status/2132465046190227858",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-14T22:17+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(@wilming): 애플 iOS 단기 검증 없이 샌드박스를 우회하는 0-Day 취약점 'Hotd0g'이 공개됐고, 연구원이 140일간 무대응 후 익스플로잇 코드를 공개하며 iOS 15.0~27.3 RC 기기 전반이 영향받는다고 주장한다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-14T22:17:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "2e6cded235440043ccccdc87",
+   "sources": [
+    {
+     "title": "Bug Hunter Drops iOS Zero-Day, Forfeits Apple Bounty After Months of Silence",
+     "url": "https://finance.biggo.com/news/2051b762-da66-4bf8-9f78-1f6370ae4833",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T15:25+09:00"
+    }
+   ],
+   "text": "BigGo 보도에 따르면 익스플로잇은 Shortcuts 서비스 권한 검사 약점과 사진 앱 경로 우회를 조합했다.",
+   "occurred_at": "2026-12-15",
+   "reported_at": "2026-12-15T15:25:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "e75a84eacdea8d796875d150",
+   "sources": [
+    {
+     "title": "타인 앱 폴더·사진첩 무단 열람…애플 '핫도그' 취약점, 5개월째 패치 지연 논란",
+     "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4/%ED%83%80%EC%9D%B8-%EC%95%B1-%ED%8F%B4%EB%8D%94-%EC%82%AC%EC%A7%84%EC%B2%A9-%EB%AC%B4%EB%8B%A8-%EC%97%B4%EB%9E%8C-%EC%95%A0%ED%94%8C-%ED%95%AB%EB%8F%84%EA%B7%B8-%EC%B7%A8%EC%95%BD%EC%A0%90-5%EA%B0%9C%EC%9B%94%EC%A7%B8-%ED%8C%A8%EC%B9%98-%EC%A7%80%EC%97%B0-%EB%85%BC%EB%9E%80/ar-AA2jCMc5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T00:40+09:00"
+    }
+   ],
+   "text": "국내 디지털데일리가 핫도그 취약점의 타인 앱 폴더·사진첩 열람 가능성과 5개월째 패치 지연을 보도했다.",
+   "occurred_at": "2026-12-15",
+   "reported_at": "2026-12-16T00:40:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "35136b94c56c33964f57c50c",
+   "sources": [
+    {
+     "title": "Bug Hunter Drops iOS Zero-Day, Forfeits Apple Bounty After Months of Silence",
+     "url": "https://finance.biggo.com/news/2051b762-da66-4bf8-9f78-1f6370ae4833",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T15:25+09:00"
+    }
+   ],
+   "text": "디지털데일리 등 국내 언론이 핫도그 취약점으로 타인 앱 파일·사진 무단 열람 가능 사실을 이어 보도했다.",
+   "occurred_at": "2026-12-15",
+   "reported_at": "2026-12-15T15:25:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "5774d9fd9a87b8c31c1f93b0",
+   "sources": [
+    {
+     "title": "Bug Hunter Drops iOS Zero-Day, Forfeits Apple Bounty After Months of Silence",
+     "url": "https://finance.biggo.com/news/2051b762-da66-4bf8-9f78-1f6370ae4833",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T15:25+09:00"
+    }
+   ],
+   "text": "연구자는 자신 외에 최소 2명이 이미 이 익스플로잇을 보유하고 있었다고 밝혔다.",
+   "occurred_at": "2026-12-15",
+   "reported_at": "2026-12-15T15:25:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-15",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "a41af63c1642caa25c099e43",
+   "sources": [
+    {
+     "title": "Apple 'hotd0g' iOS 샌드박스 탈출 — iOS 27.4 베타1에서도 미수정 제보, CVE·애플 입장 여전히 없음",
+     "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "더레지스터가 iOS 27.4 베타1에서도 취약점이 수정되지 않았다는 제보 사실을 보도했다.",
+   "occurred_at": "2026-12-16",
+   "reported_at": "2026-12-15T21:58:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-16",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "f00c91a4b403b1fffc7f8331",
+   "sources": [
+    {
+     "title": "Apple 'hotd0g' iOS 샌드박스 탈출 — iOS 27.4 베타1에서도 미수정 제보, CVE·애플 입장 여전히 없음",
+     "url": "https://isc.sans.edu/diary/33626",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "ISC SANS가 핫도그 사후보고서 내용을 판독·소개하는 분석 글을 올렸다.",
+   "occurred_at": "2026-12-16",
+   "reported_at": "2026-12-16",
+   "recorded_at": null,
+   "occurred_on": "2026-12-16",
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "1f2b172d7d66ff4fc4539d21",
+   "sources": [
+    {
+     "title": "hotd0g iOS Zero-Day: Bounty Forfeited, 140 Days In - shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTHJJbno2SHFWbGJDdlRqamxEc2Rudm5jeVpRMHFJODVReW1kdloyU3ptQkpNaFVZNDJRdTNMa2k2U3ZiNV90ci1OcWJCam1BOFpCaUtzVXYxbHc0a2hXMzE0d0RRNmVUbUFzcTkzbF9sX0EyZktyQ3A0RzhvMGNJdWtfdTJxSXFsY2F1a2J0cnQ5NFhUdTE2eA?oc=5",
+     "kind": "official",
+     "tier": "secondary",
+     "published_at": "2026-12-16T09:21+09:00"
+    }
+   ],
+   "text": "발견자 Simon Münch가 개인 블로그에 사후보고서를 게시했다.",
+   "occurred_at": "2026-12-16T09:21:00+09:00",
+   "reported_at": "2026-12-16T09:21:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-16",
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "258bf440e81db84ee8c973a9",
+   "sources": [
+    {
+     "title": "Zero-day iPhone pubblicata dopo 5 mesi senza patch: cosa permette di leggere Hotd0g",
+     "url": "https://www.msn.com/it-it/tecnologia/cybersecurity/zero-day-iphone-pubblicata-dopo-5-mesi-senza-patch-cosa-permette-di-leggere-hotd0g/ar-AA2jFOXk",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T11:07+09:00"
+    }
+   ],
+   "text": "이탈리아 MSN 재배포 언론이 핫도그 취약점의 앱 격리 우회와 5개월 패치 지연을 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16T11:07:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "0cabce251fa244b96e2c1105",
+   "sources": [
+    {
+     "title": "iPhone bug hotd0g lets one app read other apps' data - Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMk56dUlxS3lhNjAxaGlRNndGYlVnTUhkZmNMSkF6TENOY0Rjb1BKZFNYMl9SR3RrSzRLM0lJVjhWN0RrX1BfWTlEeE93SU5LVUtUVXhDeXVsc1ZWVUtEWV8tQ3c1alVuS2JZblN6S1gtdkhxeXdwTEhvRDBsQldYZzhR?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T18:03+09:00"
+    }
+   ],
+   "text": "국외 언론이 핫도그 취약점으로 앱 간 데이터 열람이 가능하다는 사실을 보도했다.",
+   "occurred_at": "2026-12-16T18:03:00+09:00",
+   "reported_at": "2026-12-16T18:03:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-16",
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@wilming 원문(X)",
+   "url": "https://x.com/wilming/status/2132465046190227858",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-14T22:17+09:00"
+  },
+  {
+   "title": "iOS zero-day lets apps escape sandbox and access private data",
+   "url": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T13:27+09:00"
+  },
+  {
+   "title": "New iOS Zero-Day Sandbox Escape Exploit Allows Access to App Data and Private Files",
+   "url": "https://cyberpress.org/ios-zero-day-sandbox/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T10:44+09:00"
+  },
+  {
+   "title": "Hotd0g lets malicious iPhone apps break out of Apple's sandbox",
+   "url": "https://appleinsider.com/articles/26/12/14/hotd0g-lets-malicious-iphone-apps-break-out-of-apples-sandbox",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T20:09+09:00"
+  },
+  {
+   "title": "아이폰, 앱 격리 뚫는 ‘핫도그’ 취약점 공개",
+   "url": "https://www.tokenpost.kr/news/breaking/454764",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T21:14+09:00"
+  },
+  {
+   "title": "아이폰 앱 샌드박스 뚫는 'Hotd0g' 보안 결함, 애플 패치 미확인",
+   "url": "https://www.digitalfocus.news/news/articleView.html?idxno=26343",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T19:30+09:00"
+  },
+  {
+   "title": "Hotd0g: unpatched iOS sandbox-escape bug still affects every iPhone - عرب هاردوير",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ucjJGZU82Q2t1TjNfRFFpWi1LWDAxSDVfUGdRM29DUVNvcl9vcmRheXJMbjVYNmoxWC1IYWZ0VWJFUjhiYmpPVTdWdW5VTFdJNHo3Q3Q3bFk3Sk5FZURlYWl4TFNVQldMVGZXRXJ5WQ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T22:47+09:00"
+  },
+  {
+   "title": "Binance warns iPhone users about Hotd0g iOS flaw exposing app files and photos",
+   "url": "https://cryptobriefing.com/binance-warns-hotd0g-ios-vulnerability/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T18:25+09:00"
+  },
+  {
+   "title": "Hotd0g iOS Sandbox Escape Lets Apps Read Other Apps’ Files, and Apple Hasn’t Confirmed a Fix",
+   "url": "https://www.cyberkendra.com/2026/12/hotd0g-ios-sandbox-escape-zero-day.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T01:00+09:00"
+  },
+  {
+   "title": "Binance warns iPhone users about Hotd0g iOS flaw exposing app files and photos - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uaTlBN25iakwtZ0xjSG1kdW9ubDI1MmIxb2xvT1V6U0RxMzN1eEJNVE5pbjlzYjlmLWZwZUttd1hJeHVmVVdoU3VuakZlQ0M2Vk1vWnlPU3JWZVNvYlQ3dnhJTVVyUnhaTHJsb1RtNDlEVjZZ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T02:25+09:00"
+  },
+  {
+   "title": "iOS Hotd0g 취약점, 보안 연구자들에 의해 발견돼",
+   "url": "https://coinfomania.com/ko/security-researchers-reveal-ios-hotd0g-vulnerability-ko/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T05:13+09:00"
+  },
+  {
+   "title": "hotd0g iOS Zero-Day: Bounty Forfeited, 140 Days In - shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTHJJbno2SHFWbGJDdlRqamxEc2Rudm5jeVpRMHFJODVReW1kdloyU3ptQkpNaFVZNDJRdTNMa2k2U3ZiNV90ci1OcWJCam1BOFpCaUtzVXYxbHc0a2hXMzE0d0RRNmVUbUFzcTkzbF9sX0EyZktyQ3A0RzhvMGNJdWtfdTJxSXFsY2F1a2J0cnQ5NFhUdTE2eA?oc=5",
+   "kind": "official",
+   "tier": "secondary",
+   "published_at": "2026-12-16T09:21+09:00"
+  },
+  {
+   "title": "타인 앱 폴더·사진첩 무단 열람…애플 `핫도그` 취약점, 5개월째 패치 지연 논란 - 디지털데일리",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZLW5MWE51RlhhdGNONHdmalZUV3Fud2U0U2NZd0NhSzMydjE5N2RjcGtpc2VLWTZTazhQbG5xNlRLV1R2VWZDQl84Q0szRG9RN0psVXpOWTVDc3Q4aGpoUXZzUm4?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T08:40+09:00"
+  },
+  {
+   "title": "보안 연구자, 애플 대응 지연 주장하며 iOS 취약점 공개 - 토큰포스트",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMRDZ4X2NXbDc4d2VBQ3hiVzZ1V2Y2ckdNakNHYW5xN2N1M1dMN09QTVRsNGZEVU5VanBCWTc2Qm1XUzZoaFJxUkVlYklDdkdDQlppV2gtb1TSAV5BVV95cUxNRnJJdmFBNTBvUGFVUWYzdHFCSnpDbnBSUVZHZW5fakl3R2tsRVpyVUVIMkNXSnloMk1fWDBCT1dFS2F1OXNBbU5FUlNZSTZ6eFhLNVVFYTNQT1g4d2N3?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T07:17+09:00"
+  },
+  {
+   "title": "보안 연구자, Apple이 응답하지 않자 iOS 제로데이 취약점 공개 - GeekNews",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96RzlIQjNrdGRhS2hndEVQNVl3OWh2ODRzTXh2bkE3N2dvZ1hnLTJ2NVIwU05HeVNJQmphQUM0TGhHcFJBdFVoY2I3TQ?oc=5",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": "2026-12-16T01:31+09:00"
+  },
+  {
+   "title": "Bug Hunter Drops iOS Zero-Day, Forfeits Apple Bounty After Months of Silence",
+   "url": "https://finance.biggo.com/news/2051b762-da66-4bf8-9f78-1f6370ae4833",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T15:25+09:00"
+  },
+  {
+   "title": "타인 앱 폴더·사진첩 무단 열람…애플 '핫도그' 취약점, 5개월째 패치 지연 논란",
+   "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4/%ED%83%80%EC%9D%B8-%EC%95%B1-%ED%8F%B4%EB%8D%94-%EC%82%AC%EC%A7%84%EC%B2%A9-%EB%AC%B4%EB%8B%A8-%EC%97%B4%EB%9E%8C-%EC%95%A0%ED%94%8C-%ED%95%AB%EB%8F%84%EA%B7%B8-%EC%B7%A8%EC%95%BD%EC%A0%90-5%EA%B0%9C%EC%9B%94%EC%A7%B8-%ED%8C%A8%EC%B9%98-%EC%A7%80%EC%97%B0-%EB%85%BC%EB%9E%80/ar-AA2jCMc5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T00:40+09:00"
+  },
+  {
+   "title": "Apple 'hotd0g' iOS 샌드박스 탈출 0-day — iOS 27.3이 최신, HN 1,994점에도 패치·CVE 없음",
+   "url": "https://support.apple.com/en-us/100100",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Apple 'hotd0g' iOS 샌드박스 탈출 0-day — iOS 27.3이 최신, HN 1,994점에도 패치·CVE 없음",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "kind": "official",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "iPhone bug hotd0g lets one app read other apps' data - Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMk56dUlxS3lhNjAxaGlRNndGYlVnTUhkZmNMSkF6TENOY0Rjb1BKZFNYMl9SR3RrSzRLM0lJVjhWN0RrX1BfWTlEeE93SU5LVUtUVXhDeXVsc1ZWVUtEWV8tQ3c1alVuS2JZblN6S1gtdkhxeXdwTEhvRDBsQldYZzhR?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T18:03+09:00"
+  },
+  {
+   "title": "Apple 'hotd0g' iOS 샌드박스 탈출 — iOS 27.4 베타1에서도 미수정 제보, CVE·애플 입장 여전히 없음",
+   "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Apple 'hotd0g' iOS 샌드박스 탈출 — iOS 27.4 베타1에서도 미수정 제보, CVE·애플 입장 여전히 없음",
+   "url": "https://isc.sans.edu/diary/33626",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Zero-day iPhone pubblicata dopo 5 mesi senza patch: cosa permette di leggere Hotd0g",
+   "url": "https://www.msn.com/it-it/tecnologia/cybersecurity/zero-day-iphone-pubblicata-dopo-5-mesi-senza-patch-cosa-permette-di-leggere-hotd0g/ar-AA2jFOXk",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T11:07+09:00"
+  },
+  {
+   "title": "Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps",
+   "url": "https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Binance warns iPhone users over Hotd0g: no patch yet, here is what to do",
+   "url": "https://99bitcoins.com/news/hotd0g-ios-warning-binance-what-to-do/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T01:00+09:00"
+  },
+  {
+   "title": "hotd0g iOS 제로데이 공개 글, HN 1위권 2,161점",
+   "url": "https://www.google.com/url?q=https://news.ycombinator.com/&source=gmail&ust=1797551314131000&sa=E",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "hotd0g iOS 제로데이 공개 글, HN 1위권 2,161점",
+   "url": "https://www.google.com/url?q=https%3A%2F%2Fnews.ycombinator.com%2F&source=gmail&ust=1797551314131000&sa=E",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "iOS 샌드박스 탈출 취약점 'Hotd0g'의 공개와 다수 언론 보도는 확인되나, 영향 버전 범위와 무대응 140일 등 세부 수치는 연구자 주장 수준이고 애플 공식 확인은 없다.",
+  "at": "2026-12-17T14:03+09:00"
+ },
+ "say": {
+  "ok": [],
+  "not_yet": [
+   "140일 무대응 수치와 영향 버전 범위는 연구자 주장 수준으로 애플 공식 확인이 없다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "Malwarebytes의 보도가 더해졌지만 영향 버전과 애플의 공식 조치는 여전히 확인되지 않았다.",
+  "scenarios": [],
+  "watch_points": [
+   "애플 차기 iOS 보안 업데이트의 샌드박스 항목",
+   "CVE 등록과 영향 버전 공개"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "애플 차기 iOS 보안 업데이트의 샌드박스 패치 여부"
+   },
+   {
+    "date": null,
+    "what": "CVE 등록과 영향 버전 상세"
+   }
+  ]
+ },
+ "affects": [
+  "일반 이용자",
+  "보안 담당",
+  "개발자",
+  "기업 의사결정자"
+ ],
+ "origin_account": "wilming"
+}

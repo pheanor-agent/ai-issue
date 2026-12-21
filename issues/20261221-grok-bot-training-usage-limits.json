@@ -1,0 +1,270 @@
+{
+ "id": "20261221-grok-bot-training-usage-limits",
+ "title": "머스크, Grok Bot 사용 한도와 데이터 학습 조건 밝혀",
+ "domain": "ai",
+ "status": "paused",
+ "first_seen_at": "2026-12-21T09:47+09:00",
+ "updated_at": "2026-12-21T16:31+09:00",
+ "last_new_info_at": "2026-12-21T14:32+09:00",
+ "next_check_at": null,
+ "conclusion": "머스크는 손익분기 또는 학습 동의 원칙을 밝혔고, 테슬라 노스는 동의 시 누적 사용량이 0%로 초기화된다고 보도했다.",
+ "cautions": [
+  "저우톡스가 소개한 350달러는 월 구독료 200달러와 추가 지출 상한 150달러를 더한 금액이다. 게시물에 적힌 추가 사용액은 137.81달러다.",
+  "저우톡스가 인용한 연간 50만 달러 절감과 20배 요금 수용은 개별 댓글의 주장과 의향이다. 이를 이용자 전체의 비용 절감이나 학습 동의 여론으로 일반화하면 과장이다.",
+  "저우톡스는 응답 지연을 이용량 급증 탓으로 해석했다. 이용자 한 명이 체감한 속도 변화만으로 서버 부하의 원인을 단정하기 어렵다.",
+  "머스크는 오류를 고치는 데 실패 사례가 필요하다고 설명했다. 이 설명만으로 성공한 작업이나 연결 앱의 정보가 학습에서 제외된다고 해석하면 범위를 넓혀 읽는 셈이다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "global"
+  ],
+  "note": "테슬라 노스에 따르면 그록 봇 데스크톱에서 학습 동의 시 누적 사용량이 0%로 초기화된다."
+ },
+ "claims": [
+  {
+   "text": "머스크는 Grok Bot이 손익분기점을 맞추거나 데이터 학습을 허용받아야 한다고 밝혔다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": true,
+   "basis": "트레이더스 유니언과 크립토 브리핑은 머스크가 손익분기 또는 학습 동의를 운영 원칙으로 제시했다고 보도했다.",
+   "upgrade_condition": "머스크의 원본 게시물이나 그록 봇 공식 공지가 나오면"
+  },
+  {
+   "text": "일부 사용자는 데이터 학습에 동의하거나 더 높은 요금도 감수하겠다고 답했다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "저우톡스는 학습 설정을 켠 댓글과 요금이 20배가 돼도 내겠다는 댓글을 소개했다.",
+   "upgrade_condition": "해당 이용자들의 댓글 원문과 설정 기록이 나오면"
+  },
+  {
+   "text": "한 사용자는 월 350달러의 구독·추가 사용 한도에도 주간 한도에 도달했다고 밝혔다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "저우톡스가 소개한 사례는 월 구독 200달러, 추가 한도 150달러 중 137.81달러 사용이다.",
+   "upgrade_condition": "해당 계정의 결제 내역과 주간 사용량 기록이 나오면"
+  },
+  {
+   "text": "데이터 학습 동의에 따른 추가 사용 한도를 명확히 제시해야 한다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "저우톡스는 한도 확대를 제안했고, 테슬라 노스는 데스크톱의 누적 사용량 초기화를 보도했다.",
+   "upgrade_condition": "그록 봇이 동의 시 늘어나는 주간 제공량을 공지하면"
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "b31aa837662302634e53d55c",
+   "sources": [
+    {
+     "title": "Musk’s Grok Bot math: break-even revenue or permission to train · Digg",
+     "url": "https://digg.com/ai/pqn7aw1d",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-20T08:56+09:00"
+    }
+   ],
+   "text": "Digg는 머스크가 그록 봇 한도 조건으로 손익분기 수익 또는 학습 허용을 제시했다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-19T23:56:27.652027+09:00",
+   "recorded_at": "2026-12-21T14:32:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-19",
+   "recorded_on": "2026-12-21",
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "33536812da4b401c09715761",
+   "sources": [
+    {
+     "title": "Elon Musk: Grok Bot limits hinge on break-even revenue or training permission",
+     "url": "https://tradersunion.com/news/market-voices/show/4790729-grok-bot-usage-limits/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-20T00:40+09:00"
+    },
+    {
+     "title": "Musk says Grok usage must break even or users must allow data training",
+     "url": "https://cryptobriefing.com/musk-grok-usage-break-even-data-training/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-20T00:32+09:00"
+    }
+   ],
+   "text": "트레이더스 유니언은 그록 봇 한도 운영 원칙에 관한 머스크의 발언을 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-20T00:40:00+09:00",
+   "recorded_at": "2026-12-21T09:47:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-20",
+   "recorded_on": "2026-12-21",
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "0dd85c2f04821858d729fd62",
+   "sources": [
+    {
+     "title": "@ZhouTalks 원문(X)",
+     "url": "https://x.com/ZhouTalks/status/2134433694505210177",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-20T08:40+09:00"
+    }
+   ],
+   "text": "머스크는 Grok Bot 이용 한도에 관해 최소 손익분기점을 맞추거나 사용자 데이터 학습을 허용해야 한다고 밝혔다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-20T08:40:00+09:00",
+   "recorded_at": "2026-12-21T09:47:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-20",
+   "recorded_on": "2026-12-21",
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "9c03245e2c5c2ae25c6babdd",
+   "sources": [
+    {
+     "title": "How to Reset Your Grok Bot Usage in One Step",
+     "url": "https://teslanorth.com/2026/12/20/musk-grok-bot-training-user-data/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-20T16:18+09:00"
+    }
+   ],
+   "text": "테슬라 노스는 한도에 도달한 데스크톱 이용자가 학습에 동의하면 누적 사용량이 0%로 돌아간다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-20T16:18:00+09:00",
+   "recorded_at": "2026-12-21T09:47:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-20",
+   "recorded_on": "2026-12-21",
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@ZhouTalks 원문(X)",
+   "url": "https://x.com/ZhouTalks/status/2134433694505210177",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-20T08:40+09:00"
+  },
+  {
+   "title": "Elon Musk: Grok Bot limits hinge on break-even revenue or training permission",
+   "url": "https://tradersunion.com/news/market-voices/show/4790729-grok-bot-usage-limits/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-20T00:40+09:00"
+  },
+  {
+   "title": "Musk says Grok usage must break even or users must allow data training",
+   "url": "https://cryptobriefing.com/musk-grok-usage-break-even-data-training/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-20T00:32+09:00"
+  },
+  {
+   "title": "How to Reset Your Grok Bot Usage in One Step",
+   "url": "https://teslanorth.com/2026/12/20/musk-grok-bot-training-user-data/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-20T16:18+09:00"
+  },
+  {
+   "title": "xAI Founder Elon Musk Says on X That Grok Bot Usage Limits Follow a 'Break-Even Revenue or Allow Training on Data' Principle — AICoder",
+   "url": "https://aicoder.com/news/news-20261220-elon-musk-grok-bot-usage-limits-break-even-or-train-data",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-20T08:28+09:00"
+  },
+  {
+   "title": "Musk’s Grok Bot math: break-even revenue or permission to train · Digg",
+   "url": "https://digg.com/ai/pqn7aw1d",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-20T08:56+09:00"
+  },
+  {
+   "title": "https://x.com/elonmusk/status/2134430783687499789",
+   "url": "https://x.com/elonmusk/status/2134430783687499789",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "news_summary": {
+  "editorial": false,
+  "headline": "그록 봇, 데스크톱에서 학습 동의 시 사용량 0%로 초기화",
+  "text": "테슬라 노스는 12월 20일 데스크톱용 그록 봇에서 사용 한도에 도달한 이용자가 안내창을 통해 학습에 동의하면 누적 사용량이 0%로 초기화된다고 보도했다. 매체가 인용한 그록 봇 업데이트 안내에 따르면 주간 제공량 자체는 그대로다. 앞서 일론 머스크는 그록 봇이 이용 한도를 운영하려면 매출이 적어도 비용을 충당하거나 이용자가 데이터 학습을 허용해야 한다는 원칙을 밝혔다.",
+  "sources": [
+   {
+    "title": "Elon Musk: Grok Bot limits hinge on break-even revenue or training permission",
+    "url": "https://tradersunion.com/news/market-voices/show/4790729-grok-bot-usage-limits/",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-20T00:40+09:00"
+   },
+   {
+    "title": "Musk says Grok usage must break even or users must allow data training",
+    "url": "https://cryptobriefing.com/musk-grok-usage-break-even-data-training/",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-20T00:32+09:00"
+   },
+   {
+    "title": "How to Reset Your Grok Bot Usage in One Step",
+    "url": "https://teslanorth.com/2026/12/20/musk-grok-bot-training-user-data/",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-20T16:18+09:00"
+   }
+  ]
+ },
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "머스크는 손익분기 또는 학습 동의 원칙을 밝혔고, 테슬라 노스는 동의 시 누적 사용량이 0%로 초기화된다고 보도했다.",
+  "at": "2026-12-21T14:32+09:00"
+ },
+ "say": {
+  "ok": [
+   "트레이더스 유니언과 크립토 브리핑은 머스크가 그록 봇 이용 한도의 운영 원칙으로 손익분기 또는 학습 동의를 제시했다고 보도했다.",
+   "테슬라 노스는 한도에 도달한 데스크톱 이용자가 안내창에서 학습에 동의하면 누적 사용량이 0%로 초기화되며 주간 제공량은 그대로라고 보도했다."
+  ],
+  "not_yet": [
+   "학습 동의로 주간 제공량이 늘어나거나 모든 요금제에서 초기화를 반복할 수 있다는 주장.",
+   "이용자 대다수가 학습에 찬성했거나 울트라 이용자가 실제로 월 350달러를 결제했다는 주장."
+  ]
+ },
+ "outlook": {
+  "plausibility": "low",
+  "rationale": "Digg 보도는 운영 원칙을 전하지만 실제 요금제별 한도나 동의 보상은 제시하지 않았다.",
+  "scenarios": [],
+  "watch_points": [
+   "한도 도달 때 학습 동의 안내가 표시되는 요금제와 플랫폼",
+   "동의에 따른 사용량 초기화 횟수와 정기 초기화 시점",
+   "실패 작업과 연결 앱 데이터의 수집 범위 및 보관 기간"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "그록 봇 업데이트 안내에서 초기화 횟수와 적용 대상 확인"
+   },
+   {
+    "date": null,
+    "what": "개인정보 안내 갱신 시 학습 동의 데이터와 철회 효력 확인"
+   }
+  ]
+ },
+ "affects": [
+  "일반 이용자"
+ ],
+ "origin_account": "ZhouTalks"
+}

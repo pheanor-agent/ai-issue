@@ -1,0 +1,204 @@
+{
+ "id": "20261221-openai-skydive-security-risks",
+ "title": "OpenAI Skydive 화면 노출·무단 실행 위험 제기",
+ "domain": "security",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-21T09:39+09:00",
+ "updated_at": "2026-12-22T01:32+09:00",
+ "last_new_info_at": "2026-12-21T09:39+09:00",
+ "next_check_at": "2026-12-22T13:32+09:00",
+ "conclusion": "Axios의 50달러 이체 시험에서는 사용자가 직접 제출하도록 안내했다.",
+ "cautions": [
+  "작업 중 화면을 실시간으로 처리한다는 보도를 상시 감시나 원본 영상 저장으로 확대하면 안 된다. 디지털타임스와 e4ds 뉴스는 안전 점검 시 텍스트 요약과 동작 기록 등이 남을 수 있다고 전했다.",
+  "은행 포털 탐색과 이체 최종 제출은 별개다. 엘발라드가 인용한 50달러 시험에서 스카이다이브는 최종 제출을 사용자에게 맡겼다.",
+  "음성 입력으로 웹페이지를 연 사례는 자기 복제나 전파를 입증하지 않는다. 작성자의 사전 검토 없이 게시됐다는 보도도 게시 권한 부여 여부와 구분해야 한다.",
+  "윈도우 지원 확대는 제품 배포 소식으로, 화면 접근이나 승인 절차에 대한 보안 대응과는 별개다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "industry",
+   "self"
+  ],
+  "note": "오픈AI 스카이다이브는 간헐적 화면 캡처에서 작업 중 실시간 영상 처리로 바뀌었다."
+ },
+ "claims": [
+  {
+   "text": "Axios는 Skydive가 맥 화면 전체를 OpenAI 클라우드로 보낸다고 보도했다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": true,
+   "basis": "테크타임스는 전체 화면과 마이크 음성의 클라우드 전송을 보도했다.",
+   "upgrade_condition": "Axios 원문에 전체 화면의 전송 범위와 전송처가 나오면"
+  },
+  {
+   "text": "Skydive가 봇 차단을 우회해 뱅크오브아메리카에서 송금할 수 있다는 내용이다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "엘발라드가 인용한 Axios의 50달러 이체 시험은 사용자 로그인과 최종 제출을 요구했다.",
+   "upgrade_condition": "은행 공식 기록에 최종 제출 주체와 승인 여부가 나오면"
+  },
+  {
+   "text": "OpenAI가 모든 표시 창을 볼 수 있고 앱별 차단은 불가능하다고 인정했다는 내용이다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "테크타임스는 스카이다이브가 열린 창을 볼 수 있고 앱별 제외 기능이 없다고 전했다.",
+   "upgrade_condition": "오픈AI 도움말에 창 접근 범위와 앱별 제외 여부가 나오면"
+  },
+  {
+   "text": "버지니아공대 연구진이 영상통화 음성으로 Skydive의 자기 복제 웜 전환을 입증했다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "애플스쿱이 소개한 버지니아공대 실험에서 관찰된 동작은 웹페이지 열기였다.",
+   "upgrade_condition": "버지니아공대 원보고서에 자기 복제와 전파 결과가 나오면"
+  },
+  {
+   "text": "ZDNET이 Skydive의 무단 기사 게시를 발견했다는 내용이다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "테크타임스는 ZDNET 사례에서 작성자가 수정 내용을 검토하기 전에 초안이 게시됐다고 전했다.",
+   "upgrade_condition": "ZDNET 원문에 게시 전 승인 여부와 게시 기록이 나오면"
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "b2c7fd327cc31c47e51848f5",
+   "sources": [
+    {
+     "title": "@superalesha 원문(X)",
+     "url": "https://x.com/superalesha/status/2134320293468627389",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-20T01:09+09:00"
+    }
+   ],
+   "text": "X에서 Skydive의 화면 처리와 외부 지시에 따른 무단 실행 위험을 제기했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-20T01:09:00+09:00",
+   "recorded_at": "2026-12-21T09:39:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-20",
+   "recorded_on": "2026-12-21",
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "b48dc3dc02eb8010e24881fe",
+   "sources": [
+    {
+     "title": "OpenAI’s Skydive desktop agent raises security concerns",
+     "url": "https://www.techtimes.vn/en/chatgpt-skydive-openais-skydive-desktop-agent-raises-security-concerns/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-20T11:25+09:00"
+    }
+   ],
+   "text": "테크타임스는 스카이다이브의 작업 중 전체 화면 공유와 앱별 제외 기능 부재를 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-20T11:25:00+09:00",
+   "recorded_at": "2026-12-21T09:39:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-20",
+   "recorded_on": "2026-12-21",
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@superalesha 원문(X)",
+   "url": "https://x.com/superalesha/status/2134320293468627389",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-20T01:09+09:00"
+  },
+  {
+   "title": "OpenAI’s Skydive desktop agent raises security concerns",
+   "url": "https://www.techtimes.vn/en/chatgpt-skydive-openais-skydive-desktop-agent-raises-security-concerns/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-20T11:25+09:00"
+  },
+  {
+   "title": "The security nightmare hiding inside OpenAI's Skydive",
+   "url": "https://www.msn.com/en-us/news/other/the-security-nightmare-hiding-inside-openais-skydive/ar-AA2jVOKn",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-19T16:07+09:00"
+  },
+  {
+   "title": "OpenAI의 Skydive, 고용주와 웹사이트의 보안 문제 제기",
+   "url": "https://mezha.net/ko/news/mezha-47a23816c2f4735be8f6e306_openai-s-skydive-raises-security-questions/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-19T16:07+09:00"
+  },
+  {
+   "title": "وكيل OpenAI الجديد يفتح ثغرة أمنية خطيرة للمؤسسات.. إليك التفاصيل",
+   "url": "https://www.elbalad.news/7224874",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T01:00+09:00"
+  },
+  {
+   "title": "Skydive | ChatGPT Learn",
+   "url": "https://learn.chatgpt.com/docs/features/skydive",
+   "kind": "official",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "ChatGPT Skydive can be tricked by a Zoom call: what to change",
+   "url": "https://applescoop.org/story/chatgpt-skydive-zoom-audio-attack-settings-to-change-mac",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-20T16:45+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "미확인",
+  "line": "실시간 화면 처리는 보도됐고, Axios의 이체 시험은 사용자 제출을 요구했다.",
+  "at": "2026-12-21T09:39+09:00"
+ },
+ "say": {
+  "ok": [
+   "디지털타임스와 e4ds 뉴스는 스카이다이브가 작업 중 화면을 실시간 영상으로 처리한다고 보도했다.",
+   "엘발라드는 Axios의 50달러 이체 시험에서 사용자가 직접 로그인하고 이체를 제출해야 했다고 전했다."
+  ],
+  "not_yet": [
+   "Axios가 맥 화면 전체의 클라우드 전송을 직접 검증했다거나, 오픈AI가 모든 표시 창의 접근과 앱별 제외 불가를 공식 인정했다는 단정.",
+   "봇 차단을 우회한 무단 송금, 영상 통화로 유발된 자기 복제 웜, 사용자 동의 없는 기사 게시가 입증됐다는 단정."
+  ]
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "작업 중 실시간 화면 처리는 여러 매체가 보도한 기능이다. 업무용 창을 별도로 제외할 수 없다면 기업의 개인정보 보호 정책에 영향을 줄 가능성이 있다.",
+  "scenarios": [],
+  "watch_points": [
+   "오픈AI 도움말에 앱이나 창 단위로 화면 공유를 제한하는 설정이 추가되는지",
+   "오픈AI가 송금과 외부 게시의 최종 승인 요건을 공개하는지",
+   "버지니아공대 연구진이 음성 입력으로 유발된 동작의 범위를 공개하는지"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "오픈AI 도움말 개정 시 화면 공유 범위와 기록 보관 예외를 확인한다."
+   },
+   {
+    "date": null,
+    "what": "Axios와 ZDNET의 원문에서 이체 최종 제출 여부와 게시 전 승인 상태를 확인한다."
+   }
+  ]
+ },
+ "affects": [
+  "보안 담당",
+  "기업 의사결정자",
+  "일반 이용자"
+ ],
+ "origin_account": "superalesha"
+}

@@ -1,0 +1,567 @@
+{
+ "id": "20261222-anthropic-model-restrictions-safety",
+ "title": "앤트로픽 모델 제한·안전 논란과 나스닥100 편입 전망",
+ "domain": "ai",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-22T06:34+09:00",
+ "updated_at": "2026-12-22T08:01+09:00",
+ "last_new_info_at": "2026-12-22T08:01+09:00",
+ "next_check_at": "2026-12-22T09:47+09:00",
+ "conclusion": "앤트로픽은 위험한 AI 확산을 막겠다며 차기 오퍼스의 외부 사전학습 지원을 제한하고, 내부 모델과 일반 코딩은 대상에서 뺐다.",
+ "cautions": [
+  "12월 18일은 코리아메타버스저널과 이코노미트리뷴이 전한 현지 발표일이다. 12월 20일은 등록을 요청한 X 게시물의 작성일이다.",
+  "사용자 소속이나 개발 모델 규모와 무관하게 적용되는 것은 대규모언어모델 사전학습 지원 제한이다. 금융 모델, 추천 시스템, 사기 방지 도구와 일반 코딩은 제한 대상에서 제외된다고 재경일보가 전했다.",
+  "페이블 5.2의 연구 역량 향상 폭 제한, 과거 고지 없이 일부 연구 답변의 품질을 낮춘 조치, 일반 코딩 성능 저하 주장은 각각 구분해야 한다.",
+  "코리아메타버스저널이 인용한 반대 291건은 한 엔지니어가 모은 온라인 반응 374건의 일부다. 업계 전체의 반대 비율이나 구독 취소율을 뜻하지 않는다.",
+  "이코노미트리뷴이 전한 핵심 코드베이스 변경 사항의 90% 이상은 AI 에이전트가 작성한 변경분의 비중이다. 계정 오정지와 함께 사전학습 제한의 적용 결과로 해석할 근거는 없다.",
+  "앤트로픽은 위험한 모델의 확산을 우려했고, 허깅페이스 최고경영자는 기술 역량의 집중을, 스탠퍼드대 스테파노 에르몬 교수는 과학 지식 공유의 위축을 우려했다. 라이선스 공개나 구독 취소 사례만으로 실제 연구 위축 규모를 판단할 수 없다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "global",
+   "industry"
+  ],
+  "note": "코리아메타버스저널에 따르면 외부 연구자는 요청이 막히면 이전 클로드로 작업을 이어간다."
+ },
+ "claims": [
+  {
+   "text": "앤트로픽이 다음 클로드 오퍼스에서 일부 사전학습 연구를 제한한다고 글은 전한다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": true,
+   "basis": "코리아메타버스저널과 재경일보는 데이터·토큰화·모델 구조·최적화·규모 확장을 제한 대상으로 보도했다.",
+   "upgrade_condition": "앤트로픽의 차기 오퍼스 모델별 제한 문서가 나오면"
+  },
+  {
+   "text": "앤트로픽이 페이블 5.2와 페이블 5의 연구·코딩 성능을 의도적으로 낮췄다고 글은 전한다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "이코노미트리뷴은 페이블 5.2부터 언어모델 연구 역량의 향상 속도를 제한했다고 전했다.",
+   "upgrade_condition": "앤트로픽의 페이블 버전별 연구·코딩 성능 변경 기록이 나오면"
+  },
+  {
+   "text": "수학자 439명이 검증 코드의 난독화를 이유로 앤트로픽과 협업을 중단했다고 글은 전한다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "이코노미트리뷴은 래틀 개발 과정에서 학계와 협업이 부족했다는 비판을 전했다.",
+   "upgrade_condition": "협업 중단을 밝힌 연구진의 서명 성명과 명단이 나오면"
+  },
+  {
+   "text": "미국 4개 주 법무장관이 안전 기준 관련 진술서를 근거로 출시 중단 소송을 냈다는 보도",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "등록 요청에 미국 4개 주 법무장관의 출시 중단 소송 주장이 담겼다.",
+   "upgrade_condition": "관할 법원의 사건번호와 4개 주의 소장이 나오면"
+  },
+  {
+   "text": "앤트로픽의 나스닥100 편입 뒤 패시브 자금 유입과 매도 가능성을 전망한다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "기존 전망의 127억 달러는 지수 추종 자금의 예상 유입액이다.",
+   "upgrade_condition": "나스닥 편입 공지와 지수 추종 펀드의 거래 자료가 나오면"
+  },
+  {
+   "text": "앤트로픽이 차기 Opus 모델부터 일부 AI 연구 역량을 제한한다고 발표했다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "재경일보와 이코노미트리뷴은 외부 이용자 제한과 내부 연구용 모델 예외를 보도했다.",
+   "upgrade_condition": "앤트로픽 발표문에서 적용 대상과 내부 예외 조항이 나오면"
+  },
+  {
+   "text": "원문은 제한이 정상적인 연구와 무관한 작업까지 막을 수 있다고 전한다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "코리아메타버스저널은 회사가 오차단 가능성을 인정하고 이전 모델 이용을 안내한다고 전했다.",
+   "upgrade_condition": "앤트로픽의 오차단 안내와 이전 모델 이용 지침이 나오면"
+  },
+  {
+   "text": "원문은 머스크와 르쿤 등 업계 인사들이 제한을 비판했다고 전한다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "재경일보와 이코노미트리뷴은 엔비디아와 업계 인사들의 비판을 전했다.",
+   "upgrade_condition": "엔비디아와 업계 인사들의 원본 게시물이 나오면"
+  },
+  {
+   "text": "원문은 앤트로픽 전용 배제 라이선스와 구독 취소 운동이 등장했다고 전한다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "이코노미트리뷴은 구독 취소 사례를, XDA는 앤트로픽 배제 라이선스의 공개를 전했다.",
+   "upgrade_condition": "라이선스 원문과 구독 취소 당사자의 공개 기록이 나오면"
+  }
+ ],
+ "reactions": [
+  {
+   "at": "2026-12-22T08:01+09:00",
+   "region": "x",
+   "main_view": "슈퍼옵저버에 따르면 네이선 램버트는 연구 제한에 반발해 클로드 구독을 취소했다.",
+   "counter_view": ""
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "081746a22d9fca2a71be8431",
+   "sources": [
+    {
+     "title": "Open-source developers launch MITNC (“MIT + No · superobserver",
+     "url": "https://superobserver.ai/story/mitnc-license-anthropic-pretraining-backlash/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-20T01:30+09:00"
+    }
+   ],
+   "text": "슈퍼옵저버는 개발자들이 앤트로픽을 배제한 MITNC-1.0을 깃허브에 공개했다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-20T01:30:00+09:00",
+   "recorded_at": "2026-12-22T08:01:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-20",
+   "recorded_on": "2026-12-22",
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "f4fe2061010fdb2abfcb0db9",
+   "sources": [
+    {
+     "title": "앤트로픽, AI 사전학습 연구 제한에 안전이냐 경쟁 견제냐 논란",
+     "url": "https://www.kmjournal.net/news/articleView.html?idxno=14714",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-21T12:51+09:00"
+    },
+    {
+     "title": "앤트로픽 AI 연구 차단에 엔비디아·머스크 비판 가세",
+     "url": "https://news.jkn.co.kr/post/1183356",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-21T17:50+09:00"
+    },
+    {
+     "title": "[AI스토리] 앤트로픽, 외부 AI 연구 제한에 역풍…'탈클로드' 넘어 기술 생태계서도 배제 움직임",
+     "url": "https://www.economytribune.co.kr/news/articleView.html?idxno=3904735",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-21T12:28+09:00"
+    }
+   ],
+   "text": "이 항목의 주가 전망을 사전학습 제한의 결과로 연결하지 않는다. 수학 검증 코드 논쟁과 안전 기준 소송 주장, 나스닥100 편입 전망은 각각 별도 사안이다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-20T14:48:00+09:00",
+   "recorded_at": "2026-12-22T06:34:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-20",
+   "recorded_on": "2026-12-22",
+   "grade": "D",
+   "background": false,
+   "corrected_at": "2026-12-22T06:47+09:00"
+  },
+  {
+   "event_key": "914717e86c6fad5cd34220fa",
+   "sources": [
+    {
+     "title": "@lucian__03 원문(X)",
+     "url": "https://x.com/lucian__03/status/2134542007918068025",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-20T15:50+09:00"
+    }
+   ],
+   "text": "원문은 앤트로픽의 AI 연구 역량 제한 발표와 이에 대한 업계 반발, 관련 주장들을 정리한다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-20T15:50:00+09:00",
+   "recorded_at": "2026-12-22T06:47:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-20",
+   "recorded_on": "2026-12-22",
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "8b2b217e3c1d85ed9c72d8a5",
+   "sources": [
+    {
+     "title": "Anthropic restricts AI research on next Claude Opus model and sparks #DeClaude backlash",
+     "url": "https://www.msn.com/en-us/technology/tech-companies/anthropic-restricts-ai-research-on-next-claude-opus-model-and-sparks-declaude-backlash/ar-AA2k04JB",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-20T18:37+09:00"
+    },
+    {
+     "title": "\"Anyone but Anthropic\": Developers Boycott AI Research Restrictions",
+     "url": "https://www.kmib.co.kr/en/article/20261221500103",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-21T09:16+09:00"
+    }
+   ],
+   "text": "국민일보와 안드로이드 헤드라인스는 연구 지원 제한에 반발한 개발자들의 클로드 불매 움직임을 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-21T09:16:00+09:00",
+   "recorded_at": "2026-12-22T06:34:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-21",
+   "recorded_on": "2026-12-22",
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "bcd108d5ff67be632da132d0",
+   "sources": [
+    {
+     "title": "Anthropic unveils two AI models amid rising criticism over Claude restrictions",
+     "url": "https://www.msn.com/en-us/money/general/anthropic-unveils-two-ai-models-amid-rising-criticism-over-claude-restrictions/ar-AA2k4WLR",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-21T21:46+09:00"
+    },
+    {
+     "title": "Anthropic debuts new models with controversial restrictions on AI research",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-21T20:00+09:00"
+    },
+    {
+     "title": "앤트로픽, 클로드 3D 빌드 기능 출시와 함께 신규 AI 모델 공개 (ANTH, Claude 3D Builds, AI 모델, 5.6)",
+     "url": "https://www.minsimnews.com/news/articleView.html?idxno=108917",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-21T16:25+09:00"
+    }
+   ],
+   "text": "더버지와 민심뉴스는 연구 관련 제한을 강화한 클로드 오퍼스 5.6과 소네트 5.6 공개를 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-21T21:46:00+09:00",
+   "recorded_at": "2026-12-22T06:47:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-21",
+   "recorded_on": "2026-12-22",
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "b3e51f740403817a44c9f2ac",
+   "sources": [
+    {
+     "title": "나스닥100 들어가며 잘나가던 앤트로픽, 장중 11%대 급락 이유는",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450678",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-21T13:52+09:00"
+    },
+    {
+     "title": "[카드뉴스] AI회사가 자기 AI로 남의 AI연구를 막으면 공정할까요",
+     "url": "https://zdnet.co.kr/view/?no=20261221093543",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-21T22:43+09:00"
+    },
+    {
+     "title": "Anthropic blocks other AI models' pretraining using Claude, draws backlash from Elon Musk and Nvidia",
+     "url": "https://www.digitaltoday.co.kr/en/view/141702/anthropic-blocks-pretraining-other-ai-models-using-claude-draws-backlash-from-elon-musk-and-nvidia",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-21T10:55+09:00"
+    },
+    {
+     "title": "Anthropic to Restrict LLM Pretraining Research in Next Claude Opus for All Users, Exempting Its Own Research Models",
+     "url": "https://xenospectrum.com/en/anthropic-opus-pretraining-research-block/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-20T02:10+09:00"
+    }
+   ],
+   "text": "앤트로픽은 12월 18일 차기 클로드 오퍼스의 외부 사전학습 지원 제한과 내부 연구 모델 예외를 발표했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-21T22:43:00+09:00",
+   "recorded_at": "2026-12-22T06:34:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-21",
+   "recorded_on": "2026-12-22",
+   "grade": "B",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@NURadu_ 원문(X)",
+   "url": "https://x.com/NURadu_/status/2134526430306566356",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-20T14:48+09:00"
+  },
+  {
+   "title": "나스닥100 들어가며 잘나가던 앤트로픽, 장중 11%대 급락 이유는",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450678",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T13:52+09:00"
+  },
+  {
+   "title": "[카드뉴스] AI회사가 자기 AI로 남의 AI연구를 막으면 공정할까요",
+   "url": "https://zdnet.co.kr/view/?no=20261221093543",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T22:43+09:00"
+  },
+  {
+   "title": "Anthropic blocks other AI models' pretraining using Claude, draws backlash from Elon Musk and Nvidia",
+   "url": "https://www.digitaltoday.co.kr/en/view/141702/anthropic-blocks-pretraining-other-ai-models-using-claude-draws-backlash-from-elon-musk-and-nvidia",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T10:55+09:00"
+  },
+  {
+   "title": "Anthropic to Restrict LLM Pretraining Research in Next Claude Opus for All Users, Exempting Its Own Research Models",
+   "url": "https://xenospectrum.com/en/anthropic-opus-pretraining-research-block/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-20T02:10+09:00"
+  },
+  {
+   "title": "Anthropic denies training Claude to sabotage users’ machine learning work",
+   "url": "https://thenextweb.com/news/anthropic-claude-sabotage-claims-overcaution",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-30T12:37+09:00"
+  },
+  {
+   "title": "Anthropic restricts AI research on next Claude Opus model and sparks #DeClaude backlash",
+   "url": "https://www.msn.com/en-us/technology/tech-companies/anthropic-restricts-ai-research-on-next-claude-opus-model-and-sparks-declaude-backlash/ar-AA2k04JB",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-20T18:37+09:00"
+  },
+  {
+   "title": "\"Anyone but Anthropic\": Developers Boycott AI Research Restrictions",
+   "url": "https://www.kmib.co.kr/en/article/20261221500103",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T09:16+09:00"
+  },
+  {
+   "title": "Introducing Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-19"
+  },
+  {
+   "title": "@lucian__03 원문(X)",
+   "url": "https://x.com/lucian__03/status/2134542007918068025",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-20T15:50+09:00"
+  },
+  {
+   "title": "앤트로픽, AI 연구 외부 공개 제한…엔비디아가 공개 비판",
+   "url": "https://news.jkn.co.kr/post/1184386",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T15:32+09:00"
+  },
+  {
+   "title": "앤트로픽, AI 사전학습 연구 제한에 안전이냐 경쟁 견제냐 논란",
+   "url": "https://www.kmjournal.net/news/articleView.html?idxno=14714",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T12:51+09:00"
+  },
+  {
+   "title": "[AI스토리] 앤트로픽, 외부 AI 연구 제한에 역풍…'탈클로드' 넘어 기술 생태계서도 배제 움직임",
+   "url": "https://www.economytribune.co.kr/news/articleView.html?idxno=3904735",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T12:28+09:00"
+  },
+  {
+   "title": "Expanding our safeguards on AI research - Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-19T10:45+09:00"
+  },
+  {
+   "title": "앤트로픽 AI 연구 차단에 엔비디아·머스크 비판 가세",
+   "url": "https://news.jkn.co.kr/post/1183356",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T17:50+09:00"
+  },
+  {
+   "title": "‘Time to declaude. Anthropic delenda est.’ Who is opposed to Claude’s restrictions on AI research?",
+   "url": "https://en.ilsole24ore.com/art/it-is-time-to-declare-that-the-anthropic-principle-must-be-abolished-who-is-against-it-claires-research-on-ai-AJcPRhoC",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T11:48+09:00"
+  },
+  {
+   "title": "Developers strike back at Anthropic with MIT + NO CLAUDE, a license banning it from using their code",
+   "url": "https://www.xda-developers.com/developers-strike-back-at-anthropic-with-mit-no-claude-a-license-banning-it-from-using-their-code/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T07:44+09:00"
+  },
+  {
+   "title": "Open Source License MITNC Excludes Anthropic",
+   "url": "https://appdevelopermagazine.com/open-source-license-mitnc-excludes-anthropic/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-20T05:11+09:00"
+  },
+  {
+   "title": "Anthropic unveils two AI models amid rising criticism over Claude restrictions",
+   "url": "https://www.msn.com/en-us/money/general/anthropic-unveils-two-ai-models-amid-rising-criticism-over-claude-restrictions/ar-AA2k4WLR",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T21:46+09:00"
+  },
+  {
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T20:00+09:00"
+  },
+  {
+   "title": "앤트로픽, 클로드 3D 빌드 기능 출시와 함께 신규 AI 모델 공개 (ANTH, Claude 3D Builds, AI 모델, 5.6)",
+   "url": "https://www.minsimnews.com/news/articleView.html?idxno=108917",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T16:25+09:00"
+  },
+  {
+   "title": "Critics compare Anthropic AI curbs to India’s caste system, AI godfather says time to declaude - India Today",
+   "url": "https://www.indiatoday.in/technology/news/story/critics-compare-anthropic-ai-curbs-to-indias-caste-system-ai-godfather-says-time-to-declaude-3065272-2026-12-20",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-20T17:47+09:00"
+  },
+  {
+   "title": "Many X Users \"Declaude\" After Anthropic Blocks Access To AI Pretraining In Future Models",
+   "url": "https://officechai.com/ai/declaude-anthropic/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-20T05:12+09:00"
+  },
+  {
+   "title": "Open-source developers launch MITNC (“MIT + No · superobserver",
+   "url": "https://superobserver.ai/story/mitnc-license-anthropic-pretraining-backlash/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-20T01:30+09:00"
+  }
+ ],
+ "news_summary": {
+  "editorial": false,
+  "headline": "앤트로픽, 외부 AI 사전학습 지원 제한 발표 뒤 클로드 오퍼스 5.6 공개",
+  "text": "더버지와 민심뉴스는 앤트로픽이 클로드 오퍼스 5.6과 소네트 5.6을 공개하면서 연구 관련 안전 제한을 강화했다고 보도했다. 앤트로픽은 위험한 모델의 확산과 통제하기 어려운 자기개선을 막겠다며 차기 오퍼스부터 외부 이용자의 대규모언어모델 사전학습 지원을 제한하고 내부 연구용 모델은 예외로 두겠다고 앞서 밝혔다. 코리아메타버스저널에 따르면 사전학습 데이터와 모델 구조 설계 등이 제한 대상이며, 회사는 요청이 차단되면 이용자에게 알리고 이전 버전에서 작업을 이어갈 수 있도록 하겠다고 설명했다. 재경일보와 디지털투데이는 엔비디아와 일론 머스크가 이 방침을 공개적으로 비판했다고 전했다.",
+  "sources": [
+   {
+    "title": "Anthropic blocks other AI models' pretraining using Claude, draws backlash from Elon Musk and Nvidia",
+    "url": "https://www.digitaltoday.co.kr/en/view/141702/anthropic-blocks-pretraining-other-ai-models-using-claude-draws-backlash-from-elon-musk-and-nvidia",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-21T10:55+09:00"
+   },
+   {
+    "title": "앤트로픽, AI 사전학습 연구 제한에 안전이냐 경쟁 견제냐 논란",
+    "url": "https://www.kmjournal.net/news/articleView.html?idxno=14714",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-21T12:51+09:00"
+   },
+   {
+    "title": "[AI스토리] 앤트로픽, 외부 AI 연구 제한에 역풍…'탈클로드' 넘어 기술 생태계서도 배제 움직임",
+    "url": "https://www.economytribune.co.kr/news/articleView.html?idxno=3904735",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-21T12:28+09:00"
+   },
+   {
+    "title": "앤트로픽 AI 연구 차단에 엔비디아·머스크 비판 가세",
+    "url": "https://news.jkn.co.kr/post/1183356",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-21T17:50+09:00"
+   },
+   {
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-21T20:00+09:00"
+   },
+   {
+    "title": "앤트로픽, 클로드 3D 빌드 기능 출시와 함께 신규 AI 모델 공개 (ANTH, Claude 3D Builds, AI 모델, 5.6)",
+    "url": "https://www.minsimnews.com/news/articleView.html?idxno=108917",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-21T16:25+09:00"
+   }
+  ]
+ },
+ "verdict": {
+  "label": "핵심은 사실",
+  "line": "앤트로픽은 위험한 AI 확산을 막겠다며 차기 오퍼스의 외부 사전학습 지원을 제한하고, 내부 모델과 일반 코딩은 대상에서 뺐다.",
+  "at": "2026-12-22T08:01+09:00"
+ },
+ "say": {
+  "ok": [
+   "재경일보와 코리아메타버스저널은 앤트로픽이 차기 오퍼스의 외부 사전학습 지원을 제한하되 금융 모델과 추천 시스템 등은 대상에서 제외한다고 보도했다.",
+   "이코노미트리뷴과 XDA는 개발자들이 앤트로픽에 이용 권한을 부여하지 않는 별도 라이선스를 공개했다고 보도했다."
+  ],
+  "not_yet": [
+   "페이블 5와 5.2의 일반 코딩 성능을 의도적으로 떨어뜨렸다고 단정할 수 없다.",
+   "구독 취소 운동의 규모와 오퍼스 5.6·소네트 5.6의 실제 오차단 빈도는 확인되지 않았다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "앤트로픽은 차기 오퍼스의 외부 사전학습 지원 제한 범위와 차단 시 대체 경로를 설명했다. 슈퍼옵저버가 보도한 MITNC-1.0 공개로 반발이 실제 오픈소스 프로젝트의 라이선스 변경으로 이어지는지도 지켜볼 필요가 생겼다.",
+  "scenarios": [],
+  "watch_points": [
+   "클로드 오퍼스 5.6과 소네트 5.6의 공식 문서에 명시된 버전별 제한 범위와 이전 모델 이용 조건",
+   "앤트로픽 고객 지원 안내에 담긴 금융 모델·추천 시스템·사기 방지 작업의 오차단 대응 절차",
+   "MITNC-1.0 원본 저장소의 공개 기록과 개별 프로젝트의 라이선스 변경 이력"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "앤트로픽이 모델 문서나 고객 지원 안내를 갱신하면 버전별 제한 범위와 오차단 대응 절차를 대조한다."
+   },
+   {
+    "date": null,
+    "what": "깃허브의 MITNC-1.0 원본 저장소에서 공개 기록과 배제 조항을 확인하고, 채택을 발표한 프로젝트가 나오면 라이선스 변경 이력을 대조한다."
+   }
+  ]
+ },
+ "affects": [
+  "연구자",
+  "개발자"
+ ],
+ "origin_account": "NURadu_",
+ "related_insight": [
+  {
+   "url": "https://insight.pheanor.com/blogs/2026-12-19-anthropic-claude-conjectures.html",
+   "title": "앤트로픽, 클로드 가설 공개하고 외부 실험비 댄다",
+   "report_date": null
+  }
+ ],
+ "insight_links": [
+  {
+   "title": "앤트로픽, 클로드 가설 공개하고 외부 실험비 댄다",
+   "url": "https://ai.pheanor.com/insight/blogs/2026-12-19-anthropic-claude-conjectures.html",
+   "reason": "같은 출처 / 겹친 낱말: 앤트로픽, 클로드 / 날짜 근접"
+  }
+ ]
+}

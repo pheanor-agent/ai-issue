@@ -1,0 +1,651 @@
+{
+ "id": "20261215-amodei-we-dont-know-how-ai-works",
+ "title": "다리오 아모데이, 'AI 모델 작동 원리를 우리는 모른다' 발언 보도",
+ "domain": "ai",
+ "status": "paused",
+ "first_seen_at": "2026-12-15T00:31+09:00",
+ "updated_at": "2026-12-22T00:06+09:00",
+ "last_new_info_at": "2026-12-17T10:02+09:00",
+ "next_check_at": "2026-12-22T09:00+09:00",
+ "conclusion": "대리오 아모데이가 CBS '60 Minutes'에서 AI 작동 방식을 완전히 이해하지 못한다고 말했다. 위험 10% 주장엔 '그보다 훨씬 낮다'는 반박도 있다.",
+ "cautions": [
+  "일부 헤드라인(MSN·Mediaite 계열)은 'no clue', 'confessed' 등 과장 표현을 쓰지만 BBC가 인용한 실제 발언은 '우리는 모델이 어떻게 작동하는지 모른다'는 수준이며, 인류 소멸 위험 10% 이상 주장은 아모데이 자신이 반박한 수치다.",
+  "이 발언은 AI 해석 가능성 연구 현황에 대한 논평이지 새로운 사건·사고 발생은 아니다.",
+  "OpenAI·Anthropic 합동 성명(암호학 취약점 관련)은 본 발언과 별개 사건이며, BBC 보도 내에서만 문맥상 연결된다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "industry",
+   "global"
+  ],
+  "note": "AI 경영진의 안전성 인식이 정부 주도 속도 제한 등 규제 논의의 주제다."
+ },
+ "claims": [],
+ "reactions": [
+  {
+   "at": "2026-12-17T10:02+09:00",
+   "region": "global",
+   "main_view": "Anthropic 본사 앞에서 활동가들이 AI 규제를 요구했다.",
+   "counter_view": ""
+  }
+ ],
+ "timeline": [
+  {
+   "event_key": "4e61c96c89040d7e287257b5",
+   "sources": [
+    {
+     "title": "아모데이, AI개발 속도제한 도입…차기모델 훈련 6주 이상 연기",
+     "url": "https://www.msn.com/ko-kr/news/world/%EC%95%84%EB%AA%A8%EB%8D%B0%EC%9D%B4-ai%EA%B0%9C%EB%B0%9C-%EC%86%8D%EB%8F%84%EC%A0%9C%ED%95%9C-%EB%8F%84%EC%9E%85-%EC%B0%A8%EA%B8%B0%EB%AA%A8%EB%8D%B8-%ED%9B%88%EB%A0%A8-6%EC%A3%BC-%EC%9D%B4%EC%83%81-%EC%97%B0%EA%B8%B0/ar-AA2iyYnY",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-11-30T19:59+09:00"
+    }
+   ],
+   "text": "연합뉴스 보도로 아모데이가 블로그에서 AI 개발 속도 제한과 차기 모델 훈련 6주 이상 연기를 제안한 사실이 확인됐다.",
+   "occurred_at": "2026-11-30",
+   "reported_at": "2026-11-30T19:59:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-11-30",
+   "reported_on": "2026-11-30",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "f74a4e07446eb96654f7d5c3",
+   "sources": [
+    {
+     "title": "Anthropic CEO Dario Amodei, who asked AI companies to slow down two months ago, now wants five rules for them written into law",
+     "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ceo-dario-amodei-who-asked-ai-companies-to-slow-down-two-months-ago-now-wants-five-rules-for-them-written-into-law/articleshow/136299605.cms",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-11-30T15:38+09:00"
+    }
+   ],
+   "text": "아모데이가 의회에 5가지 규칙을 법으로 만들자고 제안한 사실이 The Times of India 보도로 확인됐다.",
+   "occurred_at": null,
+   "reported_at": "2026-11-30T15:38:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-11-30",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "9ae3bdcfe06a73348cb7f516",
+   "sources": [
+    {
+     "title": "Anthropic boss says 'we don't know how' AI models work",
+     "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T05:45+09:00"
+    },
+    {
+     "title": "Anthropic CEO says 'we don't know how' AI models work",
+     "url": "https://www.dailysabah.com/business/economy/anthropic-ceo-says-we-dont-know-how-ai-models-work",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T03:52+09:00"
+    }
+   ],
+   "text": "대리오 아모데이가 CBS '60 Minutes'에서 AI 작동 방식을 완전히 이해하지 못한다고 말했고 BBC가 보도했다.",
+   "occurred_at": "2026-12-13",
+   "reported_at": "2026-12-14T04:45:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-13",
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "87955a3d7a840e27b7e62c41",
+   "sources": [
+    {
+     "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong",
+     "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T01:27+09:00"
+    }
+   ],
+   "text": "CBS가 인터뷰 핵심 요약을 공식 공개했고 AI 위험 인식과 속도 제한 논의가 담겼다.",
+   "occurred_at": "2026-12-13",
+   "reported_at": "2026-12-14T01:27:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-13",
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "51c3a33f70c850f1b2ece395",
+   "sources": [
+    {
+     "title": "AI 멸종론 선 그은 앤트로픽…개발 경쟁엔 '속도 제한' 주문",
+     "url": "https://www.msn.com/ko-kr/news/techandscience/ai-%EB%A9%B8%EC%A2%85%EB%A1%A0-%EC%84%A0-%EA%B7%B8%EC%9D%80-%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%EA%B0%9C%EB%B0%9C-%EA%B2%BD%EC%9F%81%EC%97%94-%EC%86%8D%EB%8F%84-%EC%A0%9C%ED%95%9C-%EC%A3%BC%EB%AC%B8/ar-AA2jyBqp",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T01:24+09:00"
+    }
+   ],
+   "text": "포브스 보도로 아모데이가 자사 연구진의 AI 멸종 위험 10% 평가에 직접 반박했음이 확인됐다.",
+   "occurred_at": "2026-12-14",
+   "reported_at": "2026-12-15T01:24:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-14",
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "0f42f6513b2dd9fbc9812592",
+   "sources": [
+    {
+     "title": "Anthropic’s Dario Amodei Says NVIDIA’s Jensen Huang Fundamentally Misunderstands AI Risks, Warns Chinese Models Could Break Internet Encryption Within 12 Months - Wccftech",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1ZOS2EyZFhGYlpUdk1hLTZlRFNlaE9pcjg4ZjdjaVozX0ZLcWpYM1ZfSjB0c2pGZ3RJVXhJeWMwTlZKSVlZTWxiX2NnWnlEdUR5dFVkcjNZTzJlUWRfUTV3cW9KamNQaTJUbG0xaldLRTFRNzRtZkYySVZHSFJ6VVlsLVhZQUJVTDJKMEEyc21aTFoyTGVZczF5c1ZGSm96eERLN1hiVEdwRGZibjFmSHRTMTJhSS0wNjA2WGZyZUpUT2pKXzBtNXVaWURzQkJtRUpXOFQ0MTdsTGNpY0J0QV9vNFlQR2FZcW84a2g2Ul9hNEFCZTNXNjNENjlPMC1JN2VCdHNSeGJCSVXSAZACQVVfeXFMTTFDOWV4bWMwN3NFRTNCaVlIYmpYN2xFTXpCYndnYUUtOEwzei0xWlJHNzZXZFN2Q21idzJnQ3h5ZWJsR3hub3dVdloxcjNWNzZPRVFDM21XUVF5bFl6VmlteTVJU3hXdlFTQmFVUlR2ME1nQXNTVWNjbG1ya0FiRDJNd2pDbUhXY1JSVGJoU2hPeWFfU1M4RTRzcG1ocW5MWUNwX01QLXptTGVZdmdtWTB4clN0UldnYk4zZG4tWk82blpuM2FMSXZVREtkRXVuWEw1bXd6MjJhUzBfcjY4cTNudHFsNnRDVkxkOWhZTG9vd1ZCWV83WGhWUnZIU1VzSE0tdnktT3RzRDhfZEhZaWw?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T19:43+09:00"
+    }
+   ],
+   "text": "Wccftech 보도로 아모데이가 황젠쉰의 AI 위험 이해를 반박하고 12개월 내 암호화 위험을 경고했다.",
+   "occurred_at": "2026-12-14",
+   "reported_at": "2026-12-14T19:43:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-12-14",
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "ad42d6eb182beb106fcebecc",
+   "sources": [
+    {
+     "title": "60 Minutes transcript: Dario Amodei on AI's risks and benefits",
+     "url": "https://www.msn.com/en-us/news/other/60-minutes-transcript-dario-amodei-on-ais-risks-and-benefits/ar-AA2jtRyX",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T01:00+09:00"
+    }
+   ],
+   "text": "CBS 60분이 아모데이 인터뷰 원문을 공개해 발언 내용이 방송 기록으로 확인됐다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-14T01:00:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "d54d90806f85e3d18db052fd",
+   "sources": [
+    {
+     "title": "Amodei Tells 60 Minutes No Current Anthropic Model Too Dangerous",
+     "url": "https://aiweekly.co/alerts/amodei-tells-60-minutes-no-current-anthropic-model-too-dangerous",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T05:59+09:00"
+    }
+   ],
+   "text": "아모데이가 60분에서 지금 모델은 출시를 보류할 대상이 없다고 답한 사실이 AI Weekly 보도로 확인됐다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-14T05:59:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "37eb90ba6b2b5673b0d0c3db",
+   "sources": [
+    {
+     "title": "Dario Amodei’s ‘60 Minutes’ interview: What he said about dangerous AI, China race",
+     "url": "https://indianexpress.com/article/technology/artificial-intelligence/dario-amodei-60-minutes-interview-dangerous-ai-china-highlights-11005232/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T11:47+09:00"
+    }
+   ],
+   "text": "아모데이는 위험하거나 예측 불가능해 출시할 수 없는 모델은 없다고 밝혔다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-14T11:47:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "03dae89a4ad24a5935246635",
+   "sources": [
+    {
+     "title": "Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually ‘much lower’ than 10%, but warns AI is still unpredictable — claims rival tech leaders treat safety like a simple bug to fix and calls for regulatory ‘speed limit’ - Tom's Hardware",
+     "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOV045Q3ZWOEhRTG1lVnRqOXpsV28wbTlHTXlySW1SdlFRbUk4VWw4ZHpIb3FuMnJKMlZnRlVFbG9yYVdfMXQ4Wnl6bWdRZXEwVUE4RXZoMkY2aXVWVk9WWEhLbmRSdDdBV0d3d0RRWl90dVVlcWNYNzdDMWIxMlk1aG1mM2NkOVdIOVdOWkNLTEN1VGZ5NktQQWZPamN0X19LSWs5VVJWQVF4UGVYZ2JMYThndnRyVXlwY2ZCd3hYNnF5Mi1xYURSZHZrN3JrMzRaM2tSSWZkaGx3c2VuSHJfSmxFanZ2dnFnU1VobDh0QV9Da1ZtMXB0d0kxOHJyVmx3MGF1dkVEcXp5UUdHVVI2VVNGSmplbTNhSUh4Sko4cG1oNmlLWklCMS1mSENNZm1UNUlsc2EzSzY3bjM2TU54cllXVmY2SVVIaDNhWnVySXBMNVNRNkExbTlPXzc0UGVxeEQ5LVkwc2FPalNrbHdla09IYnlTS2NzdkpOYVZkZGh2a0w2TzVubGJlY1I0ZTZOWEEtbG1ERnRQeXdCVHh2ampkMTVFUC1NN3NLcElCRWhJeFV4VDFYT3dGYw?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T21:18+09:00"
+    }
+   ],
+   "text": "Tom's Hardware 보도에서 아모데이는 AI 멸종 위험을 10%보다 훨씬 낮다고 밝혔다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-14T21:18:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-14",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "c3b3bd1880c49c3662821a81",
+   "sources": [
+    {
+     "title": "Anthropic’s Dario Amodei warns of ‘snowball effect’ in AI advancing beyond human control",
+     "url": "https://www.msn.com/en-us/news/other/anthropic-s-dario-amodei-warns-of-snowball-effect-in-ai-advancing-beyond-human-control/ar-AA2jxcr1",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T20:36+09:00"
+    },
+    {
+     "title": "Anthropic’s Dario Amodei warns of ‘snowball effect’ in AI advancing beyond human control - New York Post",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU09RRmtXZGprZTV6UXd0NGt2YmRsWXhlZkktcEtmRUN0RWNuS3VpeG5HcnpWajF5X3dCM2JpWXNoaWhjaVJ6bV9uT0phU3ByVDF5T3B0WXcxUDRDZmIxeWlHS1oxSmVnRFlJTFhmWGk3U3UwRGdtLW1tejVzT1RIWTVKRTdwSmVrUUx5LW12cVA3NVd4WkE?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T04:36+09:00"
+    }
+   ],
+   "text": "New York Post 보도에서 아모데이는 AI 통제가 걷잡이 없이 커지는 문제를 경고하고 정부 규제를 촉구했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T04:36:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "d461d5761b83a33d352190dd",
+   "sources": [
+    {
+     "title": "Dario Amodei says banning self-improving AI will send us back to punch cards and we don't want that",
+     "url": "https://www.msn.com/en-in/news/other/dario-amodei-says-banning-self-improving-ai-will-send-us-back-to-punch-cards-and-we-dont-want-that/ar-AA2jyHPN",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T04:42+09:00"
+    }
+   ],
+   "text": "아모데이는 자기개선 AI 전면 금지에 반대하며 속도 제한을 대안으로 제시했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T04:42:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "6e94e05cfdb29968e44634f5",
+   "sources": [
+    {
+     "title": "아모데이 앤트로픽 CEO \"AI 개발은 식물 기르기에 가까워…작동 원리 잘 몰라\" - AI포스트",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZZXptVFNOUjJQcGV1Q0Y3dGFEY2RmSEFrenBubzZQQVN2dUhEMU5DVVhKVTV1dndPTENzQlJsM1NqVkdUWTNKa1l3cEphZDlwMjV0R2wwbHlFVkZrdW5vRFBTZUVHNzJqU2JRVlNR0gFyQVVfeXFMTXI0VlFmdFpXTlA5d2k2TnI5cTBMc24yZV9MUlFfTFhKYXY0Z2hFVUNHSDkzejQtNUNIS2tWSXFZV1ppT0JfLW9kUTMtdFhtOXZKeUFlWnlLRV9PVktjWWxmMFZYN2NTQmlNcm4xLWZneDBR?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-15T15:41+09:00"
+    },
+    {
+     "title": "앤트로픽 CEO \"AI 작동원리 우리도 몰라…인류 멸종 가능성은 낮아\"",
+     "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-ceo-ai-%EC%9E%91%EB%8F%99%EC%9B%90%EB%A6%AC-%EC%9A%B0%EB%A6%AC%EB%8F%84-%EB%AA%B0%EB%9D%BC-%EC%9D%B8%EB%A5%98-%EB%A9%B8%EC%A2%85-%EA%B0%80%EB%8A%A5%EC%84%B1%EC%9D%80-%EB%82%AE%EC%95%84/ar-AA2jx0Ze",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-14T16:00+09:00"
+    }
+   ],
+   "text": "국내 언론도 아모데이가 AI 개발을 식물 기르기에 비유한 발언을 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-15T15:41:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-15",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "93c404d14717f691b854e4ef",
+   "sources": [
+    {
+     "title": "JB Pritzker Blasts AI Companies After Anthropic’s Dario Admits ‘We Don’t Know’ How AI Models Work - Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWHBDLXZ5LWJSM2U0TTA0VGpzdlI5VXl4MWs5TUdBZWdSX080X0JpMDUzMnpDTEo4Wl9yWEd3QTN2LVU1ZmdyR3pkbGtOVW52eEozSEc4Rl9ZdkpKZlBCaUN0ZzVoUlIwZE8yQnJvb3pkSUNMMEwwTjdVa2ZQSkE4WnhjQnVYQjZKMVIwc2pWR2E0am5EUUlCekVsTExPNThOX3gwRW5lZXByVVVHdjBBLTc1NnVycHlBTzRVYWJNMDVLQjhIQU9VMmZ0SG5ELUNBUTVUajhGZ0xPQUY0aHRv?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T16:22+09:00"
+    }
+   ],
+   "text": "Pritzker 일리노이 주지사가 아모데이의 '모른다' 발언을 들어 AI 기업을 비판했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16T16:22:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "c4d84701c3737de3ac37ef75",
+   "sources": [
+    {
+     "title": "Activists at Anthropic headquarters seeking to rein in AI: ‘The house is on fire. We have to warn people’ - EL PAÍS English",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQajZNUkd4RVkyTFg2bnd1STFIdWs3UW8tOTZ1TlR6ajBJNnkxbXdkMmVqVGVmSW12SjBYazU1STBGWmVSN3BKc3ZwVTVwNWc5T1JpSlppRDZuUEZRWnZ2Ti1aWGl3VzRPWHp4WnpJbFF2eW8yeHk4X3E1TGREVEhCZWF3MUZ1WE9Md1ZraW9SUHhFeGt4dVNKdXVCdUV0SUZNNVJGR2U1LVNuT3pBTDNKM1pxWFlwOFd0MWN6TGozMk42VGdkVXhIdVFNTVZidm9WbXBSWHVLMWEwckQ4QkYtdDF30gH2AUFVX3lxTE5aMFVKY3R6T1J0Ni1SSVM1aDVjeHpEbk0tUUlsdlU3ZTU0UUtveU1nNUg5UWFXa2ZNemR5V3pJNHh6UmphWkV0Zm9VVVZxVG5mVl9oakY2RmUxbFRqQkN1YnU0VW5kTFhfUl9QWG8xMzJRbXNNTU1qOHctc2VSc1J6OXI0Z1JZTWtuaW1YemxzQmFEYjV6dm5Ic1lPTlJ4NHRKN1B1dXBIQncycGNXc2VDV0MzR3JHVmtHUVB4YkhyajZJOE9HeEVPS2NQT2dVNEQ1b1pGYVlvUWc1RW1BUUFLV19PbFRWZDRFa2cxamt5WVJESUFoQQ?oc=5",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-16T20:16+09:00"
+    }
+   ],
+   "text": "EL País가 별도 시위를 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-16T20:16:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-12-16",
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "Anthropic boss says 'we don't know how' AI models work",
+   "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T05:45+09:00"
+  },
+  {
+   "title": "Anthropic CEO says 'we don't know how' AI models work",
+   "url": "https://www.dailysabah.com/business/economy/anthropic-ceo-says-we-dont-know-how-ai-models-work",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T03:52+09:00"
+  },
+  {
+   "title": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI - CBS News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE9qZ2FNQnllWjBGdkJxbDhwYWdnS1FTeDAzU2dyeXZ3dDdzTHZqcko1aGJsV01BTmJIZW10cmZaWmt0eGVrWFhaWjFPaV9hMGpVdnE0d1FIYjZmMzdpZGdDdmZQYkFCUndFWnluQjJwR0hHZXV3Z2V5WnMtMC12MnFxajg0YVFkeFRMQllpUDlGZ1h4bVoxSmJtd0gzS2c5MXVaNlVVREdIUUE?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T09:00+09:00"
+  },
+  {
+   "title": "9 takeaways from Anthropic CEO Dario Amodei's 60 Minutes interview: AI promise, risk, and what some tech firms get wrong",
+   "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T01:27+09:00"
+  },
+  {
+   "title": "Dario Amodei’s ‘60 Minutes’ interview: What he said about dangerous AI, China race",
+   "url": "https://indianexpress.com/article/technology/artificial-intelligence/dario-amodei-60-minutes-interview-dangerous-ai-china-highlights-11005232/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T11:47+09:00"
+  },
+  {
+   "title": "Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually ‘much lower’ than 10%, but warns AI is still unpredictable — claims rival tech leaders treat safety like a simple bug to fix and calls for regulatory ‘speed limit’ - Tom's Hardware",
+   "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOV045Q3ZWOEhRTG1lVnRqOXpsV28wbTlHTXlySW1SdlFRbUk4VWw4ZHpIb3FuMnJKMlZnRlVFbG9yYVdfMXQ4Wnl6bWdRZXEwVUE4RXZoMkY2aXVWVk9WWEhLbmRSdDdBV0d3d0RRWl90dVVlcWNYNzdDMWIxMlk1aG1mM2NkOVdIOVdOWkNLTEN1VGZ5NktQQWZPamN0X19LSWs5VVJWQVF4UGVYZ2JMYThndnRyVXlwY2ZCd3hYNnF5Mi1xYURSZHZrN3JrMzRaM2tSSWZkaGx3c2VuSHJfSmxFanZ2dnFnU1VobDh0QV9Da1ZtMXB0d0kxOHJyVmx3MGF1dkVEcXp5UUdHVVI2VVNGSmplbTNhSUh4Sko4cG1oNmlLWklCMS1mSENNZm1UNUlsc2EzSzY3bjM2TU54cllXVmY2SVVIaDNhWnVySXBMNVNRNkExbTlPXzc0UGVxeEQ5LVkwc2FPalNrbHdla09IYnlTS2NzdkpOYVZkZGh2a0w2TzVubGJlY1I0ZTZOWEEtbG1ERnRQeXdCVHh2ampkMTVFUC1NN3NLcElCRWhJeFV4VDFYT3dGYw?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T21:18+09:00"
+  },
+  {
+   "title": "Anthropic’s Dario Amodei warns of ‘snowball effect’ in AI advancing beyond human control",
+   "url": "https://www.msn.com/en-us/news/other/anthropic-s-dario-amodei-warns-of-snowball-effect-in-ai-advancing-beyond-human-control/ar-AA2jxcr1",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T20:36+09:00"
+  },
+  {
+   "title": "Anthropic’s Dario Amodei warns of ‘snowball effect’ in AI advancing beyond human control - New York Post",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU09RRmtXZGprZTV6UXd0NGt2YmRsWXhlZkktcEtmRUN0RWNuS3VpeG5HcnpWajF5X3dCM2JpWXNoaWhjaVJ6bV9uT0phU3ByVDF5T3B0WXcxUDRDZmIxeWlHS1oxSmVnRFlJTFhmWGk3U3UwRGdtLW1tejVzT1RIWTVKRTdwSmVrUUx5LW12cVA3NVd4WkE?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T04:36+09:00"
+  },
+  {
+   "title": "Anthropic CEO Dario Amodei, who asked AI companies to slow down two months ago, now wants five rules for them written into law",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ceo-dario-amodei-who-asked-ai-companies-to-slow-down-two-months-ago-now-wants-five-rules-for-them-written-into-law/articleshow/136299605.cms",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-30T15:38+09:00"
+  },
+  {
+   "title": "AI 안전 우려 커지자 규제론 확산···MS는 법적 규제, 앤트로픽은 개발 속도 조절 강조 - Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNSTkxTXBUNnZzOFJmRU14LTlGbUNUeHlKaGNUeHFidXJtYTlDR2tJd1dKdHFRUVJiUzg3SnlhYnFjcWRPT3B2eV9qVVFTa1o3VDVmcGQ0YVlBeVFKRTEyU05RVGJCQkJlbEZyNmVXdU5sbVgwOFZHZjh6akNXOEg2LWtGYURtTDRPQTVaYlF3VTlSTXM3bXhkb01OcHFGVjBHRGREaEpjcVVGQlZENVRwdFAyOWJaeXVzTHNXNGlvajBCaGZ6ZVFUcmY2NGQ4TTdrYnhtWjJEbzhfbmFLQXlLdEkwLUVBM0tiRThvX2YxTThVSUlCdVBsZVpGejQzN0thXzBiYlBGU2NPeTREMGhzM0duUE10YXc3TTIyWnVFbGxDTUpkLXE3emV5ck9IV0t6QlVXb1UzUzZmTUdwWlZISzc3QQ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T16:44+09:00"
+  },
+  {
+   "title": "아모데이, AI개발 속도제한 도입…차기모델 훈련 6주 이상 연기",
+   "url": "https://www.msn.com/ko-kr/news/world/%EC%95%84%EB%AA%A8%EB%8D%B0%EC%9D%B4-ai%EA%B0%9C%EB%B0%9C-%EC%86%8D%EB%8F%84%EC%A0%9C%ED%95%9C-%EB%8F%84%EC%9E%85-%EC%B0%A8%EA%B8%B0%EB%AA%A8%EB%8D%B8-%ED%9B%88%EB%A0%A8-6%EC%A3%BC-%EC%9D%B4%EC%83%81-%EC%97%B0%EA%B8%B0/ar-AA2iyYnY",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-11-30T19:59+09:00"
+  },
+  {
+   "title": "AI 멸종론 선 그은 앤트로픽…개발 경쟁엔 '속도 제한' 주문",
+   "url": "https://www.msn.com/ko-kr/news/techandscience/ai-%EB%A9%B8%EC%A2%85%EB%A1%A0-%EC%84%A0-%EA%B7%B8%EC%9D%80-%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%EA%B0%9C%EB%B0%9C-%EA%B2%BD%EC%9F%81%EC%97%94-%EC%86%8D%EB%8F%84-%EC%A0%9C%ED%95%9C-%EC%A3%BC%EB%AC%B8/ar-AA2jyBqp",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T01:24+09:00"
+  },
+  {
+   "title": "Dario Amodei says banning self-improving AI will send us back to punch cards and we don't want that",
+   "url": "https://www.msn.com/en-in/news/other/dario-amodei-says-banning-self-improving-ai-will-send-us-back-to-punch-cards-and-we-dont-want-that/ar-AA2jyHPN",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T04:42+09:00"
+  },
+  {
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-10"
+  },
+  {
+   "title": "Newsroom \\ Anthropic",
+   "url": "https://www.anthropic.com/news",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Anthropic’s CEO Says AI Extinction Risk Is Below 10%. He Also Wants a Speed Limit.",
+   "url": "https://www.gadgetreview.com/anthropics-ceo-says-ai-extinction-risk-is-below-10-he-also-wants-a-speed-limit",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-13T01:00+09:00"
+  },
+  {
+   "title": "'We Don't Know How They Work': Anthropic CEO Dario Amodei Calls For Government-Set AI Speed Limit",
+   "url": "https://www.freepressjournal.in/tech/we-dont-know-how-they-work-anthropic-ceo-dario-amodei-calls-for-government-set-ai-speed-limit",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T09:50+09:00"
+  },
+  {
+   "title": "Anthropic Shares Loss Curve and Proposes Multi-Metric AI Pacing",
+   "url": "https://www.unite.ai/anthropic-shares-loss-curve-and-proposes-multi-metric-ai-pacing/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-04T20:39+09:00"
+  },
+  {
+   "title": "앤트로픽 CEO \"AI 작동원리 잘 몰라…인류멸종 확률 10%? 훨씬 낮아\"",
+   "url": "https://www.fnnews.com/news/202612141143430915",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T12:43+09:00"
+  },
+  {
+   "title": "앤트로픽 CEO “AI 작동원리 우리도 몰라…인류 멸종 가능성은 낮아” - 데일리안",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTDl4R3B2Si11ZFhvVzJKbFBBU2xYYXJKUTc1dlB4S0dIT3d0blY2bzFfSWFKYVBGU01fWVQ5bWh0VThWVnp1OENlRGg4dGZrVmdVd2ZKM2oxUEZoZUpwa1I2ckZuQ2lHcVlCNWhFdlFiQW93Q0FDSVc3dW5zUDB2VUJvTTZ3dkJKaVlOWU9uVFNCdF9SWFdjUG1FSkxHRm9JazJQQ3ZoTVBXTE9SNTVoSjMzTC11RGtvUHpCRDUxTjdEamlhOXVDbGoxTktHRlZCY00ycUdubEhFRWFkMDZ6Y3Q4TE5LNGFWcWZYWEVR?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T00:00+09:00"
+  },
+  {
+   "title": "아모데이 앤트로픽 CEO, 'AI 인류 멸종론' 반박 - www.ebn.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fQmFnRExlT0JsRUV4N0tMdFdpcU9jNU9uc21rdlhQT1QzLVBuOGdtUnl2YU9XekhJeWwxcU93QzFqajQtSFdJRWkyYkRLQVRLVlhfcVJ6NFZZQXB1dlNxWnJQRE85bUNM?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T22:12+09:00"
+  },
+  {
+   "title": "Anthropic’s Dario Amodei Says NVIDIA’s Jensen Huang Fundamentally Misunderstands AI Risks, Warns Chinese Models Could Break Internet Encryption Within 12 Months - Wccftech",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQb1ZOS2EyZFhGYlpUdk1hLTZlRFNlaE9pcjg4ZjdjaVozX0ZLcWpYM1ZfSjB0c2pGZ3RJVXhJeWMwTlZKSVlZTWxiX2NnWnlEdUR5dFVkcjNZTzJlUWRfUTV3cW9KamNQaTJUbG0xaldLRTFRNzRtZkYySVZHSFJ6VVlsLVhZQUJVTDJKMEEyc21aTFoyTGVZczF5c1ZGSm96eERLN1hiVEdwRGZibjFmSHRTMTJhSS0wNjA2WGZyZUpUT2pKXzBtNXVaWURzQkJtRUpXOFQ0MTdsTGNpY0J0QV9vNFlQR2FZcW84a2g2Ul9hNEFCZTNXNjNENjlPMC1JN2VCdHNSeGJCSVXSAZACQVVfeXFMTTFDOWV4bWMwN3NFRTNCaVlIYmpYN2xFTXpCYndnYUUtOEwzei0xWlJHNzZXZFN2Q21idzJnQ3h5ZWJsR3hub3dVdloxcjNWNzZPRVFDM21XUVF5bFl6VmlteTVJU3hXdlFTQmFVUlR2ME1nQXNTVWNjbG1ya0FiRDJNd2pDbUhXY1JSVGJoU2hPeWFfU1M4RTRzcG1ocW5MWUNwX01QLXptTGVZdmdtWTB4clN0UldnYk4zZG4tWk82blpuM2FMSXZVREtkRXVuWEw1bXd6MjJhUzBfcjY4cTNudHFsNnRDVkxkOWhZTG9vd1ZCWV83WGhWUnZIU1VzSE0tdnktT3RzRDhfZEhZaWw?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T19:43+09:00"
+  },
+  {
+   "title": "60 Minutes transcript: Dario Amodei on AI's risks and benefits",
+   "url": "https://www.msn.com/en-us/news/other/60-minutes-transcript-dario-amodei-on-ais-risks-and-benefits/ar-AA2jtRyX",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T01:00+09:00"
+  },
+  {
+   "title": "Amodei Tells 60 Minutes No Current Anthropic Model Too Dangerous",
+   "url": "https://aiweekly.co/alerts/amodei-tells-60-minutes-no-current-anthropic-model-too-dangerous",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T05:59+09:00"
+  },
+  {
+   "title": "아모데이 앤트로픽 CEO \"AI 개발은 식물 기르기에 가까워…작동 원리 잘 몰라\" - AI포스트",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZZXptVFNOUjJQcGV1Q0Y3dGFEY2RmSEFrenBubzZQQVN2dUhEMU5DVVhKVTV1dndPTENzQlJsM1NqVkdUWTNKa1l3cEphZDlwMjV0R2wwbHlFVkZrdW5vRFBTZUVHNzJqU2JRVlNR0gFyQVVfeXFMTXI0VlFmdFpXTlA5d2k2TnI5cTBMc24yZV9MUlFfTFhKYXY0Z2hFVUNHSDkzejQtNUNIS2tWSXFZV1ppT0JfLW9kUTMtdFhtOXZKeUFlWnlLRV9PVktjWWxmMFZYN2NTQmlNcm4xLWZneDBR?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T15:41+09:00"
+  },
+  {
+   "title": "앤트로픽 CEO \"AI 작동원리 우리도 몰라…인류 멸종 가능성은 낮아\"",
+   "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-ceo-ai-%EC%9E%91%EB%8F%99%EC%9B%90%EB%A6%AC-%EC%9A%B0%EB%A6%AC%EB%8F%84-%EB%AA%B0%EB%9D%BC-%EC%9D%B8%EB%A5%98-%EB%A9%B8%EC%A2%85-%EA%B0%80%EB%8A%A5%EC%84%B1%EC%9D%80-%EB%82%AE%EC%95%84/ar-AA2jx0Ze",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T16:00+09:00"
+  },
+  {
+   "title": "\"AI가 어떻게 작동하는지 우리도 잘 모른다\"…앤트로픽 CEO 고백 - 디지털투데이",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zWU1qXzJoOUJIUG5CSUxyZndoQnZlYXhhQUFkclFDbTZ3ZnZSbUotQzdtME1mSXI2RE5XRU8tS3czeVh2YXdnYVJLRWUtTHRYRzFTWndoREF5eDdFd1h0bzVWR1V3c25DX2JBRXd1Y0dJbmM?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T10:32+09:00"
+  },
+  {
+   "title": "앤트로픽 CEO \"AI 작동원리 잘 몰라…인류멸종 확률 10%? 훨씬 낮아\"",
+   "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-ceo-ai-%EC%9E%91%EB%8F%99%EC%9B%90%EB%A6%AC-%EC%9E%98-%EB%AA%B0%EB%9D%BC-%EC%9D%B8%EB%A5%98%EB%A9%B8%EC%A2%85-%ED%99%95%EB%A5%A0-10-%ED%9B%A8%EC%94%AC-%EB%82%AE%EC%95%84/ar-AA2juanD",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T03:42+09:00"
+  },
+  {
+   "title": "앤트로픽 CEO \"AI 작동원리 잘 몰라…인류멸종 확률 10%? 훨씬 낮아\" > 시애틀 뉴스/핫이슈 - SeattleN",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE44dVBLTUpfTjU3QTBERVJEUzl4alQ0QzFlYjFndjd3R192RGptcXhsOGxMMzcwQTRoYVlNSHJPN2EtMzAzNDNMaXd3?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T02:29+09:00"
+  },
+  {
+   "title": "앤트로픽 CEO “AI 작동원리 우리도 몰라…인류 멸종 가능성은 낮아”",
+   "url": "https://www.dailian.co.kr/news/view/1727106/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-CEO-%E2%80%9CAI-%EC%9E%91%EB%8F%99%EC%9B%90%EB%A6%AC-%EC%9A%B0%EB%A6%AC-2026",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T01:00+09:00"
+  },
+  {
+   "title": "“만들었지만 설명 못 하겠네요” 블랙박스에 갇힌 AI 빅테크",
+   "url": "https://www.msn.com/ko-kr/news/other/%EB%A7%8C%EB%93%A4%EC%97%88%EC%A7%80%EB%A7%8C-%EC%84%A4%EB%AA%85-%EB%AA%BB-%ED%95%98%EA%B2%A0%EB%84%A4%EC%9A%94-%EB%B8%94%EB%9E%99%EB%B0%95%EC%8A%A4%EC%97%90-%EA%B0%87%ED%9E%8C-ai-%EB%B9%85%ED%85%8C%ED%81%AC/ar-AA2jxA4u",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T13:36+09:00"
+  },
+  {
+   "title": "JB Pritzker Blasts AI Companies After Anthropic’s Dario Admits ‘We Don’t Know’ How AI Models Work - Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWHBDLXZ5LWJSM2U0TTA0VGpzdlI5VXl4MWs5TUdBZWdSX080X0JpMDUzMnpDTEo4Wl9yWEd3QTN2LVU1ZmdyR3pkbGtOVW52eEozSEc4Rl9ZdkpKZlBCaUN0ZzVoUlIwZE8yQnJvb3pkSUNMMEwwTjdVa2ZQSkE4WnhjQnVYQjZKMVIwc2pWR2E0am5EUUlCekVsTExPNThOX3gwRW5lZXByVVVHdjBBLTc1NnVycHlBTzRVYWJNMDVLQjhIQU9VMmZ0SG5ELUNBUTVUajhGZ0xPQUY0aHRv?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T16:22+09:00"
+  },
+  {
+   "title": "Activists at Anthropic headquarters seeking to rein in AI: ‘The house is on fire. We have to warn people’ - EL PAÍS English",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQajZNUkd4RVkyTFg2bnd1STFIdWs3UW8tOTZ1TlR6ajBJNnkxbXdkMmVqVGVmSW12SjBYazU1STBGWmVSN3BKc3ZwVTVwNWc5T1JpSlppRDZuUEZRWnZ2Ti1aWGl3VzRPWHp4WnpJbFF2eW8yeHk4X3E1TGREVEhCZWF3MUZ1WE9Md1ZraW9SUHhFeGt4dVNKdXVCdUV0SUZNNVJGR2U1LVNuT3pBTDNKM1pxWFlwOFd0MWN6TGozMk42VGdkVXhIdVFNTVZidm9WbXBSWHVLMWEwckQ4QkYtdDF30gH2AUFVX3lxTE5aMFVKY3R6T1J0Ni1SSVM1aDVjeHpEbk0tUUlsdlU3ZTU0UUtveU1nNUg5UWFXa2ZNemR5V3pJNHh6UmphWkV0Zm9VVVZxVG5mVl9oakY2RmUxbFRqQkN1YnU0VW5kTFhfUl9QWG8xMzJRbXNNTU1qOHctc2VSc1J6OXI0Z1JZTWtuaW1YemxzQmFEYjV6dm5Ic1lPTlJ4NHRKN1B1dXBIQncycGNXc2VDV0MzR3JHVmtHUVB4YkhyajZJOE9HeEVPS2NQT2dVNEQ1b1pGYVlvUWc1RW1BUUFLV19PbFRWZDRFa2cxamt5WVJESUFoQQ?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T20:16+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "미확인",
+  "line": "대리오 아모데이가 CBS '60 Minutes'에서 AI 작동 방식을 완전히 이해하지 못한다고 말했다. 위험 10% 주장엔 '그보다 훨씬 낮다'는 반박도 있다.",
+  "at": "2026-12-17T10:02+09:00"
+ },
+ "say": {
+  "ok": [],
+  "not_yet": [
+   "Pritzker 발언은 단일 매체 보도라 후속 확인이 필요하다.",
+   "본사 시위 규모와 지속 여부는 아직 확인되지 않았다."
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "CBS 발언은 교차 보도로 확인됐고 정치권 비판과 본사 시위가 새 전개 요인으로 추가됐다.",
+  "scenarios": [
+   {
+    "name": "손실 곡선 기준 채택",
+    "condition": "Anthropic이 공식 블로그의 손실 곡선을 페이싱 지표로 확정하면",
+    "impact": "규제 논의가 확률 논쟁에서 측정 가능한 기술 기준으로 이동한다.",
+    "probability": null
+   }
+  ],
+  "watch_points": [
+   "CBS 60분 방송 원문 공개 여부",
+   "Pritzker 발언에 대한 다른 정치인·규제기관 후속 반응",
+   "Anthropic 블로그의 페이싱 지표 후속 발표"
+  ],
+  "next_check": [
+   {
+    "date": "2026-12-20T00:00+09:00",
+    "what": "Pritzker 비판에 대한 정치권 후속 반응과 추가 보도"
+   },
+   {
+    "date": "2026-12-22T00:00+09:00",
+    "what": "Anthropic 블로그의 속도 기준 후속 발표 여부"
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "보안 담당",
+  "기업 의사결정자",
+  "연구자",
+  "일반 이용자",
+  "정책 담당"
+ ]
+}

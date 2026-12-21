@@ -1,0 +1,203 @@
+{
+ "id": "20261115-wsj-singapore-fabricated-statements",
+ "title": "WSJ 보도 조작 의혹에 싱가포르 정부 반박",
+ "domain": "other",
+ "status": "closed",
+ "first_seen_at": "2026-11-15T12:59+09:00",
+ "updated_at": "2026-11-15T12:59+09:00",
+ "last_new_info_at": "2026-11-15T12:59+09:00",
+ "next_check_at": null,
+ "conclusion": "브라이언 차우의 'WSJ 조작' 주장과 싱가포르 MHA의 부인 보도는 확인된다. 조작 여부는 소문과 정황 단계로 남는다.",
+ "cautions": [
+  "'WSJ가 조작했다'는 확정 판정이 아니라 브라이언 차우의 주장이며, 싱가포르 MHA의 부인은 WSJ의 인용·보도 내용에 대한 반박이지 조작 여부에 대한 공식 판정이 아니다.",
+  "보도의 싱가포르 가짜뉴스법/Facebook correction 기사는 이 사안과 별개이므로 근거로 사용하지 않았다.",
+  "X 게시물의 조회수 56,000, Wccftech의 다른 인물·기관 관련 주장(정보기관, Anthropic, NYT 등)은 이 판정의 확인 근거로 쓰지 않았다.",
+  "출처 기사들의 발행 날짜가 메타데이터상 '날짜 미상'이라 보도 시각은 null 처리했다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [],
+  "note": "조작 여부가 미확정이라 영향 등급은 중간이다."
+ },
+ "claims": [
+  {
+   "text": "WSJ가 싱가포르 정부의 발언을 조작했다.",
+   "grade": "C",
+   "stage": null,
+   "core": false,
+   "basis": "X 게시물·유튜브 2차 보도는 있으나 조작을 확인한 1차 문건·판결·독립 조사는 없다.",
+   "upgrade_condition": "싱가포르 MHA·법원·독립 조사 공식 발표와 WSJ 정정 보도가 나오면 채워진다."
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "60f029fc2c051c4a70db029d",
+   "sources": [
+    {
+     "title": "Singapore Denies The Wall Street Journal’s Probing Claims About Alice Huang Over Ties To Jensen Huang And Chinese Intelligence, “There Were No Such Investigations”",
+     "url": "https://wccftech.com/singapore-denies-wall-street-journal-probing-claims-alice-huang-jensen-huang",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "WSJ Said Singapore Investigated Her. Singapore: \"We Never Said That\" | The Jensen Huang Case",
+     "url": "https://www.youtube.com/watch?v=FOZaxS6oSU4",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "2026-10-30 WSJ가 익명 소식통을 인용해 싱가포르가 앨리스 황의 중국 연계 의혹을 별도 조사했다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "089689053d9d063f22b3b194",
+   "sources": [
+    {
+     "title": "WSJ Accused of Fabricating Singapore Claims on Alice Huang",
+     "url": "https://manhattanmonday.com/articles/wsj-accused-fabricating-singapore-claims-alice-huang",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "Singapore Denies The Wall Street Journal’s Probing Claims About Alice Huang Over Ties To Jensen Huang And Chinese Intelligence, “There Were No Such Investigations”",
+     "url": "https://wccftech.com/singapore-denies-wall-street-journal-probing-claims-alice-huang-jensen-huang",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "WSJ Said Singapore Investigated Her. Singapore: \"We Never Said That\" | The Jensen Huang Case",
+     "url": "https://www.youtube.com/watch?v=FOZaxS6oSU4",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "같은 날 싱가포르 내무부(MHA)는 정부나 관리가 그런 말을 한 적 없고 조사도 없다고 반박했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "f4fb60a379f91475b1795fe6",
+   "sources": [
+    {
+     "title": "WSJ Said Singapore Investigated Her. Singapore: \"We Never Said That\" | The Jensen Huang Case",
+     "url": "https://www.youtube.com/watch?v=FOZaxS6oSU4",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "2026-11-12 싱가포르 당국이 해당 사안에 대한 전체 설명(full account)을 발표했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": null,
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "879ab8b4d10ad5926fe18cf3",
+   "sources": [
+    {
+     "title": "@brianchau57 원문(X)",
+     "url": "https://x.com/brianchau57/status/2121465308368265231",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-11-14T13:48+09:00"
+    }
+   ],
+   "text": "처음 알려진 글(@brianchau57): 젠슨 업데이트 스레드에서 WSJ가 싱가포르 정부의 발언을 조작했다고 주장했다.",
+   "occurred_at": null,
+   "reported_at": "2026-11-14T13:48:00+09:00",
+   "recorded_at": null,
+   "occurred_on": null,
+   "reported_on": "2026-11-14",
+   "recorded_on": null,
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "d5edd805508d1978f782b853",
+   "sources": [
+    {
+     "title": "WSJ Accused of Fabricating Singapore Claims on Alice Huang",
+     "url": "https://manhattanmonday.com/articles/wsj-accused-fabricating-singapore-claims-alice-huang",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": null
+    },
+    {
+     "title": "@brianchau57 원문(X)",
+     "url": "https://x.com/brianchau57/status/2121465308368265231",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-11-14T13:48+09:00"
+    }
+   ],
+   "text": "브라이언 차우가 X의 'Jensen Update Thread'에서 WSJ가 싱가포르 정부 발언을 조작했다고 주장했다.",
+   "occurred_at": "2026-11-14T13:48:00+09:00",
+   "reported_at": "2026-11-14T13:48:00+09:00",
+   "recorded_at": null,
+   "occurred_on": "2026-11-14",
+   "reported_on": "2026-11-14",
+   "recorded_on": null,
+   "grade": "B",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@brianchau57 원문(X)",
+   "url": "https://x.com/brianchau57/status/2121465308368265231",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-11-14T13:48+09:00"
+  },
+  {
+   "title": "WSJ Accused of Fabricating Singapore Claims on Alice Huang",
+   "url": "https://manhattanmonday.com/articles/wsj-accused-fabricating-singapore-claims-alice-huang",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Singapore Denies The Wall Street Journal’s Probing Claims About Alice Huang Over Ties To Jensen Huang And Chinese Intelligence, “There Were No Such Investigations”",
+   "url": "https://wccftech.com/singapore-denies-wall-street-journal-probing-claims-alice-huang-jensen-huang",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "WSJ Said Singapore Investigated Her. Singapore: \"We Never Said That\" | The Jensen Huang Case",
+   "url": "https://www.youtube.com/watch?v=FOZaxS6oSU4",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  }
+ ],
+ "verdict": {
+  "label": "미확인",
+  "line": "브라이언 차우의 'WSJ 조작' 주장과 싱가포르 MHA의 부인 보도는 확인된다. 조작 여부는 소문과 정황 단계로 남는다.",
+  "at": null
+ }
+}
