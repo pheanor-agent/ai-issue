@@ -173,10 +173,66 @@ window.IssueCards = (() => {
     return controller.signal;
   }
 
-  function threadCard(area, item, eventURL, eventText, eventMeta) {
+  function threadHover(area) {
+    const preview = node("aside", null, "thread-hover-preview");
+    const meta = node("strong");
+    const text = node("p");
+    const sources = node("small");
+    preview.hidden = true;
+    preview.setAttribute("aria-hidden", "true");
+    preview.append(meta, text, sources);
+    area.append(preview);
+    let current;
+    function hide() {
+      current = null;
+      preview.hidden = true;
+    }
+    function show(event) {
+      if (event.pointerType === "touch") return;
+      const point = event.target.closest(".vg-node[data-ev]");
+      if (!point || point === current) return;
+      current = point;
+      meta.textContent = point.getAttribute("aria-label") || point.dataset.meta;
+      text.textContent = point.dataset.ev;
+      sources.textContent = point.dataset.sources || "";
+      sources.hidden = !sources.textContent;
+      preview.hidden = false;
+      const pointBox = point.getBoundingClientRect();
+      const box = preview.getBoundingClientRect();
+      const below = pointBox.bottom + 12;
+      preview.style.left = Math.max(12, Math.min(pointBox.left, innerWidth - box.width - 12)) + "px";
+      preview.style.top = (below + box.height <= innerHeight
+        ? below : Math.max(12, pointBox.top - box.height - 12)) + "px";
+    }
+    function leave(event) {
+      if (!current || current.contains(event.relatedTarget)) return;
+      if (event.target.closest(".vg-node[data-ev]") === current) hide();
+    }
+    area.addEventListener("pointerover", show);
+    area.addEventListener("pointerout", leave);
+    area.addEventListener("focusin", show);
+    area.addEventListener("focusout", leave);
+    area.addEventListener("click", hide);
+    window.addEventListener("keydown", event => { if (current && event.key === "Escape") hide(); });
+    window.addEventListener("scroll", hide, {capture: true, passive: true});
+    window.addEventListener("resize", hide);
+  }
+
+  function reportPreview(area, url, text, meta, sources) {
+    area.replaceChildren(node("strong", meta), node("p", text));
+    if (sources) area.append(node("small", sources));
+    if (url) area.append(link("같은 보도 기록 보기", url));
+  }
+
+  function threadCard(area, item, eventURL, eventText, eventMeta, eventSources) {
     const body = node("div", null, "thread-issue-card");
-    body.append(node("h3", item.title),
-                node("p", item.obs, "thread-issue-meta"));
+    body.append(node("h3", item.title));
+    if (eventText) {
+      const selected = node("div", null, "thread-selected-event");
+      reportPreview(selected, eventURL, eventText, eventMeta, eventSources);
+      body.append(selected);
+    }
+    body.append(node("p", item.obs, "thread-issue-meta"));
     if (item.line) body.append(node("p", item.line));
     const metrics = node("dl", null, "card-metrics");
     for (const [label, value] of Object.entries(item.metrics)) {
@@ -185,12 +241,6 @@ window.IssueCards = (() => {
       metrics.append(group);
     }
     body.append(metrics);
-    if (eventURL) {
-      const selected = node("p", eventText, "thread-selected-event");
-      selected.prepend(node("strong", eventMeta));
-      selected.append(link("그날 소식 보기", eventURL));
-      body.append(selected);
-    }
     if (item.recent.length) body.append(section("최근 소식", events(item.recent, item.url, false)));
     const more = node("div");
     body.append(more);
@@ -265,5 +315,5 @@ window.IssueCards = (() => {
     window.addEventListener("hashchange", apply);
   }
 
-  return {controls, events, threadCard, hashValue, detailHash};
+  return {controls, events, threadCard, threadHover, reportPreview, hashValue, detailHash};
 })();

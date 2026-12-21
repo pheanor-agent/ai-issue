@@ -29,8 +29,6 @@
 .vg-readout:has(.thread-issue-card) {display: block; background: var(--surface); padding: 1rem;}
 .thread-issue-card p {margin: .3rem 0 .65rem;}
 .thread-issue-meta {color: var(--muted);}
-.thread-selected-event {padding: .7rem; border-left: 3px solid var(--link); background: var(--surface-2);}
-.thread-selected-event strong, .thread-selected-event a {display: block;}
 .thread-issue-card section {margin: .8rem 0;}
 .card-metrics {display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; margin: .7rem 0;}
 .card-metrics > div {border-top: 1px solid var(--line); padding-top: .35rem;}
@@ -249,3 +247,21 @@
   display: inline-grid; place-items: center; flex: 0 0 1.4rem; height: 1.4rem; border-radius: 50%;
   background: var(--ink); color: var(--bg); font-size: .8125rem;
 }
+
+.thread-hover-preview {
+  position: fixed; z-index: 80; width: min(22rem, calc(100vw - 24px));
+  padding: .75rem .875rem; border: 1px solid var(--line-strong);
+  border-inline-start: 3px solid var(--link); border-radius: 8px;
+  background: var(--surface); color: var(--ink); box-shadow: 0 6px 20px rgb(0 0 0 / .22);
+  pointer-events: none; font-size: .9375rem; line-height: 1.5;
+}
+.thread-hover-preview[hidden], .thread-selected-event[hidden] {display: none;}
+.thread-hover-preview strong, .thread-selected-event strong {display: block; color: var(--ink);}
+.thread-hover-preview p, .thread-selected-event p {margin: .25rem 0;}
+.thread-hover-preview small, .thread-selected-event small {display: block; color: var(--muted);}
+.thread-selected-event {
+  margin: .5rem 0; padding: .7rem .85rem; border-inline-start: 3px solid var(--link);
+  background: var(--surface-2); color: var(--ink); line-height: 1.55;
+}
+.thread-selected-event a, .mini-ev a {display: inline-block; margin-top: .35rem; color: var(--link); text-underline-offset: .18em;}
+.mini-track button.mini-dot {padding: 0; cursor: pointer;}
