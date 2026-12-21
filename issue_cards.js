@@ -72,7 +72,7 @@ window.IssueCards = (() => {
     }
     if (claims.childElementCount) {
       const claimNotes = node("details", null, "issue-context");
-      claimNotes.append(node("summary", "검토한 주장"), claims);
+      claimNotes.append(node("summary", "확인 내용과 출처"), claims);
       summary.append(claimNotes);
     }
     const outlook = node("ul", null, "card-claims");
