@@ -276,14 +276,27 @@ window.IssueCards = (() => {
       if (document.readyState === "complete") settle();
       else window.addEventListener("load", settle, {once: true});
     }
-    function apply() {
+    async function apply() {
+      const fragment = location.hash;
       area.replaceChildren(...original);
       const entries = Array.from(area.querySelectorAll("[data-event-day]"));
       entries.forEach(entry => entry.classList.remove("event-selected"));
       const day = hashValue("ev");
       const eventId = hashValue("event");
       const after = hashValue("after");
-      const exact = eventId && entries.filter(entry => entry.dataset.eventId === eventId);
+      let exact = eventId && entries.filter(entry => entry.dataset.eventId === eventId);
+      // Older links used a timeline ID or issue#timeline ID. Resolve those
+      // to the public anchor without publishing private IDs in the page.
+      if (eventId && !exact.length && globalThis.crypto?.subtle) {
+        const iid = location.pathname.match(/\/issues\/([a-z0-9-]+)\.html$/)?.[1];
+        const full = eventId.includes("#") ? eventId : iid && iid + "#" + eventId;
+        if (full && iid && full.startsWith(iid + "#")) {
+          const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(full));
+          if (location.hash !== fragment) return;
+          const key = Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, "0")).join("").slice(0, 24);
+          exact = entries.filter(entry => entry.dataset.eventId === key);
+        }
+      }
       if (exact?.length || isDate(day)) {
         const matches = exact?.length ? exact : entries.filter(
           entry => entry.dataset.eventDay === day || entry.dataset.reportDay === day
