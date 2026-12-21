@@ -40,6 +40,27 @@
   "plausibility": "mid"
  },
  {
+  "id": "20261222-xai-grok-model-roadmap",
+  "title": "xAI Grok 신모델 출시 및 훈련 일정 공개",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T08:46+09:00",
+  "next_check_at": "2026-12-22T09:01+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "global"
+   ],
+   "note": "테슬라 노스는 Grok Bot 데스크톱 앱에서 학습 동의로 사용량 표시가 0%로 돌아간다고 보도했다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "머스크는 Grok Bot 한도의 운영 원칙으로 비용 충당 또는 학습 동의를 제시했고, 동의에 따른 한도 증가량은 밝히지 않았다.",
+   "at": "2026-12-22T08:32+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261222-anthropic-model-restrictions-safety",
   "title": "앤트로픽 모델 제한·안전 논란과 나스닥100 편입 전망",
   "domain": "ai",
@@ -121,27 +142,6 @@
    "at": "2026-12-22T06:16+09:00"
   },
   "plausibility": "low"
- },
- {
-  "id": "20261222-xai-grok-model-roadmap",
-  "title": "xAI Grok 신모델 출시 및 훈련 일정 공개",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T08:32+09:00",
-  "next_check_at": "2026-12-22T09:01+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "global"
-   ],
-   "note": "테슬라 노스는 Grok Bot 데스크톱 앱에서 학습 동의로 사용량 표시가 0%로 돌아간다고 보도했다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "머스크는 Grok Bot 한도의 운영 원칙으로 비용 충당 또는 학습 동의를 제시했고, 동의에 따른 한도 증가량은 밝히지 않았다.",
-   "at": "2026-12-22T08:32+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261222-meta-muse-interest-ad-personalization",
