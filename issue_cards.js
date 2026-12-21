@@ -212,6 +212,20 @@ window.IssueCards = (() => {
     const area = document.querySelector("[data-event-history]");
     if (!area) return;
     const original = Array.from(area.childNodes);
+    function scrollToEntry(entry) {
+      const fragment = location.hash;
+      const align = () => {
+        if (!entry.isConnected || location.hash !== fragment) return;
+        const masthead = document.querySelector("header.top.u-bar");
+        const top = Math.max(0, masthead?.getBoundingClientRect().bottom || 0);
+        window.scrollBy({top: entry.getBoundingClientRect().top - top - 16, behavior: "instant"});
+      };
+      const settle = () => {
+        (document.fonts?.ready || Promise.resolve()).then(() => requestAnimationFrame(align));
+      };
+      if (document.readyState === "complete") settle();
+      else window.addEventListener("load", settle, {once: true});
+    }
     function apply() {
       area.replaceChildren(...original);
       const entries = Array.from(area.querySelectorAll("[data-event-day]"));
@@ -231,7 +245,7 @@ window.IssueCards = (() => {
             if (parent.tagName === "DETAILS") parent.open = true;
           }
         }
-        matches[0]?.scrollIntoView({block: "start"});
+        if (matches.length) scrollToEntry(matches[0]);
       } else if (isDate(after) && entries.length) {
         const recent = node("ol", null, "tl");
         const earlier = node("ol", null, "tl");
@@ -244,7 +258,7 @@ window.IssueCards = (() => {
         area.replaceChildren(node("p", after + " 이후 새 소식 " + recent.childElementCount + "건"));
         if (recent.childElementCount) area.append(recent);
         if (earlier.childElementCount) area.append(prior);
-        area.scrollIntoView({block: "start"});
+        scrollToEntry(area);
       }
     }
     apply();

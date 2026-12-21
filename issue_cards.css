@@ -188,3 +188,44 @@
 .insp .q-btn small {font-size: 12px;}
 .insp .ins-ref {border-color: var(--line-strong); background: var(--surface); border-radius: 6px; line-height: 1.45;}
 .insp .ins-ref small {color: var(--link);}
+
+.issue-detail h1 {margin-top: .5rem; text-wrap: balance;}
+.issue-detail .issue-headline-name {display: inline-block; max-width: 100%; overflow-wrap: anywhere;}
+.issue-detail .issue-location {display: flex; align-items: center; flex-wrap: wrap; gap: .35rem 1rem;}
+.issue-location a {display: inline-flex; align-items: center; min-height: 32px;}
+.issue-verdict {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  gap: .25rem .65rem;
+  margin: 1rem 0 1.35rem;
+  padding: .75rem 1rem;
+  border: 0;
+  border-inline-start: 3px solid var(--line-strong);
+  background: var(--surface);
+}
+.issue-verdict h2 {margin: 0; font-size: .875rem; color: var(--muted);}
+.issue-verdict p {grid-column: 1 / -1; margin: 0;}
+.issue-verdict .issue-verdict-status {grid-column: 2; font-weight: 750;}
+.issue-verdict-status.false {color: var(--stop, var(--danger, #b33));}
+.issue-detail-folds {margin-top: 1.5rem; border-block-start: 1px solid var(--line);}
+.issue-detail-fold {border-block-end: 1px solid var(--line); padding-inline: .125rem;}
+.issue-detail-fold > summary {
+  min-height: 44px;
+  padding-block: .65rem;
+  color: var(--ink);
+  font-weight: 720;
+  cursor: pointer;
+}
+.issue-detail-fold > summary::marker {color: var(--link);}
+.issue-detail-fold[open] {padding-bottom: 1rem;}
+.issue-detail :is(summary, a):focus-visible {outline: 2px solid var(--focus, var(--link)); outline-offset: 3px;}
+.issue-detail .thread summary, .issue-detail .event-sources summary {min-height: 24px;}
+.issue-detail .vg-brcard {cursor: auto;}
+.issue-detail .vg-brcard:hover {border-color: var(--line);}
+.issue-detail .vg-brcard h3 {margin: 0 0 .25rem; font-size: .9375rem; font-weight: 750;}
+.issue-detail [data-traj-viz] .vg-node:focus-visible {outline: none;}
+.issue-detail [data-traj-viz] .vg-node:focus-visible .vg-core {stroke: var(--focus, var(--link)); stroke-width: 3px;}
+.issue-detail [data-traj-viz] .vg-node:focus-visible .vg-halo {opacity: .35;}
+.issue-detail .vg-detail-heading {margin: 0 0 .65rem; font-size: 1.125rem;}
+.issue-detail h3.vg-detail-heading {font-size: 1.0625rem;}
