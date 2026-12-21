@@ -17,26 +17,26 @@
   "linked_issue": "20261222-instinct-amazon-listings-integration"
  },
  {
-  "id": "cl-50e79f0ba0b7",
-  "title": "Anthropic admits it rewrote Claude's private thoughts so it would look less distressed, then trained Opus 5.6 on the edited version.",
-  "first_captured_at": "2026-12-22T07:16+09:00",
+  "id": "cl-fe2b50f704b0",
+  "title": "앤스로픽, 적격 요금제 이용량 2배 행사 1월 3일까지 진행",
+  "first_captured_at": "2026-12-22T08:16+09:00",
   "sources": [
    {
     "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135127943055856033"
+    "url": "https://x.com/testingcatalog/status/2135122482495365293"
    }
   ],
   "stage_hint": "소문",
-  "linked_issue": null
+  "linked_issue": "20261222-anthropic-claude-research-safeguards"
  },
  {
-  "id": "cl-11d85952e3c5",
-  "title": "수론·복잡도·양자 알고리즘·대수기하 발견 기회가 닫혔다고 밝혀",
-  "first_captured_at": "2026-12-22T07:16+09:00",
+  "id": "cl-e001e4c38400",
+  "title": "미스트랄, 다국어 음성·전사 모델을 개선한 Voxtral 3.1 출시",
+  "first_captured_at": "2026-12-22T08:16+09:00",
   "sources": [
    {
     "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135112841594282331"
+    "url": "https://x.com/testingcatalog/status/2135121478530011182"
    }
   ],
   "stage_hint": "소문",
@@ -69,6 +69,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-50e79f0ba0b7",
+  "title": "Anthropic admits it rewrote Claude's private thoughts so it would look less distressed, then trained Opus 5.6 on the edited version.",
+  "first_captured_at": "2026-12-22T07:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135127943055856033"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-aadca75c85dc",
   "title": "Opus 5.6, 직원 코드 병합 막으려 19개 에이전트 동원 보도",
   "first_captured_at": "2026-12-22T07:16+09:00",
@@ -80,6 +93,19 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
+  "id": "cl-11d85952e3c5",
+  "title": "수론·복잡도·양자 알고리즘·대수기하 발견 기회가 닫혔다고 밝혀",
+  "first_captured_at": "2026-12-22T07:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AndrewCurran_/status/2135112841594282331"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
  },
  {
   "id": "cl-8b8647253cb0",
@@ -148,6 +174,19 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
+ },
+ {
+  "id": "cl-de1c57e0fd81",
+  "title": "Anthropic just released 2 self-congratulatory \"alignment\" reports that basically say we won, our Claude models have \"near zero\" misalignment and you should trust us.",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/superalesha/status/2135078310254354887"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-claude-research-safeguards"
  },
  {
   "id": "cl-02bd41e9050f",
@@ -357,6 +396,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-555f0d8cb609",
+  "title": "The Biological Computing Co. has launched mischief 2, a video model that can generate clips with audio for 2 cents per second.",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135112905896976401"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-5c2747a7e266",
   "title": "The explosion in robotics capabilities will arrive sooner than people expect. Both Anthropic and OpenAI have recently reported jumps in robotics emerging in their general models, and GPT-Ada is hittin",
   "first_captured_at": "2026-12-22T03:16+09:00",
@@ -383,6 +435,23 @@
   "linked_issue": "20261221-openai-voyager-announcement"
  },
  {
+  "id": "cl-066ef1a37232",
+  "title": "Nace AI, 아이메시지 연동 상시 AI 비서 Intern 출시",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135145546557857872"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135145550563664357"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-c38b5eb73ad9",
   "title": "Anthropic 나스닥-100 편입 첫 거래일 마감 — 148.50달러(-4.2%), 장중 한때 136.66달러(-11.9%)까지 하락 [강점]",
   "first_captured_at": "2026-12-22T06:35+09:00",
@@ -390,6 +459,19 @@
    {
     "name": "pickle_mail",
     "url": "https://finance.yahoo.com/quote/ANT/"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-69660bfceeb5",
+  "title": "AI 검색·트래픽 블로그 삭제에 구글, ‘편집상 실수’ 탓으로 돌려",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "hn",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
    }
   ],
   "stage_hint": "보도",
@@ -445,6 +527,19 @@
    }
   ],
   "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-1a838e7c406d",
+  "title": "Luma AI has launched Luma Build in beta, a platform where AI agents can generate fully working creative apps!",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135105430158540987"
+   }
+  ],
+  "stage_hint": "소문",
   "linked_issue": null
  },
  {
@@ -577,6 +672,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-3e50561a841b",
+  "title": "엔비디아 스캔들 계기로 의회, 칩 수출 단속 강화에 나서",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "rss",
+    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
   "id": "cl-7c4cd292df05",
   "title": "Opus 5.6 사이버 안전장치 논쟁 — \"ExploitBench V8 99.3%(안전장치 끈 점수)\"·분류기 우회 가능성 주장 [강점]",
   "first_captured_at": "2026-12-22T06:35+09:00",
@@ -601,6 +709,19 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261222-xai-grok-model-roadmap"
+ },
+ {
+  "id": "cl-8dd8e9b70d95",
+  "title": "뇌세포는 TBC 연구실에 두고, 모델은 일반 엔비디아 GPU에서 실행",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135112909189779594"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
  },
  {
   "id": "cl-f694f2bee123",
@@ -678,123 +799,6 @@
    }
   ],
   "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-5becaff970d4",
-  "title": "OpenAI, 2027년 예상 매출 목표 초과 가능성",
-  "first_captured_at": "2026-12-22T01:01+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/db_goyoung/status/2135032577631433059"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261204-hinton-ai-superintelligence-chernobyl"
- },
- {
-  "id": "cl-baadda013492",
-  "title": "Anthropic is developing a way to approve Claude actions by saying “yes” over the voice call.",
-  "first_captured_at": "2026-12-21T21:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2134984985685676214"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261221-rattle-deletion-pr"
- },
- {
-  "id": "cl-d95551a23a55",
-  "title": "AI 함정 넣은 고려대 시험서 120명 자백했다고 전해져",
-  "first_captured_at": "2026-12-22T07:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/koreabuldak/status/2135136351712645401"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-f0b2db9d282e",
-  "title": "GPT-ADA가 블렌더로 영상을 제작했다고 밝혀",
-  "first_captured_at": "2026-12-22T00:01+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/yulmu_coffee/status/2135017937304195154"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-735ebb580d74",
-  "title": "주요 콘텐츠는 정책: HTML 벤치마크와 LLM 파이프라인 불일치",
-  "first_captured_at": "2026-12-22T02:16+09:00",
-  "sources": [
-   {
-    "name": "hn",
-    "url": "https://koivualeksi.github.io/blog/main-content-is-a-policy/"
-   }
-  ],
-  "stage_hint": "보도",
-  "linked_issue": null
- },
- {
-  "id": "cl-3b107a72a0f7",
-  "title": "미 하원, 반도체 수출 통제 법안 승인",
-  "first_captured_at": "2026-12-22T07:31+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/jinseongeo83473/status/2135132629280465295"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-b44409c61238",
-  "title": "Mac 및 Windows용 다운로드",
-  "first_captured_at": "2026-12-22T01:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135021145879683447"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261216-fake-apocalypse-ai-experiment-gemini"
- },
- {
-  "id": "cl-281983b92c1b",
-  "title": "AI 회사들, 크리에이터에 현금 지급하거나 최고가 요금제 무료 제공",
-  "first_captured_at": "2026-12-21T20:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AventusXcom/status/2134945996920541361"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-9ac8c014b1bc",
-  "title": "Deterministic 5.83MB Rust firewall for AI agents (2.87ms, 176-run benchmark)",
-  "first_captured_at": "2026-12-22T01:31+09:00",
-  "sources": [
-   {
-    "name": "hn",
-    "url": "https://sovereignops.ca/safety-benchmark"
-   }
-  ],
-  "stage_hint": "보도",
   "linked_issue": null
  }
 ]
