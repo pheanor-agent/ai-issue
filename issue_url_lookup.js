@@ -19,9 +19,15 @@
   }
   function load() {
     if (!indexPromise) {
-      indexPromise = fetch("data/url_index.json").then(function (response) {
-        if (!response.ok) throw new Error("Missing URL index");
+      var liveUrl = "https://raw.githubusercontent.com/pheanor-agent/ai-issue/data/url_index.json?t=" + Math.floor(Date.now() / 15000);
+      indexPromise = fetch(liveUrl, { cache: "no-store" }).then(function (response) {
+        if (!response.ok) throw new Error("Live URL index unavailable");
         return response.json();
+      }).catch(function () {
+        return fetch("data/url_index.json").then(function (response) {
+          if (!response.ok) throw new Error("Missing URL index");
+          return response.json();
+        });
       }).then(function (entries) {
         var canonical = new Map();
         Object.entries(entries).forEach(function (entry) {
