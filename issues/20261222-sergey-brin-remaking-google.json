@@ -4,7 +4,7 @@
  "domain": "other",
  "status": "monitoring",
  "first_seen_at": "2026-12-22T03:46+09:00",
- "updated_at": "2026-12-22T08:32+09:00",
+ "updated_at": "2026-12-22T08:46+09:00",
  "last_new_info_at": "2026-12-22T06:16+09:00",
  "next_check_at": "2026-12-22T12:16+09:00",
  "conclusion": "브린은 All-In에서 Gemini 개발에도 적용되던 사내 코딩 제한을 풀기 위해 피차이에게 개입을 요청했다고 말했다.",
@@ -65,7 +65,7 @@
   {
    "text": "브린은 Gemini 코드 작성에 Gemini 사용을 금지한 사내 규정을 바꿨다고 말했다.",
    "grade": "D",
-   "stage": "소문",
+   "stage": "보도",
    "core": false,
    "basis": "더 타임스 오브 인디아는 브린이 사내 코딩 금지를 두고 피차이에게 개입을 요청했다고 전했다.",
    "upgrade_condition": "구글의 개정 지침이나 브린의 공식 인터뷰 전문이 나오면"
@@ -280,6 +280,13 @@
    "kind": "press",
    "tier": "secondary",
    "published_at": "2026-12-20T21:45+09:00"
+  },
+  {
+   "title": "Founder mode on: Sergey Brin steps up on AI as Hassabis steps aside, top talent exits in Google’s $205bn spending year | Company Business News",
+   "url": "https://www.livemint.com/companies/news/founder-mode-on-sergey-brin-steps-up-on-ai-as-hassabis-steps-aside-top-talent-exits-in-google-s-205bn-spending-year-11797509231345.html",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-17T22:55+09:00"
   }
  ],
  "news_summary": {
