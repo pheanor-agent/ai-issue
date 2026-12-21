@@ -19,6 +19,28 @@
   "plausibility": null
  },
  {
+  "id": "20261222-anthropic-model-restrictions-safety",
+  "title": "앤트로픽 모델 제한·안전 논란과 나스닥100 편입 전망",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T08:16+09:00",
+  "next_check_at": "2026-12-22T09:47+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "global",
+    "industry"
+   ],
+   "note": "코리아메타버스저널에 따르면 외부 연구자는 요청이 막히면 이전 클로드로 작업을 이어간다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "앤트로픽은 위험한 AI 확산을 막겠다며 차기 오퍼스의 외부 사전학습 지원을 제한하고, 내부 모델과 일반 코딩은 대상에서 뺐다.",
+   "at": "2026-12-22T08:01+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261222-meta-muse-interest-ad-personalization",
   "title": "Meta, Muse 관심사 정보의 광고 활용 계획 발표",
   "domain": "ai",
@@ -97,28 +119,6 @@
    "label": "핵심은 사실",
    "line": "앤트로픽은 차기 오퍼스의 사전학습 연구 차단을 예고했고, 출시일과 실제 오탐률은 미확인이다.",
    "at": "2026-12-22T04:48+09:00"
-  },
-  "plausibility": "high"
- },
- {
-  "id": "20261222-anthropic-model-restrictions-safety",
-  "title": "앤트로픽 모델 제한·안전 논란과 나스닥100 편입 전망",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T08:01+09:00",
-  "next_check_at": "2026-12-22T09:47+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "global",
-    "industry"
-   ],
-   "note": "코리아메타버스저널에 따르면 외부 연구자는 요청이 막히면 이전 클로드로 작업을 이어간다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "앤트로픽은 위험한 AI 확산을 막겠다며 차기 오퍼스의 외부 사전학습 지원을 제한하고, 내부 모델과 일반 코딩은 대상에서 뺐다.",
-   "at": "2026-12-22T08:01+09:00"
   },
   "plausibility": "high"
  },
