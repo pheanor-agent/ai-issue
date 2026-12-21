@@ -265,3 +265,60 @@
 }
 .thread-selected-event a, .mini-ev a {display: inline-block; margin-top: .35rem; color: var(--link); text-underline-offset: .18em;}
 .mini-track button.mini-dot {padding: 0; cursor: pointer;}
+
+/* Reader summaries use the same surface and ink tokens as the issue pages. */
+.reader-home {
+  width: min(100% - 2.5rem, 1120px);
+  margin: 0 auto;
+  padding: clamp(1.5rem, 4vw, 3.5rem) 0 1.25rem;
+  color: var(--ink);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+body:has(.reader-home) {height: auto; min-height: 100%; overflow: visible;}
+body:has(.studio:is([data-view="news"], [data-view="threads"])) .reader-home {display: none;}
+.reader-home-head {margin-bottom: 1.25rem;}
+.reader-kicker {margin: 0 0 .35rem; color: var(--muted); font-size: .875rem; font-weight: 700;}
+.reader-home-head h1 {margin: 0; font-size: clamp(2rem, 4.5vw, 3.25rem); line-height: 1.15; letter-spacing: -.035em;}
+.reader-home-head > p:last-child {margin: .55rem 0 0; color: var(--muted); line-height: 1.65;}
+.reader-picks {list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1.2fr 1fr; gap: 0 2rem;}
+.reader-picks > li {min-width: 0; border-top: 1px solid var(--line-strong); padding: .9rem 0;}
+.reader-picks > li:first-child {grid-row: span 2; border-top: 3px solid var(--ink); padding-top: 1.1rem;}
+.reader-meta, .reader-sources, .reader-nav {display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem 1rem;}
+.reader-meta {font-size: .875rem; color: var(--muted); font-weight: 600;}
+.reader-home a, .reader-detail a {color: var(--link); text-underline-offset: .18em;}
+.reader-picks h3 {margin: .4rem 0; font-size: clamp(1.05rem, 1.8vw, 1.3rem); line-height: 1.35; letter-spacing: -.02em;}
+.reader-picks > li:first-child h3 {font-size: clamp(1.45rem, 2.8vw, 2.15rem); line-height: 1.22;}
+.reader-picks h3 a {color: var(--ink); text-decoration: none;}
+.reader-picks h3 a:hover {text-decoration: underline;}
+.reader-picks p {margin: .25rem 0 0; max-width: 65ch; line-height: 1.65; font-size: 1rem;}
+.reader-nav {border-top: 1px solid var(--line); padding-top: .5rem;}
+.reader-nav a {display: inline-flex; align-items: center; min-height: 44px; font-size: .9375rem; font-weight: 650;}
+.reader-detail {word-break: keep-all; overflow-wrap: anywhere; line-height: 1.7; max-width: 68ch;}
+.reader-detail .reader-intro {font-size: clamp(1.15rem, 2vw, 1.4rem); line-height: 1.6; font-weight: 520; margin: .7rem 0 1.5rem;}
+.reader-detail section {border: 0; padding: 0; margin: 1.5rem 0;}
+.reader-detail h2 {font-size: 1.25rem; line-height: 1.35; margin: 0 0 .45rem; letter-spacing: -.02em;}
+.reader-detail h3 {font-size: 1rem; margin: .7rem 0 .2rem;}
+.reader-detail p {margin: .25rem 0;}
+.reader-turns ol {list-style: none; padding: 0; margin: .65rem 0; border-left: 2px solid var(--line-strong);}
+.reader-turns li {display: grid; grid-template-columns: 7rem minmax(0,1fr); gap: .75rem; padding: .65rem 0 .65rem .85rem; position: relative;}
+.reader-turns li::before {content: ""; position: absolute; left: -2px; top: 1.35rem; width: 8px; height: 2px; background: var(--line-strong);}
+.reader-date, .reader-sources {font-size: .875rem;}
+.reader-date {font-variant-numeric: tabular-nums;}
+.reader-sources {margin-top: .25rem;}
+.reader-now {border-inline-start: 3px solid var(--line-strong) !important; padding-inline-start: .85rem !important;}
+.reader-status {color: var(--muted); font-size: .9375rem;}
+.reader-status strong {color: var(--ink);}
+@media (max-width: 700px) {
+  .reader-home {width: calc(100% - 1.5rem); padding-top: 1.5rem;}
+  .reader-picks {display: block;}
+  .reader-picks > li:first-child {padding-top: .85rem;}
+  .reader-turns li {grid-template-columns: minmax(0,1fr); gap: .15rem;}
+}
+@media (min-width: 701px) {
+  .reader-picks > li:first-child {grid-row: span 4; padding-right: clamp(.5rem, 2vw, 2rem);}
+}
+.reader-picks > li:first-child .reader-feature-intro {font-size: clamp(1.12rem, 1.7vw, 1.4rem); line-height: 1.6; margin: .85rem 0;}
+.reader-picks > li:first-child .reader-feature-stakes {color: var(--muted); margin-bottom: 1rem;}
+.reader-picks > li:not(:first-child) .reader-change {display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;}
+.reader-picks > li:first-child .reader-change {border-top: 1px solid var(--line); padding-top: .85rem; margin-top: 1rem;}
