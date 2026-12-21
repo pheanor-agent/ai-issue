@@ -1,5 +1,18 @@
 [
  {
+  "id": "cl-fe2b50f704b0",
+  "title": "앤스로픽, 적격 요금제 이용량 2배 행사 1월 3일까지 진행",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135122482495365293"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-claude-research-safeguards"
+ },
+ {
   "id": "cl-bcd0f49efb37",
   "title": "인스팅트, 아마존 상품 목록에 접근한 첫 AI 에이전트",
   "first_captured_at": "2026-12-21T23:16+09:00",
@@ -17,19 +30,6 @@
   "linked_issue": "20261222-instinct-amazon-listings-integration"
  },
  {
-  "id": "cl-fe2b50f704b0",
-  "title": "앤스로픽, 적격 요금제 이용량 2배 행사 1월 3일까지 진행",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135122482495365293"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-claude-research-safeguards"
- },
- {
   "id": "cl-e001e4c38400",
   "title": "미스트랄, 다국어 음성·전사 모델을 개선한 Voxtral 3.1 출시",
   "first_captured_at": "2026-12-22T08:16+09:00",
@@ -37,32 +37,6 @@
    {
     "name": "x_watch",
     "url": "https://x.com/testingcatalog/status/2135121478530011182"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-cff37bd77066",
-  "title": "Anthropic, 다자 연애 에이전트 결혼도 발표하려 서둘러",
-  "first_captured_at": "2026-12-22T07:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/growing_daniel/status/2135115258490704050"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-17e2e36399fd",
-  "title": "스캔 → 패치 → 테스트 → 배포",
-  "first_captured_at": "2026-12-22T07:45+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/OpenAI/status/2135114767421653372"
    }
   ],
   "stage_hint": "소문",
@@ -163,13 +137,39 @@
   "linked_issue": "20261210-google-ai-ultra-third-party-coding"
  },
  {
-  "id": "cl-8443a9564210",
-  "title": "앤트로픽, 사용 한도 일시적으로 두 배로 늘려",
+  "id": "cl-cff37bd77066",
+  "title": "Anthropic, 다자 연애 에이전트 결혼도 발표하려 서둘러",
   "first_captured_at": "2026-12-22T07:16+09:00",
   "sources": [
    {
     "name": "x_watch",
-    "url": "https://x.com/Angaisb_/status/2135097909263716676"
+    "url": "https://x.com/growing_daniel/status/2135115258490704050"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-17e2e36399fd",
+  "title": "스캔 → 패치 → 테스트 → 배포",
+  "first_captured_at": "2026-12-22T07:45+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/OpenAI/status/2135114767421653372"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-8dd5be0c6bc9",
+  "title": "Opus 5.6 모델이 나온 후 지금 써보고 있고 다른 사람들의 작업물을 보고 있는데 여러모로 미친 모델이 분명하다..",
+  "first_captured_at": "2026-12-22T08:31+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/db_goyoung/status/2135116990809584013"
    }
   ],
   "stage_hint": "소문",
@@ -187,6 +187,19 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261222-anthropic-claude-research-safeguards"
+ },
+ {
+  "id": "cl-8443a9564210",
+  "title": "앤트로픽, 사용 한도 일시적으로 두 배로 늘려",
+  "first_captured_at": "2026-12-22T07:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/Angaisb_/status/2135097909263716676"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
  },
  {
   "id": "cl-02bd41e9050f",
@@ -284,37 +297,60 @@
   "linked_issue": "20261221-openai-voyager-announcement"
  },
  {
-  "id": "cl-c2d8e95abb40",
-  "title": "Anthropic, Claude Opus 5.6·Sonnet 5.6 공식 출시 — 가격 동일·Sonnet 무료 기본·3D Builds·연말 사용량 최대 2배 [강점]",
-  "first_captured_at": "2026-12-21T22:16+09:00",
+  "id": "cl-108570c06a9f",
+  "title": "The Senate has passed the Export Controls Modernization Act, and the House will vote later today. This will add chip export controls to China, and further restrict access to the cloud and semiconducto",
+  "first_captured_at": "2026-12-22T03:16+09:00",
   "sources": [
    {
-    "name": "rss",
-    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
-   },
-   {
-    "name": "rss",
-    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
-   },
-   {
-    "name": "hn",
-    "url": "https://claude.com/resources/articles/claude-3d-builds"
-   },
-   {
-    "name": "pickle_mail",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    "name": "x_watch",
+    "url": "https://x.com/AndrewCurran_/status/2135063674192834741"
    },
    {
     "name": "x_watch",
-    "url": "https://x.com/follistatindev/status/2135132304989213138"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135105696710762719"
+    "url": "https://x.com/AndrewCurran_/status/2135132410170007677"
    }
   ],
-  "stage_hint": "공식",
-  "linked_issue": "20261222-anthropic-model-restrictions-safety"
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-e38aa5484125",
+  "title": "AI 일자리 경쟁에서는 이길 수 없다",
+  "first_captured_at": "2026-12-22T08:31+09:00",
+  "sources": [
+   {
+    "name": "hn",
+    "url": "https://hyperkube.org/blog/there-is-no-winning-in-the-ai-jobs-race"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-eec799fbaf0f",
+  "title": "> They won't allow open source models with no guardrails to match the capabilities the closed labs are reaching now in December 2026.",
+  "first_captured_at": "2026-12-22T03:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/teortaxesTex/status/2135066100564205797"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-555f0d8cb609",
+  "title": "The Biological Computing Co. has launched mischief 2, a video model that can generate clips with audio for 2 cents per second.",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135112905896976401"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
  },
  {
   "id": "cl-da057bc8ae54",
@@ -366,47 +402,41 @@
   "linked_issue": "20261221-openai-voyager-announcement"
  },
  {
-  "id": "cl-108570c06a9f",
-  "title": "The Senate has passed the Export Controls Modernization Act, and the House will vote later today. This will add chip export controls to China, and further restrict access to the cloud and semiconducto",
-  "first_captured_at": "2026-12-22T03:16+09:00",
+  "id": "cl-c2d8e95abb40",
+  "title": "Anthropic, Claude Opus 5.6·Sonnet 5.6 공식 출시 — 가격 동일·Sonnet 무료 기본·3D Builds·연말 사용량 최대 2배 [강점]",
+  "first_captured_at": "2026-12-21T22:16+09:00",
   "sources": [
    {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135063674192834741"
+    "name": "rss",
+    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+   },
+   {
+    "name": "rss",
+    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+   },
+   {
+    "name": "hn",
+    "url": "https://claude.com/resources/articles/claude-3d-builds"
+   },
+   {
+    "name": "pickle_mail",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
    },
    {
     "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135132410170007677"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-eec799fbaf0f",
-  "title": "> They won't allow open source models with no guardrails to match the capabilities the closed labs are reaching now in December 2026.",
-  "first_captured_at": "2026-12-22T03:16+09:00",
-  "sources": [
+    "url": "https://x.com/follistatindev/status/2135132304989213138"
+   },
    {
     "name": "x_watch",
-    "url": "https://x.com/teortaxesTex/status/2135066100564205797"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-555f0d8cb609",
-  "title": "The Biological Computing Co. has launched mischief 2, a video model that can generate clips with audio for 2 cents per second.",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
+    "url": "https://x.com/AndrewCurran_/status/2135105696710762719"
+   },
    {
     "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135112905896976401"
+    "url": "https://x.com/AnthropicAI/status/2135097431272693850"
    }
   ],
-  "stage_hint": "소문",
-  "linked_issue": null
+  "stage_hint": "공식",
+  "linked_issue": "20261222-anthropic-model-restrictions-safety"
  },
  {
   "id": "cl-5c2747a7e266",
@@ -646,6 +676,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-cdc39a1bbffc",
+  "title": "클로드 유료 쓰면 오늘부터 1월 4일 아침까지 사용량 2배, 크리스마스 오후까지 안 누르면 사라지는 무료 초기화 1회까지 총정리",
+  "first_captured_at": "2026-12-22T08:31+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/koreabuldak/status/2135146537038888985"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-4ea1c4d84750",
   "title": "Anthropic의 끔찍한 행태",
   "first_captured_at": "2026-12-22T04:18+09:00",
@@ -724,6 +767,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-8da10a98dd5c",
+  "title": "와 미쳐따 미쳐따!! 클로드 쓰는 사람 얼른 서둘러야 돼! 한정판이라 늦으면 나만 못 받을 수도 있거든!",
+  "first_captured_at": "2026-12-22T08:31+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/db_goyoung/status/2135153290325442885"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-f694f2bee123",
   "title": "두 거대 AI 기업 연구실에서 SF 같은 일이 벌어진다는 해석",
   "first_captured_at": "2026-12-21T23:16+09:00",
@@ -748,57 +804,5 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261222-anthropic-constitution-v2-agent"
- },
- {
-  "id": "cl-561efd75afa4",
-  "title": "클로드·커서·코덱스·제미나이 사용자, PC 보안 위해 사용 중단 촉구",
-  "first_captured_at": "2026-12-22T02:31+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/db_goyoung/status/2135052511086334443"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-0c5375ecde53",
-  "title": "How the hell do you ship 33.27 GiB of EXACT ZEROS inside a 422B frontier model and then do the exact same thing in your 95B model too",
-  "first_captured_at": "2026-12-21T21:35+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/superalesha/status/2134969331629080975"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-b7fb0a6269fe",
-  "title": "GPT-Ada 물리학",
-  "first_captured_at": "2026-12-22T01:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135021434712010894"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261221-openai-voyager-announcement"
- },
- {
-  "id": "cl-4ab703edb315",
-  "title": "Claude 아티팩트 링크",
-  "first_captured_at": "2026-12-22T07:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135114082659291369"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
  }
 ]
