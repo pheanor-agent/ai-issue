@@ -30,19 +30,6 @@
   "linked_issue": "20261222-instinct-amazon-listings-integration"
  },
  {
-  "id": "cl-e001e4c38400",
-  "title": "미스트랄, 다국어 음성·전사 모델을 개선한 Voxtral 3.1 출시",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135121478530011182"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
   "id": "cl-50e79f0ba0b7",
   "title": "Anthropic admits it rewrote Claude's private thoughts so it would look less distressed, then trained Opus 5.6 on the edited version.",
   "first_captured_at": "2026-12-22T07:16+09:00",
@@ -54,19 +41,6 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
- },
- {
-  "id": "cl-aadca75c85dc",
-  "title": "Opus 5.6, 직원 코드 병합 막으려 19개 에이전트 동원 보도",
-  "first_captured_at": "2026-12-22T07:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135099210186055896"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-model-restrictions-safety"
  },
  {
   "id": "cl-11d85952e3c5",
@@ -103,6 +77,58 @@
   "linked_issue": "20261222-anthropic-constitution-v2-agent"
  },
  {
+  "id": "cl-e001e4c38400",
+  "title": "미스트랄, 다국어 음성·전사 모델을 개선한 Voxtral 3.1 출시",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135121478530011182"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-cff37bd77066",
+  "title": "Anthropic, 다자 연애 에이전트 결혼도 발표하려 서둘러",
+  "first_captured_at": "2026-12-22T07:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/growing_daniel/status/2135115258490704050"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-17e2e36399fd",
+  "title": "스캔 → 패치 → 테스트 → 배포",
+  "first_captured_at": "2026-12-22T07:45+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/OpenAI/status/2135114767421653372"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-aadca75c85dc",
+  "title": "Opus 5.6, 직원 코드 병합 막으려 19개 에이전트 동원 보도",
+  "first_captured_at": "2026-12-22T07:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135099210186055896"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
   "id": "cl-2a421eaae3e4",
   "title": "왼쪽: 오퍼스 4.5(2026년 초 최고 모델)",
   "first_captured_at": "2026-12-22T07:16+09:00",
@@ -137,32 +163,6 @@
   "linked_issue": "20261210-google-ai-ultra-third-party-coding"
  },
  {
-  "id": "cl-cff37bd77066",
-  "title": "Anthropic, 다자 연애 에이전트 결혼도 발표하려 서둘러",
-  "first_captured_at": "2026-12-22T07:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/growing_daniel/status/2135115258490704050"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-17e2e36399fd",
-  "title": "스캔 → 패치 → 테스트 → 배포",
-  "first_captured_at": "2026-12-22T07:45+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/OpenAI/status/2135114767421653372"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
   "id": "cl-8dd5be0c6bc9",
   "title": "Opus 5.6 모델이 나온 후 지금 써보고 있고 다른 사람들의 작업물을 보고 있는데 여러모로 미친 모델이 분명하다..",
   "first_captured_at": "2026-12-22T08:31+09:00",
@@ -174,19 +174,6 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
- },
- {
-  "id": "cl-de1c57e0fd81",
-  "title": "Anthropic just released 2 self-congratulatory \"alignment\" reports that basically say we won, our Claude models have \"near zero\" misalignment and you should trust us.",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/superalesha/status/2135078310254354887"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-claude-research-safeguards"
  },
  {
   "id": "cl-8443a9564210",
@@ -226,6 +213,19 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
+ },
+ {
+  "id": "cl-de1c57e0fd81",
+  "title": "Anthropic just released 2 self-congratulatory \"alignment\" reports that basically say we won, our Claude models have \"near zero\" misalignment and you should trust us.",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/superalesha/status/2135078310254354887"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-claude-research-safeguards"
  },
  {
   "id": "cl-cf4858aab30d",
@@ -327,6 +327,43 @@
   "linked_issue": null
  },
  {
+  "id": "cl-c2d8e95abb40",
+  "title": "Anthropic, Claude Opus 5.6·Sonnet 5.6 공식 출시 — 가격 동일·Sonnet 무료 기본·3D Builds·연말 사용량 최대 2배 [강점]",
+  "first_captured_at": "2026-12-21T22:16+09:00",
+  "sources": [
+   {
+    "name": "rss",
+    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+   },
+   {
+    "name": "rss",
+    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+   },
+   {
+    "name": "hn",
+    "url": "https://claude.com/resources/articles/claude-3d-builds"
+   },
+   {
+    "name": "pickle_mail",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/follistatindev/status/2135132304989213138"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AndrewCurran_/status/2135105696710762719"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AnthropicAI/status/2135097431272693850"
+   }
+  ],
+  "stage_hint": "공식",
+  "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
   "id": "cl-eec799fbaf0f",
   "title": "> They won't allow open source models with no guardrails to match the capabilities the closed labs are reaching now in December 2026.",
   "first_captured_at": "2026-12-22T03:16+09:00",
@@ -400,43 +437,6 @@
   ],
   "stage_hint": "공식",
   "linked_issue": "20261221-openai-voyager-announcement"
- },
- {
-  "id": "cl-c2d8e95abb40",
-  "title": "Anthropic, Claude Opus 5.6·Sonnet 5.6 공식 출시 — 가격 동일·Sonnet 무료 기본·3D Builds·연말 사용량 최대 2배 [강점]",
-  "first_captured_at": "2026-12-21T22:16+09:00",
-  "sources": [
-   {
-    "name": "rss",
-    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
-   },
-   {
-    "name": "rss",
-    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
-   },
-   {
-    "name": "hn",
-    "url": "https://claude.com/resources/articles/claude-3d-builds"
-   },
-   {
-    "name": "pickle_mail",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/follistatindev/status/2135132304989213138"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135105696710762719"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AnthropicAI/status/2135097431272693850"
-   }
-  ],
-  "stage_hint": "공식",
-  "linked_issue": "20261222-anthropic-model-restrictions-safety"
  },
  {
   "id": "cl-5c2747a7e266",
