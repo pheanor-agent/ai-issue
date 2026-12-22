@@ -1,16 +1,37 @@
 [
  {
   "id": "cl-7908ce9f7555",
-  "title": "앤트로픽 모델 8, 12월 3일 학습 완료 보도",
+  "title": "앤스로픽, AI 자기개선 제한 파일럿 결과 공개",
   "first_captured_at": "2026-12-22T09:16+09:00",
   "sources": [
    {
     "name": "x_watch",
     "url": "https://x.com/dummerspast39/status/2135163542147895776"
+   },
+   {
+    "name": "pickle_mail",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
    }
   ],
-  "stage_hint": "소문",
+  "stage_hint": "공식",
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
+  "id": "cl-e001e4c38400",
+  "title": "Mistral, Voxtral 3.1 전사·음성·실시간 모델 출시 — DAIS-2 3위, TTS Elo 1344",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135121478530011182"
+   },
+   {
+    "name": "pickle_mail",
+    "url": "https://www.testingcatalog.com/mistral-launches-voxtral-3-1-transcription-and-voice-models/"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
  },
  {
   "id": "cl-2f9f6974b782",
@@ -24,6 +45,40 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
+  "id": "cl-ca42718b71bf",
+  "title": "Google Antigravity, Android·iOS 네이티브 앱 출시 — 에이전트 원격 제어, EEA·영국·스위스 제외",
+  "first_captured_at": "2026-12-22T06:35+09:00",
+  "sources": [
+   {
+    "name": "pickle_mail",
+    "url": "https://antigravity.google/blog/antigravity-mobile/"
+   },
+   {
+    "name": "hn",
+    "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe"
+   },
+   {
+    "name": "pickle_mail",
+    "url": "https://pluto.security/blog/ai-ides-zero-click-rce/"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-fe2b50f704b0",
+  "title": "앤스로픽, 적격 요금제 이용량 2배 행사 1월 3일까지 진행",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135122482495365293"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-claude-research-safeguards"
  },
  {
   "id": "cl-bcd0f49efb37",
@@ -43,72 +98,20 @@
   "linked_issue": "20261222-instinct-amazon-listings-integration"
  },
  {
-  "id": "cl-fe2b50f704b0",
-  "title": "앤스로픽, 적격 요금제 이용량 2배 행사 1월 3일까지 진행",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135122482495365293"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-claude-research-safeguards"
- },
- {
-  "id": "cl-ca42718b71bf",
-  "title": "Google Antigravity, Android·iOS 네이티브 앱 출시 — 에이전트 원격 제어, EEA·영국·스위스 제외",
+  "id": "cl-8548e12d388d",
+  "title": "The Information 단독: DeepSeek V4.1 Flash, 5분 내 웹앱 일부 침투·데이터 탈취 가능(Thoughtful CyberWarBench)",
   "first_captured_at": "2026-12-22T06:35+09:00",
   "sources": [
    {
-    "name": "pickle_mail",
-    "url": "https://antigravity.google/blog/antigravity-mobile/"
+    "name": "hn",
+    "url": "https://github.com/theogravity/white-whale"
    },
    {
-    "name": "hn",
-    "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe"
+    "name": "pickle_mail",
+    "url": "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes"
    }
   ],
   "stage_hint": "보도",
-  "linked_issue": null
- },
- {
-  "id": "cl-e001e4c38400",
-  "title": "미스트랄, 다국어 음성·전사 모델을 개선한 Voxtral 3.1 출시",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135121478530011182"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-cff37bd77066",
-  "title": "Anthropic, 다자 연애 에이전트 결혼도 발표하려 서둘러",
-  "first_captured_at": "2026-12-22T07:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/growing_daniel/status/2135115258490704050"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-17e2e36399fd",
-  "title": "스캔 → 패치 → 테스트 → 배포",
-  "first_captured_at": "2026-12-22T07:45+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/OpenAI/status/2135114767421653372"
-   }
-  ],
-  "stage_hint": "소문",
   "linked_issue": null
  },
  {
@@ -206,13 +209,26 @@
   "linked_issue": "20261210-google-ai-ultra-third-party-coding"
  },
  {
-  "id": "cl-8dd5be0c6bc9",
-  "title": "Opus 5.6 모델이 나온 후 지금 써보고 있고 다른 사람들의 작업물을 보고 있는데 여러모로 미친 모델이 분명하다..",
-  "first_captured_at": "2026-12-22T08:31+09:00",
+  "id": "cl-cff37bd77066",
+  "title": "Anthropic, 다자 연애 에이전트 결혼도 발표하려 서둘러",
+  "first_captured_at": "2026-12-22T07:16+09:00",
   "sources": [
    {
     "name": "x_watch",
-    "url": "https://x.com/db_goyoung/status/2135116990809584013"
+    "url": "https://x.com/growing_daniel/status/2135115258490704050"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-17e2e36399fd",
+  "title": "스캔 → 패치 → 테스트 → 배포",
+  "first_captured_at": "2026-12-22T07:45+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/OpenAI/status/2135114767421653372"
    }
   ],
   "stage_hint": "소문",
@@ -232,26 +248,13 @@
   "linked_issue": null
  },
  {
-  "id": "cl-02bd41e9050f",
-  "title": "정밀도가 이미지 모델로 창작자가 만들 수 있는 것을 바꾼다",
-  "first_captured_at": "2026-12-22T07:45+09:00",
+  "id": "cl-8dd5be0c6bc9",
+  "title": "Opus 5.6 모델이 나온 후 지금 써보고 있고 다른 사람들의 작업물을 보고 있는데 여러모로 미친 모델이 분명하다..",
+  "first_captured_at": "2026-12-22T08:31+09:00",
   "sources": [
    {
     "name": "x_watch",
-    "url": "https://x.com/NewsFromGoogle/status/2135093250557948039"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-72844c1509dc",
-  "title": "이달 초 가장 정밀한 이미지 모델 나노 바나나 3 출시",
-  "first_captured_at": "2026-12-22T07:45+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/Google/status/2135092984207302664"
+    "url": "https://x.com/db_goyoung/status/2135116990809584013"
    }
   ],
   "stage_hint": "소문",
@@ -334,10 +337,40 @@
    {
     "name": "x_watch",
     "url": "https://x.com/imjustnewatai/status/2135107921931288825"
+   },
+   {
+    "name": "pickle_mail",
+    "url": "https://www.straitstimes.com/business/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script"
    }
   ],
   "stage_hint": "공식",
   "linked_issue": "20261221-openai-voyager-announcement"
+ },
+ {
+  "id": "cl-02bd41e9050f",
+  "title": "정밀도가 이미지 모델로 창작자가 만들 수 있는 것을 바꾼다",
+  "first_captured_at": "2026-12-22T07:45+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/NewsFromGoogle/status/2135093250557948039"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-72844c1509dc",
+  "title": "이달 초 가장 정밀한 이미지 모델 나노 바나나 3 출시",
+  "first_captured_at": "2026-12-22T07:45+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/Google/status/2135092984207302664"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
  },
  {
   "id": "cl-108570c06a9f",
@@ -580,6 +613,19 @@
   "linked_issue": "20261221-openai-voyager-announcement"
  },
  {
+  "id": "cl-efdba5beb998",
+  "title": "日 AI 전사(轉寫) 서비스 Notta, 사이버공격 후 12-22 05:24 복구 — 고객 데이터 영향 조사 중",
+  "first_captured_at": "2026-12-22T09:47+09:00",
+  "sources": [
+   {
+    "name": "pickle_mail",
+    "url": "https://rocket-boys.co.jp/security-measures-lab/notta-cyberattack-service-restoration-20261222/"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
   "id": "cl-b94363c1b66b",
   "title": "이 게임은 오픈AI의 내부 모델 에이다로 전부 제작됐다",
   "first_captured_at": "2026-12-22T01:01+09:00",
@@ -653,6 +699,19 @@
   "linked_issue": "20261209-softbank-credit-openai-ai-funding-risk"
  },
  {
+  "id": "cl-7bee829dfa40",
+  "title": "美 캔자스주, 'AI 에이전트' 실업보험 시스템 침해에 재난비상선포 — 2018년 7월 이후 신청자 정보 위험, 30개 주 표적 추정 [강점]",
+  "first_captured_at": "2026-12-22T09:47+09:00",
+  "sources": [
+   {
+    "name": "pickle_mail",
+    "url": "https://www.kshb.com/news/local-news/kansas-gov-kelly-issues-disaster-declaration-after-ai-driven-cyberattack"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
   "id": "cl-1f9eb00ee495",
   "title": "GPT-Ada 안전성·보안·정렬 시험 완료",
   "first_captured_at": "2026-12-21T23:46+09:00",
@@ -664,6 +723,19 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
+ },
+ {
+  "id": "cl-7089dabf31d1",
+  "title": "Opus 5.6으로 TypeScript 7 컴파일러 재작성 실험 보도",
+  "first_captured_at": "2026-12-22T09:47+09:00",
+  "sources": [
+   {
+    "name": "pickle_mail",
+    "url": "https://x.com/lencx_/status/2135160051170210194"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-bob-3d-engine-rattle"
  },
  {
   "id": "cl-bcd4d4b887c6",
@@ -707,6 +779,19 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
+ },
+ {
+  "id": "cl-8239cd20e6b2",
+  "title": "그록 4.8 이번 주 출시설 확산, xAI 공식 등재 없음",
+  "first_captured_at": "2026-12-22T09:47+09:00",
+  "sources": [
+   {
+    "name": "pickle_mail",
+    "url": "https://x.com/CryptoJeffTX/status/2135166364986085816"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-xai-grok-model-roadmap"
  },
  {
   "id": "cl-cefc05aca3f2",
@@ -755,71 +840,6 @@
    {
     "name": "x_watch",
     "url": "https://x.com/dummerspast39/status/2135163660675010668"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-9ddb979e66f6",
-  "title": "AI 전쟁",
-  "first_captured_at": "2026-12-22T09:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/fednmad/status/2135151365005697391"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-59bcbe799d13",
-  "title": "AI 빅테크, 전력회사 인재까지 싹쓸이하며 에너지 패권 경쟁",
-  "first_captured_at": "2026-12-22T09:31+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/nick88886666/status/2135169549284872533"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-cdc39a1bbffc",
-  "title": "클로드 유료 쓰면 오늘부터 1월 4일 아침까지 사용량 2배, 크리스마스 오후까지 안 누르면 사라지는 무료 초기화 1회까지 총정리",
-  "first_captured_at": "2026-12-22T08:31+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/koreabuldak/status/2135146537038888985"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-4ea1c4d84750",
-  "title": "Anthropic의 끔찍한 행태",
-  "first_captured_at": "2026-12-22T04:18+09:00",
-  "sources": [
-   {
-    "name": "hn",
-    "url": "https://www.parand.com/anthropics-terrible-behavior.html"
-   }
-  ],
-  "stage_hint": "보도",
-  "linked_issue": null
- },
- {
-  "id": "cl-f10eb59f01b5",
-  "title": "누군가 Gmail을 해킹하면 다른 비밀번호를 몰라도 된다",
-  "first_captured_at": "2026-12-22T01:01+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AventusXcom/status/2134984313842360439"
    }
   ],
   "stage_hint": "소문",

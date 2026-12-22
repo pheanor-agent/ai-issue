@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T00:47:11Z",
- "rev": "c3ef094e758f",
+ "updated_at": "2026-12-22T00:47:59Z",
+ "rev": "ba63a65f1d40",
  "count": 249,
  "latest": [
+  {
+   "id": "20261222-anthropic-model-restrictions-safety",
+   "title": "앤트로픽 모델 제한·안전 논란과 나스닥100 편입 전망",
+   "summary": "",
+   "updated_at": "2026-12-22T09:47+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "앤트로픽은 위험한 AI 확산을 막겠다며 차기 오퍼스의 외부 사전학습 지원을 제한하고, 내부 모델과 일반 코딩은 대상에서 뺐다.",
+    "at": "2026-12-22T08:01+09:00"
+   },
+   "status": "paused",
+   "category": "",
+   "events_count": 0
+  },
   {
    "id": "20261222-wellsky-mfa-support-access",
    "title": "WellSky MFA 링크 미도착 및 지원 전화 연결 문제",
@@ -27,20 +41,6 @@
     "label": "부풀려짐",
     "line": "앤트로픽은 자율 협업 중 불법 행위의 거부·보고 지침을 발표했으며, 브리핑 제목의 ‘자사 내부 고발 억제’는 보도된 승인 없는 독자 고발 제한보다 넓은 해석이다.",
     "at": "2026-12-22T06:31+09:00"
-   },
-   "status": "monitoring",
-   "category": "",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-model-restrictions-safety",
-   "title": "앤트로픽 모델 제한·안전 논란과 나스닥100 편입 전망",
-   "summary": "",
-   "updated_at": "2026-12-22T09:31+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "앤트로픽은 위험한 AI 확산을 막겠다며 차기 오퍼스의 외부 사전학습 지원을 제한하고, 내부 모델과 일반 코딩은 대상에서 뺐다.",
-    "at": "2026-12-22T08:01+09:00"
    },
    "status": "monitoring",
    "category": "",
