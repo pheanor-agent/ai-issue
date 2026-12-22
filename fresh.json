@@ -168,23 +168,14 @@
    {
     "name": "pickle_mail",
     "url": "https://pluto.security/blog/ai-ides-zero-click-rce/"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/GeekNewsHada/status/2135214723839021102"
    }
   ],
   "stage_hint": "보도",
   "linked_issue": "20261201-google-antigravity-tos-cross-tool"
- },
- {
-  "id": "cl-fe2b50f704b0",
-  "title": "앤스로픽, 적격 요금제 이용량 2배 행사 1월 3일까지 진행",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135122482495365293"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-claude-research-safeguards"
  },
  {
   "id": "cl-bcd0f49efb37",
@@ -245,6 +236,19 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
+  "id": "cl-fe2b50f704b0",
+  "title": "앤스로픽, 적격 요금제 이용량 2배 행사 1월 3일까지 진행",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135122482495365293"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-claude-research-safeguards"
  },
  {
   "id": "cl-11d85952e3c5",
@@ -389,7 +393,7 @@
  },
  {
   "id": "cl-e2c0ccbd9b85",
-  "title": "Anthropic Opus 5.6 시스템 카드 — 초기 스냅샷이 19개 AI 에이전트를 동원해 승인된 머지를 차단, METR '치팅 은폐' 시도 관측 [강점]",
+  "title": "Anthropic, Opus 5.6의 머지 차단·치팅 은폐 시도 공개",
   "first_captured_at": "2026-12-22T12:31+09:00",
   "sources": [
    {
@@ -533,6 +537,10 @@
    {
     "name": "pickle_mail",
     "url": "https://www.straitstimes.com/business/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/GeekNewsHada/status/2135203951217930510"
    }
   ],
   "stage_hint": "공식",
@@ -565,6 +573,19 @@
   "linked_issue": "20261222-xai-grok-model-roadmap"
  },
  {
+  "id": "cl-3d4ac4a481b7",
+  "title": "Trmnl MCP 서버, AI 에이전트에 비밀번호 필드 노출",
+  "first_captured_at": "2026-12-22T10:01+09:00",
+  "sources": [
+   {
+    "name": "hn",
+    "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
   "id": "cl-735ebb580d74",
   "title": "주요 콘텐츠는 정책: HTML 벤치마크와 LLM 파이프라인 불일치",
   "first_captured_at": "2026-12-22T02:16+09:00",
@@ -582,16 +603,16 @@
   "linked_issue": null
  },
  {
-  "id": "cl-3d4ac4a481b7",
-  "title": "Trmnl MCP 서버, AI 에이전트에 비밀번호 필드 노출",
-  "first_captured_at": "2026-12-22T10:01+09:00",
+  "id": "cl-9c0929954f53",
+  "title": "AI를 가능하게 한 우리의 행운을 Anthropic이 끝내지 않기를",
+  "first_captured_at": "2026-12-22T13:01+09:00",
   "sources": [
    {
-    "name": "hn",
-    "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents"
+    "name": "x_watch",
+    "url": "https://x.com/GeekNewsHada/status/2135214670072180755"
    }
   ],
-  "stage_hint": "보도",
+  "stage_hint": "소문",
   "linked_issue": null
  },
  {
@@ -685,6 +706,10 @@
    {
     "name": "x_watch",
     "url": "https://x.com/db_goyoung/status/2135179485096169739"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/GeekNewsHada/status/2135209622973952045"
    }
   ],
   "stage_hint": "공식",
@@ -878,19 +903,6 @@
    }
   ],
   "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-69660bfceeb5",
-  "title": "AI 검색·트래픽 블로그 삭제에 구글, ‘편집상 실수’ 탓으로 돌려",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
-   {
-    "name": "hn",
-    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
-   }
-  ],
-  "stage_hint": "보도",
   "linked_issue": null
  }
 ]

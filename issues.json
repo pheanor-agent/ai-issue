@@ -19,6 +19,28 @@
   "plausibility": null
  },
  {
+  "id": "20261222-mistral-nemochonk-nano-flash-release",
+  "title": "Mistral NemoChonk Nano·Flash 공개",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T13:01+09:00",
+  "next_check_at": "2026-12-22T16:01+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry",
+    "global"
+   ],
+   "note": "미스트랄이 개발자와 기업에 자체 배포와 API 이용이 가능한 모델 2종을 추가했다."
+  },
+  "verdict": {
+   "label": "부풀려짐",
+   "line": "미스트랄은 두 모델을 공개했으며, 폐쇄형까지 포함한 가격 대비 성능 우위는 미확인이다.",
+   "at": "2026-12-22T03:47+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261222-moonshot-kimi-k3-2-flash-launch",
   "title": "Moonshot AI, Kimi K3.2 Flash 공개",
   "domain": "ai",
@@ -768,28 +790,6 @@
    "at": "2026-12-22T06:32+09:00"
   },
   "plausibility": "low"
- },
- {
-  "id": "20261222-mistral-nemochonk-nano-flash-release",
-  "title": "Mistral NemoChonk Nano·Flash 공개",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T06:51+09:00",
-  "next_check_at": "2026-12-22T12:51+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry",
-    "global"
-   ],
-   "note": "미스트랄이 개발자와 기업에 자체 배포와 API 이용이 가능한 모델 2종을 추가했다."
-  },
-  "verdict": {
-   "label": "부풀려짐",
-   "line": "미스트랄은 두 모델을 공개했으며, 폐쇄형까지 포함한 가격 대비 성능 우위는 미확인이다.",
-   "at": "2026-12-22T03:47+09:00"
-  },
-  "plausibility": "high"
  },
  {
   "id": "20261221-senate-ai-chip-export-controls",
