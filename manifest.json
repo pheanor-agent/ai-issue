@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T03:49:47Z",
- "rev": "536c340e416c",
+ "updated_at": "2026-12-22T03:50:35Z",
+ "rev": "1adb01e96db4",
  "count": 251,
  "latest": [
   {
@@ -28,7 +28,7 @@
     "line": "모건스탠리 보고서 인용 보도가 CXMT의 11월 HBM3e 양산과 수율 약 40%, 2027년 2분기 50~70% 전망을 전했다. 회사 공식 확인은 없다.",
     "at": null
    },
-   "status": "paused",
+   "status": "closed",
    "category": "other",
    "events_count": 0
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:49+09:00",
+ "generated_at": "2026-12-22T12:50+09:00",
  "resolved": [
   {
    "id": "20261201-schedule-test",
@@ -8,6 +8,16 @@
    "resolution": {
     "outcome": "판정 불가",
     "at": "2026-12-26T20:43+09:00",
+    "note": "7일 무소식으로 자동 종료"
+   }
+  },
+  {
+   "id": "20261206-cxmt-hbm3e-mass-production-yield",
+   "title": "CXMT, HBM3e 양산 시작과 40% 수율 보도",
+   "domain": "other",
+   "resolution": {
+    "outcome": "판정 불가",
+    "at": "2026-12-22T09:00+09:00",
     "note": "7일 무소식으로 자동 종료"
    }
   },
