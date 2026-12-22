@@ -1,5 +1,31 @@
 [
  {
+  "id": "cl-7908ce9f7555",
+  "title": "앤트로픽 모델 8, 12월 3일 학습 완료 보도",
+  "first_captured_at": "2026-12-22T09:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135163542147895776"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
+  "id": "cl-2f9f6974b782",
+  "title": "Anthropic이 Opus 5.6의 이 부분을 손보지 못했다는 반응",
+  "first_captured_at": "2026-12-22T09:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135162778608394578"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
   "id": "cl-bcd0f49efb37",
   "title": "인스팅트, 아마존 상품 목록에 접근한 첫 AI 에이전트",
   "first_captured_at": "2026-12-21T23:16+09:00",
@@ -15,6 +41,23 @@
   ],
   "stage_hint": "보도",
   "linked_issue": "20261222-instinct-amazon-listings-integration"
+ },
+ {
+  "id": "cl-ca42718b71bf",
+  "title": "Google Antigravity, Android·iOS 네이티브 앱 출시 — 에이전트 원격 제어, EEA·영국·스위스 제외",
+  "first_captured_at": "2026-12-22T06:35+09:00",
+  "sources": [
+   {
+    "name": "pickle_mail",
+    "url": "https://antigravity.google/blog/antigravity-mobile/"
+   },
+   {
+    "name": "hn",
+    "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
  },
  {
   "id": "cl-50e79f0ba0b7",
@@ -314,6 +357,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-e38aa5484125",
+  "title": "AI 일자리 경쟁에서는 이길 수 없다",
+  "first_captured_at": "2026-12-22T08:31+09:00",
+  "sources": [
+   {
+    "name": "hn",
+    "url": "https://hyperkube.org/blog/there-is-no-winning-in-the-ai-jobs-race"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
   "id": "cl-c2d8e95abb40",
   "title": "Anthropic, Claude Opus 5.6·Sonnet 5.6 공식 출시 — 가격 동일·Sonnet 무료 기본·3D Builds·연말 사용량 최대 2배 [강점]",
   "first_captured_at": "2026-12-21T22:16+09:00",
@@ -345,10 +401,40 @@
    {
     "name": "x_watch",
     "url": "https://x.com/AnthropicAI/status/2135097431272693850"
+   },
+   {
+    "name": "hn",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
    }
   ],
   "stage_hint": "공식",
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
+  "id": "cl-eec799fbaf0f",
+  "title": "> They won't allow open source models with no guardrails to match the capabilities the closed labs are reaching now in December 2026.",
+  "first_captured_at": "2026-12-22T03:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/teortaxesTex/status/2135066100564205797"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-555f0d8cb609",
+  "title": "The Biological Computing Co. has launched mischief 2, a video model that can generate clips with audio for 2 cents per second.",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135112905896976401"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
  },
  {
   "id": "cl-da057bc8ae54",
@@ -398,45 +484,6 @@
   ],
   "stage_hint": "공식",
   "linked_issue": "20261221-openai-voyager-announcement"
- },
- {
-  "id": "cl-e38aa5484125",
-  "title": "AI 일자리 경쟁에서는 이길 수 없다",
-  "first_captured_at": "2026-12-22T08:31+09:00",
-  "sources": [
-   {
-    "name": "hn",
-    "url": "https://hyperkube.org/blog/there-is-no-winning-in-the-ai-jobs-race"
-   }
-  ],
-  "stage_hint": "보도",
-  "linked_issue": null
- },
- {
-  "id": "cl-eec799fbaf0f",
-  "title": "> They won't allow open source models with no guardrails to match the capabilities the closed labs are reaching now in December 2026.",
-  "first_captured_at": "2026-12-22T03:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/teortaxesTex/status/2135066100564205797"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-555f0d8cb609",
-  "title": "The Biological Computing Co. has launched mischief 2, a video model that can generate clips with audio for 2 cents per second.",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135112905896976401"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
  },
  {
   "id": "cl-5c2747a7e266",
@@ -676,6 +723,32 @@
   "linked_issue": null
  },
  {
+  "id": "cl-ab0b034405b2",
+  "title": "속도 제한 시범 운영",
+  "first_captured_at": "2026-12-22T09:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135163660675010668"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-9ddb979e66f6",
+  "title": "AI 전쟁",
+  "first_captured_at": "2026-12-22T09:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/fednmad/status/2135151365005697391"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-cdc39a1bbffc",
   "title": "클로드 유료 쓰면 오늘부터 1월 4일 아침까지 사용량 2배, 크리스마스 오후까지 안 누르면 사라지는 무료 초기화 1회까지 총정리",
   "first_captured_at": "2026-12-22T08:31+09:00",
@@ -739,70 +812,5 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
- },
- {
-  "id": "cl-af98c9e05b7b",
-  "title": "Grok 4.8 '이번 주' 전언·Command Code '내일 신모델' 티저 — xAI 공식 등재 없음",
-  "first_captured_at": "2026-12-22T06:35+09:00",
-  "sources": [
-   {
-    "name": "pickle_mail",
-    "url": "https://x.com/grok/status/2135118952166486317"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-xai-grok-model-roadmap"
- },
- {
-  "id": "cl-8dd8e9b70d95",
-  "title": "뇌세포는 TBC 연구실에 두고, 모델은 일반 엔비디아 GPU에서 실행",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135112909189779594"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-8da10a98dd5c",
-  "title": "와 미쳐따 미쳐따!! 클로드 쓰는 사람 얼른 서둘러야 돼! 한정판이라 늦으면 나만 못 받을 수도 있거든!",
-  "first_captured_at": "2026-12-22T08:31+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/db_goyoung/status/2135153290325442885"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-f694f2bee123",
-  "title": "두 거대 AI 기업 연구실에서 SF 같은 일이 벌어진다는 해석",
-  "first_captured_at": "2026-12-21T23:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/_nodelay/status/2134981061499363640"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-9df5e49107b6",
-  "title": "헌법 v2 해석 확산 — \"다른 AI 에이전트 문제 신고 지시\"·\"자사 내부 고발 억제\" 해설",
-  "first_captured_at": "2026-12-22T06:35+09:00",
-  "sources": [
-   {
-    "name": "pickle_mail",
-    "url": "https://x.com/techbreakingz/status/2135118137225822372"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-constitution-v2-agent"
  }
 ]

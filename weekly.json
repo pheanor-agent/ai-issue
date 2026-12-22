@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:02+09:00",
+ "generated_at": "2026-12-22T09:17+09:00",
  "resolved": [
   {
    "id": "20261201-schedule-test",
@@ -319,16 +319,6 @@
     "outcome": "부분 적중",
     "at": "2026-12-15T13:46+09:00",
     "note": "모델 실재 예측은 적중했으나 Neon 후속 해석은 공식 발표로 빗나갔다."
-   }
-  },
-  {
-   "id": "20261215-openai-coderabbit-codex-designer-case",
-   "title": "OpenAI, CodeRabbit 디자이너의 Codex 활용 사례 연구 공개",
-   "domain": "ai",
-   "resolution": {
-    "outcome": "판정 불가",
-    "at": "2026-12-15T09:03+09:00",
-    "note": "풍자·일회성 글로 판단해 모니터링하지 않음"
    }
   }
  ],
@@ -932,46 +922,6 @@
    "from": "C",
    "to": "B",
    "at": "2026-12-15T09:32+09:00"
-  },
-  {
-   "id": "20261209-microsoft-brad-smith-ai-regulation-kyc",
-   "title": "브래드 스미스, AI 출시 중단 권한과 컴퓨트 KYC 입법 촉구",
-   "claim_text": "단일 해커가 Mythos, Fable 모델로 국가 수준 공격이 가능하다고 경고했다.",
-   "from": "D",
-   "to": "B",
-   "at": "2026-12-15T09:06+09:00"
-  },
-  {
-   "id": "20261206-pnpm-cve-2026-145650-path-traversal",
-   "title": "pnpm CVSS 10.0 경로 순회 취약점으로 코드 실행 위협 보도",
-   "claim_text": "pnpm에 CVSS 10.0 경로 순회 취약점 CVE-2026-145650이 존재한다.",
-   "from": "B",
-   "to": "A",
-   "at": "2026-12-15T09:06+09:00"
-  },
-  {
-   "id": "20261206-pnpm-cve-2026-145650-path-traversal",
-   "title": "pnpm CVSS 10.0 경로 순회 취약점으로 코드 실행 위협 보도",
-   "claim_text": "조건이 맞으면 개발자 PC나 CI 서버에서 원격 코드 실행으로 이어질 수 있다.",
-   "from": "C",
-   "to": "A",
-   "at": "2026-12-15T09:06+09:00"
-  },
-  {
-   "id": "20261206-pnpm-cve-2026-145650-path-traversal",
-   "title": "pnpm CVSS 10.0 경로 순회 취약점으로 코드 실행 위협 보도",
-   "claim_text": "대상은 12.0.0 이상 12.10.0 미만, Rust v12 설치, 옵션 활성 환경이다.",
-   "from": "C",
-   "to": "A",
-   "at": "2026-12-15T09:06+09:00"
-  },
-  {
-   "id": "20261206-pnpm-cve-2026-145650-path-traversal",
-   "title": "pnpm CVSS 10.0 경로 순회 취약점으로 코드 실행 위협 보도",
-   "claim_text": "수정 버전은 12.10.0이다.",
-   "from": "B",
-   "to": "A",
-   "at": "2026-12-15T09:06+09:00"
   }
  ]
 }
