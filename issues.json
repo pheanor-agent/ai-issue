@@ -19,6 +19,28 @@
   "plausibility": null
  },
  {
+  "id": "20261212-openai-gpt-6-3-astra-announcement",
+  "title": "OpenAI GPT-6.3 Astra 공개 발표",
+  "domain": "ai",
+  "status": "paused",
+  "updated_at": "2026-12-22T14:16+09:00",
+  "next_check_at": "2026-12-25T09:00+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry",
+    "kr"
+   ],
+   "note": "AI 모델의 영상 기반 사이드채널 추론 능력이란 보안 관련 논점. 일반 이용자의 휴대폰 촬영 습관, 기업 보안 정책에 논의를 촉발할 수 있다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "AI 평가 플랫폼 Intelligence의 자체 테스트에 따르면 GPT-6.3 Astra가 화면이 가려진 영상 5개 중 4개에서 4자리 비밀번호를 상위 10개 추측 안에 맞혔다고 보도됐다. 단, 이는 제3자 테스트 결과이며 테스트 조건과 재현 가능성은 아직 검증되지 않았다.",
+   "at": "2026-12-20T17:27+09:00"
+  },
+  "plausibility": "low"
+ },
+ {
   "id": "20261213-checkpoint-forensics-blackwell-china",
   "title": "중국 AI 실험실 Blackwell GPU 사용 지문 적발 의혹",
   "domain": "security",
@@ -1243,28 +1265,6 @@
    "at": "2026-12-22T00:01+09:00"
   },
   "plausibility": "mid"
- },
- {
-  "id": "20261212-openai-gpt-6-3-astra-announcement",
-  "title": "OpenAI GPT-6.3 Astra 공개 발표",
-  "domain": "ai",
-  "status": "paused",
-  "updated_at": "2026-12-22T02:32+09:00",
-  "next_check_at": "2026-12-22T09:00+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry",
-    "kr"
-   ],
-   "note": "AI 모델의 영상 기반 사이드채널 추론 능력이란 보안 관련 논점. 일반 이용자의 휴대폰 촬영 습관, 기업 보안 정책에 논의를 촉발할 수 있다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "AI 평가 플랫폼 Intelligence의 자체 테스트에 따르면 GPT-6.3 Astra가 화면이 가려진 영상 5개 중 4개에서 4자리 비밀번호를 상위 10개 추측 안에 맞혔다고 보도됐다. 단, 이는 제3자 테스트 결과이며 테스트 조건과 재현 가능성은 아직 검증되지 않았다.",
-   "at": "2026-12-20T17:27+09:00"
-  },
-  "plausibility": "low"
  },
  {
   "id": "20261217-allstate-ai-cyber-attack-outage",
