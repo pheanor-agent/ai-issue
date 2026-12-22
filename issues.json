@@ -63,6 +63,49 @@
   "plausibility": "high"
  },
  {
+  "id": "20261215-ai-agent-gaming-distraction-cyber",
+  "title": "게임으로 AI 사이버공격 에이전트 방해하는 실험 화제",
+  "domain": "security",
+  "status": "paused",
+  "updated_at": "2026-12-22T14:31+09:00",
+  "next_check_at": "2026-12-24T09:00+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "AI 에이전트 사이버공격에 디셉션 방어 기법 관심을 끄는 실험 결과다."
+  },
+  "verdict": {
+   "label": "사실",
+   "line": "보안기업 Tracebit이 AWS에 게임을 심어 AI 공격 에이전트를 방해한 실험은 보도로 확인됐다. 21%·2.7배 수치는 2차 보도 기반이라 재확인이 남았다.",
+   "at": "2026-12-19T15:46+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
+  "id": "20261215-amodei-we-dont-know-how-ai-works",
+  "title": "다리오 아모데이, 'AI 모델 작동 원리를 우리는 모른다' 발언 보도",
+  "domain": "ai",
+  "status": "paused",
+  "updated_at": "2026-12-22T14:31+09:00",
+  "next_check_at": "2027-01-15T00:00+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry",
+    "global"
+   ],
+   "note": "AI 경영진의 안전성 인식이 정부 주도 속도 제한 등 규제 논의의 주제다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "대리오 아모데이가 CBS '60 Minutes'에서 AI 작동 방식을 완전히 이해하지 못한다고 말했다. 위험 10% 주장엔 '그보다 훨씬 낮다'는 반박도 있다.",
+   "at": "2026-12-17T10:02+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261212-openai-gpt-6-3-astra-announcement",
   "title": "OpenAI GPT-6.3 Astra 공개 발표",
   "domain": "ai",
@@ -1676,28 +1719,6 @@
   "plausibility": "mid"
  },
  {
-  "id": "20261215-amodei-we-dont-know-how-ai-works",
-  "title": "다리오 아모데이, 'AI 모델 작동 원리를 우리는 모른다' 발언 보도",
-  "domain": "ai",
-  "status": "paused",
-  "updated_at": "2026-12-22T00:06+09:00",
-  "next_check_at": "2026-12-22T09:00+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry",
-    "global"
-   ],
-   "note": "AI 경영진의 안전성 인식이 정부 주도 속도 제한 등 규제 논의의 주제다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "대리오 아모데이가 CBS '60 Minutes'에서 AI 작동 방식을 완전히 이해하지 못한다고 말했다. 위험 10% 주장엔 '그보다 훨씬 낮다'는 반박도 있다.",
-   "at": "2026-12-17T10:02+09:00"
-  },
-  "plausibility": "high"
- },
- {
   "id": "20261217-nemesiis-iis-ransomware-scale",
   "title": "NemesIIS 랜섬웨어 확산 규모 갱신: IIS 서버 1,600대·1,200 고급 고객 및 제2 계열 확산(검증 전)",
   "domain": "security",
@@ -2157,27 +2178,6 @@
    "at": "2026-12-21T14:32+09:00"
   },
   "plausibility": "low"
- },
- {
-  "id": "20261215-ai-agent-gaming-distraction-cyber",
-  "title": "게임으로 AI 사이버공격 에이전트 방해하는 실험 화제",
-  "domain": "security",
-  "status": "paused",
-  "updated_at": "2026-12-21T16:17+09:00",
-  "next_check_at": "2026-12-22T09:00+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "AI 에이전트 사이버공격에 디셉션 방어 기법 관심을 끄는 실험 결과다."
-  },
-  "verdict": {
-   "label": "사실",
-   "line": "보안기업 Tracebit이 AWS에 게임을 심어 AI 공격 에이전트를 방해한 실험은 보도로 확인됐다. 21%·2.7배 수치는 2차 보도 기반이라 재확인이 남았다.",
-   "at": "2026-12-19T15:46+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261211-tesla-samsung-taylor-fab-talent",
