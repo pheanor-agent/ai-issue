@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261222-brin-google-ai-intervention",
+  "title": "브린의 구글 AI 조직 개입과 내부 갈등 보도",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T14:46+09:00",
+  "next_check_at": "2026-12-22T20:46+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "이데일리에 따르면 구글의 일부 연구팀은 배정받던 연산 자원이 줄었다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "파이낸셜타임스는 일선에서 물러났던 브린이 구글 AI 칩 배분에 관여해 상업적 성과에 무게를 뒀다고 보도했다.",
+   "at": "2026-12-22T05:19+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261214-deepseek-v4-1-flash-1214-release",
   "title": "DeepSeek, MIT 라이선스 V4.1-Flash-1214 공개 보도",
   "domain": "ai",
@@ -189,6 +210,27 @@
    "label": "핵심은 사실",
    "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
    "at": "2026-12-22T12:46+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
+  "id": "20261222-december-cybersecurity-incidents",
+  "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
+  "domain": "security",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T14:31+09:00",
+  "next_check_at": "2026-12-22T17:01+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "skills.sh에서 윈도우 이용자에게 정보 탈취용으로 의심되는 스킬 약 5천 개가 노출됐다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
+   "at": "2026-12-22T14:16+09:00"
   },
   "plausibility": "mid"
  },
@@ -365,27 +407,6 @@
    "at": "2026-12-15T05:36+09:00"
   },
   "plausibility": "high"
- },
- {
-  "id": "20261222-december-cybersecurity-incidents",
-  "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
-  "domain": "security",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T14:16+09:00",
-  "next_check_at": "2026-12-22T17:01+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "skills.sh에서 윈도우 이용자에게 정보 탈취용으로 의심되는 스킬 약 5천 개가 노출됐다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
-   "at": "2026-12-22T14:16+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261211-amodei-time-2026-person-of-year",
@@ -1187,27 +1208,6 @@
    "label": "부풀려짐",
    "line": "디지털포커스는 화면 전송을 보도했고, 실제 송금과 자기 복제 웜은 확인되지 않았다.",
    "at": "2026-12-22T05:33+09:00"
-  },
-  "plausibility": "mid"
- },
- {
-  "id": "20261222-brin-google-ai-intervention",
-  "title": "브린의 구글 AI 조직 개입과 내부 갈등 보도",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T08:32+09:00",
-  "next_check_at": "2026-12-22T14:32+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "이데일리에 따르면 구글의 일부 연구팀은 배정받던 연산 자원이 줄었다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "파이낸셜타임스는 일선에서 물러났던 브린이 구글 AI 칩 배분에 관여해 상업적 성과에 무게를 뒀다고 보도했다.",
-   "at": "2026-12-22T05:19+09:00"
   },
   "plausibility": "mid"
  },

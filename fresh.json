@@ -42,6 +42,32 @@
   "linked_issue": null
  },
  {
+  "id": "cl-2f9f6974b782",
+  "title": "Anthropic이 Opus 5.6의 이 부분을 손보지 못했다는 반응",
+  "first_captured_at": "2026-12-22T09:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135162778608394578"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
+  "id": "cl-7881d9f46b49",
+  "title": "Opus 5.6, GPT-6.3 Astra와 미공개 ADA까지 앞서",
+  "first_captured_at": "2026-12-22T10:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/yulmu_coffee/status/2135162874213646717"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261212-openai-gpt-6-3-astra-announcement"
+ },
+ {
   "id": "cl-8b658c0c3060",
   "title": "Every week Anthropic picks 200 of its own employees at random and sends AI agents through their team channels and shared docs to log everything they worked on.",
   "first_captured_at": "2026-12-22T10:46+09:00",
@@ -70,32 +96,6 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
- },
- {
-  "id": "cl-2f9f6974b782",
-  "title": "Anthropic이 Opus 5.6의 이 부분을 손보지 못했다는 반응",
-  "first_captured_at": "2026-12-22T09:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135162778608394578"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-model-restrictions-safety"
- },
- {
-  "id": "cl-7881d9f46b49",
-  "title": "Opus 5.6, GPT-6.3 Astra와 미공개 ADA까지 앞서",
-  "first_captured_at": "2026-12-22T10:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/yulmu_coffee/status/2135162874213646717"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261212-openai-gpt-6-3-astra-announcement"
  },
  {
   "id": "cl-17bf367c3c86",
@@ -169,19 +169,6 @@
   "linked_issue": "20261201-google-antigravity-tos-cross-tool"
  },
  {
-  "id": "cl-0497bce5211d",
-  "title": "Claude Opus 5.6 업무 흐름 상세 시험 보고서 (Zapier)",
-  "first_captured_at": "2026-12-22T13:46+09:00",
-  "sources": [
-   {
-    "name": "hn",
-    "url": "https://zapier.com/benchmarks/claude-opus5_6-report"
-   }
-  ],
-  "stage_hint": "보도",
-  "linked_issue": "20261222-anthropic-claude-research-safeguards"
- },
- {
   "id": "cl-3bebf7c38d74",
   "title": "Claude, 사진 속 억만장자 식별 거부",
   "first_captured_at": "2026-12-22T14:31+09:00",
@@ -242,19 +229,6 @@
   "linked_issue": null
  },
  {
-  "id": "cl-fe2b50f704b0",
-  "title": "앤스로픽, 적격 요금제 이용량 2배 행사 1월 3일까지 진행",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135122482495365293"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-claude-research-safeguards"
- },
- {
   "id": "cl-50e79f0ba0b7",
   "title": "Anthropic admits it rewrote Claude's private thoughts so it would look less distressed, then trained Opus 5.6 on the edited version.",
   "first_captured_at": "2026-12-22T07:16+09:00",
@@ -279,6 +253,19 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
+  "id": "cl-0497bce5211d",
+  "title": "Claude Opus 5.6 업무 흐름 상세 시험 보고서 (Zapier)",
+  "first_captured_at": "2026-12-22T13:46+09:00",
+  "sources": [
+   {
+    "name": "hn",
+    "url": "https://zapier.com/benchmarks/claude-opus5_6-report"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": "20261222-anthropic-claude-research-safeguards"
  },
  {
   "id": "cl-1650bcc237d6",
@@ -326,6 +313,19 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261210-google-ai-ultra-third-party-coding"
+ },
+ {
+  "id": "cl-fe2b50f704b0",
+  "title": "앤스로픽, 적격 요금제 이용량 2배 행사 1월 3일까지 진행",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135122482495365293"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-claude-research-safeguards"
  },
  {
   "id": "cl-ab0b034405b2",
@@ -478,6 +478,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-594f6ed3bc99",
+  "title": "중국에서 무료 AI 채팅이 곧 종료될 전망",
+  "first_captured_at": "2026-12-22T14:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/superalesha/status/2135248257244950583"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-40938ed64d58",
   "title": "Opus 5.6, 시각·공간 인식 크게 개선",
   "first_captured_at": "2026-12-22T10:16+09:00",
@@ -485,6 +498,19 @@
    {
     "name": "x_watch",
     "url": "https://x.com/yulmu_coffee/status/2135164907830337955"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-88beee02d897",
+  "title": "AI 거품 경고하는 채권시장…오라클·스페이스X 회사채 위험 프리미엄 두 배로",
+  "first_captured_at": "2026-12-22T14:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AlexZio00/status/2135245928441225391"
    }
   ],
   "stage_hint": "소문",
@@ -607,19 +633,6 @@
   "linked_issue": "20261222-xai-grok-model-roadmap"
  },
  {
-  "id": "cl-3d4ac4a481b7",
-  "title": "Trmnl MCP 서버, AI 에이전트에 비밀번호 필드 노출",
-  "first_captured_at": "2026-12-22T10:01+09:00",
-  "sources": [
-   {
-    "name": "hn",
-    "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents"
-   }
-  ],
-  "stage_hint": "보도",
-  "linked_issue": null
- },
- {
   "id": "cl-735ebb580d74",
   "title": "주요 콘텐츠는 정책: HTML 벤치마크와 LLM 파이프라인 불일치",
   "first_captured_at": "2026-12-22T02:16+09:00",
@@ -631,6 +644,19 @@
    {
     "name": "x_watch",
     "url": "https://x.com/AndrewCurran_/status/2135196320298332267"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-3d4ac4a481b7",
+  "title": "Trmnl MCP 서버, AI 에이전트에 비밀번호 필드 노출",
+  "first_captured_at": "2026-12-22T10:01+09:00",
+  "sources": [
+   {
+    "name": "hn",
+    "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents"
    }
   ],
   "stage_hint": "보도",
@@ -882,31 +908,5 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
- },
- {
-  "id": "cl-5c2747a7e266",
-  "title": "The explosion in robotics capabilities will arrive sooner than people expect. Both Anthropic and OpenAI have recently reported jumps in robotics emerging in their general models, and GPT-Ada is hittin",
-  "first_captured_at": "2026-12-22T03:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135052483299013011"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261207-bitcoin-quantum-transition-pqc"
- },
- {
-  "id": "cl-6997d034df47",
-  "title": "our creative engineering team at @higgsfield spent over 40 BILLION tokens testing GPT-Ada",
-  "first_captured_at": "2026-12-22T02:31+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/axultan/status/2135051309011349710"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261221-openai-voyager-announcement"
  }
 ]

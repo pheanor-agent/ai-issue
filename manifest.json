@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T05:34:14Z",
- "rev": "d73445c74868",
+ "updated_at": "2026-12-22T05:47:29Z",
+ "rev": "d5a28bc1a73c",
  "count": 253,
  "latest": [
+  {
+   "id": "20261222-brin-google-ai-intervention",
+   "title": "브린의 구글 AI 조직 개입과 내부 갈등 보도",
+   "summary": "파이낸셜타임스는 일선에서 물러났던 브린이 구글 AI 칩 배분에 관여해 상업적 성과에 무게를 뒀다고 보도했다.",
+   "updated_at": "2026-12-22T14:46+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "파이낸셜타임스는 일선에서 물러났던 브린이 구글 AI 칩 배분에 관여해 상업적 성과에 무게를 뒀다고 보도했다.",
+    "at": "2026-12-22T05:19+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261214-deepseek-v4-1-flash-1214-release",
    "title": "DeepSeek, MIT 라이선스 V4.1-Flash-1214 공개 보도",
@@ -117,6 +131,20 @@
    "events_count": 0
   },
   {
+   "id": "20261222-december-cybersecurity-incidents",
+   "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
+   "summary": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
+   "updated_at": "2026-12-22T14:31+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
+    "at": "2026-12-22T14:16+09:00"
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
    "id": "20261222-moonshot-kimi-k3-2-flash-launch",
    "title": "Moonshot AI, Kimi K3.2 Flash 공개",
    "summary": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
@@ -226,20 +254,6 @@
    },
    "status": "paused",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-december-cybersecurity-incidents",
-   "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
-   "summary": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
-   "updated_at": "2026-12-22T14:16+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
-    "at": "2026-12-22T14:16+09:00"
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-wellsky-mfa-support-access",
-   "title": "WellSky MFA 링크 미도착 및 지원 전화 연결 문제",
-   "summary": "12월 22일 X 게시자는 WellSky 다중 인증 링크를 받지 못해 로그인할 수 없었고 지원 전화에서도 도움을 받지 못했다고 했으나, 링크 미발송 여부와 장애 범위는 확인되지 않았으며 AdvancedMD 중단을 뒷받침하는 근거도 없다.",
-   "updated_at": "2026-12-22T12:50+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "12월 22일 X 게시자는 WellSky 다중 인증 링크를 받지 못해 로그인할 수 없었고 지원 전화에서도 도움을 받지 못했다고 했으나, 링크 미발송 여부와 장애 범위는 확인되지 않았으며 AdvancedMD 중단을 뒷받침하는 근거도 없다.",
-    "at": "2026-12-22T12:50+09:00"
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   }
  ]
