@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T03:18:22Z",
- "rev": "d636b903e76d",
+ "updated_at": "2026-12-22T03:18:43Z",
+ "rev": "0c97500f792d",
  "count": 250,
  "latest": [
   {
@@ -43,6 +43,20 @@
     "at": "2026-12-16T23:32+09:00"
    },
    "status": "paused",
+   "category": "",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-strata-0-2-35-claude-code-release",
+   "title": "Strata 0.2.35 출시에서 Claude Code가 항목을 제거했다는 주장",
+   "summary": "",
+   "updated_at": "2026-12-22T12:17+09:00",
+   "verdict": {
+    "label": "핵심 미확인",
+    "line": "Strata 작성자의 누락 제기와 업데이트 요청은 X 게시물에 나오며, 0.2.35와의 연결 및 고의적 제거를 뒷받침하는 배포 기록은 확인되지 않았다.",
+    "at": "2026-12-22T06:11+09:00"
+   },
+   "status": "monitoring",
    "category": "",
    "events_count": 0
   },
@@ -407,20 +421,6 @@
     "at": "2026-12-22T06:32+09:00"
    },
    "status": "closed",
-   "category": "",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-mistral-nemochonk-nano-flash-release",
-   "title": "Mistral NemoChonk Nano·Flash 공개",
-   "summary": "",
-   "updated_at": "2026-12-22T06:51+09:00",
-   "verdict": {
-    "label": "부풀려짐",
-    "line": "미스트랄은 두 모델을 공개했으며, 폐쇄형까지 포함한 가격 대비 성능 우위는 미확인이다.",
-    "at": "2026-12-22T03:47+09:00"
-   },
-   "status": "monitoring",
    "category": "",
    "events_count": 0
   }

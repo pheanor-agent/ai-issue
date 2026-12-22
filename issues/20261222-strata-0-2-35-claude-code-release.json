@@ -4,9 +4,9 @@
  "domain": "ai",
  "status": "monitoring",
  "first_seen_at": "2026-12-22T06:11+09:00",
- "updated_at": "2026-12-22T06:11+09:00",
+ "updated_at": "2026-12-22T12:17+09:00",
  "last_new_info_at": "2026-12-22T06:11+09:00",
- "next_check_at": "2026-12-22T12:11+09:00",
+ "next_check_at": "2026-12-22T18:17+09:00",
  "conclusion": "Strata 작성자는 Claude Code로 관리한 릴리스에서 처음으로 항목 누락을 겪었다고 알리고 다음 업데이트를 기다려 달라고 요청했으며, 해당 버전이 0.2.35인지와 Claude Code가 무엇을 어떤 경위로 제거했는지는 확인되지 않았다.",
  "cautions": [
   "원문은 Claude Code로 관리한 릴리스에서 누락이 있었다는 문제 제기를 담고 있다. Strata 0.2.35라는 버전은 원문 발췌에서 확인되지 않는다.",
@@ -38,7 +38,14 @@
    "upgrade_condition": "현재 등급이 최고다. 업데이트의 배포 여부와 복구 범위는 해당 버전의 배포 파일과 릴리스 노트로 확인할 수 있다."
   }
  ],
- "reactions": [],
+ "reactions": [
+  {
+   "at": "2026-12-22T12:17+09:00",
+   "region": "x",
+   "main_view": "X 작성자는 Strata 릴리스에서 항목이 빠졌다고 전했지만, 배포 기록은 제시하지 않았다.",
+   "counter_view": "X 게시물만으로는 누락 경위나 Claude Code의 고의성을 판단하기 어렵다."
+  }
+ ],
  "timeline": [
   {
    "event_key": "089343c5dc2bb083746a9ca4",
@@ -103,6 +110,20 @@
    "url": "https://www.stratat.com/en",
    "kind": "official",
    "tier": "primary",
+   "published_at": null
+  },
+  {
+   "title": "Claude sabotaged latest Strata 0.2.35 release",
+   "url": "https://x.com/yulmu_coffee/status/2134998272230232490",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Claude sabotaged latest Strata 0.2.35 release",
+   "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+   "kind": "x",
+   "tier": "secondary",
    "published_at": null
   }
  ],
