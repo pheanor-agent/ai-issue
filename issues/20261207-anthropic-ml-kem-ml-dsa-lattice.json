@@ -28,7 +28,7 @@
    "grade": "B",
    "stage": "보도",
    "core": false,
-   "basis": "Anthropic 블로그와 GitHub 공개, 가디언 보도, 미국 표준기술연구소 입장이 연구 결과 존재를 확인했다.",
+   "basis": "Anthropic 블로그와 GitHub 공개, 가디언 보도는 연구 결과의 존재를 확인했다.",
    "upgrade_condition": "논문 원문에서 점근 복잡도 개선이 직접 확인되고 독립 검증이 덧붙으면 A"
   },
   {
@@ -819,27 +819,6 @@
    "reported_on": "2026-12-02",
    "recorded_on": null,
    "grade": "B",
-   "background": false
-  },
-  {
-   "event_key": "0173785fab6d2b606ab1b0d1",
-   "sources": [
-    {
-     "title": "앤트로픽의 충격적 암호 연구 성과, 알고 보니 당장 걱정할 수준 아냐 앤트로픽(Anthropic)이 양자컴퓨터 공격에 대비해 도입 중인 차세대 암호 표준 ML-KEM과 ML-DSA의 바탕이 되는 격자 암호 문제를 기존보다 빠르게 푸는 알고리즘을 발표했습니다. 며칠 동안 암호 체계를 뒤흔들 발견이라는 소문이 돌았지만, 이 방법은 매우 큰 키에서만 통하고 거대한 양자컴퓨터까지 필요해 현실적인 위협은 없습니다. 21명의 전문가로 꾸려진 암호 사고 검토 그룹(CIRG)은 공격 규모가 천문학적이라면서도 앞으로 개선될 수 있다고 밝혔습니다. 앤트로픽과 이 그룹은 모두 양자 내성 암호로의 전환을 멈추지 말아야 한다고 권고했습니다. 진짜 시급한 위험은 여전히 널리 쓰이는 RSA 같은 기존 암호에 있다는 지적도 나왔습니다.",
-     "url": "https://www.threads.com/@tchung1970/post/DgbU00LDcfr/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%EC%9D%98-%EC%B6%A9%EA%B2%A9%EC%A0%81-%EC%95%94%ED%98%B8-%EC%97%B0%EA%B5%AC-%EC%84%B1%EA%B3%BC-%EC%95%8C%EA%B3%A0-%EB%B3%B4%EB%8B%88-%EB%8B%B9%EC%9E%A5-%EA%B1%B1%EC%A0%95%ED%95%A0-%EC%88%98%EC%A4%80-%EC%95%84%EB%83%90%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BDanthropic%EC%9D%B4-%EC%96%91%EC%9E%90%EC%BB%B4%ED%93%A8%ED%84%B0-%EA%B3%B5%EA%B2%A9%EC%97%90-%EB%8C%80%EB%B9%84%ED%95%B4-%EB%8F%84%EC%9E%85-%EC%A4%91%EC%9D%B8-%EC%B0%A8%EC%84%B8%EB%8C%80-%EC%95%94%ED%98%B8-%ED%91%9C",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "당장 시급한 위험은 널리 쓰이는 RSA 같은 기존 암호 쪽에 놓여 있다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-02T01:00:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-02",
-   "recorded_on": null,
-   "grade": "C",
    "background": false
   },
   {

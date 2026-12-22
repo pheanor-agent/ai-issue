@@ -73,27 +73,6 @@
  ],
  "timeline": [
   {
-   "event_key": "8b052e5cc14238366cd464a2",
-   "sources": [
-    {
-     "title": "Gemini 4 Neon Orchestrator Model Doubles Development Efficiency",
-     "url": "https://www.gate.com/news/detail/gemini-4-neon-orchestrator-model-doubles-development-efficiency-26104342",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "Gemini 4 Neon은 2026년 11월 18일 오케스트레이터 모델로 출시 보도됐다.",
-   "occurred_at": "2026-11-18",
-   "reported_at": null,
-   "recorded_at": null,
-   "occurred_on": "2026-11-18",
-   "reported_on": null,
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "15fba92bf45b652e44662750",
    "sources": [
     {

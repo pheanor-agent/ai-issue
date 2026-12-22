@@ -384,27 +384,6 @@
    "background": false
   },
   {
-   "event_key": "ad16d6a9a0abfcddf7ad905b",
-   "sources": [
-    {
-     "title": "Qwen4-35B-A3B Model Runs on Smartphones and Everyday GPUs",
-     "url": "https://x.com/i/trending/2129744479175463177",
-     "kind": "x",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "X 집계에서 최초 오픈 웨이트 MoE라는 설명이 확산됐다.",
-   "occurred_at": null,
-   "reported_at": null,
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": null,
-   "recorded_on": null,
-   "grade": "D",
-   "background": false
-  },
-  {
    "event_key": "9434d2e9f5c60d433da6c28a",
    "sources": [
     {

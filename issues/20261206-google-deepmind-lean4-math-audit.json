@@ -331,27 +331,6 @@
    "background": false
   },
   {
-   "event_key": "e0a61a49c0335407c0876f9e",
-   "sources": [
-    {
-     "title": "Google DeepMind Opens Formal Papers With Tens of Thousands of AI ...",
-     "url": "https://www.gpts24.com/en/news/google-deepmind-opens-formal-papers-with-tens-of-thousands-of-ai-formalized-math-papers",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "해외 매체가 저장소들이 12월 5일까지 계속 갱신 중이라고 보도했다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-05",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-05",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "9fcb731690284103b04354eb",
    "sources": [
     {

@@ -35,7 +35,7 @@
    "grade": "C",
    "stage": null,
    "core": false,
-   "basis": "보도는 2024년 양사 초기 수율을 10~20%로 전했고 40%는 2~4배로 해석된다.",
+   "basis": "보도는 2024년 양사 초기 수율을 10~20%로 전했다.",
    "upgrade_condition": "2024년 양사 초기 수율이 모두 20%로 확인되면 '두 배' 표현이 성립한다."
   },
   {
@@ -199,27 +199,6 @@
    "background": false
   },
   {
-   "event_key": "a9c8f10cfbfb936ffb38b3af",
-   "sources": [
-    {
-     "title": "\"중국 Cxmt, 5세대 Hbm3e 양산 시작…수율 70% 목표\"",
-     "url": "https://www.leadeconomy.co.kr/news/articleView.html?idxno=11774",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "디지타임스도 모건스탠리 보고서를 인용해 CXMT의 11월 HBM3E 양산 시작과 초기 수율 약 40%를 보도했다.",
-   "occurred_at": null,
-   "reported_at": null,
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": null,
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "841890cd89e799ddf825bef5",
    "sources": [
     {
@@ -259,34 +238,6 @@
    "reported_on": null,
    "recorded_on": null,
    "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "d19914295c60a31ea533d636",
-   "sources": [
-    {
-     "title": "\"삼전닉스에 도전장\" 中 창신메모리 Hbm3e 양산…초기 수율 40% | 아주경제",
-     "url": "https://www.ajunews.com/view/20261207194641880",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    },
-    {
-     "title": "삼전닉스 독주에 도전장…\"中 Cxmt, 지난달 Hbm3e 양산 시작\"",
-     "url": "https://www.hankyung.com/article/2026120750467",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "아주경제와 한국경제가 모건스탠리 인용으로 CXMT의 양산 시작과 초기 수율 약 40%를 보도했다.",
-   "occurred_at": null,
-   "reported_at": null,
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": null,
-   "recorded_on": null,
-   "grade": "B",
    "background": false
   },
   {
@@ -363,7 +314,7 @@
      "published_at": null
     }
    ],
-   "text": "한국일보가 모건스탠리 인용으로 CXMT가 2026년 11월 HBM3E 양산에 들어갔고 수율은 약 40%로 추정된다고 보도했다.",
+   "text": "한국일보가 CXMT HBM3E 관련 보도를 전했다.",
    "occurred_at": null,
    "reported_at": null,
    "recorded_at": null,
@@ -440,7 +391,7 @@
      "published_at": null
     }
    ],
-   "text": "연합뉴스와 KBS 역시 모건스탠리 보고서를 근거로 CXMT의 HBM3E 양산 시작과 약 40% 초기 수율을 전했다.",
+   "text": "연합뉴스와 KBS가 CXMT HBM3E 관련 보도를 전했다.",
    "occurred_at": null,
    "reported_at": null,
    "recorded_at": null,
@@ -482,7 +433,7 @@
      "published_at": null
     }
    ],
-   "text": "반도체포커스 인용 보도는 CXMT의 HBM3E 양산과 약 40% 수율을 전하고 내년 공급은 약 80만 개분으로 봤다.",
+   "text": "반도체포커스 인용 보도는 CXMT의 HBM3E 양산과 약 40% 수율을 전했다.",
    "occurred_at": null,
    "reported_at": "2026-12-03T22:59:08+09:00",
    "recorded_at": null,
@@ -552,7 +503,7 @@
      "published_at": null
     }
    ],
-   "text": "X 이용자는 CXMT HBM3e 성능이 SK하이닉스 HBM3에 가깝고 생산 확대가 범용 DRAM 공급을 줄인다고 분석했다.",
+   "text": "X 이용자는 CXMT 생산 확대가 범용 DRAM 공급을 줄인다고 분석했다.",
    "occurred_at": null,
    "reported_at": "2026-12-06T08:51:08+09:00",
    "recorded_at": null,
