@@ -1,0 +1,222 @@
+{
+ "id": "20261222-anthropic-claude-opus-sonnet-5-6",
+ "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
+ "domain": "ai",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-22T12:45+09:00",
+ "updated_at": "2026-12-22T12:45+09:00",
+ "last_new_info_at": "2026-12-22T12:45+09:00",
+ "next_check_at": "2026-12-22T13:45+09:00",
+ "conclusion": "앤트로픽은 클로드 5.6 두 종을 공개하고 오퍼스의 안전장치를 보강했다. 소넷은 전작보다 일부 코딩 시험에서 낮은 점수를 받았다.",
+ "cautions": [
+  "시프트딜리트가 전한 앤트로픽 평가에서 오퍼스 5.6은 오토메이션벤치 1.5에서 63%를 기록해 제미나이 4 네온의 71%보다 낮았다.",
+  "실리콘앵글에 따르면 일부 사전학습 연구 요청을 5.5로 보내는 제한은 오퍼스 5.6에만 적용되며, 미세조정과 전통적 기계학습은 제한 대상에서 제외하도록 설계됐다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "industry"
+  ],
+  "note": "클로드 무료 기본 모델은 소넷 5.6으로 바뀌고 두 모델의 API 가격은 동결됐다."
+ },
+ "claims": [
+  {
+   "text": "Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 소개했다.",
+   "grade": "A",
+   "stage": "공식",
+   "core": true,
+   "basis": "앤트로픽 공식 계정이 두 모델의 이름과 용도를 발표했다.",
+   "upgrade_condition": "공개 발표는 최고 등급이며 출시 시각은 공식 기록이 나오면 특정 가능"
+  },
+  {
+   "text": "두 모델이 코딩·분석·디자인에 더 높은 지능을 제공한다고 소개됐다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "앤트로픽 평가에서 오퍼스 코딩 점수는 올랐고 소넷 터미널벤치 점수는 68.8%에서 67.9%로 내렸다.",
+   "upgrade_condition": "동일 조건의 독립 과제별 재현 결과가 나오면 실제 개선 범위 판단 가능"
+  },
+  {
+   "text": "고위험 분야에 강력한 안전장치가 있다고 소개됐다.",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "실리콘앵글은 오퍼스 5.6의 일부 사전학습 연구 요청이 5.5로 전달된다고 보도했다.",
+   "upgrade_condition": "독립 안전 평가와 오분류율이 나오면 실제 효과 판단 가능"
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "d47735c88a1b5298513fb579",
+   "sources": [
+    {
+     "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
+     "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-21T23:30+09:00"
+    },
+    {
+     "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 at Same Prices",
+     "url": "https://shiftdelete.net/en/claude-opus-5-6-sonnet-5-6-launch-pricing-benchmarks",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-22T01:00+09:00"
+    }
+   ],
+   "text": "시프트딜리트는 클로드 무료 요금제의 기본 모델이 소넷 5.6으로 바뀌었다고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-22T01:00:00+09:00",
+   "recorded_at": "2026-12-22T12:45:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-22",
+   "recorded_on": "2026-12-22",
+   "grade": "B",
+   "background": false
+  },
+  {
+   "event_key": "74467e5fd239bb7b3ca349a6",
+   "sources": [
+    {
+     "title": "@claudeai 원문(X)",
+     "url": "https://x.com/claudeai/status/2135097185549070631",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-22T04:36+09:00"
+    }
+   ],
+   "text": "Anthropic이 코딩·분석·디자인용 Claude Opus 5.6과 Sonnet 5.6을 안전장치와 함께 소개한다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-22T04:36:00+09:00",
+   "recorded_at": "2026-12-22T12:45:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-22",
+   "recorded_on": "2026-12-22",
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "e22c93046b6786ac99c6ce60",
+   "sources": [
+    {
+     "title": "@claudeai 원문(X)",
+     "url": "https://x.com/claudeai/status/2135097185549070631",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-22T04:36+09:00"
+    }
+   ],
+   "text": "앤트로픽 공식 계정이 클로드 오퍼스 5.6과 소넷 5.6을 소개했다.",
+   "occurred_at": "2026-12-22T04:36:00+09:00",
+   "reported_at": "2026-12-22T04:36:00+09:00",
+   "recorded_at": "2026-12-22T12:45:00+09:00",
+   "occurred_on": "2026-12-22",
+   "reported_on": "2026-12-22",
+   "recorded_on": "2026-12-22",
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "666a87047f7120b33b55d73f",
+   "sources": [
+    {
+     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS | Amazon Web Services - Amazon Web Services",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0MxNWUyR3BlNnFOQnJ5cVBRSy1PeHkteFhuNm1FZEFZMGZtcWhhRnVzN2R1QkZwZ21rLXhRUFF2V085SFExS1Q3TmVQWkdUcV9rT0ttTzYxb1RNM3hoak14eVkwcXhXTUg3UWUyS3lPc0NvV0diZ3MyZW5ISUhDd0hhVU9GQWxiNXhtUUJ0TzRYSGc5SmZ5UFp6ei1JWVRxX2lwSXl3?oc=5",
+     "kind": "official",
+     "tier": "secondary",
+     "published_at": "2026-12-22T04:58+09:00"
+    }
+   ],
+   "text": "AWS가 자사 플랫폼에 클로드 오퍼스 5.6과 소넷 5.6을 도입한다고 발표했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-22T04:58:00+09:00",
+   "recorded_at": "2026-12-22T12:45:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-22",
+   "recorded_on": "2026-12-22",
+   "grade": "C",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@claudeai 원문(X)",
+   "url": "https://x.com/claudeai/status/2135097185549070631",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-22T04:36+09:00"
+  },
+  {
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-22T05:02+09:00"
+  },
+  {
+   "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
+   "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T23:30+09:00"
+  },
+  {
+   "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 at Same Prices",
+   "url": "https://shiftdelete.net/en/claude-opus-5-6-sonnet-5-6-launch-pricing-benchmarks",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-22T01:00+09:00"
+  },
+  {
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS | Amazon Web Services - Amazon Web Services",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0MxNWUyR3BlNnFOQnJ5cVBRSy1PeHkteFhuNm1FZEFZMGZtcWhhRnVzN2R1QkZwZ21rLXhRUFF2V085SFExS1Q3TmVQWkdUcV9rT0ttTzYxb1RNM3hoak14eVkwcXhXTUg3UWUyS3lPc0NvV0diZ3MyZW5ISUhDd0hhVU9GQWxiNXhtUUJ0TzRYSGc5SmZ5UFp6ei1JWVRxX2lwSXl3?oc=5",
+   "kind": "official",
+   "tier": "secondary",
+   "published_at": "2026-12-22T04:58+09:00"
+  }
+ ],
+ "verdict": {
+  "label": "사실",
+  "line": "앤트로픽은 두 모델을 공개했으며 전반적 성능 우위와 안전장치 효과는 미확인이다.",
+  "at": "2026-12-22T12:45+09:00"
+ },
+ "say": {
+  "ok": [
+   "앤트로픽은 클로드 오퍼스 5.6과 소넷 5.6을 공개했다.",
+   "실리콘앵글과 시프트딜리트는 소넷 5.6이 무료 요금제의 기본 모델이 됐다고 보도했다."
+  ],
+  "not_yet": [
+   "두 모델이 모든 코딩·분석·디자인 작업에서 전작보다 뛰어나다는 평가",
+   "새 안전장치가 실제 고위험 오용을 얼마나 줄이는지와 정상 연구를 얼마나 제한하는지"
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "앤트로픽이 두 모델을 공개했고 AWS도 자사 플랫폼 도입을 발표했다. 무료 기본 모델 교체로 모델을 따로 선택하지 않는 이용자의 작업에도 변경이 바로 적용된다.",
+  "scenarios": [],
+  "watch_points": [
+   "앤트로픽과 AWS의 모델별 지원 지역 및 계정 접근 조건",
+   "독립 코딩 평가에서 같은 설정으로 비교한 5.5와 5.6의 점수",
+   "앤트로픽 모델 카드에 공개되는 안전장치 평가와 정상 연구 요청의 오분류율"
+  ],
+  "next_check": [
+   {
+    "date": "2026-12-22T00:00+09:00",
+    "what": "앤트로픽의 공식 모델·가격 문서와 AWS 출시 안내에서 무료 기본 모델, API 요금, 지원 지역을 대조한다."
+   },
+   {
+    "date": null,
+    "what": "독립 벤치마크와 모델 카드가 공개되는 시점에 코딩 성능과 안전장치의 오분류율을 확인한다."
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "보안 담당",
+  "기업 의사결정자",
+  "연구자",
+  "일반 이용자"
+ ],
+ "origin_account": "claudeai"
+}

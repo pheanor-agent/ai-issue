@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261222-anthropic-claude-opus-sonnet-5-6",
+  "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T12:45+09:00",
+  "next_check_at": "2026-12-22T13:45+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "클로드 무료 기본 모델은 소넷 5.6으로 바뀌고 두 모델의 API 가격은 동결됐다."
+  },
+  "verdict": {
+   "label": "사실",
+   "line": "앤트로픽은 두 모델을 공개했으며 전반적 성능 우위와 안전장치 효과는 미확인이다.",
+   "at": "2026-12-22T12:45+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261206-cxmt-hbm3e-mass-production-yield",
   "title": "CXMT, HBM3e 양산 시작과 40% 수율 보도",
   "domain": "other",
