@@ -41,6 +41,28 @@
   "plausibility": "high"
  },
  {
+  "id": "20261214-wef-future-of-jobs-report-2027",
+  "title": "WEF 미래 일자리 보고서 2027 발간: AI 노동시장 재편 전망",
+  "domain": "other",
+  "status": "paused",
+  "updated_at": "2026-12-22T14:31+09:00",
+  "next_check_at": "2026-12-23T09:00+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "global",
+    "kr"
+   ],
+   "note": "AI·자동화 전망은 국내 교육·고용 정책 논의에서 인용·논쟁의 대상이 된다."
+  },
+  "verdict": {
+   "label": "사실",
+   "line": "WEF의 미래 일자리 보고서 2027 발간은 복수 매체가 전했다.",
+   "at": "2026-12-15T05:36+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261212-openai-gpt-6-3-astra-announcement",
   "title": "OpenAI GPT-6.3 Astra 공개 발표",
   "domain": "ai",
@@ -2775,28 +2797,6 @@
    "at": "2026-12-21T06:04+09:00"
   },
   "plausibility": "low"
- },
- {
-  "id": "20261214-wef-future-of-jobs-report-2027",
-  "title": "WEF 미래 일자리 보고서 2027 발간: AI 노동시장 재편 전망",
-  "domain": "other",
-  "status": "monitoring",
-  "updated_at": "2026-12-21T05:31+09:00",
-  "next_check_at": "2026-12-22T05:31+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "global",
-    "kr"
-   ],
-   "note": "AI·자동화 전망은 국내 교육·고용 정책 논의에서 인용·논쟁의 대상이 된다."
-  },
-  "verdict": {
-   "label": "사실",
-   "line": "WEF의 미래 일자리 보고서 2027 발간은 복수 매체가 전했다.",
-   "at": "2026-12-15T05:36+09:00"
-  },
-  "plausibility": "high"
  },
  {
   "id": "20261208-happywan-higgsfield-arena",

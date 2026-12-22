@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T05:32:18Z",
- "rev": "86368bbfd3bd",
+ "updated_at": "2026-12-22T05:32:30Z",
+ "rev": "cd232cf6d12e",
  "count": 253,
  "latest": [
   {
@@ -16,6 +16,20 @@
    },
    "status": "monitoring",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261214-wef-future-of-jobs-report-2027",
+   "title": "WEF 미래 일자리 보고서 2027 발간: AI 노동시장 재편 전망",
+   "summary": "WEF의 미래 일자리 보고서 2027 발간은 복수 매체가 전했다.",
+   "updated_at": "2026-12-22T14:31+09:00",
+   "verdict": {
+    "label": "사실",
+    "line": "WEF의 미래 일자리 보고서 2027 발간은 복수 매체가 전했다.",
+    "at": "2026-12-15T05:36+09:00"
+   },
+   "status": "paused",
+   "category": "other",
    "events_count": 0
   },
   {
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261204-frontier-ai-classical-crypto-risk",
-   "title": "프론티어 AI 관련 고전 암호 위험 논의와 PQC 전환 촉구",
-   "summary": "취약점 발견과 2027년 상반기 PQC 전환 앞당김은 공식 성명으로 확인된다. 다만 RSA-2048 실제 붕괴는 확인된 바 없다.",
-   "updated_at": "2026-12-22T12:17+09:00",
-   "verdict": {
-    "label": "핵심 미확인",
-    "line": "취약점 발견과 2027년 상반기 PQC 전환 앞당김은 공식 성명으로 확인된다. 다만 RSA-2048 실제 붕괴는 확인된 바 없다.",
-    "at": "2026-12-19T07:18+09:00"
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]
