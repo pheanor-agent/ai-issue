@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T07:17:20Z",
- "rev": "4c1417ac66c1",
+ "updated_at": "2026-12-22T07:17:36Z",
+ "rev": "722b950a26a7",
  "count": 256,
  "latest": [
   {
@@ -47,6 +47,20 @@
    "events_count": 0
   },
   {
+   "id": "20261222-openai-anthropic-eth-refutation-report",
+   "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
+   "summary": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
+   "updated_at": "2026-12-22T16:16+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
+    "at": "2026-12-22T15:57+09:00"
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
    "id": "20261222-perplexity-hydra-1-flash-release",
    "title": "Perplexity Hydra 1 Flash 공개",
    "summary": "연구 모델 공개는 복수 매체가 보도했고, 작업당 비용 비교와 100GB 미만 파일은 미확인이다.",
@@ -58,6 +72,20 @@
    },
    "status": "monitoring",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-xerox-stock-surge-wsj-printing",
+   "title": "WSJ 보도 뒤 제록스 주가 급등",
+   "summary": "코인뷰로가 주장한 제록스의 하루 42% 상승과 상승 배경은 미확인이다.",
+   "updated_at": "2026-12-22T16:16+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "코인뷰로가 주장한 제록스의 하루 42% 상승과 상승 배경은 미확인이다.",
+    "at": "2026-12-22T15:55+09:00"
+   },
+   "status": "monitoring",
+   "category": "other",
    "events_count": 0
   },
   {
@@ -100,34 +128,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-openai-anthropic-eth-refutation-report",
-   "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
-   "summary": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
-   "updated_at": "2026-12-22T16:02+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
-    "at": "2026-12-22T15:57+09:00"
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-xerox-stock-surge-wsj-printing",
-   "title": "WSJ 보도 뒤 제록스 주가 급등",
-   "summary": "코인뷰로가 주장한 제록스의 하루 42% 상승과 상승 배경은 미확인이다.",
-   "updated_at": "2026-12-22T16:02+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "코인뷰로가 주장한 제록스의 하루 42% 상승과 상승 배경은 미확인이다.",
-    "at": "2026-12-22T15:55+09:00"
-   },
-   "status": "monitoring",
-   "category": "other",
    "events_count": 0
   },
   {

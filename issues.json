@@ -84,6 +84,27 @@
   "plausibility": "high"
  },
  {
+  "id": "20261222-openai-anthropic-eth-refutation-report",
+  "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
+  "domain": "science",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T16:16+09:00",
+  "next_check_at": "2026-12-22T18:57+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "MLQ.ai가 전한 논점은 3SAT의 최악 경우 풀이 시간이다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
+   "at": "2026-12-22T15:57+09:00"
+  },
+  "plausibility": "low"
+ },
+ {
   "id": "20261222-perplexity-hydra-1-flash-release",
   "title": "Perplexity Hydra 1 Flash 공개",
   "domain": "ai",
@@ -103,6 +124,27 @@
    "at": "2026-12-22T04:03+09:00"
   },
   "plausibility": "mid"
+ },
+ {
+  "id": "20261222-xerox-stock-surge-wsj-printing",
+  "title": "WSJ 보도 뒤 제록스 주가 급등",
+  "domain": "other",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T16:16+09:00",
+  "next_check_at": "2026-12-22T18:55+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "self"
+   ],
+   "note": "코인뷰로가 주장한 변동 폭은 제록스 주가의 한 거래일 42%다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "코인뷰로가 주장한 제록스의 하루 42% 상승과 상승 배경은 미확인이다.",
+   "at": "2026-12-22T15:55+09:00"
+  },
+  "plausibility": "low"
  },
  {
   "id": "20261222-ai-acceleration-2027",
@@ -167,48 +209,6 @@
    "at": "2026-12-22T03:47+09:00"
   },
   "plausibility": "high"
- },
- {
-  "id": "20261222-openai-anthropic-eth-refutation-report",
-  "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
-  "domain": "science",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T16:02+09:00",
-  "next_check_at": "2026-12-22T18:57+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "industry"
-   ],
-   "note": "MLQ.ai가 전한 논점은 3SAT의 최악 경우 풀이 시간이다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
-   "at": "2026-12-22T15:57+09:00"
-  },
-  "plausibility": "low"
- },
- {
-  "id": "20261222-xerox-stock-surge-wsj-printing",
-  "title": "WSJ 보도 뒤 제록스 주가 급등",
-  "domain": "other",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T16:02+09:00",
-  "next_check_at": "2026-12-22T18:55+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "self"
-   ],
-   "note": "코인뷰로가 주장한 변동 폭은 제록스 주가의 한 거래일 42%다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "코인뷰로가 주장한 제록스의 하루 42% 상승과 상승 배경은 미확인이다.",
-   "at": "2026-12-22T15:55+09:00"
-  },
-  "plausibility": "low"
  },
  {
   "id": "20261222-anthropic-claude-opus-sonnet-5-6",

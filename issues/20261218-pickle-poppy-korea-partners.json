@@ -60,7 +60,7 @@
      "published_at": "2026-12-16"
     }
    ],
-   "text": "2026년 12월 16일자 시에라 한국 배포문에서 피클의 설계 파트너 합류와 포피 공통 식별 방식 우선 도입 계획을 발표했다.",
+   "text": "2026년 12월 16일자 시에라 영문 발표는 피클의 설계 파트너 합류와 포피 공통 식별 방식 우선 도입 계획을 발표했다.",
    "occurred_at": "2026-12-16",
    "reported_at": "2026-12-16",
    "recorded_at": null,
@@ -119,27 +119,6 @@
    "text": "전자신문은 참여사별 지원 업무와 적용 일정을 다뤘다.",
    "occurred_at": "2026-12-17T13:32:00+09:00",
    "reported_at": "2026-12-17T14:32:00+09:00",
-   "recorded_at": null,
-   "occurred_on": "2026-12-17",
-   "reported_on": "2026-12-17",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "e51146d7b4f3550b4e501031",
-   "sources": [
-    {
-     "title": "카카오뱅크·한화손보 등 메타 AI에이전트 출입 인증 '포피' 합류",
-     "url": "https://zdnet.co.kr/view/?no=20261217153829",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-17T17:11+09:00"
-    }
-   ],
-   "text": "피클의 포피 도입 계획과 직접 관련 없는 별도 보도다.",
-   "occurred_at": "2026-12-17T16:11:00+09:00",
-   "reported_at": "2026-12-17T17:11:00+09:00",
    "recorded_at": null,
    "occurred_on": "2026-12-17",
    "reported_on": "2026-12-17",
