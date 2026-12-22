@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T08:47:05Z",
- "rev": "f774bb3e95a8",
+ "updated_at": "2026-12-22T09:17:58Z",
+ "rev": "bea3380bf2c1",
  "count": 258,
  "latest": [
+  {
+   "id": "20261222-anthropic-rattle-antt-release",
+   "title": "Anthropic 연구진, Rattle과 AnTT 공개",
+   "summary": "Anthropic 깃허브에 연구판이 공개됐고, X에 소개된 빌드 수치의 독립 재현은 미확인이다.",
+   "updated_at": "2026-12-22T18:17+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "Anthropic 깃허브에 연구판이 공개됐고, X에 소개된 빌드 수치의 독립 재현은 미확인이다.",
+    "at": "2026-12-22T05:47+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261220-anthropic-llm-research-safeguards",
    "title": "앤트로픽 사전학습 연구 제한에 업계 반발, MITNC 공개",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261216-barnes-noble-hack",
-   "title": "Barnes & Noble 해킹 및 고객 정보 유출 의혹",
-   "summary": "해킹은 자사 시스템이 아닌 서드파티 마케팅 업체 Yotpo에서 발생했고 결제 정보는 유출되지 않았다.",
-   "updated_at": "2026-12-22T15:31+09:00",
-   "verdict": {
-    "label": "사실",
-    "line": "해킹은 자사 시스템이 아닌 서드파티 마케팅 업체 Yotpo에서 발생했고 결제 정보는 유출되지 않았다.",
-    "at": "2026-12-18T21:03+09:00"
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]

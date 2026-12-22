@@ -4,9 +4,9 @@
  "domain": "ai",
  "status": "monitoring",
  "first_seen_at": "2026-12-22T05:47+09:00",
- "updated_at": "2026-12-22T12:04+09:00",
- "last_new_info_at": "2026-12-22T05:47+09:00",
- "next_check_at": "2026-12-22T18:04+09:00",
+ "updated_at": "2026-12-22T18:17+09:00",
+ "last_new_info_at": "2026-12-22T18:17+09:00",
+ "next_check_at": "2026-12-22T21:17+09:00",
  "conclusion": "Anthropic은 AI 작성 코드 검증용 Rattle과 AnTT를 연구판으로 공개했다. 깃허브 문서의 Rust 대비 디버그 빌드 10배는 목표치다.",
  "cautions": [
   "Help Net Security가 전한 약 1.5배는 전체 파일의 압축 해제 수치다. X 사용기는 4KB 입력에서 더 낮은 수치를 적었고 스트리밍 API도 없다고 밝혔다.",
@@ -55,8 +55,36 @@
    "upgrade_condition": "작성자가 Rust 대체론에 대한 입장을 직접 밝히면"
   }
  ],
- "reactions": [],
+ "reactions": [
+  {
+   "at": "2026-12-22T18:17+09:00",
+   "region": "global",
+   "main_view": "The Register와 Межа는 개발자들의 Rattle 회의론을 전했다.",
+   "counter_view": "X 이용자는 실험용 TypeScript 재작성판의 빠른 측정값을 소개했다."
+  }
+ ],
  "timeline": [
+  {
+   "event_key": "0c44ae80187a1e3bc03dbd76",
+   "sources": [
+    {
+     "title": "Rattle 생태계 확산 — Opus 5.6으로 TypeScript 7 컴파일러를 Rattle로 재작성한 실험(ts-rattle), The Register·IT-Connect 조명",
+     "url": "https://x.com/lencx_/status/2135160051170210194",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "X 이용자는 Rattle로 다시 만든 TypeScript 컴파일러의 속도 비교를 소개했다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": "2026-12-22T18:17:00+09:00",
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": "2026-12-22",
+   "grade": "C",
+   "background": false
+  },
   {
    "event_key": "15cbffbd32a348542f6ce4cf",
    "sources": [
@@ -98,6 +126,48 @@
    "recorded_on": "2026-12-22",
    "grade": "C",
    "background": false
+  },
+  {
+   "event_key": "0a4b5620d014846a95c4d6d4",
+   "sources": [
+    {
+     "title": "Anthropic’s Rattle language draws a skeptical response from programmers",
+     "url": "https://mezha.net/eng/news/mezha-a52993081b12c5598ce1f71f_anthropic-s_rattle_language/",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-22T00:20+09:00"
+    }
+   ],
+   "text": "Межа는 Anthropic의 Rattle에 대한 프로그래머들의 회의적 반응을 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-22T00:20:00+09:00",
+   "recorded_at": "2026-12-22T18:17:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-22",
+   "recorded_on": "2026-12-22",
+   "grade": "C",
+   "background": false
+  },
+  {
+   "event_key": "262661a583f3f9ff202b663e",
+   "sources": [
+    {
+     "title": "Anthropic's AI-first language rattles suspicious programmers",
+     "url": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-21T23:07+09:00"
+    }
+   ],
+   "text": "The Register는 Rattle의 계약 기반 버그 방지 목표와 개발자들의 회의적 반응을 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-22T08:07:00+09:00",
+   "recorded_at": "2026-12-22T18:17:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-22",
+   "recorded_on": "2026-12-22",
+   "grade": "C",
+   "background": false
   }
  ],
  "sources": [
@@ -128,6 +198,27 @@
    "kind": "press",
    "tier": "secondary",
    "published_at": "2026-12-21T00:12+09:00"
+  },
+  {
+   "title": "Anthropic's AI-first language rattles suspicious programmers",
+   "url": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T23:07+09:00"
+  },
+  {
+   "title": "Anthropic’s Rattle language draws a skeptical response from programmers",
+   "url": "https://mezha.net/eng/news/mezha-a52993081b12c5598ce1f71f_anthropic-s_rattle_language/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-22T00:20+09:00"
+  },
+  {
+   "title": "Rattle 생태계 확산 — Opus 5.6으로 TypeScript 7 컴파일러를 Rattle로 재작성한 실험(ts-rattle), The Register·IT-Connect 조명",
+   "url": "https://x.com/lencx_/status/2135160051170210194",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": null
   }
  ],
  "news_summary": {

@@ -93,27 +93,6 @@
    "background": false
   },
   {
-   "event_key": "43f8fd3a731a2b7fcf9883e7",
-   "sources": [
-    {
-     "title": "@superalesha 원문(X)",
-     "url": "https://x.com/superalesha/status/2134320293468627389",
-     "kind": "x",
-     "tier": "secondary",
-     "published_at": "2026-12-20T01:09+09:00"
-    }
-   ],
-   "text": "게시물은 Axios와 ZDNET 등이 OpenAI의 Skydive 관련 보안·개인정보 문제를 보도했다고 주장한다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-20T01:09:00+09:00",
-   "recorded_at": "2026-12-22T05:33:00+09:00",
-   "occurred_on": null,
-   "reported_on": "2026-12-20",
-   "recorded_on": "2026-12-22",
-   "grade": "D",
-   "background": false
-  },
-  {
    "event_key": "fb98792d27c7ccaa77d447b3",
    "sources": [
     {
@@ -124,7 +103,7 @@
      "published_at": "2026-12-21T13:22+09:00"
     }
    ],
-   "text": "디지털포커스는 스카이다이브가 화면 전체를 전송하며 앱별 제외 설정이 없다고 보도했다.",
+   "text": "디지털포커스는 스카이다이브의 화면 전송과 앱별 제외 설정을 다뤘다.",
    "occurred_at": null,
    "reported_at": "2026-12-21T12:20:00+09:00",
    "recorded_at": "2026-12-22T05:33:00+09:00",
