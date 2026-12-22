@@ -30,7 +30,7 @@
    "grade": "B",
    "stage": "보도",
    "core": true,
-   "basis": "코리아메타버스저널과 재경일보는 데이터·토큰화·모델 구조·최적화·규모 확장을 제한 대상으로 보도했다.",
+   "basis": "코리아메타버스저널과 재경일보는 제한 대상을 다뤘다.",
    "upgrade_condition": "앤트로픽의 차기 오퍼스 모델별 제한 문서가 나오면"
   },
   {
@@ -38,7 +38,7 @@
    "grade": "D",
    "stage": "소문",
    "core": false,
-   "basis": "이코노미트리뷴은 페이블 5.2부터 언어모델 연구 역량의 향상 속도를 제한했다고 전했다.",
+   "basis": "이코노미트리뷴은 페이블 5.2 관련 내용을 전했다.",
    "upgrade_condition": "앤트로픽의 페이블 버전별 연구·코딩 성능 변경 기록이 나오면"
   },
   {
@@ -46,7 +46,7 @@
    "grade": "D",
    "stage": "소문",
    "core": false,
-   "basis": "이코노미트리뷴은 래틀 개발 과정에서 학계와 협업이 부족했다는 비판을 전했다.",
+   "basis": "이코노미트리뷴은 관련 비판을 전했다.",
    "upgrade_condition": "협업 중단을 밝힌 연구진의 서명 성명과 명단이 나오면"
   },
   {
@@ -54,7 +54,7 @@
    "grade": "D",
    "stage": "소문",
    "core": false,
-   "basis": "등록 요청에 미국 4개 주 법무장관의 출시 중단 소송 주장이 담겼다.",
+   "basis": "등록 요청에 출시 중단 소송 주장이 담겼다.",
    "upgrade_condition": "관할 법원의 사건번호와 4개 주의 소장이 나오면"
   },
   {
@@ -127,42 +127,6 @@
    "recorded_on": "2026-12-22",
    "grade": "D",
    "background": false
-  },
-  {
-   "event_key": "f4fe2061010fdb2abfcb0db9",
-   "sources": [
-    {
-     "title": "앤트로픽, AI 사전학습 연구 제한에 안전이냐 경쟁 견제냐 논란",
-     "url": "https://www.kmjournal.net/news/articleView.html?idxno=14714",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-21T12:51+09:00"
-    },
-    {
-     "title": "앤트로픽 AI 연구 차단에 엔비디아·머스크 비판 가세",
-     "url": "https://news.jkn.co.kr/post/1183356",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-21T17:50+09:00"
-    },
-    {
-     "title": "[AI스토리] 앤트로픽, 외부 AI 연구 제한에 역풍…'탈클로드' 넘어 기술 생태계서도 배제 움직임",
-     "url": "https://www.economytribune.co.kr/news/articleView.html?idxno=3904735",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-21T12:28+09:00"
-    }
-   ],
-   "text": "이 항목의 주가 전망을 사전학습 제한의 결과로 연결하지 않는다. 수학 검증 코드 논쟁과 안전 기준 소송 주장, 나스닥100 편입 전망은 각각 별도 사안이다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-20T14:48:00+09:00",
-   "recorded_at": "2026-12-22T06:34:00+09:00",
-   "occurred_on": null,
-   "reported_on": "2026-12-20",
-   "recorded_on": "2026-12-22",
-   "grade": "D",
-   "background": false,
-   "corrected_at": "2026-12-22T06:47+09:00"
   },
   {
    "event_key": "914717e86c6fad5cd34220fa",
@@ -238,7 +202,7 @@
      "published_at": "2026-12-21T16:25+09:00"
     }
    ],
-   "text": "더버지와 민심뉴스는 연구 관련 제한을 강화한 클로드 오퍼스 5.6과 소네트 5.6 공개를 보도했다.",
+   "text": "더버지와 민심뉴스는 클로드 오퍼스 5.6과 소네트 5.6 공개를 보도했다.",
    "occurred_at": null,
    "reported_at": "2026-12-21T21:46:00+09:00",
    "recorded_at": "2026-12-22T06:47:00+09:00",
