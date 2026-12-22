@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261222-benchmarking-embodied-fluid-intelligence",
+  "title": "체화형 유동 지능 벤치마킹 주제 교차 확인",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T21:01+09:00",
+  "next_check_at": "2026-12-23T03:01+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "AI 평가 연구자는 공개된 Flint 환경과 코드를 이용해 모델의 3D 물리 퍼즐 수행 능력을 비교할 수 있다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "Flint 공개와 평가 수치는 연구진의 프로젝트 페이지에서 확인되며, Claude 공유 링크와 발표의 연결은 확인되지 않았다.",
+   "at": "2026-12-22T12:01+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261222-openai-bsd-proof-report",
   "title": "OpenAI의 BSD 추측 증명 발표 보도",
   "domain": "science",
@@ -904,27 +925,6 @@
    "label": "핵심은 사실",
    "line": "디지털포커스가 코딩 성능 향상을 보도했으며 Fable 5 우위는 미확인이다.",
    "at": "2026-12-22T06:03+09:00"
-  },
-  "plausibility": "high"
- },
- {
-  "id": "20261222-benchmarking-embodied-fluid-intelligence",
-  "title": "체화형 유동 지능 벤치마킹 주제 교차 확인",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T15:01+09:00",
-  "next_check_at": "2026-12-22T21:01+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "industry"
-   ],
-   "note": "AI 평가 연구자는 공개된 Flint 환경과 코드를 이용해 모델의 3D 물리 퍼즐 수행 능력을 비교할 수 있다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "Flint 공개와 평가 수치는 연구진의 프로젝트 페이지에서 확인되며, Claude 공유 링크와 발표의 연결은 확인되지 않았다.",
-   "at": "2026-12-22T12:01+09:00"
   },
   "plausibility": "high"
  },
