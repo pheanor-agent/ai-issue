@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T03:50:35Z",
- "rev": "1adb01e96db4",
+ "updated_at": "2026-12-22T03:51:16Z",
+ "rev": "bfe995336ad8",
  "count": 251,
  "latest": [
+  {
+   "id": "20261222-wellsky-mfa-support-access",
+   "title": "WellSky MFA 링크 미도착 및 지원 전화 연결 문제",
+   "summary": "12월 22일 X 게시자는 WellSky 다중 인증 링크를 받지 못해 로그인할 수 없었고 지원 전화에서도 도움을 받지 못했다고 했으나, 링크 미발송 여부와 장애 범위는 확인되지 않았으며 AdvancedMD 중단을 뒷받침하는 근거도 없다.",
+   "updated_at": "2026-12-22T12:50+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "12월 22일 X 게시자는 WellSky 다중 인증 링크를 받지 못해 로그인할 수 없었고 지원 전화에서도 도움을 받지 못했다고 했으나, 링크 미발송 여부와 장애 범위는 확인되지 않았으며 AdvancedMD 중단을 뒷받침하는 근거도 없다.",
+    "at": "2026-12-22T12:50+09:00"
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20261222-anthropic-claude-opus-sonnet-5-6",
    "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
@@ -366,20 +380,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-wellsky-mfa-support-access",
-   "title": "WellSky MFA 링크 미도착 및 지원 전화 연결 문제",
-   "summary": "X 게시물에는 WellSky 로그인 실패와 전화 지원 불만이 담겼으나 다중 인증 링크가 실제로 발송되지 않았는지는 확인되지 않았다.",
-   "updated_at": "2026-12-22T09:46+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "X 게시물에는 WellSky 로그인 실패와 전화 지원 불만이 담겼으나 다중 인증 링크가 실제로 발송되지 않았는지는 확인되지 않았다.",
-    "at": "2026-12-22T09:46+09:00"
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   },
   {
