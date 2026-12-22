@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T06:33:35Z",
- "rev": "df8006f80abf",
+ "updated_at": "2026-12-22T06:34:11Z",
+ "rev": "a5ebb750f7e5",
  "count": 253,
  "latest": [
+  {
+   "id": "20261209-levent-alpoge-abc-vojta-conjectures",
+   "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
+   "summary": "MIT 서덜랜드 주도 독립 검증에서 Alpöge-Claude 프로젝트의 41개 Lean 명제 전부가 커널 승인을 통과했다.",
+   "updated_at": "2026-12-22T15:31+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "MIT 서덜랜드 주도 독립 검증에서 Alpöge-Claude 프로젝트의 41개 Lean 명제 전부가 커널 승인을 통과했다.",
+    "at": "2026-12-22T00:06+09:00"
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261216-barnes-noble-hack",
    "title": "Barnes & Noble 해킹 및 고객 정보 유출 의혹",
@@ -407,20 +421,6 @@
     "at": "2026-12-15T02:46+09:00"
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-claude-research-safeguards",
-   "title": "Anthropic, Claude 연구 안전장치 확대 발표",
-   "summary": "앤트로픽은 AI 개발 가속을 억제하려 차기 오퍼스의 사전학습 연구 차단을 예고했다. 일반 코딩은 대상에서 제외하며, 실제 적용 범위는 출시 때 살펴야 한다.",
-   "updated_at": "2026-12-22T14:01+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "앤트로픽은 AI 개발 가속을 억제하려 차기 오퍼스의 사전학습 연구 차단을 예고했다. 일반 코딩은 대상에서 제외하며, 실제 적용 범위는 출시 때 살펴야 한다.",
-    "at": "2026-12-22T14:01+09:00"
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }

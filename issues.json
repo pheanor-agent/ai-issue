@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261209-levent-alpoge-abc-vojta-conjectures",
+  "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
+  "domain": "science",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T15:31+09:00",
+  "next_check_at": "2026-12-23T03:31+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "AI 수학 능력 검증 경쟁(Anthropic·OpenAI·Google DeepMind)과 형식증명 생태계에 영향"
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "MIT 서덜랜드 주도 독립 검증에서 Alpöge-Claude 프로젝트의 41개 Lean 명제 전부가 커널 승인을 통과했다.",
+   "at": "2026-12-22T00:06+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261216-barnes-noble-hack",
   "title": "Barnes & Noble 해킹 및 고객 정보 유출 의혹",
   "domain": "security",
@@ -1402,27 +1423,6 @@
    "at": "2026-12-21T17:32+09:00"
   },
   "plausibility": "high"
- },
- {
-  "id": "20261209-levent-alpoge-abc-vojta-conjectures",
-  "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
-  "domain": "science",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T03:18+09:00",
-  "next_check_at": "2026-12-22T15:18+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "AI 수학 능력 검증 경쟁(Anthropic·OpenAI·Google DeepMind)과 형식증명 생태계에 영향"
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "MIT 서덜랜드 주도 독립 검증에서 Alpöge-Claude 프로젝트의 41개 Lean 명제 전부가 커널 승인을 통과했다.",
-   "at": "2026-12-22T00:06+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261215-openai-skydive-chatgpt-desktop-agent",
