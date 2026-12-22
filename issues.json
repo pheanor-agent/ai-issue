@@ -41,6 +41,28 @@
   "plausibility": "high"
  },
  {
+  "id": "20261216-nvidia-one-millisecond-china-export",
+  "title": "엔비디아 AI 칩 대중 반출 차단용 1밀리초 검증 방식 소문",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T15:31+09:00",
+  "next_check_at": "2026-12-22T18:31+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry",
+    "kr"
+   ],
+   "note": "엔비디아와 대중 수출통제 전반에 영향. 한국은 AI 칩 공급망·데이터센터 산업이 간접 영향권이다."
+  },
+  "verdict": {
+   "label": "사실",
+   "line": "미 의회는 엔비디아 AI 칩의 중국 유출을 막기 위한 법안을 검토 중이다.",
+   "at": "2026-12-22T15:31+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261215-openai-preserving-human-understanding",
   "title": "OpenAI, 초지능 시대 인간의 이해 보존 원칙 발표",
   "domain": "ai",
@@ -2689,28 +2711,6 @@
    "at": "2026-12-15T13:46+09:00"
   },
   "plausibility": "low"
- },
- {
-  "id": "20261216-nvidia-one-millisecond-china-export",
-  "title": "엔비디아 AI 칩 대중 반출 차단용 1밀리초 검증 방식 소문",
-  "domain": "ai",
-  "status": "paused",
-  "updated_at": "2026-12-21T09:02+09:00",
-  "next_check_at": "2026-12-22T09:00+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry",
-    "kr"
-   ],
-   "note": "엔비디아와 대중 수출통제 전반에 영향. 한국은 AI 칩 공급망·데이터센터 산업이 간접 영향권이다."
-  },
-  "verdict": {
-   "label": "사실",
-   "line": "WSJ 보도를 시작으로 여러 언론이 교차 확인한 바, 미 의회가 엔비디아 AI 칩의 중국 유출을 막기 위해 광속 기반 1밀리초 핑 테스트 위치 검증을 의무화하는 법안을 검토 중이라는 것은 소문이 아니라 보도된 사실이다.",
-   "at": "2026-12-19T20:31+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261214-amodei-60minutes-extinction-probability",

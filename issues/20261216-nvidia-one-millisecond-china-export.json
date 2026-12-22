@@ -2,11 +2,11 @@
  "id": "20261216-nvidia-one-millisecond-china-export",
  "title": "엔비디아 AI 칩 대중 반출 차단용 1밀리초 검증 방식 소문",
  "domain": "ai",
- "status": "paused",
+ "status": "monitoring",
  "first_seen_at": "2026-12-16T12:01+09:00",
- "updated_at": "2026-12-21T09:02+09:00",
- "last_new_info_at": "2026-12-19T16:30+09:00",
- "next_check_at": "2026-12-22T09:00+09:00",
+ "updated_at": "2026-12-22T15:31+09:00",
+ "last_new_info_at": "2026-12-22T15:31+09:00",
+ "next_check_at": "2026-12-22T18:31+09:00",
  "conclusion": "미 의회는 엔비디아 AI 칩의 중국 유출을 막기 위한 법안을 검토 중이다.",
  "cautions": [
   "원문 주장은 '소문'으로 표현됐으나 실제로는 복수 언론이 보도한 법안 검토 사실이며, 반대로 법 제정 여부는 아직 미정이므로 통과를 전제한 단정은 주의가 필요하다.",
@@ -185,6 +185,27 @@
    "reported_on": "2026-12-16",
    "recorded_on": null,
    "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "63903933239db512ccb7a49b",
+   "sources": [
+    {
+     "title": "US Congress Passes Bill to Tighten AI Chip Export Controls After Nvidia Probe",
+     "url": "https://www.deccanchronicle.com/world/americas/us-congress-passes-bill-to-tighten-ai-chip-export-controls-after-nvidia-probe-2016315",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-22T07:32+09:00"
+    }
+   ],
+   "text": "데칸 크로니클은 미 하원이 AI 칩 위치 확인을 요구하는 수출통제 법안을 가결했다고 보도했다.",
+   "occurred_at": "2026-12-21",
+   "reported_at": "2026-12-22T07:52:00+09:00",
+   "recorded_at": "2026-12-22T15:31:00+09:00",
+   "occurred_on": "2026-12-21",
+   "reported_on": "2026-12-22",
+   "recorded_on": "2026-12-22",
+   "grade": "C",
    "background": false
   }
  ],
@@ -405,12 +426,33 @@
    "kind": "press",
    "tier": "secondary",
    "published_at": "2026-12-19T19:10+09:00"
+  },
+  {
+   "title": "US Congress Passes Bill to Tighten AI Chip Export Controls After Nvidia Probe",
+   "url": "https://www.deccanchronicle.com/world/americas/us-congress-passes-bill-to-tighten-ai-chip-export-controls-after-nvidia-probe-2016315",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-22T07:32+09:00"
   }
  ],
+ "news_summary": {
+  "editorial": false,
+  "headline": "미 하원, AI 칩 수출통제 강화 법안 가결",
+  "text": "미 하원은 2026년 12월 21일 AI 칩 수출통제 강화 법안을 가결했고, AP 보도를 인용한 데칸 크로니클은 법안이 수출 칩에 위치 확인 기술이나 불법 전용 방지 수단을 요구한다고 전했다. 이는 엔비디아 칩의 중국 유출을 막으려는 의회 움직임의 진전이지만, 1밀리초 검증 방식 자체가 법안에 채택됐는지는 제공된 보도에서 확인되지 않는다.",
+  "sources": [
+   {
+    "title": "US Congress Passes Bill to Tighten AI Chip Export Controls After Nvidia Probe",
+    "url": "https://www.deccanchronicle.com/world/americas/us-congress-passes-bill-to-tighten-ai-chip-export-controls-after-nvidia-probe-2016315",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-22T07:32+09:00"
+   }
+  ]
+ },
  "verdict": {
   "label": "사실",
-  "line": "WSJ 보도를 시작으로 여러 언론이 교차 확인한 바, 미 의회가 엔비디아 AI 칩의 중국 유출을 막기 위해 광속 기반 1밀리초 핑 테스트 위치 검증을 의무화하는 법안을 검토 중이라는 것은 소문이 아니라 보도된 사실이다.",
-  "at": "2026-12-19T20:31+09:00"
+  "line": "미 의회는 엔비디아 AI 칩의 중국 유출을 막기 위한 법안을 검토 중이다.",
+  "at": "2026-12-22T15:31+09:00"
  },
  "say": {
   "ok": [],
@@ -420,21 +462,21 @@
  },
  "outlook": {
   "plausibility": "mid",
-  "rationale": "상무부 위치 확인 규정 검토 보도는 이어졌지만 1밀리초 방식의 채택은 확인되지 않았습니다.",
+  "rationale": "하원 가결로 수출 칩 위치 확인 의무 논의는 진전됐지만 1밀리초 방식 채택은 확인되지 않았다.",
   "scenarios": [],
   "watch_points": [
-   "상무부 규정 발표",
-   "Chip Security Act 심사",
-   "엔비디아의 추가 입장"
+   "법안의 상원·대통령 후속 절차",
+   "최종 법문에 담긴 위치 확인 요건",
+   "상무부 규정 발표와 엔비디아 입장"
   ],
   "next_check": [
    {
     "date": null,
-    "what": "상무부 규정 발표와 검증 방식의 구체 내용"
+    "what": "법안 최종 문안과 상원·대통령 처리 결과 확인"
    },
    {
     "date": null,
-    "what": "Chip Security Act 후속 심사"
+    "what": "상무부 규정에서 검증 방식이 구체화되는지 확인"
    }
   ]
  },
