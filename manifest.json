@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T06:59:05Z",
- "rev": "92f1025c7ce0",
+ "updated_at": "2026-12-22T07:02:39Z",
+ "rev": "76e2b3b2c0d5",
  "count": 256,
  "latest": [
+  {
+   "id": "20261222-mistral-nemochonk-nano-flash-release",
+   "title": "Mistral NemoChonk Nano·Flash 공개",
+   "summary": "미스트랄은 두 모델을 공개했으며, 폐쇄형까지 포함한 가격 대비 성능 우위는 미확인이다.",
+   "updated_at": "2026-12-22T16:02+09:00",
+   "verdict": {
+    "label": "부풀려짐",
+    "line": "미스트랄은 두 모델을 공개했으며, 폐쇄형까지 포함한 가격 대비 성능 우위는 미확인이다.",
+    "at": "2026-12-22T03:47+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261222-openai-anthropic-eth-refutation-report",
    "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261213-us-gov-open-weights-crackdown-rumor",
-   "title": "미국 정부·프론티어 연구소의 오픈 웨이트 KYC 규제 추진 의혹",
-   "summary": "오픈 웨이트 모델 차단 공모 주장은 익명 소스의 소문 단계다. TRACE Act 등 실명 인증 법안과 빅테크 반발은 언론 보도 사실이다.",
-   "updated_at": "2026-12-22T14:16+09:00",
-   "verdict": {
-    "label": "핵심 미확인",
-    "line": "오픈 웨이트 모델 차단 공모 주장은 익명 소스의 소문 단계다. TRACE Act 등 실명 인증 법안과 빅테크 반발은 언론 보도 사실이다.",
-    "at": "2026-12-17T03:17+09:00"
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
