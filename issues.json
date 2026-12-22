@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261222-ai-acceleration-2027",
+  "title": "2027년 AI 가속과 보급 격차 전망",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T10:01+09:00",
+  "next_check_at": "2026-12-22T16:01+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "엘라드 길의 전망 글 공개에 따른 제품이나 이용 조건의 변경은 없다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "엘라드 길은 2027년 가속을 전망했으나 10배 가속은 미확인이다.",
+   "at": "2026-12-22T04:01+09:00"
+  },
+  "plausibility": "low"
+ },
+ {
   "id": "20261222-anthropic-model-restrictions-safety",
   "title": "앤트로픽 모델 제한·안전 논란과 나스닥100 편입 전망",
   "domain": "ai",
@@ -602,27 +623,6 @@
    "at": "2026-12-21T23:20+09:00"
   },
   "plausibility": "high"
- },
- {
-  "id": "20261222-ai-acceleration-2027",
-  "title": "2027년 AI 가속과 보급 격차 전망",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T04:01+09:00",
-  "next_check_at": "2026-12-22T10:01+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "industry"
-   ],
-   "note": "엘라드 길의 전망 글 공개에 따른 제품이나 이용 조건의 변경은 없다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "엘라드 길은 2027년 가속을 전망했으나 10배 가속은 미확인이다.",
-   "at": "2026-12-22T04:01+09:00"
-  },
-  "plausibility": "low"
  },
  {
   "id": "20261209-levent-alpoge-abc-vojta-conjectures",

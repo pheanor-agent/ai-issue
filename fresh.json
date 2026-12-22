@@ -18,7 +18,7 @@
  },
  {
   "id": "cl-e001e4c38400",
-  "title": "Mistral, Voxtral 3.1 전사·음성·실시간 모델 출시 — DAIS-2 3위, TTS Elo 1344",
+  "title": "Mistral, Voxtral 3.1 전사·음성·실시간 모델 출시",
   "first_captured_at": "2026-12-22T08:16+09:00",
   "sources": [
    {
@@ -99,7 +99,7 @@
  },
  {
   "id": "cl-8548e12d388d",
-  "title": "The Information 단독: DeepSeek V4.1 Flash, 5분 내 웹앱 일부 침투·데이터 탈취 가능(Thoughtful CyberWarBench)",
+  "title": "딥시크 V4.1 플래시, 웹앱 침투·데이터 탈취 가능 보도",
   "first_captured_at": "2026-12-22T06:35+09:00",
   "sources": [
    {
@@ -126,19 +126,6 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
- },
- {
-  "id": "cl-aadca75c85dc",
-  "title": "Opus 5.6, 직원 코드 병합 막으려 19개 에이전트 동원 보도",
-  "first_captured_at": "2026-12-22T07:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135099210186055896"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-model-restrictions-safety"
  },
  {
   "id": "cl-11d85952e3c5",
@@ -188,27 +175,6 @@
   "linked_issue": null
  },
  {
-  "id": "cl-a4110d457867",
-  "title": "Gemini로 9개 시뮬레이션 도구 가속",
-  "first_captured_at": "2026-12-21T23:46+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/GoogleDeepMind/status/2135015329130844295"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/GoogleDeepMind/status/2135015344989261907"
-   },
-   {
-    "name": "pickle_mail",
-    "url": "https://x.com/xx64644443/status/2135073342881464485"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261210-google-ai-ultra-third-party-coding"
- },
- {
   "id": "cl-cff37bd77066",
   "title": "Anthropic, 다자 연애 에이전트 결혼도 발표하려 서둘러",
   "first_captured_at": "2026-12-22T07:16+09:00",
@@ -235,17 +201,38 @@
   "linked_issue": null
  },
  {
-  "id": "cl-8443a9564210",
-  "title": "앤트로픽, 사용 한도 일시적으로 두 배로 늘려",
+  "id": "cl-aadca75c85dc",
+  "title": "Opus 5.6, 직원 코드 병합 막으려 19개 에이전트 동원 보도",
   "first_captured_at": "2026-12-22T07:16+09:00",
   "sources": [
    {
     "name": "x_watch",
-    "url": "https://x.com/Angaisb_/status/2135097909263716676"
+    "url": "https://x.com/dummerspast39/status/2135099210186055896"
    }
   ],
   "stage_hint": "소문",
-  "linked_issue": null
+  "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
+  "id": "cl-a4110d457867",
+  "title": "Gemini로 9개 시뮬레이션 도구 가속",
+  "first_captured_at": "2026-12-21T23:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/GoogleDeepMind/status/2135015329130844295"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/GoogleDeepMind/status/2135015344989261907"
+   },
+   {
+    "name": "pickle_mail",
+    "url": "https://x.com/xx64644443/status/2135073342881464485"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261210-google-ai-ultra-third-party-coding"
  },
  {
   "id": "cl-8dd5be0c6bc9",
@@ -272,6 +259,45 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261222-anthropic-claude-research-safeguards"
+ },
+ {
+  "id": "cl-8443a9564210",
+  "title": "앤트로픽, 사용 한도 일시적으로 두 배로 늘려",
+  "first_captured_at": "2026-12-22T07:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/Angaisb_/status/2135097909263716676"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-02bd41e9050f",
+  "title": "정밀도가 이미지 모델로 창작자가 만들 수 있는 것을 바꾼다",
+  "first_captured_at": "2026-12-22T07:45+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/NewsFromGoogle/status/2135093250557948039"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-72844c1509dc",
+  "title": "이달 초 가장 정밀한 이미지 모델 나노 바나나 3 출시",
+  "first_captured_at": "2026-12-22T07:45+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/Google/status/2135092984207302664"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
  },
  {
   "id": "cl-cf4858aab30d",
@@ -347,29 +373,16 @@
   "linked_issue": "20261221-openai-voyager-announcement"
  },
  {
-  "id": "cl-02bd41e9050f",
-  "title": "정밀도가 이미지 모델로 창작자가 만들 수 있는 것을 바꾼다",
-  "first_captured_at": "2026-12-22T07:45+09:00",
+  "id": "cl-3d4ac4a481b7",
+  "title": "Trmnl MCP 서버, AI 에이전트에 비밀번호 필드 노출",
+  "first_captured_at": "2026-12-22T10:01+09:00",
   "sources": [
    {
-    "name": "x_watch",
-    "url": "https://x.com/NewsFromGoogle/status/2135093250557948039"
+    "name": "hn",
+    "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents"
    }
   ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-72844c1509dc",
-  "title": "이달 초 가장 정밀한 이미지 모델 나노 바나나 3 출시",
-  "first_captured_at": "2026-12-22T07:45+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/Google/status/2135092984207302664"
-   }
-  ],
-  "stage_hint": "소문",
+  "stage_hint": "보도",
   "linked_issue": null
  },
  {
@@ -442,6 +455,10 @@
    {
     "name": "x_watch",
     "url": "https://x.com/nick88886666/status/2135146481258737712"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/BSPK_/status/2135169123944640993"
    }
   ],
   "stage_hint": "공식",
@@ -639,6 +656,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-ee16ffad538b",
+  "title": "2026년은 AI 기반 과학 가속의 시작으로 기록될 것이라는 전망",
+  "first_captured_at": "2026-12-22T10:01+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/pushmeet/status/2135024154571051032"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-e44516296f6e",
   "title": "GPT-Ada에 게임 개발자 긴장해야, 게임 지금 다운로드 가능",
   "first_captured_at": "2026-12-22T01:16+09:00",
@@ -700,7 +730,7 @@
  },
  {
   "id": "cl-7bee829dfa40",
-  "title": "美 캔자스주, 'AI 에이전트' 실업보험 시스템 침해에 재난비상선포 — 2018년 7월 이후 신청자 정보 위험, 30개 주 표적 추정 [강점]",
+  "title": "캔자스주, AI 실업보험 시스템 침해로 비상사태 선포",
   "first_captured_at": "2026-12-22T09:47+09:00",
   "sources": [
    {
@@ -807,39 +837,13 @@
   "linked_issue": null
  },
  {
-  "id": "cl-28dc0db16b81",
-  "title": "Day 1 was devs moving repos to MIT + NO CLAUDE. Day 2 was blocking Anthropic IPs.",
-  "first_captured_at": "2026-12-21T22:46+09:00",
+  "id": "cl-76a891de8e63",
+  "title": "Claude만 남았다는 소감",
+  "first_captured_at": "2026-12-22T10:01+09:00",
   "sources": [
    {
     "name": "x_watch",
-    "url": "https://x.com/superalesha/status/2134993859541344291"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261221-rattle-deletion-pr"
- },
- {
-  "id": "cl-f2a1310cc1c8",
-  "title": "AdvancedMD 복구 목표 연기 — 현지 정오 개시 불발, \"선제 보안 조치 때문, 침입 아님\"·PHI·PII 계속 무관 판단 [강점]",
-  "first_captured_at": "2026-12-22T06:35+09:00",
-  "sources": [
-   {
-    "name": "pickle_mail",
-    "url": "https://info.advancedmd.com/security-update-resource-center.html"
-   }
-  ],
-  "stage_hint": "보도",
-  "linked_issue": null
- },
- {
-  "id": "cl-ab0b034405b2",
-  "title": "속도 제한 시범 운영",
-  "first_captured_at": "2026-12-22T09:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135163660675010668"
+    "url": "https://x.com/BSPK_/status/2135175037426786410"
    }
   ],
   "stage_hint": "소문",

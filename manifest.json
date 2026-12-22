@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T00:48:14Z",
- "rev": "bf7fa6a76c06",
+ "updated_at": "2026-12-22T01:02:45Z",
+ "rev": "864e06b666ac",
  "count": 249,
  "latest": [
+  {
+   "id": "20261222-ai-acceleration-2027",
+   "title": "2027년 AI 가속과 보급 격차 전망",
+   "summary": "",
+   "updated_at": "2026-12-22T10:01+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "엘라드 길은 2027년 가속을 전망했으나 10배 가속은 미확인이다.",
+    "at": "2026-12-22T04:01+09:00"
+   },
+   "status": "monitoring",
+   "category": "",
+   "events_count": 0
+  },
   {
    "id": "20261222-anthropic-model-restrictions-safety",
    "title": "앤트로픽 모델 제한·안전 논란과 나스닥100 편입 전망",
@@ -391,20 +405,6 @@
     "label": "사실",
     "line": "OpenAI의 게임 개발 발표에 두 게임의 제작 과정과 2주 일정이 명시돼 있으며, CRITTERZ 연구 프리뷰 다운로드가 안내됐다.",
     "at": "2026-12-21T23:20+09:00"
-   },
-   "status": "monitoring",
-   "category": "",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-ai-acceleration-2027",
-   "title": "2027년 AI 가속과 보급 격차 전망",
-   "summary": "",
-   "updated_at": "2026-12-22T04:01+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "엘라드 길은 2027년 가속을 전망했으나 10배 가속은 미확인이다.",
-    "at": "2026-12-22T04:01+09:00"
    },
    "status": "monitoring",
    "category": "",
