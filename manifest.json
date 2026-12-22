@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T07:32:31Z",
- "rev": "12719a1601ef",
+ "updated_at": "2026-12-22T07:32:40Z",
+ "rev": "cd528096627d",
  "count": 256,
  "latest": [
   {
@@ -47,6 +47,20 @@
    "events_count": 0
   },
   {
+   "id": "20261222-openai-anthropic-eth-refutation-report",
+   "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
+   "summary": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
+   "updated_at": "2026-12-22T16:31+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
+    "at": "2026-12-22T15:57+09:00"
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
    "id": "20261217-nemesiis-iis-ransomware-scale",
    "title": "NemesIIS 랜섬웨어 확산 규모 갱신: IIS 서버 1,600대·1,200 고급 고객 및 제2 계열 확산(검증 전)",
    "summary": "NemesIIS(CVE-2026-142748) 악용 확산과 랜섬웨어 전환은 소포스, 헌트리스, 유닛42 등 복수 보안기관 분석과 여러 언론 보도로 확인되며, 특정 숫자(1,600대·1,200 고객 등)는 관측 범위 한정 수치라 전체 피해로 확대해 해석하면 과장이다.",
@@ -86,20 +100,6 @@
    },
    "status": "monitoring",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-openai-anthropic-eth-refutation-report",
-   "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
-   "summary": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
-   "updated_at": "2026-12-22T16:16+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
-    "at": "2026-12-22T15:57+09:00"
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   },
   {
