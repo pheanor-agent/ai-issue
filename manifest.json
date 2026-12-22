@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T04:33:11Z",
- "rev": "de7239ce4635",
+ "updated_at": "2026-12-22T04:47:45Z",
+ "rev": "ae125e8ce8a2",
  "count": 253,
  "latest": [
+  {
+   "id": "20261222-moonshot-kimi-k3-2-flash-launch",
+   "title": "Moonshot AI, Kimi K3.2 Flash 공개",
+   "summary": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
+   "updated_at": "2026-12-22T13:47+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
+    "at": "2026-12-22T13:01+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261209-microsoft-brad-smith-ai-regulation-kyc",
    "title": "브래드 스미스, AI 출시 중단 권한과 컴퓨트 KYC 입법 촉구",
@@ -47,6 +61,20 @@
    "events_count": 0
   },
   {
+   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
+   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
+   "summary": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+   "updated_at": "2026-12-22T13:31+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+    "at": "2026-12-22T12:46+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
    "id": "20261222-december-cybersecurity-incidents",
    "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
    "summary": "크립토브리핑과 사이버시큐리티뉴스는 약 5천 개를 보도했고, 정확한 수는 미확인이다.",
@@ -58,20 +86,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-moonshot-kimi-k3-2-flash-launch",
-   "title": "Moonshot AI, Kimi K3.2 Flash 공개",
-   "summary": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
-   "updated_at": "2026-12-22T13:31+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
-    "at": "2026-12-22T13:01+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -100,20 +114,6 @@
    },
    "status": "paused",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
-   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
-   "summary": "Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 공식 출시했으며, 장기 에이전트·대규모 코드베이스·3D/시각 작업 개선과 기존 가격($4/$20) 유지를 발표했다.",
-   "updated_at": "2026-12-22T13:16+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 공식 출시했으며, 장기 에이전트·대규모 코드베이스·3D/시각 작업 개선과 기존 가격($4/$20) 유지를 발표했다.",
-    "at": "2026-12-22T13:33+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {

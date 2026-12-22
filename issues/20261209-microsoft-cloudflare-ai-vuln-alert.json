@@ -27,7 +27,7 @@
    "grade": "B",
    "stage": "보도",
    "core": true,
-   "basis": "BleepingComputer와 WindowsReport가 12월 패치 Tuesday에서 1,541개 수정을 보도했다.",
+   "basis": "BleepingComputer와 WindowsReport가 12월 패치 Tuesday 수정 내용을 보도했다.",
    "upgrade_condition": "마이크로소프트 보안 공지나 Update Guide에 공식 패치 수치가 나오면"
   },
   {
@@ -90,7 +90,7 @@
      "published_at": null
     }
    ],
-   "text": "BleepingComputer 등이 12월 패치 Tuesday에서 1,541개 취약점과 제로데이 수정을 보도했다.",
+   "text": "BleepingComputer 등이 12월 패치 Tuesday에서 취약점 수정 내용을 보도했다.",
    "occurred_at": null,
    "reported_at": null,
    "recorded_at": null,

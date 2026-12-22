@@ -113,27 +113,6 @@
    "background": false
   },
   {
-   "event_key": "6eef22b836f01767d772272f",
-   "sources": [
-    {
-     "title": "A Swiss AI lab just trained the first foundation model on neural ...",
-     "url": "https://x.com/guillermoflor/status/2130332029090738573",
-     "kind": "x",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "투자자 Guillermo Flor의 X 스레드는 3시간 만에 9만 회 이상 조회됐다.",
-   "occurred_at": null,
-   "reported_at": null,
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": null,
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "b397389ebf30a443e7131dea",
    "sources": [
     {
@@ -291,7 +270,7 @@
      "published_at": null
     }
    ],
-   "text": "AI 매체가 Theta 공개를 보도하며 3B, 5만 개 선별 모델 학습, 잠재 인코딩·디코딩, 94% 분류 정확도를 언급했다.",
+   "text": "AI 매체가 Theta 공개와 3B, 5만 개 선별 모델 학습, 잠재 인코딩·디코딩을 언급했다.",
    "occurred_at": "2026-12-09",
    "reported_at": "2026-12-09",
    "recorded_at": null,
@@ -354,7 +333,7 @@
      "published_at": null
     }
    ],
-   "text": "The Decoder가 5만 개 학습, 압축 후 복원, 자동 분류, 3배 빠른 학습 도달을 회사 발표로 단독 취재 보도했다.",
+   "text": "The Decoder가 5만 개 학습과 압축 후 복원을 보도했다.",
    "occurred_at": "2026-12-10",
    "reported_at": "2026-12-10",
    "recorded_at": null,
@@ -445,7 +424,7 @@
      "published_at": null
     }
    ],
-   "text": "한국어 커뮤니티 글이 복원 ResNet-50이 60.4%에서 미세조정 10번으로 67.4%에 이른다고 소개했다.",
+   "text": "한국어 커뮤니티 글이 복원 ResNet-50 관련 내용을 소개했다.",
    "occurred_at": null,
    "reported_at": "2026-12-11T17:30:00+09:00",
    "recorded_at": null,

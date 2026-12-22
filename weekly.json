@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:33+09:00",
+ "generated_at": "2026-12-22T13:47+09:00",
  "resolved": [
   {
    "id": "20261201-schedule-test",
@@ -319,16 +319,6 @@
     "outcome": "판정 불가",
     "at": "2026-12-16T00:03+09:00",
     "note": "풍자·일회성 글로 판단해 모니터링하지 않음"
-   }
-  },
-  {
-   "id": "20261215-gemini-4-carbon-arena-rumor",
-   "title": "Arena, 'gemini-4-carbon' 새 Gemini 체크포인트 테스트 소문",
-   "domain": "ai",
-   "resolution": {
-    "outcome": "부분 적중",
-    "at": "2026-12-15T13:46+09:00",
-    "note": "모델 실재 예측은 적중했으나 Neon 후속 해석은 공식 발표로 빗나갔다."
    }
   }
  ],
@@ -908,22 +898,6 @@
    "from": "C",
    "to": "A",
    "at": "2026-12-15T17:02+09:00"
-  },
-  {
-   "id": "20261214-deepseek-v4-1-flash-1214-release",
-   "title": "DeepSeek, MIT 라이선스 V4.1-Flash-1214 공개 보도",
-   "claim_text": "수 배 큰 오픈소스 모델과 경쟁하지만 폐쇄 모델에는 못 미친다.",
-   "from": "C",
-   "to": "B",
-   "at": "2026-12-15T13:46+09:00"
-  },
-  {
-   "id": "20261215-gemini-4-carbon-arena-rumor",
-   "title": "Arena, 'gemini-4-carbon' 새 Gemini 체크포인트 테스트 소문",
-   "claim_text": "Arena에서 'gemini-4-carbon'이라는 이름의 새 Gemini 모델 체크포인트를 테스트 중이다.",
-   "from": "C",
-   "to": "B",
-   "at": "2026-12-15T13:46+09:00"
   }
  ]
 }

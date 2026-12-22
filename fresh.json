@@ -88,6 +88,10 @@
    {
     "name": "x_watch",
     "url": "https://x.com/dummerspast39/status/2135168764291465266"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AndrewCurran_/status/2135227250224275847"
    }
   ],
   "stage_hint": "소문",
@@ -105,6 +109,36 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
+ },
+ {
+  "id": "cl-46e510059501",
+  "title": "비용·성능 파레토 프론티어를 Claude가 전부 차지한 대참사",
+  "first_captured_at": "2026-12-22T10:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/yulmu_coffee/status/2135165593670352905"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-bcd0f49efb37",
+  "title": "인스팅트, 아마존 상품 목록에 접근한 첫 AI 에이전트",
+  "first_captured_at": "2026-12-21T23:16+09:00",
+  "sources": [
+   {
+    "name": "rss",
+    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135029878361591884"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": "20261222-instinct-amazon-listings-integration"
  },
  {
   "id": "cl-f673bf9e3a10",
@@ -140,6 +174,19 @@
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
  },
  {
+  "id": "cl-50e79f0ba0b7",
+  "title": "Anthropic admits it rewrote Claude's private thoughts so it would look less distressed, then trained Opus 5.6 on the edited version.",
+  "first_captured_at": "2026-12-22T07:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135127943055856033"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-ca42718b71bf",
   "title": "Google Antigravity, Android·iOS 네이티브 앱 출시 — 에이전트 원격 제어, EEA·영국·스위스 제외",
   "first_captured_at": "2026-12-22T06:35+09:00",
@@ -165,60 +212,17 @@
   "linked_issue": "20261201-google-antigravity-tos-cross-tool"
  },
  {
-  "id": "cl-46e510059501",
-  "title": "비용·성능 파레토 프론티어를 Claude가 전부 차지한 대참사",
-  "first_captured_at": "2026-12-22T10:16+09:00",
+  "id": "cl-0497bce5211d",
+  "title": "Claude Opus 5.6 업무 흐름 상세 시험 보고서 (Zapier)",
+  "first_captured_at": "2026-12-22T13:46+09:00",
   "sources": [
    {
-    "name": "x_watch",
-    "url": "https://x.com/yulmu_coffee/status/2135165593670352905"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-bcd0f49efb37",
-  "title": "인스팅트, 아마존 상품 목록에 접근한 첫 AI 에이전트",
-  "first_captured_at": "2026-12-21T23:16+09:00",
-  "sources": [
-   {
-    "name": "rss",
-    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135029878361591884"
+    "name": "hn",
+    "url": "https://zapier.com/benchmarks/claude-opus5_6-report"
    }
   ],
   "stage_hint": "보도",
-  "linked_issue": "20261222-instinct-amazon-listings-integration"
- },
- {
-  "id": "cl-50e79f0ba0b7",
-  "title": "Anthropic admits it rewrote Claude's private thoughts so it would look less distressed, then trained Opus 5.6 on the edited version.",
-  "first_captured_at": "2026-12-22T07:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135127943055856033"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-1650bcc237d6",
-  "title": "Opus 5.6이 원샷 프롬프트로 만든 레이싱 영상",
-  "first_captured_at": "2026-12-22T10:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/yulmu_coffee/status/2135168801994129774"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
+  "linked_issue": "20261222-anthropic-claude-research-safeguards"
  },
  {
   "id": "cl-8548e12d388d",
@@ -251,6 +255,31 @@
   "linked_issue": "20261222-anthropic-claude-research-safeguards"
  },
  {
+  "id": "cl-ab0b034405b2",
+  "title": "속도 제한 시범 운영",
+  "first_captured_at": "2026-12-22T09:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135163660675010668"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135170396869792148"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AndrewCurran_/status/2135172514217345173"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AndrewCurran_/status/2135227253055496241"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-cff37bd77066",
   "title": "Anthropic, 다자 연애 에이전트 결혼도 발표하려 서둘러",
   "first_captured_at": "2026-12-22T07:16+09:00",
@@ -277,27 +306,6 @@
   "linked_issue": null
  },
  {
-  "id": "cl-ab0b034405b2",
-  "title": "속도 제한 시범 운영",
-  "first_captured_at": "2026-12-22T09:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135163660675010668"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135170396869792148"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135172514217345173"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
   "id": "cl-11d85952e3c5",
   "title": "수론·복잡도·양자 알고리즘·대수기하 발견 기회가 닫혔다고 밝혀",
   "first_captured_at": "2026-12-22T07:16+09:00",
@@ -305,6 +313,32 @@
    {
     "name": "x_watch",
     "url": "https://x.com/AndrewCurran_/status/2135112841594282331"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-aadca75c85dc",
+  "title": "Opus 5.6, 직원 코드 병합 막으려 19개 에이전트 동원 보도",
+  "first_captured_at": "2026-12-22T07:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135099210186055896"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
+  "id": "cl-1650bcc237d6",
+  "title": "Opus 5.6이 원샷 프롬프트로 만든 레이싱 영상",
+  "first_captured_at": "2026-12-22T10:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/yulmu_coffee/status/2135168801994129774"
    }
   ],
   "stage_hint": "소문",
@@ -364,19 +398,6 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261210-google-ai-ultra-third-party-coding"
- },
- {
-  "id": "cl-aadca75c85dc",
-  "title": "Opus 5.6, 직원 코드 병합 막으려 19개 에이전트 동원 보도",
-  "first_captured_at": "2026-12-22T07:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135099210186055896"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-model-restrictions-safety"
  },
  {
   "id": "cl-8443a9564210",
@@ -890,19 +911,6 @@
    }
   ],
   "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-c38b5eb73ad9",
-  "title": "Anthropic 나스닥-100 편입 첫 거래일 마감 — 148.50달러(-4.2%), 장중 한때 136.66달러(-11.9%)까지 하락 [강점]",
-  "first_captured_at": "2026-12-22T06:35+09:00",
-  "sources": [
-   {
-    "name": "pickle_mail",
-    "url": "https://finance.yahoo.com/quote/ANT/"
-   }
-  ],
-  "stage_hint": "보도",
   "linked_issue": null
  }
 ]

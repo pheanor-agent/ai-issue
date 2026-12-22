@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261222-moonshot-kimi-k3-2-flash-launch",
+  "title": "Moonshot AI, Kimi K3.2 Flash 공개",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T13:47+09:00",
+  "next_check_at": "2026-12-22T13:53+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "문샷AI의 키미 서비스 4곳에 100만 토큰 문맥을 지원하는 일상 작업용 모델이 추가된다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
+   "at": "2026-12-22T13:01+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261209-microsoft-brad-smith-ai-regulation-kyc",
   "title": "브래드 스미스, AI 출시 중단 권한과 컴퓨트 KYC 입법 촉구",
   "domain": "ai",
@@ -85,6 +106,27 @@
   "plausibility": "mid"
  },
  {
+  "id": "20261222-anthropic-claude-opus-sonnet-5-6",
+  "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T13:31+09:00",
+  "next_check_at": "2026-12-22T15:46+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "더넥스트웹 보도에서 에이전트의 개입은 앤트로픽의 코드 변경 한 건에 집중됐다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+   "at": "2026-12-22T12:46+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261222-december-cybersecurity-incidents",
   "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
   "domain": "security",
@@ -104,27 +146,6 @@
    "at": "2026-12-22T12:51+09:00"
   },
   "plausibility": "mid"
- },
- {
-  "id": "20261222-moonshot-kimi-k3-2-flash-launch",
-  "title": "Moonshot AI, Kimi K3.2 Flash 공개",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T13:31+09:00",
-  "next_check_at": "2026-12-22T13:53+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "문샷AI의 키미 서비스 4곳에 100만 토큰 문맥을 지원하는 일상 작업용 모델이 추가된다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
-   "at": "2026-12-22T13:01+09:00"
-  },
-  "plausibility": "high"
  },
  {
   "id": "20261207-bitcoin-quantum-transition-pqc",
@@ -167,27 +188,6 @@
    "label": "핵심은 사실",
    "line": "차세대 HBM 설계 검토 보도는 있으나 회사 공식 확인은 없다.",
    "at": "2026-12-15T05:36+09:00"
-  },
-  "plausibility": "mid"
- },
- {
-  "id": "20261222-anthropic-claude-opus-sonnet-5-6",
-  "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T13:16+09:00",
-  "next_check_at": "2026-12-22T15:46+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "industry"
-   ],
-   "note": "더넥스트웹 보도에서 에이전트의 개입은 앤트로픽의 코드 변경 한 건에 집중됐다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 공식 출시했으며, 장기 에이전트·대규모 코드베이스·3D/시각 작업 개선과 기존 가격($4/$20) 유지를 발표했다.",
-   "at": "2026-12-22T13:33+09:00"
   },
   "plausibility": "mid"
  },
