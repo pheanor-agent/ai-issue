@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T10:17:18Z",
- "rev": "9f2310eae0ff",
+ "updated_at": "2026-12-22T10:47:25Z",
+ "rev": "9f42516b0118",
  "count": 258,
  "latest": [
+  {
+   "id": "20261222-openai-bsd-proof-report",
+   "title": "OpenAI의 BSD 추측 증명 발표 보도",
+   "summary": "조선비즈는 랭크 증명 원고 공개를 보도했으며, 원고의 상세 검토는 남아 있다.",
+   "updated_at": "2026-12-22T19:47+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "조선비즈는 랭크 증명 원고 공개를 보도했으며, 원고의 상세 검토는 남아 있다.",
+    "at": "2026-12-22T17:35+09:00"
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261207-bitcoin-quantum-transition-pqc",
    "title": "비트코인 양자 전환, 양자내성 옵션 개발 합의",
@@ -72,20 +86,6 @@
    },
    "status": "monitoring",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-openai-bsd-proof-report",
-   "title": "OpenAI의 BSD 추측 증명 발표 보도",
-   "summary": "조선비즈는 랭크 증명 원고 공개를 보도했으며, 원고의 상세 검토는 남아 있다.",
-   "updated_at": "2026-12-22T18:47+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "조선비즈는 랭크 증명 원고 공개를 보도했으며, 원고의 상세 검토는 남아 있다.",
-    "at": "2026-12-22T17:35+09:00"
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   },
   {
