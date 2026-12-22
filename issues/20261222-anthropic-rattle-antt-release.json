@@ -4,9 +4,9 @@
  "domain": "ai",
  "status": "monitoring",
  "first_seen_at": "2026-12-22T05:47+09:00",
- "updated_at": "2026-12-22T06:12+09:00",
+ "updated_at": "2026-12-22T12:04+09:00",
  "last_new_info_at": "2026-12-22T05:47+09:00",
- "next_check_at": "2026-12-22T11:47+09:00",
+ "next_check_at": "2026-12-22T18:04+09:00",
  "conclusion": "Anthropic은 AI 작성 코드 검증용 Rattle과 AnTT를 연구판으로 공개했다. 깃허브 문서의 Rust 대비 디버그 빌드 10배는 목표치다.",
  "cautions": [
   "Help Net Security가 전한 약 1.5배는 전체 파일의 압축 해제 수치다. X 사용기는 4KB 입력에서 더 낮은 수치를 적었고 스트리밍 API도 없다고 밝혔다.",
