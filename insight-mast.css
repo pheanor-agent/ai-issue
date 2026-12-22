@@ -15,10 +15,13 @@ header.top.u-bar a:hover{color:var(--ink);text-decoration:underline}
 header.top.u-bar button.u-theme{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:36px;padding:3px 7px;border:1px solid var(--line-strong);border-radius:7px;background:var(--surface-2);color:var(--ink);font:700 13px/1.3 var(--font,Pretendard,"Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif);cursor:pointer;white-space:nowrap}
 header.top.u-bar :is(a,button):focus-visible{outline:3px solid var(--focus,var(--link));outline-offset:2px}
 @media(max-width:760px){
-  html body header.top.u-bar .wrap{padding:0 12px;gap:6px}
-  header.top.u-bar .u-left,header.top.u-bar .u-right{gap:6px}
+  html body header.top.u-bar{height:auto;min-height:52px;flex:0 0 auto}
+  html body header.top.u-bar .wrap{height:auto;padding:8px 12px;gap:6px;flex-wrap:wrap}
+  html body header.top.u-bar .u-left{width:100%;justify-content:space-between;flex-wrap:wrap;gap:6px}
+  html body header.top.u-bar .u-right{width:100%;justify-content:flex-end;gap:8px;padding-top:2px;border-top:1px solid var(--line-soft)}
   header.top.u-bar a.u-brand{font-size:14px;gap:4px}
-  header.top.u-bar .u-svc a{padding:3px 6px}
+  header.top.u-bar nav.u-svc{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  header.top.u-bar .u-svc a{padding:4px 8px;font-size:13px;min-width:auto}
 }
 :is(.insight-nav,.view-tabs){display:flex;align-items:center;flex:0 0 auto;gap:4px 18px;flex-wrap:wrap;margin:0;padding:0 20px;background:var(--surface);border-bottom:1px solid var(--line);font-family:var(--font,Pretendard,"Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif)}
 :is(.insight-nav,.view-tabs)>:is(a,button){box-sizing:border-box;display:inline-flex;align-items:center;gap:5px;min-height:40px;padding:0;border:0;border-bottom:2px solid transparent;background:none;color:var(--muted);text-decoration:none;cursor:pointer;white-space:nowrap}
