@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T02:17:54Z",
- "rev": "d3523f7ee47d",
+ "updated_at": "2026-12-22T02:31:51Z",
+ "rev": "99316801c33d",
  "count": 249,
  "latest": [
+  {
+   "id": "20261222-bob-3d-engine-rattle",
+   "title": "Anthropic Rattle로 만든 Bob 3D 엔진 소개",
+   "summary": "",
+   "updated_at": "2026-12-22T11:31+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "Anthropic이 검증용 언어 Rattle을 연구 공개했고, X의 속도 비교는 검증을 끈 미로 탐색 한 가지에 한정된다.",
+    "at": "2026-12-22T07:06+09:00"
+   },
+   "status": "paused",
+   "category": "",
+   "events_count": 0
+  },
   {
    "id": "20261201-google-antigravity-tos-cross-tool",
    "title": "Google Antigravity, 크로스툴 호출 허용 약관 개정 보도",
@@ -323,20 +337,6 @@
     "at": "2026-12-22T06:32+09:00"
    },
    "status": "closed",
-   "category": "",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-bob-3d-engine-rattle",
-   "title": "Anthropic Rattle로 만든 Bob 3D 엔진 소개",
-   "summary": "",
-   "updated_at": "2026-12-22T07:06+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "Anthropic이 검증용 언어 Rattle을 연구 공개했고, X의 속도 비교는 검증을 끈 미로 탐색 한 가지에 한정된다.",
-    "at": "2026-12-22T07:06+09:00"
-   },
-   "status": "monitoring",
    "category": "",
    "events_count": 0
   },

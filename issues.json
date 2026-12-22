@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261222-bob-3d-engine-rattle",
+  "title": "Anthropic Rattle로 만든 Bob 3D 엔진 소개",
+  "domain": "ai",
+  "status": "paused",
+  "updated_at": "2026-12-22T11:31+09:00",
+  "next_check_at": null,
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "X 게시물의 224밀리초 차이는 검증 기능을 끈 미로 탐색 25만 회에 한정된다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "Anthropic이 검증용 언어 Rattle을 연구 공개했고, X의 속도 비교는 검증을 끈 미로 탐색 한 가지에 한정된다.",
+   "at": "2026-12-22T07:06+09:00"
+  },
+  "plausibility": "low"
+ },
+ {
   "id": "20261201-google-antigravity-tos-cross-tool",
   "title": "Google Antigravity, 크로스툴 호출 허용 약관 개정 보도",
   "domain": "ai",
@@ -491,27 +512,6 @@
    "label": "미확인",
    "line": "THE Journal은 직원 60%의 숙련 저하 체감을 보도했고, 저가 구독의 인과는 미확인이다.",
    "at": "2026-12-22T06:32+09:00"
-  },
-  "plausibility": "low"
- },
- {
-  "id": "20261222-bob-3d-engine-rattle",
-  "title": "Anthropic Rattle로 만든 Bob 3D 엔진 소개",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T07:06+09:00",
-  "next_check_at": "2026-12-22T11:31+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "industry"
-   ],
-   "note": "X 게시물의 224밀리초 차이는 검증 기능을 끈 미로 탐색 25만 회에 한정된다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "Anthropic이 검증용 언어 Rattle을 연구 공개했고, X의 속도 비교는 검증을 끈 미로 탐색 한 가지에 한정된다.",
-   "at": "2026-12-22T07:06+09:00"
   },
   "plausibility": "low"
  },
