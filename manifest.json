@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T11:02:18Z",
- "rev": "d3dcc9bfc4b5",
+ "updated_at": "2026-12-22T11:32:07Z",
+ "rev": "1a1fe03888f2",
  "count": 258,
  "latest": [
+  {
+   "id": "20261222-cyberattack-vulnerability-trends",
+   "title": "사이버 공격·취약점 추세 지표 분석 보도",
+   "summary": "Our World in Data는 취약점 발견 급증을 보고했으나 기초 통계와 연간 공격 추세는 미확인이다.",
+   "updated_at": "2026-12-22T20:31+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "Our World in Data는 취약점 발견 급증을 보고했으나 기초 통계와 연간 공격 추세는 미확인이다.",
+    "at": "2026-12-22T17:31+09:00"
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261222-moonshot-kimi-k3-2-flash-launch",
    "title": "Moonshot AI, Kimi K3.2 Flash 공개",
@@ -226,20 +240,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-cyberattack-vulnerability-trends",
-   "title": "사이버 공격·취약점 추세 지표 분석 보도",
-   "summary": "Our World in Data는 취약점 발견 급증을 보고했으나 기초 통계와 연간 공격 추세는 미확인이다.",
-   "updated_at": "2026-12-22T17:31+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "Our World in Data는 취약점 발견 급증을 보고했으나 기초 통계와 연간 공격 추세는 미확인이다.",
-    "at": "2026-12-22T17:31+09:00"
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
