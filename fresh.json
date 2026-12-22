@@ -42,32 +42,6 @@
   "linked_issue": null
  },
  {
-  "id": "cl-2f9f6974b782",
-  "title": "Anthropic이 Opus 5.6의 이 부분을 손보지 못했다는 반응",
-  "first_captured_at": "2026-12-22T09:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135162778608394578"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-model-restrictions-safety"
- },
- {
-  "id": "cl-7881d9f46b49",
-  "title": "Opus 5.6, GPT-6.3 Astra와 미공개 ADA까지 앞서",
-  "first_captured_at": "2026-12-22T10:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/yulmu_coffee/status/2135162874213646717"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261212-openai-gpt-6-3-astra-announcement"
- },
- {
   "id": "cl-8b658c0c3060",
   "title": "Every week Anthropic picks 200 of its own employees at random and sends AI agents through their team channels and shared docs to log everything they worked on.",
   "first_captured_at": "2026-12-22T10:46+09:00",
@@ -96,6 +70,32 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
+ },
+ {
+  "id": "cl-2f9f6974b782",
+  "title": "Anthropic이 Opus 5.6의 이 부분을 손보지 못했다는 반응",
+  "first_captured_at": "2026-12-22T09:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135162778608394578"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
+  "id": "cl-7881d9f46b49",
+  "title": "Opus 5.6, GPT-6.3 Astra와 미공개 ADA까지 앞서",
+  "first_captured_at": "2026-12-22T10:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/yulmu_coffee/status/2135162874213646717"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261212-openai-gpt-6-3-astra-announcement"
  },
  {
   "id": "cl-17bf367c3c86",
@@ -142,19 +142,6 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
- },
- {
-  "id": "cl-50e79f0ba0b7",
-  "title": "Anthropic admits it rewrote Claude's private thoughts so it would look less distressed, then trained Opus 5.6 on the edited version.",
-  "first_captured_at": "2026-12-22T07:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135127943055856033"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
  },
  {
   "id": "cl-ca42718b71bf",
@@ -340,6 +327,32 @@
   "linked_issue": "20261216-fake-apocalypse-ai-experiment-gemini"
  },
  {
+  "id": "cl-50e79f0ba0b7",
+  "title": "Anthropic admits it rewrote Claude's private thoughts so it would look less distressed, then trained Opus 5.6 on the edited version.",
+  "first_captured_at": "2026-12-22T07:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135127943055856033"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-b38f4429af1c",
+  "title": "삼성전자, 승자를 가리지 않는 개방형 AI 플랫폼 전략을 구축한다고 밝혀",
+  "first_captured_at": "2026-12-22T15:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/nick88886666/status/2135256682305614123"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-1650bcc237d6",
   "title": "Opus 5.6이 원샷 프롬프트로 만든 레이싱 영상",
   "first_captured_at": "2026-12-22T10:16+09:00",
@@ -486,6 +499,32 @@
   "linked_issue": null
  },
  {
+  "id": "cl-9f2fca3d3912",
+  "title": "[모건스탠리: 미국이 반도체를 무기화하면 중국은 희토류로 맞선다… 미중 어느 쪽도 상대방을 완전히 배제할 수 없다]",
+  "first_captured_at": "2026-12-22T15:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/nick88886666/status/2135242089713828099"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-f20fcaf4a003",
+  "title": "인텔, 오픈AI 모델 격차 3~4개월에 불과하다고 밝혀",
+  "first_captured_at": "2026-12-22T15:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/nick88886666/status/2135265611613909450"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-b9ede0237972",
   "title": "대통령, 국민이 AI 지적하면 보상하라는데 칭찬해야 상품권 받는 현실",
   "first_captured_at": "2026-12-22T15:01+09:00",
@@ -529,6 +568,32 @@
   "linked_issue": null
  },
  {
+  "id": "cl-520f7b42b7b8",
+  "title": "미국 하원의 대중국 반도체 수출 제한 법안 통과에 SK하이닉스가 4.5%, 삼성전자가 3.3% 하락했습니다.",
+  "first_captured_at": "2026-12-22T15:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/jinseongeo83473/status/2135254004347076877"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261221-senate-ai-chip-export-controls"
+ },
+ {
+  "id": "cl-518e05c7c204",
+  "title": "[속보: 중국 정부, CXMT·YMTC 긴급 소집… 미국의 반도체 장비 규제가 중국 메모리 증설의 급소를 겨눈다]",
+  "first_captured_at": "2026-12-22T15:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/nick88886666/status/2135260120619925756"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-40938ed64d58",
   "title": "Opus 5.6, 시각·공간 인식 크게 개선",
   "first_captured_at": "2026-12-22T10:16+09:00",
@@ -542,6 +607,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-808d8ae3f56f",
+  "title": "퍽 아모데이지만 클로드로 만든 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+  "first_captured_at": "2026-12-22T15:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/fednmad/status/2135252858375381308"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-88beee02d897",
   "title": "AI 거품 경고하는 채권시장…오라클·스페이스X 회사채 위험 프리미엄 두 배로",
   "first_captured_at": "2026-12-22T14:46+09:00",
@@ -549,6 +627,19 @@
    {
     "name": "x_watch",
     "url": "https://x.com/AlexZio00/status/2135245928441225391"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-8a0c50a836af",
+  "title": "래리 엘리슨, 2,630억 달러 임차 약정으로 AI 인프라 도전",
+  "first_captured_at": "2026-12-22T15:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/nick88886666/status/2135257425230151804"
    }
   ],
   "stage_hint": "소문",
@@ -645,6 +736,19 @@
   "linked_issue": "20261221-openai-voyager-announcement"
  },
  {
+  "id": "cl-d94119378c4e",
+  "title": "[AI 거품론의 역설: 출시 4년 된 H100 임대료가 57% 폭등… 컴퓨팅 자원은 남아도는 것이 아니라 부족하다]",
+  "first_captured_at": "2026-12-22T15:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/nick88886666/status/2135254625918067198"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-fd15a701ad06",
   "title": "Claude 5.5 이후 모델, 구조화 출력 스키마 불일치 가능성",
   "first_captured_at": "2026-12-22T10:31+09:00",
@@ -671,19 +775,6 @@
   "linked_issue": "20261222-sergey-brin-remaking-google"
  },
  {
-  "id": "cl-3d4ac4a481b7",
-  "title": "Trmnl MCP 서버, AI 에이전트에 비밀번호 필드 노출",
-  "first_captured_at": "2026-12-22T10:01+09:00",
-  "sources": [
-   {
-    "name": "hn",
-    "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents"
-   }
-  ],
-  "stage_hint": "보도",
-  "linked_issue": null
- },
- {
   "id": "cl-735ebb580d74",
   "title": "주요 콘텐츠는 정책: HTML 벤치마크와 LLM 파이프라인 불일치",
   "first_captured_at": "2026-12-22T02:16+09:00",
@@ -701,6 +792,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-3d4ac4a481b7",
+  "title": "Trmnl MCP 서버, AI 에이전트에 비밀번호 필드 노출",
+  "first_captured_at": "2026-12-22T10:01+09:00",
+  "sources": [
+   {
+    "name": "hn",
+    "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
   "id": "cl-9c0929954f53",
   "title": "AI를 가능하게 한 우리의 행운을 Anthropic이 끝내지 않기를",
   "first_captured_at": "2026-12-22T13:01+09:00",
@@ -708,158 +812,6 @@
    {
     "name": "x_watch",
     "url": "https://x.com/GeekNewsHada/status/2135214670072180755"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-108570c06a9f",
-  "title": "The Senate has passed the Export Controls Modernization Act, and the House will vote later today. This will add chip export controls to China, and further restrict access to the cloud and semiconducto",
-  "first_captured_at": "2026-12-22T03:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135063674192834741"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135132410170007677"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-e38aa5484125",
-  "title": "AI 일자리 경쟁에서는 이길 수 없다",
-  "first_captured_at": "2026-12-22T08:31+09:00",
-  "sources": [
-   {
-    "name": "hn",
-    "url": "https://hyperkube.org/blog/there-is-no-winning-in-the-ai-jobs-race"
-   }
-  ],
-  "stage_hint": "보도",
-  "linked_issue": null
- },
- {
-  "id": "cl-2eac5023c040",
-  "title": "AI로 돈 버는 사람들이 매일 쓰는 한 줄",
-  "first_captured_at": "2026-12-22T10:31+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/koreabuldak/status/2135180798643028267"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-25e9f9c9d6be",
-  "title": "AI가 25년간 이어진 컴퓨터과학의 물리 법칙을 혼자 깼다는 보도",
-  "first_captured_at": "2026-12-22T13:31+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/db_goyoung/status/2135231449716703736"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-c2d8e95abb40",
-  "title": "Anthropic, Claude Opus 5.6·Sonnet 5.6 공식 출시 — 가격 동일·Sonnet 무료 기본·3D Builds·연말 사용량 최대 2배 [강점]",
-  "first_captured_at": "2026-12-21T22:16+09:00",
-  "sources": [
-   {
-    "name": "rss",
-    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
-   },
-   {
-    "name": "rss",
-    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
-   },
-   {
-    "name": "hn",
-    "url": "https://claude.com/resources/articles/claude-3d-builds"
-   },
-   {
-    "name": "pickle_mail",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/follistatindev/status/2135132304989213138"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135105696710762719"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AnthropicAI/status/2135097431272693850"
-   },
-   {
-    "name": "hn",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/nick88886666/status/2135146481258737712"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/BSPK_/status/2135169123944640993"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/db_goyoung/status/2135179485096169739"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/GeekNewsHada/status/2135209622973952045"
-   }
-  ],
-  "stage_hint": "공식",
-  "linked_issue": "20261222-anthropic-model-restrictions-safety"
- },
- {
-  "id": "cl-eec799fbaf0f",
-  "title": "> They won't allow open source models with no guardrails to match the capabilities the closed labs are reaching now in December 2026.",
-  "first_captured_at": "2026-12-22T03:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/teortaxesTex/status/2135066100564205797"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-555f0d8cb609",
-  "title": "The Biological Computing Co. has launched mischief 2, a video model that can generate clips with audio for 2 cents per second.",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135112905896976401"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-4f74f7f52d64",
-  "title": "미국의 대중 반도체 규제로 삼성전자·SK하이닉스 하락 보도",
-  "first_captured_at": "2026-12-22T12:31+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/nick88886666/status/2135197257322709144"
    }
   ],
   "stage_hint": "소문",

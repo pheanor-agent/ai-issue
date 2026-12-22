@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T06:35:07Z",
- "rev": "3c7f155409c6",
+ "updated_at": "2026-12-22T06:47:44Z",
+ "rev": "25eb648eb599",
  "count": 253,
  "latest": [
+  {
+   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
+   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
+   "summary": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+   "updated_at": "2026-12-22T15:47+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+    "at": "2026-12-22T12:46+09:00"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-anthropic-constitution-v2-agent",
+   "title": "Anthropic 헌법 v2의 다른 AI 에이전트 불법 작업 신고 지침",
+   "summary": "앤트로픽은 자율 협업 중 불법 행위의 거부·보고 지침을 발표했으며, 브리핑 제목의 ‘자사 내부 고발 억제’는 보도된 승인 없는 독자 고발 제한보다 넓은 해석이다.",
+   "updated_at": "2026-12-22T15:47+09:00",
+   "verdict": {
+    "label": "부풀려짐",
+    "line": "앤트로픽은 자율 협업 중 불법 행위의 거부·보고 지침을 발표했으며, 브리핑 제목의 ‘자사 내부 고발 억제’는 보도된 승인 없는 독자 고발 제한보다 넓은 해석이다.",
+    "at": "2026-12-22T06:31+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261209-levent-alpoge-abc-vojta-conjectures",
    "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
@@ -141,20 +169,6 @@
     "at": "2026-12-22T08:32+09:00"
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
-   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
-   "summary": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
-   "updated_at": "2026-12-22T14:46+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
-    "at": "2026-12-22T12:46+09:00"
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
@@ -405,20 +419,6 @@
     "label": "핵심은 사실",
     "line": "타임지 2026년 올해의 인물 선정은 로이터·가디언 등이 확인한 사실이다. 프로필 세부 주장은 익명 소식통 기반 타임지 보도라 추가 확인이 남았다.",
     "at": "2026-12-16T10:46+09:00"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261211-anthropic-ai-capabilities-acceleration",
-   "title": "Anthropic, 2028년 AI 급도약 전망 논문 발표",
-   "summary": "Anthropic 경제학 팀 작업 논문이 공식 발표됐고 2028년까지 급격한 도약 전망을 제시했다. 가속이 실제 일어날지는 모델 기반 추정으로 남아 있다.",
-   "updated_at": "2026-12-22T14:01+09:00",
-   "verdict": {
-    "label": "사실",
-    "line": "Anthropic 경제학 팀 작업 논문이 공식 발표됐고 2028년까지 급격한 도약 전망을 제시했다. 가속이 실제 일어날지는 모델 기반 추정으로 남아 있다.",
-    "at": "2026-12-15T14:47+09:00"
    },
    "status": "paused",
    "category": "ai",
