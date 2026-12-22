@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T06:55:43Z",
- "rev": "91b53dd2e86f",
- "count": 254,
+ "updated_at": "2026-12-22T06:57:08Z",
+ "rev": "041200487ed1",
+ "count": 255,
  "latest": [
+  {
+   "id": "20261222-xerox-stock-surge-wsj-printing",
+   "title": "WSJ 보도 뒤 제록스 주가 급등",
+   "summary": "코인뷰로가 주장한 제록스의 하루 42% 상승과 상승 배경은 미확인이다.",
+   "updated_at": "2026-12-22T15:55+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "코인뷰로가 주장한 제록스의 하루 42% 상승과 상승 배경은 미확인이다.",
+    "at": "2026-12-22T15:55+09:00"
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261222-ai-college-completion-confession-review",
    "title": "AI 대리 대학 이수 고백 후 학술 윤리 심사 착수 보도",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261214-deepmind-alphafold-kinome-release",
-   "title": "DeepMind, AlphaFold Kinome과 1억 5천만 건 공개",
-   "summary": "DeepMind의 AlphaFold Kinome 공개는 공식 발표로 확인된다.",
-   "updated_at": "2026-12-22T14:16+09:00",
-   "verdict": {
-    "label": "사실",
-    "line": "DeepMind의 AlphaFold Kinome 공개는 공식 발표로 확인된다.",
-    "at": "2026-12-15T05:36+09:00"
-   },
-   "status": "paused",
-   "category": "science",
    "events_count": 0
   }
  ]

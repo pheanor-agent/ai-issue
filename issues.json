@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261222-xerox-stock-surge-wsj-printing",
+  "title": "WSJ 보도 뒤 제록스 주가 급등",
+  "domain": "other",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T15:55+09:00",
+  "next_check_at": "2026-12-22T18:55+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "self"
+   ],
+   "note": "코인뷰로가 주장한 변동 폭은 제록스 주가의 한 거래일 42%다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "코인뷰로가 주장한 제록스의 하루 42% 상승과 상승 배경은 미확인이다.",
+   "at": "2026-12-22T15:55+09:00"
+  },
+  "plausibility": "low"
+ },
+ {
   "id": "20261222-ai-college-completion-confession-review",
   "title": "AI 대리 대학 이수 고백 후 학술 윤리 심사 착수 보도",
   "domain": "other",
