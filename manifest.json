@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T05:47:29Z",
- "rev": "d5a28bc1a73c",
+ "updated_at": "2026-12-22T05:47:45Z",
+ "rev": "ba18f2082b1b",
  "count": 253,
  "latest": [
+  {
+   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
+   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
+   "summary": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+   "updated_at": "2026-12-22T14:46+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+    "at": "2026-12-22T12:46+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261222-brin-google-ai-intervention",
    "title": "브린의 구글 AI 조직 개입과 내부 갈등 보도",
@@ -16,6 +30,20 @@
    },
    "status": "monitoring",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-openai-skydive-security-privacy",
+   "title": "OpenAI Skydive 보안·개인정보 우려 보도",
+   "summary": "디지털포커스는 화면 전송을 보도했고, 실제 송금과 자기 복제 웜은 확인되지 않았다.",
+   "updated_at": "2026-12-22T14:46+09:00",
+   "verdict": {
+    "label": "부풀려짐",
+    "line": "디지털포커스는 화면 전송을 보도했고, 실제 송금과 자기 복제 웜은 확인되지 않았다.",
+    "at": "2026-12-22T05:33+09:00"
+   },
+   "status": "monitoring",
+   "category": "security",
    "events_count": 0
   },
   {
@@ -114,20 +142,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
-   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
-   "summary": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
-   "updated_at": "2026-12-22T14:31+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
-    "at": "2026-12-22T12:46+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -405,20 +419,6 @@
     "label": "핵심은 사실",
     "line": "연구 모델 공개는 복수 매체가 보도했고, 작업당 비용 비교와 100GB 미만 파일은 미확인이다.",
     "at": "2026-12-22T04:03+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-mistral-nemochonk-nano-flash-release",
-   "title": "Mistral NemoChonk Nano·Flash 공개",
-   "summary": "미스트랄은 두 모델을 공개했으며, 폐쇄형까지 포함한 가격 대비 성능 우위는 미확인이다.",
-   "updated_at": "2026-12-22T13:01+09:00",
-   "verdict": {
-    "label": "부풀려짐",
-    "line": "미스트랄은 두 모델을 공개했으며, 폐쇄형까지 포함한 가격 대비 성능 우위는 미확인이다.",
-    "at": "2026-12-22T03:47+09:00"
    },
    "status": "monitoring",
    "category": "ai",

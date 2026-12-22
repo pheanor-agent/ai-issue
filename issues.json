@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261222-anthropic-claude-opus-sonnet-5-6",
+  "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T14:46+09:00",
+  "next_check_at": "2026-12-22T15:46+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "더넥스트웹 보도에서 에이전트의 개입은 앤트로픽의 코드 변경 한 건에 집중됐다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+   "at": "2026-12-22T12:46+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261222-brin-google-ai-intervention",
   "title": "브린의 구글 AI 조직 개입과 내부 갈등 보도",
   "domain": "ai",
@@ -36,6 +57,27 @@
    "label": "미확인",
    "line": "파이낸셜타임스는 일선에서 물러났던 브린이 구글 AI 칩 배분에 관여해 상업적 성과에 무게를 뒀다고 보도했다.",
    "at": "2026-12-22T05:19+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
+  "id": "20261222-openai-skydive-security-privacy",
+  "title": "OpenAI Skydive 보안·개인정보 우려 보도",
+  "domain": "security",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T14:46+09:00",
+  "next_check_at": "2026-12-22T20:46+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "디지털포커스에 따르면 작동 중 열린 업무용 창도 오픈AI 전송 범위에 들어간다."
+  },
+  "verdict": {
+   "label": "부풀려짐",
+   "line": "디지털포커스는 화면 전송을 보도했고, 실제 송금과 자기 복제 웜은 확인되지 않았다.",
+   "at": "2026-12-22T05:33+09:00"
   },
   "plausibility": "mid"
  },
@@ -189,27 +231,6 @@
    "label": "핵심은 사실",
    "line": "MediaTek mt_wifi 취약점 PoC 공개, WPA2/WPA3 우회는 GL.iNet Flint 2 실증으로 보도됐다. 공식 대응은 확인이 남았다.",
    "at": "2026-12-20T09:02+09:00"
-  },
-  "plausibility": "mid"
- },
- {
-  "id": "20261222-anthropic-claude-opus-sonnet-5-6",
-  "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T14:31+09:00",
-  "next_check_at": "2026-12-22T15:46+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "industry"
-   ],
-   "note": "더넥스트웹 보도에서 에이전트의 개입은 앤트로픽의 코드 변경 한 건에 집중됐다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
-   "at": "2026-12-22T12:46+09:00"
   },
   "plausibility": "mid"
  },
@@ -1187,27 +1208,6 @@
    "label": "핵심은 사실",
    "line": "머스크는 Grok Bot 한도의 운영 원칙으로 비용 충당 또는 학습 동의를 제시했고, 동의에 따른 한도 증가량은 밝히지 않았다.",
    "at": "2026-12-22T08:32+09:00"
-  },
-  "plausibility": "mid"
- },
- {
-  "id": "20261222-openai-skydive-security-privacy",
-  "title": "OpenAI Skydive 보안·개인정보 우려 보도",
-  "domain": "security",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T08:46+09:00",
-  "next_check_at": "2026-12-22T14:46+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "디지털포커스에 따르면 작동 중 열린 업무용 창도 오픈AI 전송 범위에 들어간다."
-  },
-  "verdict": {
-   "label": "부풀려짐",
-   "line": "디지털포커스는 화면 전송을 보도했고, 실제 송금과 자기 복제 웜은 확인되지 않았다.",
-   "at": "2026-12-22T05:33+09:00"
   },
   "plausibility": "mid"
  },
