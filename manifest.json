@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T06:57:08Z",
- "rev": "041200487ed1",
- "count": 255,
+ "updated_at": "2026-12-22T06:59:05Z",
+ "rev": "92f1025c7ce0",
+ "count": 256,
  "latest": [
+  {
+   "id": "20261222-openai-anthropic-eth-refutation-report",
+   "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
+   "summary": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
+   "updated_at": "2026-12-22T15:57+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
+    "at": "2026-12-22T15:57+09:00"
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261222-xerox-stock-surge-wsj-printing",
    "title": "WSJ 보도 뒤 제록스 주가 급등",
@@ -407,20 +421,6 @@
     "at": "2026-12-17T03:17+09:00"
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261214-anthropic-490k-ai-survey-release",
-   "title": "Anthropic, 180개국 49만 명 AI 인식 조사 결과 공개",
-   "summary": "Anthropic이 2026년 10월 180개국 약 49만 명 대상 AI 인식 조사를 공개한 것은 보도로 확인됐다. 세부 수치 일부와 표본 대표성은 남아 있다.",
-   "updated_at": "2026-12-22T14:16+09:00",
-   "verdict": {
-    "label": "사실",
-    "line": "Anthropic이 2026년 10월 180개국 약 49만 명 대상 AI 인식 조사를 공개한 것은 보도로 확인됐다. 세부 수치 일부와 표본 대표성은 남아 있다.",
-    "at": "2026-12-22T00:06+09:00"
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }
