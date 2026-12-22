@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T05:33:11Z",
- "rev": "494ebb8e451b",
+ "updated_at": "2026-12-22T05:33:46Z",
+ "rev": "7c70a94500fb",
  "count": 253,
  "latest": [
   {
@@ -61,6 +61,20 @@
    "events_count": 0
   },
   {
+   "id": "20261215-google-gemini-personal-proactive-agent",
+   "title": "구글, 개인화·능동형 새 Gemini 에이전트 출시 및 순차 배포 시작",
+   "summary": "새 Gemini 에이전트의 한국 포함 4개국 무료 배포와 연속 대화 지원은 공식 발표와 언론으로 확인. '큰 진전' 표현은 구글 자체 서사임.",
+   "updated_at": "2026-12-22T14:31+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "새 Gemini 에이전트의 한국 포함 4개국 무료 배포와 연속 대화 지원은 공식 발표와 언론으로 확인. '큰 진전' 표현은 구글 자체 서사임.",
+    "at": "2026-12-19T04:18+09:00"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
    "id": "20261215-ios-hotd0g-shortcuts-sandbox-0day",
    "title": "iOS 0-Day 취약점 'Hotd0g' 공개, 단기 검증 경유 샌드박스 우회와 패치 지연",
    "summary": "iOS 샌드박스 탈출 취약점 'Hotd0g'의 공개와 다수 언론 보도는 확인되나, 영향 버전 범위와 무대응 140일 등 세부 수치는 연구자 주장 수준이고 애플 공식 확인은 없다.",
@@ -72,6 +86,34 @@
    },
    "status": "paused",
    "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261215-mediatek-mtwifi-saenguine-router-poc",
+   "title": "MediaTek mt_wifi 취약점 PoC 공개, 주요 라우터에 영향",
+   "summary": "MediaTek mt_wifi 취약점 PoC 공개, WPA2/WPA3 우회는 GL.iNet Flint 2 실증으로 보도됐다. 공식 대응은 확인이 남았다.",
+   "updated_at": "2026-12-22T14:31+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "MediaTek mt_wifi 취약점 PoC 공개, WPA2/WPA3 우회는 GL.iNet Flint 2 실증으로 보도됐다. 공식 대응은 확인이 남았다.",
+    "at": "2026-12-20T09:02+09:00"
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-moonshot-kimi-k3-2-flash-launch",
+   "title": "Moonshot AI, Kimi K3.2 Flash 공개",
+   "summary": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
+   "updated_at": "2026-12-22T14:31+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
+    "at": "2026-12-22T13:01+09:00"
+   },
+   "status": "paused",
+   "category": "ai",
    "events_count": 0
   },
   {
@@ -198,20 +240,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-moonshot-kimi-k3-2-flash-launch",
-   "title": "Moonshot AI, Kimi K3.2 Flash 공개",
-   "summary": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
-   "updated_at": "2026-12-22T14:16+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
-    "at": "2026-12-22T13:01+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -394,34 +422,6 @@
    },
    "status": "monitoring",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261206-cxmt-hbm3e-mass-production-yield",
-   "title": "CXMT, HBM3e 양산 시작과 40% 수율 보도",
-   "summary": "모건스탠리 보고서 인용 보도가 CXMT의 11월 HBM3e 양산과 수율 약 40%, 2027년 2분기 50~70% 전망을 전했다. 회사 공식 확인은 없다.",
-   "updated_at": "2026-12-22T12:32+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "모건스탠리 보고서 인용 보도가 CXMT의 11월 HBM3e 양산과 수율 약 40%, 2027년 2분기 50~70% 전망을 전했다. 회사 공식 확인은 없다.",
-    "at": null
-   },
-   "status": "closed",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261207-anthropic-ml-kem-ml-dsa-lattice",
-   "title": "Anthropic, 격자 암호 공격 더 빠른 접근법 발견",
-   "summary": "빠른 알고리즘 발표는 NIST 입장과 기업 공동성명으로 확인된다. 큰 키 한정 이론 결과라는 점과 광범위한 돌파구 전망은 확인이 제한적이다.",
-   "updated_at": "2026-12-22T12:32+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "빠른 알고리즘 발표는 NIST 입장과 기업 공동성명으로 확인된다. 큰 키 한정 이론 결과라는 점과 광범위한 돌파구 전망은 확인이 제한적이다.",
-    "at": "2026-12-16T09:02+09:00"
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]

@@ -4,9 +4,9 @@
  "domain": "security",
  "status": "monitoring",
  "first_seen_at": "2026-12-15T06:27+09:00",
- "updated_at": "2026-12-21T12:32+09:00",
+ "updated_at": "2026-12-22T14:31+09:00",
  "last_new_info_at": "2026-12-20T09:02+09:00",
- "next_check_at": "2026-12-22T12:32+09:00",
+ "next_check_at": "2026-12-23T14:31+09:00",
  "conclusion": "MediaTek mt_wifi 취약점 PoC 공개, WPA2/WPA3 우회는 GL.iNet Flint 2 실증으로 보도됐다. 공식 대응은 확인이 남았다.",
  "cautions": [
   "",
