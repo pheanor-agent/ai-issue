@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T09:18:17Z",
- "rev": "72636f396869",
+ "updated_at": "2026-12-22T09:18:37Z",
+ "rev": "2d55dc72ad2a",
  "count": 258,
  "latest": [
   {
@@ -13,6 +13,20 @@
     "label": "핵심은 사실",
     "line": "Anthropic 깃허브에 연구판이 공개됐고, X에 소개된 빌드 수치의 독립 재현은 미확인이다.",
     "at": "2026-12-22T05:47+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-instinct-amazon-listings-integration",
+   "title": "Instinct, Amazon 상품 목록 연동 승인",
+   "summary": "Amazon은 Instinct와의 제휴를 발표했고 9to5Mac과 The Next Web은 상품 추천과 직접 결제 절차를 보도했으나, 승인 연동 최초 여부는 추가 근거가 필요하다.",
+   "updated_at": "2026-12-22T18:17+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "Amazon은 Instinct와의 제휴를 발표했고 9to5Mac과 The Next Web은 상품 추천과 직접 결제 절차를 보도했으나, 승인 연동 최초 여부는 추가 근거가 필요하다.",
+    "at": "2026-12-22T06:09+09:00"
    },
    "status": "monitoring",
    "category": "ai",
@@ -407,20 +421,6 @@
     "at": "2026-12-22T12:46+09:00"
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-constitution-v2-agent",
-   "title": "Anthropic 헌법 v2의 다른 AI 에이전트 불법 작업 신고 지침",
-   "summary": "앤트로픽은 자율 협업 중 불법 행위의 거부·보고 지침을 발표했으며, 브리핑 제목의 ‘자사 내부 고발 억제’는 보도된 승인 없는 독자 고발 제한보다 넓은 해석이다.",
-   "updated_at": "2026-12-22T15:47+09:00",
-   "verdict": {
-    "label": "부풀려짐",
-    "line": "앤트로픽은 자율 협업 중 불법 행위의 거부·보고 지침을 발표했으며, 브리핑 제목의 ‘자사 내부 고발 억제’는 보도된 승인 없는 독자 고발 제한보다 넓은 해석이다.",
-    "at": "2026-12-22T06:31+09:00"
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }

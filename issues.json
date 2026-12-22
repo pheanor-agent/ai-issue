@@ -40,6 +40,27 @@
   "plausibility": "mid"
  },
  {
+  "id": "20261222-instinct-amazon-listings-integration",
+  "title": "Instinct, Amazon 상품 목록 연동 승인",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T18:17+09:00",
+  "next_check_at": "2026-12-23T06:17+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "self"
+   ],
+   "note": "미국 Instinct 이용자는 메시지나 앱에서 Amazon 상품을 찾아볼 수 있다. 구매를 완료하려면 Amazon으로 이동해야 한다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "Amazon은 Instinct와의 제휴를 발표했고 9to5Mac과 The Next Web은 상품 추천과 직접 결제 절차를 보도했으나, 승인 연동 최초 여부는 추가 근거가 필요하다.",
+   "at": "2026-12-22T06:09+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261222-strata-0-2-35-claude-code-release",
   "title": "Strata 0.2.35 출시에서 Claude Code가 항목을 제거했다는 주장",
   "domain": "ai",
@@ -1512,27 +1533,6 @@
    "at": "2026-12-16T23:32+09:00"
   },
   "plausibility": "mid"
- },
- {
-  "id": "20261222-instinct-amazon-listings-integration",
-  "title": "Instinct, Amazon 상품 목록 연동 승인",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T12:17+09:00",
-  "next_check_at": "2026-12-22T18:17+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "self"
-   ],
-   "note": "미국 Instinct 이용자는 메시지나 앱에서 Amazon 상품을 찾아볼 수 있다. 구매를 완료하려면 Amazon으로 이동해야 한다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "Amazon은 Instinct와의 제휴를 발표했고 9to5Mac과 The Next Web은 상품 추천과 직접 결제 절차를 보도했으나, 승인 연동 최초 여부는 추가 근거가 필요하다.",
-   "at": "2026-12-22T06:09+09:00"
-  },
-  "plausibility": "high"
  },
  {
   "id": "20261222-sergey-brin-remaking-google",
