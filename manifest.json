@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T07:32:40Z",
- "rev": "cd528096627d",
+ "updated_at": "2026-12-22T07:47:25Z",
+ "rev": "5c7e436368b7",
  "count": 256,
  "latest": [
+  {
+   "id": "20261221-openai-voyager-announcement",
+   "title": "OpenAI Voyager 프로그램 발표",
+   "summary": "OpenAI의 게임 개발 발표에 두 게임의 제작 과정과 2주 일정이 명시돼 있으며, CRITTERZ 연구 프리뷰 다운로드가 안내됐다.",
+   "updated_at": "2026-12-22T16:46+09:00",
+   "verdict": {
+    "label": "사실",
+    "line": "OpenAI의 게임 개발 발표에 두 게임의 제작 과정과 2주 일정이 명시돼 있으며, CRITTERZ 연구 프리뷰 다운로드가 안내됐다.",
+    "at": "2026-12-21T23:20+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261219-mistral-5-nano-flash-preview",
    "title": "미스트랄 5 나노·플래시 공개 프리뷰",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261215-amodei-we-dont-know-how-ai-works",
-   "title": "다리오 아모데이, 'AI 모델 작동 원리를 우리는 모른다' 발언 보도",
-   "summary": "대리오 아모데이가 CBS '60 Minutes'에서 AI 작동 방식을 완전히 이해하지 못한다고 말했다. 위험 10% 주장엔 '그보다 훨씬 낮다'는 반박도 있다.",
-   "updated_at": "2026-12-22T14:31+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "대리오 아모데이가 CBS '60 Minutes'에서 AI 작동 방식을 완전히 이해하지 못한다고 말했다. 위험 10% 주장엔 '그보다 훨씬 낮다'는 반박도 있다.",
-    "at": "2026-12-17T10:02+09:00"
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]

@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261221-openai-voyager-announcement",
+  "title": "OpenAI Voyager 프로그램 발표",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T16:46+09:00",
+  "next_check_at": "2026-12-23T04:46+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "OpenAI Voyager 참여 조직에 모델 접근이 제공되며, 맥과 윈도우 이용자는 CRITTERZ 연구 프리뷰를 내려받을 수 있다. OpenAI는 기기에 따라 성능이 다르거나 실행되지 않을 수 있다고 안내했다."
+  },
+  "verdict": {
+   "label": "사실",
+   "line": "OpenAI의 게임 개발 발표에 두 게임의 제작 과정과 2주 일정이 명시돼 있으며, CRITTERZ 연구 프리뷰 다운로드가 안내됐다.",
+   "at": "2026-12-21T23:20+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261219-mistral-5-nano-flash-preview",
   "title": "미스트랄 5 나노·플래시 공개 프리뷰",
   "domain": "ai",
@@ -1423,27 +1444,6 @@
    "label": "핵심은 사실",
    "line": "난다는 가디언에 사임을 밝혔고, 제미나이 4 아르곤의 컴파일러 사례는 미확인이다.",
    "at": "2026-12-22T05:01+09:00"
-  },
-  "plausibility": "high"
- },
- {
-  "id": "20261221-openai-voyager-announcement",
-  "title": "OpenAI Voyager 프로그램 발표",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T10:46+09:00",
-  "next_check_at": "2026-12-22T16:46+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "OpenAI Voyager 참여 조직에 모델 접근이 제공되며, 맥과 윈도우 이용자는 CRITTERZ 연구 프리뷰를 내려받을 수 있다. OpenAI는 기기에 따라 성능이 다르거나 실행되지 않을 수 있다고 안내했다."
-  },
-  "verdict": {
-   "label": "사실",
-   "line": "OpenAI의 게임 개발 발표에 두 게임의 제작 과정과 2주 일정이 명시돼 있으며, CRITTERZ 연구 프리뷰 다운로드가 안내됐다.",
-   "at": "2026-12-21T23:20+09:00"
   },
   "plausibility": "high"
  },
