@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T11:47:02Z",
- "rev": "1252e00578eb",
+ "updated_at": "2026-12-22T11:47:17Z",
+ "rev": "36b0eaa0f33e",
  "count": 258,
  "latest": [
   {
@@ -16,6 +16,20 @@
    },
    "status": "paused",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-openai-skydive-security-privacy",
+   "title": "OpenAI Skydive 보안·개인정보 우려 보도",
+   "summary": "디지털포커스는 화면 전송을 보도했고, 실제 송금과 자기 복제 웜은 확인되지 않았다.",
+   "updated_at": "2026-12-22T20:46+09:00",
+   "verdict": {
+    "label": "부풀려짐",
+    "line": "디지털포커스는 화면 전송을 보도했고, 실제 송금과 자기 복제 웜은 확인되지 않았다.",
+    "at": "2026-12-22T05:33+09:00"
+   },
+   "status": "monitoring",
+   "category": "security",
    "events_count": 0
   },
   {
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261217-sandflow-dust-3d-code-model-release",
-   "title": "Sandflow, 코드로 3D 에셋 생성하는 소형 오픈 모델 Dust 공개",
-   "summary": "샌드플로우가 코드 형태 3D 에셋을 생성하는 오픈 소소 모델 Dust(2B~9B)를 공개했다는 핵심 주장은 복수 매체 보도로 확인되지만, 벤치마크 수위, 라이선스, 코퍼스 규모 등 세부 주장은 검색으로 확인되지 않았다.",
-   "updated_at": "2026-12-22T16:16+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "샌드플로우가 코드 형태 3D 에셋을 생성하는 오픈 소소 모델 Dust(2B~9B)를 공개했다는 핵심 주장은 복수 매체 보도로 확인되지만, 벤치마크 수위, 라이선스, 코퍼스 규모 등 세부 주장은 검색으로 확인되지 않았다.",
-    "at": "2026-12-17T14:48+09:00"
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
