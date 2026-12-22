@@ -14,6 +14,20 @@
   var urlResult = document.getElementById("ia-url-result");
   var advanced = document.getElementById("ia-advanced");
   var active = document.getElementById("ia-active");
+  var qBtns = Array.from(document.querySelectorAll(".ia-qbtn"));
+  function syncQuickPeriod() {
+    qBtns.forEach(function (btn) {
+      btn.classList.toggle("is-active", btn.dataset.period === period.value);
+    });
+  }
+  qBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      period.value = btn.dataset.period;
+      apply(false);
+      writeUrl();
+      syncQuickPeriod();
+    });
+  });
   var narrow = window.matchMedia("(max-width: 480px)");
   function sizeAdvanced() { advanced.open = !narrow.matches; }
   sizeAdvanced();
@@ -127,6 +141,7 @@
     });
     count.textContent = n + "건 표시 · 전체 " + rows.length + "건";
     empty.hidden = n !== 0;
+    syncQuickPeriod();
   }
   var timer;
   query.addEventListener("input", function () {
