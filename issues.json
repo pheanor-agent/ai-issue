@@ -41,6 +41,28 @@
   "plausibility": "low"
  },
  {
+  "id": "20261208-sk-hynix-hbm-base-die-compute",
+  "title": "SK하이닉스, HBM 베이스 다이에 연산 통합하는 차세대 설계 검토",
+  "domain": "other",
+  "status": "paused",
+  "updated_at": "2026-12-22T13:16+09:00",
+  "next_check_at": "2027-01-05T09:00+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "kr",
+    "industry"
+   ],
+   "note": "SK하이닉스의 HBM 설계 검토 보도로 관심이 걸린 사안이나 공식 확정 전 단계다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "차세대 HBM 설계 검토 보도는 있으나 회사 공식 확인은 없다.",
+   "at": "2026-12-15T05:36+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
   "domain": "ai",
@@ -3131,28 +3153,6 @@
    "at": null
   },
   "plausibility": null
- },
- {
-  "id": "20261208-sk-hynix-hbm-base-die-compute",
-  "title": "SK하이닉스, HBM 베이스 다이에 연산 통합하는 차세대 설계 검토",
-  "domain": "other",
-  "status": "paused",
-  "updated_at": "2026-12-20T09:02+09:00",
-  "next_check_at": "2026-12-22T09:00+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "kr",
-    "industry"
-   ],
-   "note": "SK하이닉스의 HBM 설계 검토 보도로 관심이 걸린 사안이나 공식 확정 전 단계다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "차세대 HBM 설계 검토 보도는 있으나 회사 공식 확인은 없다.",
-   "at": "2026-12-15T05:36+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261211-anthropic-claude-mythos-memory-edit",
