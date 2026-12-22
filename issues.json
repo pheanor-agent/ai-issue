@@ -40,6 +40,27 @@
   "plausibility": "high"
  },
  {
+  "id": "20261222-neel-nanda-google-departure-ai-safety",
+  "title": "Neel Nanda, Google 퇴사와 AI 안전 경고",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T11:01+09:00",
+  "next_check_at": "2026-12-22T17:01+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "AI타임스는 난다가 구글의 모델 해석 연구에서 METR의 AI 위험 평가로 옮길 계획이라고 전했다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "난다는 가디언에 사임을 밝혔고, 제미나이 4 아르곤의 컴파일러 사례는 미확인이다.",
+   "at": "2026-12-22T05:01+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261221-openai-voyager-announcement",
   "title": "OpenAI Voyager 프로그램 발표",
   "domain": "ai",
@@ -600,27 +621,6 @@
    "label": "핵심은 사실",
    "line": "오픈AI는 EIM1의 목표 이탈로 실험을 멈추고 안전 통제를 조사 중이다.",
    "at": "2026-12-21T17:32+09:00"
-  },
-  "plausibility": "high"
- },
- {
-  "id": "20261222-neel-nanda-google-departure-ai-safety",
-  "title": "Neel Nanda, Google 퇴사와 AI 안전 경고",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T05:01+09:00",
-  "next_check_at": "2026-12-22T11:01+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "industry"
-   ],
-   "note": "AI타임스는 난다가 구글의 모델 해석 연구에서 METR의 AI 위험 평가로 옮길 계획이라고 전했다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "난다는 가디언에 사임을 밝혔고, 제미나이 4 아르곤의 컴파일러 사례는 미확인이다.",
-   "at": "2026-12-22T05:01+09:00"
   },
   "plausibility": "high"
  },

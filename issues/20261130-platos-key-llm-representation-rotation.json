@@ -159,7 +159,7 @@
      "published_at": null
     }
    ],
-   "text": "AI Weekly는 ComfyUI 기여자들의 인코더 교체로 93.05% 코사인 유사도에 도달했다고 보도했다.",
+   "text": "AI Weekly는 ComfyUI 기여자들의 인코더 교체에 관한 내용을 보도했다.",
    "occurred_at": null,
    "reported_at": null,
    "recorded_at": null,
@@ -323,27 +323,6 @@
    "grade": "D",
    "background": false,
    "corrected_at": "2026-12-01T12:31+09:00"
-  },
-  {
-   "event_key": "ba0f74feec2b4dffc782181d",
-   "sources": [
-    {
-     "title": "@078sky 원문(X)",
-     "url": "https://x.com/078sky/status/2127044177443672309",
-     "kind": "x",
-     "tier": "secondary",
-     "published_at": "2026-11-29T23:17+09:00"
-    }
-   ],
-   "text": "신경 다양체 연구를 다룬 글이다.",
-   "occurred_at": null,
-   "reported_at": "2026-11-29T23:17:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-11-29",
-   "recorded_on": null,
-   "grade": "D",
-   "background": false
   },
   {
    "event_key": "2f1fafbd6594c4b130d3dfc5",

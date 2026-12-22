@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T02:02:33Z",
- "rev": "0e4544fed39f",
+ "updated_at": "2026-12-22T02:03:01Z",
+ "rev": "c0b3ed99302c",
  "count": 249,
  "latest": [
   {
@@ -13,6 +13,20 @@
     "label": "핵심은 사실",
     "line": "앤트로픽은 차기 오퍼스의 사전학습 연구 차단을 예고했고, 출시일과 실제 오탐률은 미확인이다.",
     "at": "2026-12-22T04:48+09:00"
+   },
+   "status": "monitoring",
+   "category": "",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-neel-nanda-google-departure-ai-safety",
+   "title": "Neel Nanda, Google 퇴사와 AI 안전 경고",
+   "summary": "",
+   "updated_at": "2026-12-22T11:01+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "난다는 가디언에 사임을 밝혔고, 제미나이 4 아르곤의 컴파일러 사례는 미확인이다.",
+    "at": "2026-12-22T05:01+09:00"
    },
    "status": "monitoring",
    "category": "",
@@ -393,20 +407,6 @@
     "at": "2026-12-21T17:32+09:00"
    },
    "status": "paused",
-   "category": "",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-neel-nanda-google-departure-ai-safety",
-   "title": "Neel Nanda, Google 퇴사와 AI 안전 경고",
-   "summary": "",
-   "updated_at": "2026-12-22T05:01+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "난다는 가디언에 사임을 밝혔고, 제미나이 4 아르곤의 컴파일러 사례는 미확인이다.",
-    "at": "2026-12-22T05:01+09:00"
-   },
-   "status": "monitoring",
    "category": "",
    "events_count": 0
   },
