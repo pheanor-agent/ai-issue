@@ -85,6 +85,41 @@
     });
     var empty = document.getElementById("news-empty");
     if (empty) empty.hidden = true;
+
+    // 모바일 지도 오늘(data-col="0") 칸에도 방금 들어온 이슈를 기존 카드 스타일로 반영
+    var todayRow = document.querySelector('#mob-map .mm-row[data-col="0"] .mm-cells');
+    if (todayRow) {
+      var mapExisting = new Set();
+      document.querySelectorAll("#mob-map .mm-it").forEach(function (b) {
+        var id = b.getAttribute("data-id");
+        if (id) mapExisting.add(id);
+      });
+      var mapFresh = manifest.latest.filter(function (it) {
+        return it.id && !mapExisting.has(it.id);
+      });
+      if (mapFresh.length) {
+        var emptyMsg = todayRow.querySelector(".mm-empty");
+        if (emptyMsg) emptyMsg.remove();
+        var liveGroup = todayRow.querySelector('.mm-cell[data-live="1"]');
+        if (!liveGroup) {
+          liveGroup = document.createElement("div");
+          liveGroup.className = "mm-cell st-N";
+          liveGroup.setAttribute("data-live", "1");
+          liveGroup.innerHTML = '<p class="mm-stage">방금 반영</p><div class="mm-cards"></div>';
+          todayRow.insertBefore(liveGroup, todayRow.firstChild);
+        }
+        var cardsBox = liveGroup.querySelector(".mm-cards");
+        mapFresh.slice(0, 8).forEach(function (it) {
+          var a = document.createElement("a");
+          a.className = "mm-it st-N";
+          a.href = "issues/" + encodeURIComponent(it.id) + ".html";
+          a.setAttribute("data-id", it.id);
+          a.style.textDecoration = "none";
+          a.innerHTML = '<i class="impact-mid"></i><span>' + esc(it.title || it.id) + '</span>';
+          cardsBox.appendChild(a);
+        });
+      }
+    }
   }
 
   function hydrateArchive(manifest) {
