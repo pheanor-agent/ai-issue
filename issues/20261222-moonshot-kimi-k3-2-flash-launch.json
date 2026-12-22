@@ -4,8 +4,8 @@
  "domain": "ai",
  "status": "monitoring",
  "first_seen_at": "2026-12-22T12:53+09:00",
- "updated_at": "2026-12-22T12:53+09:00",
- "last_new_info_at": "2026-12-22T12:53+09:00",
+ "updated_at": "2026-12-22T13:01+09:00",
+ "last_new_info_at": "2026-12-22T13:01+09:00",
  "next_check_at": "2026-12-22T13:53+09:00",
  "conclusion": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
  "cautions": [
@@ -57,6 +57,27 @@
  "reactions": [],
  "timeline": [
   {
+   "event_key": "ef61443b028980d763bb80c9",
+   "sources": [
+    {
+     "title": "Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.3 Astra on agentic knowledge work | Artificial Analysis",
+     "url": "https://artificialanalysis.ai/articles/kimi-k3-2-flash",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-21"
+    }
+   ],
+   "text": "Artificial Analysis 평가에서 플래시는 과제당 Kimi K3.1 Pro의 3.4배에 해당하는 토큰을 출력했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-21",
+   "recorded_at": "2026-12-22T13:01:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-21",
+   "recorded_on": "2026-12-22",
+   "grade": "C",
+   "background": false
+  },
+  {
    "event_key": "d612ede8edf8bf5926b0d1e9",
    "sources": [
     {
@@ -106,6 +127,13 @@
    "kind": "x",
    "tier": "secondary",
    "published_at": "2026-12-22T11:09+09:00"
+  },
+  {
+   "title": "Kimi K3.2 Flash scores 43 on the Artificial Analysis Intelligence Index, showing performance levels equivalent to GPT-6.3 Astra on agentic knowledge work | Artificial Analysis",
+   "url": "https://artificialanalysis.ai/articles/kimi-k3-2-flash",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21"
   }
  ],
  "news_summary": {
@@ -124,8 +152,8 @@
  },
  "verdict": {
   "label": "미확인",
-  "line": "문샷AI가 플래시 공개와 순차 배포를 발표했으며 API·가중치 공개일은 제시하지 않았다.",
-  "at": "2026-12-22T12:53+09:00"
+  "line": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
+  "at": "2026-12-22T13:01+09:00"
  },
  "say": {
   "ok": [
@@ -139,25 +167,21 @@
  },
  "outlook": {
   "plausibility": "high",
-  "rationale": "문샷AI가 제품 배포 채널과 예정 API 단가를 공개했다. 서비스 내 순차 배포에 이어 프로그램에서 직접 호출하는 방식으로 접근이 확대될 가능성이 높다.",
+  "rationale": "문샷AI가 키미 서비스 배포 채널과 예정 API 단가를 안내해 서비스 내 순차 배포에 이어 API 접근이 열릴 가능성이 높다.",
   "scenarios": [],
   "watch_points": [
-   "문샷AI가 안내한 최대 12시간의 배포 구간이 지난 뒤 키미 서비스 4곳의 모델 선택 목록에 플래시가 표시되는지",
-   "향후 몇 주 안에 키미 API 문서에 모델 식별자와 실제 과금 조건이 게시되는지",
-   "모델 가중치 배포 페이지에 다운로드 파일과 이용 허가 조건이 함께 게시되는지"
+   "문샷AI가 안내한 최대 12시간의 배포 구간이 지난 뒤 Kimi Work, Kimi Code, 키미 앱, Kimi.ai의 모델 선택 목록과 이용 조건을 확인한다.",
+   "발표 후 몇 주 동안 키미 API 출시 기록과 과금 문서에서 모델 식별자와 실제 단가를 확인한다.",
+   "발표 후 몇 주 동안 모델 가중치 배포 페이지에서 다운로드 파일과 이용 허가 조건을 확인한다."
   ],
   "next_check": [
    {
     "date": null,
-    "what": "문샷AI가 안내한 최대 12시간의 순차 배포 구간이 지난 뒤 제품별 모델 선택 목록과 이용 조건을 확인한다."
+    "what": "발표 후 최대 12시간의 배포 구간이 지나면 키미 서비스 4곳의 모델 선택 목록과 이용 조건을 확인한다."
    },
    {
     "date": null,
-    "what": "발표 후 몇 주 동안 키미 API 출시 기록과 모델 가중치 배포 페이지를 확인한다."
-   },
-   {
-    "date": null,
-    "what": "크립토 브리핑이 보도한 점수의 근거인 아티피셜 애널리시스 평가 원문에서 모델 버전과 시험 조건을 확인한다."
+    "what": "발표 후 몇 주 동안 키미 API 문서와 모델 가중치 배포 페이지를 확인한다."
    }
   ]
  },
