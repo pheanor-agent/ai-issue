@@ -95,7 +95,7 @@
      "published_at": "2026-12-14T21:00+09:00"
     }
    ],
-   "text": "OpenAI가 Kai Chen(정렬 총괄) 명의로 초지능 시대 인간의 이해 보존 방침을 공식 블로그에 발표",
+   "text": "OpenAI가 초지능 시대 인간의 이해 보존 방침을 공식 블로그에 발표",
    "occurred_at": "2026-12-14T21:00:00+09:00",
    "reported_at": "2026-12-14T21:00:00+09:00",
    "recorded_at": null,
@@ -103,41 +103,6 @@
    "reported_on": "2026-12-14",
    "recorded_on": null,
    "grade": "A",
-   "background": false
-  },
-  {
-   "event_key": "94135bfbadd947387d43c965",
-   "sources": [
-    {
-     "title": "Exclusive: OpenAI pitches new federal, global AI agencies - Axios",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWk8waWNmbU5SaUVDdkdnNWRqcHlSNkIwSDJ4T1EwNUhJV3ZNdEw2NVBSdUFMekE2WlNmRFlzV3BCeHdadjRhY0RJWVVCcEZEbnUtS3lFbEphNFpkOVA3WXA4b1k4S1RaQklQWEVMYzhwdjJYbEhDNThIdWM3eEJvNndveE9kR0gyenloWF9PYjN2dw?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-15T23:35+09:00"
-    },
-    {
-     "title": "OpenAI Calls for New Federal Agency to Regulate Advanced AI - MeriTalk",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSDI3ZHRrSWdoeC1mTC1WTDkxUHFmQzVfdFI5REJQVEJkTHQ5SGdRV0taMXRScGl0RmN4TF9xdHJWX2h6MW1DWDNfVS1CZ2RhQ0IySEJxM2M5SHlOTUQ3Q1ZzV3BvSnVlYUUyMDBFY2hiX0tWRTN1VmhpaE1nUlM5Q2p0NjV5SkQtOGx1MmQ5cnJCX2FQNTFINzZ3?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-17T06:05+09:00"
-    },
-    {
-     "title": "OpenAI Wants Washington To Put A Limit On AI's Power. Tech Giants That Fail Safety Tests Could Be Forced To Stop. - International Business Times",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZnpkemJtMWdkTGRVY0RJQlBFaVVPczF3cDk4UUdlMlEtUDRQWHdNM0VOeDRzVUMtdTNEZWc3V3dZZkdmRmlLVWx5MFBCMWVDVWlBVmpEcUZXZzFERVJCYTJFdG5GVkRPeFl4Um9TWFBhUWFMWEdpdWZxYUtyWUpycDlUcXZTUVRPelpr?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-16T22:46+09:00"
-    }
-   ],
-   "text": "삭제",
-   "occurred_at": "2026-12-15",
-   "reported_at": "2026-12-15T23:35:00+09:00",
-   "recorded_at": null,
-   "occurred_on": "2026-12-15",
-   "reported_on": "2026-12-15",
-   "recorded_on": null,
-   "grade": "B",
    "background": false
   },
   {
@@ -204,69 +169,6 @@
    "background": false
   },
   {
-   "event_key": "ef7e41f18843961b82034ef6",
-   "sources": [
-    {
-     "title": "OpenAI calls on the US to create a new agency to oversee artificial intelligence and limit its capabilities - Українські Національні Новини (УНН)",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSll1T0RhbjBleU9Bc3poR0RjYnV0d1VRcW5jbTlFVnVZMmNmU1pXcG91ZWN6WDZqVFNXQlZGcUpxVUk0dmtZQ2NtLXBBMDViakhIQnhlMHNlSnN3MHhfTl92UWdpbGpxSnBQeDN1eWNiX04yT2FMTjhWOXNwdmJDaG1hU21RMEdvLXV2LVpkMXhIanZxM19XQXMteWQ0ZmZFaGp1ZXQ3Q0NpWlFkXzN2WUU2Mml0cVItbWkwSEpzR0VIVExqZzNiVkNR0gHIAUFVX3lxTE80bXFiWGlOTnN1VG1MaW8yemNxWVhaeHZBRHdQYWF1VzJ4U0FGN3pzdGlhZGt6clJjME82UFZjV1NvYlo3c21aaXhubnBnWUlZWnZvMFNVdTFfMzRYVFFpaExDWHdka0tVUHVJLXk3MExDbWpGa0RqWXMxRW80MV9ES0JPMzJkdWs3RVBGbzdNMVJmWUMtdXBXd0M5QUF5X2FDZ2RodEp4Vmpmb1R6U3pUMlRMQ0VQN3VNc1k5S3VIa3c5UzU5SVRq?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-15T23:55+09:00"
-    }
-   ],
-   "text": "삭제",
-   "occurred_at": null,
-   "reported_at": "2026-12-15T23:55:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-15",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "667e84d5071ca716a62f1760",
-   "sources": [
-    {
-     "title": "OpenAI says AI progress should slow or pause if humans can't keep up - MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX0d4YXdGMFhCeXZESHJwdEdzb1hxNTFPRFc4dmpEcDZGVUV4cVJscUFfQlI0RW9GeWtNMjJvX0tSSW5sUHlLMXR1WXltd1A4NDJXRjh2c3BDUjRMTTV6Sjd3R0xzX2psU2xGTFByQU85U1VWVFBXcWxfb25KZ2JCbkpPTklxNGdmV0kybHhEWmdiZw?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-16T00:02+09:00"
-    }
-   ],
-   "text": "삭제",
-   "occurred_at": null,
-   "reported_at": "2026-12-16T00:02:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-16",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "9daf3b5bfd74f832dbf8d05e",
-   "sources": [
-    {
-     "title": "OpenAI Measures an 8.1× Usage Gap Between Companies - Brief IA",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY0VuTEZJZ0dsa2Q0R0VlTC1hQVhNUUl0VkNqd1lPV1U1aW1qMzduVExXWU9hZlo0Z29jTXFGVlo1Qmw3LTdENjlEX1gtYnZFSngwMkI3RWhoTDJLVUlZOGlqZG1HSFVidDQ2NzRqMUk1Q0dYdkVaTnNmb3RCRlBmZlpkTGh2SV81T2w1cA?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-16T00:19+09:00"
-    }
-   ],
-   "text": "삭제",
-   "occurred_at": null,
-   "reported_at": "2026-12-16T00:19:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-16",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "bcc5d0fc928fea68a3a6b90d",
    "sources": [
     {
@@ -280,55 +182,6 @@
    "text": "OpenAI가 완전한 재귀적 자기개선을 추구하지 않겠다고 밝히고 RSI 팀 이름을 바꾼 것으로 OpenTools가 정리했다.",
    "occurred_at": null,
    "reported_at": "2026-12-16T03:22:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-16",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "bae825c856bbddaf244cc454",
-   "sources": [
-    {
-     "title": "OpenAI Wants A Federal Agency To Limit How Powerful AI Can Get - Dallas Express",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDZsc3VSa3AwazhtcV83S2VfeGJOOGlWeWtrV1pIS0laNEpfNjVtQWh5cFNERXVYeVVJZzIxeWlsRzliME9KNGxmYXVHYkxha0hnc1JBU3g4YU9sd21PWVJJaThkZEI0MVV6d3dpVVlWaUNrYThKQ3JxQmlwVC1ZaHdWMGs3RHFhdGhpWHdtX3dqc2kzNzRhOGZHcGVGVVR2SURrcklQMA?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-16T05:17+09:00"
-    },
-    {
-     "title": "OpenAI Pitches US AI Agency and Companion International Body - Unite.AI",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc1BlejhRVGh4TmdrQm8wd2JoUEhJNk5pTEVkSHZBMGV6SVdmNUdKM3Q4aFNWZ3JlN1oyc0J5d0VqcmVWV3ZEYWZERDJPaW44V3l3WTc3bUxuekRyUkwtaEpISXVlRGlTSmZQSExORTdpRlZ4X2lqSkxJTHJsWHdRWGJhLXVaTHNJY3c?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-15T21:06+09:00"
-    }
-   ],
-   "text": "삭제",
-   "occurred_at": null,
-   "reported_at": "2026-12-16T05:17:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-16",
-   "recorded_on": null,
-   "grade": "B",
-   "background": false
-  },
-  {
-   "event_key": "4baa1c76ade930e2ccad3818",
-   "sources": [
-    {
-     "title": "OpenAI pitches federal AI agency to inspect frontier labs with no stated capability threshold",
-     "url": "https://www.msn.com/en-us/news/other/openai-pitches-federal-ai-agency-to-inspect-frontier-labs-with-no-stated-capability-threshold/ar-AA2jESVB",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-16T07:50+09:00"
-    }
-   ],
-   "text": "삭제",
-   "occurred_at": null,
-   "reported_at": "2026-12-16T07:50:00+09:00",
    "recorded_at": null,
    "occurred_on": null,
    "reported_on": "2026-12-16",

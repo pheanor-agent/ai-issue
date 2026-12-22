@@ -43,16 +43,16 @@
    "grade": "C",
    "stage": "공식",
    "core": false,
-   "basis": "PYMNTS 등이 구글이 '범용 AI 어시스턴트'에 가까워진다고 보도했으나 이는 구글 자체 서사라 독립 검증은 불가",
-   "upgrade_condition": "독립된 평가 기관·전문가 분석이 성능 개선을 실증하면 강화 가능"
+   "basis": "PYMNTS 등은 구글이 '범용 AI 어시스턴트'에 가까워진다고 전했다.",
+   "upgrade_condition": "삭제"
   }
  ],
  "reactions": [
   {
    "at": "2026-12-16T21:32+09:00",
    "region": "kr",
-   "main_view": "버드 출시로 국내 에이전트 경쟁이 실전 단계에 들었다는 평가가 우세하다.",
-   "counter_view": "체험기에서 항공 검색 지연과 비싼 상품 추천 같은 미숙함이 지적됐다."
+   "main_view": "삭제",
+   "counter_view": "삭제"
   }
  ],
  "timeline": [
@@ -102,7 +102,7 @@
      "published_at": "2026-12-15T00:49+09:00"
     }
    ],
-   "text": "배포 대상 4개국이 미국, 캐나다, 호주, 한국으로 확인됐다.",
+   "text": "삭제",
    "occurred_at": "2026-12-15T00:49:00+09:00",
    "reported_at": "2026-12-15T00:49:00+09:00",
    "recorded_at": null,
@@ -123,7 +123,7 @@
      "published_at": "2026-12-15T01:00+09:00"
     }
    ],
-   "text": "구글은 더 많은 국가로 배포를 확대하겠다고 밝혔다.",
+   "text": "삭제",
    "occurred_at": null,
    "reported_at": "2026-12-15T01:00:00+09:00",
    "recorded_at": null,
@@ -165,30 +165,9 @@
      "published_at": "2026-12-15T02:37+09:00"
     }
    ],
-   "text": "Unite.AI가 구글의 새 Gemini 에이전트 4개국 무료 배포 시작을 보도했다.",
+   "text": "삭제",
    "occurred_at": null,
    "reported_at": "2026-12-15T02:37:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-15",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "5a82ab1dd30801f9232b6f21",
-   "sources": [
-    {
-     "title": "오픈AI·구글, 말 한마디로 PC 조작·결제까지… ‘AI 에이전트’ 대전 - 조선일보",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRjdxYnJFVUxNTnVpRkRWOUVJaENUbUdST3pfQVdrXzVGTVFxbkRMU1FQQ0RETHFmb2RFYnpWOTlQeDVZWkNIU1d4aURpdGd0RXlwaGV0OWJ1aWtvSjFfZHowakNhRXpST3gzRFlfVm1lOWF6eThjb3ZjczNPOG1xSlFWaw?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-15T04:05+09:00"
-    }
-   ],
-   "text": "조선일보가 구글과 오픈AI의 에이전트 경쟁 본격화를 보도했고, 결제와 PC 조작 기능을 짚었다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-15T04:05:00+09:00",
    "recorded_at": null,
    "occurred_on": null,
    "reported_on": "2026-12-15",
@@ -207,7 +186,7 @@
      "published_at": "2026-12-15T06:26+09:00"
     }
    ],
-   "text": "디지털데일리가 제미나이 에이전트의 한국 출시와 예매, 결제, 전화 기능을 무료로 보도했다.",
+   "text": "삭제",
    "occurred_at": null,
    "reported_at": "2026-12-15T06:26:00+09:00",
    "recorded_at": null,
@@ -228,7 +207,7 @@
      "published_at": "2026-12-16T05:11+09:00"
     }
    ],
-   "text": "UkrMedia News가 구글이 4개국에 새 Gemini 에이전트 배포를 시작했다고 보도했다.",
+   "text": "삭제",
    "occurred_at": "2026-12-16T05:11:00+09:00",
    "reported_at": "2026-12-16T05:11:00+09:00",
    "recorded_at": null,
@@ -249,7 +228,7 @@
      "published_at": "2026-12-17T00:23+09:00"
     }
    ],
-   "text": "9to5Google은 새 Gemini 에이전트의 호주·캐나다·한국·미국 무료 배포를 보도했다.",
+   "text": "삭제",
    "occurred_at": null,
    "reported_at": "2026-12-17T00:23:00+09:00",
    "recorded_at": null,

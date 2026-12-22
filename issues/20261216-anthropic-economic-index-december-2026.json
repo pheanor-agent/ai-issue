@@ -73,27 +73,6 @@
  ],
  "timeline": [
   {
-   "event_key": "e206d041f6cf5abf8e8295ee",
-   "sources": [
-    {
-     "title": "AI 생산성 시대…노동자 몫 79년 최저 의미 - BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BdnQxR2JENFZKamdyanB3TUNLck9WekJ5WjFkSjRXQTVnam5lcXZqeDVldVlfVnprNFB6dEFhRUwxNEhGQmE5UWtmS3dfZzRWQURvZFhDWXc1cnc2Q3dvemYwS0hXSjB0c2ZsMldpY0RqS2M?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-15T10:54+09:00"
-    }
-   ],
-   "text": "BeInCrypto가 AI 생산성 상승에도 노동소득 몫이 79년 만에 최저치라고 논평했다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-15T10:54:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-15",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "754648d7e97602772f5b3979",
    "sources": [
     {

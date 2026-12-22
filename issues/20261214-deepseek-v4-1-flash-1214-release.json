@@ -7,7 +7,7 @@
  "updated_at": "2026-12-22T14:31+09:00",
  "last_new_info_at": "2026-12-21T13:59+09:00",
  "next_check_at": "2026-12-23T14:31+09:00",
- "conclusion": "V4.1-Flash-1214의 MIT 공개와 Terminal-Bench 61.1% 수치는 언론 보도에 실렸다.",
+ "conclusion": "V4.1-Flash-1214의 MIT 공개와 Terminal-Bench 61.1% 수치를 언론이 전했다.",
  "cautions": [
   "OSWorld 83.3%는 Opus 5.5의 87.2%에 미달하므로 '선도 폐쇄 모델 전면 상회'로 확대 해석하면 안 된다.",
   "Terminal-Bench, SWE-sweep 등 수치는 DeepSeek 자체 발표 값을 언론이 인용한 것으로 독립 검증은 아직 없다.",
