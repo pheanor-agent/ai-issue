@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T05:02:26Z",
- "rev": "ace9435102c6",
+ "updated_at": "2026-12-22T05:02:45Z",
+ "rev": "99cc35078828",
  "count": 253,
  "latest": [
   {
@@ -13,6 +13,20 @@
     "label": "핵심은 사실",
     "line": "타임지 2026년 올해의 인물 선정은 로이터·가디언 등이 확인한 사실이다. 프로필 세부 주장은 익명 소식통 기반 타임지 보도라 추가 확인이 남았다.",
     "at": "2026-12-16T10:46+09:00"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261211-nvidia-gpu-rental-tracking-megaspeed",
+   "title": "엔비디아, 해외 GPU 임대·추적 전환 발표",
+   "summary": "젠황의 칩 임대·추적 전환 제안은 로이터 보도로 확인, 사임 요구와 주가 5% 하락 주장은 남았다.",
+   "updated_at": "2026-12-22T14:01+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "젠황의 칩 임대·추적 전환 제안은 로이터 보도로 확인, 사임 요구와 주가 5% 하락 주장은 남았다.",
+    "at": "2026-12-15T02:46+09:00"
    },
    "status": "paused",
    "category": "ai",
@@ -405,20 +419,6 @@
     "label": "핵심은 사실",
     "line": "ITmedia는 메타가 광고와 분리해 온 뮤즈 대화에서 관심사를 뽑아 광고에 활용할 계획이며, 기능을 꺼도 이미 공유한 정보는 계속 쓰일 수 있다고 보도했다.",
     "at": "2026-12-22T07:46+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-claude-research-safeguards",
-   "title": "Anthropic, Claude 연구 안전장치 확대 발표",
-   "summary": "앤트로픽은 차기 오퍼스의 사전학습 연구 차단을 예고했고, 출시일과 실제 오탐률은 미확인이다.",
-   "updated_at": "2026-12-22T11:01+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "앤트로픽은 차기 오퍼스의 사전학습 연구 차단을 예고했고, 출시일과 실제 오탐률은 미확인이다.",
-    "at": "2026-12-22T04:48+09:00"
    },
    "status": "monitoring",
    "category": "ai",

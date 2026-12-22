@@ -41,6 +41,28 @@
   "plausibility": "mid"
  },
  {
+  "id": "20261211-nvidia-gpu-rental-tracking-megaspeed",
+  "title": "엔비디아, 해외 GPU 임대·추적 전환 발표",
+  "domain": "ai",
+  "status": "paused",
+  "updated_at": "2026-12-22T14:01+09:00",
+  "next_check_at": "2027-01-05T09:00+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry",
+    "global"
+   ],
+   "note": "엔비디아의 사업 모델 전환은 해외 GPU 공급 구조와 수출 통제 대응에 영향을 준다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "젠황의 칩 임대·추적 전환 제안은 로이터 보도로 확인, 사임 요구와 주가 5% 하락 주장은 남았다.",
+   "at": "2026-12-15T02:46+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
   "domain": "ai",
@@ -3053,28 +3075,6 @@
    "at": "2026-12-18T00:08+09:00"
   },
   "plausibility": "high"
- },
- {
-  "id": "20261211-nvidia-gpu-rental-tracking-megaspeed",
-  "title": "엔비디아, 해외 GPU 임대·추적 전환 발표",
-  "domain": "ai",
-  "status": "paused",
-  "updated_at": "2026-12-20T12:28+09:00",
-  "next_check_at": "2026-12-22T09:00:00+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry",
-    "global"
-   ],
-   "note": "엔비디아의 사업 모델 전환은 해외 GPU 공급 구조와 수출 통제 대응에 영향을 준다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "젠황의 칩 임대·추적 전환 제안은 로이터 보도로 확인, 사임 요구와 주가 5% 하락 주장은 남았다.",
-   "at": "2026-12-15T02:46+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261217-la-sc-h-high-pressure-superconductivity",
