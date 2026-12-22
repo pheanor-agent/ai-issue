@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T07:16:52Z",
- "rev": "043824c7610f",
+ "updated_at": "2026-12-22T07:17:04Z",
+ "rev": "0eb91c12e15e",
  "count": 256,
  "latest": [
   {
@@ -16,6 +16,20 @@
    },
    "status": "monitoring",
    "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261218-google-search-sign-in-limit",
+   "title": "구글 검색, 데스크톱 비로그인 이용자에게 결과 4페이지부터 로그인 요청",
+   "summary": "비로그인 데스크톱 구글 검색에서 4페이지를 열 때 로그인 요청이 나타났고 일부 순위 추적 도구도 접근 문제를 겪었다. 정확히 30개에서 차단된다는 설명은 부정확하며 전 세계 적용 범위는 확인되지 않았다.",
+   "updated_at": "2026-12-22T16:16+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "비로그인 데스크톱 구글 검색에서 4페이지를 열 때 로그인 요청이 나타났고 일부 순위 추적 도구도 접근 문제를 겪었다. 정확히 30개에서 차단된다는 설명은 부정확하며 전 세계 적용 범위는 확인되지 않았다.",
+    "at": "2026-12-19T18:46+09:00"
+   },
+   "status": "monitoring",
+   "category": "other",
    "events_count": 0
   },
   {
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261213-blacklight-random-seed-paper-fraud",
-   "title": "Blacklight, 논문 약 500편 데이터 선별 결과 보도",
-   "summary": "Blacklight의 AI 검사로 약 500편의 논문 데이터가 난수 생성기 출력과 일치하는 것이 확인됐고 David Baker 팀의 Nature 논문이 포함됐으며, 실험실이 사과하고 재측정 데이터를 공개한 것은 사실이나 추가 2편 논문 의혹과 구체적 수치는 미확인이다.",
-   "updated_at": "2026-12-22T14:16+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "Blacklight의 AI 검사로 약 500편의 논문 데이터가 난수 생성기 출력과 일치하는 것이 확인됐고 David Baker 팀의 Nature 논문이 포함됐으며, 실험실이 사과하고 재측정 데이터를 공개한 것은 사실이나 추가 2편 논문 의혹과 구체적 수치는 미확인이다.",
-    "at": "2026-12-20T12:03+09:00"
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   }
  ]
