@@ -4,8 +4,8 @@
  "domain": "ai",
  "status": "monitoring",
  "first_seen_at": "2026-12-22T12:53+09:00",
- "updated_at": "2026-12-22T13:47+09:00",
- "last_new_info_at": "2026-12-22T13:01+09:00",
+ "updated_at": "2026-12-22T14:01+09:00",
+ "last_new_info_at": "2026-12-22T14:01+09:00",
  "next_check_at": "2026-12-22T13:53+09:00",
  "conclusion": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
  "cautions": [
@@ -118,6 +118,27 @@
    "recorded_on": "2026-12-22",
    "grade": "C",
    "background": false
+  },
+  {
+   "event_key": "b5c63549eebd47e34a6e94b4",
+   "sources": [
+    {
+     "title": "Kimi K3.2 Flashが総合43点、出力は中央値の3.5倍 | YOBITSUGI AI メディア",
+     "url": "https://media.yobitsugi.ai/articles/2026/12/aa-kimi-k3-2-flash-index",
+     "kind": "press",
+     "tier": "secondary",
+     "published_at": "2026-12-22T12:03+09:00"
+    }
+   ],
+   "text": "YOBITSUGI AI는 Kimi K3.2 Flash가 종합 43점으로 K3.1 Pro와 동점이라고 보도했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-22T12:03:00+09:00",
+   "recorded_at": "2026-12-22T14:01:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-22",
+   "recorded_on": "2026-12-22",
+   "grade": "D",
+   "background": false
   }
  ],
  "sources": [
@@ -134,19 +155,26 @@
    "kind": "press",
    "tier": "secondary",
    "published_at": "2026-12-21"
+  },
+  {
+   "title": "Kimi K3.2 Flashが総合43点、出力は中央値の3.5倍 | YOBITSUGI AI メディア",
+   "url": "https://media.yobitsugi.ai/articles/2026/12/aa-kimi-k3-2-flash-index",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-22T12:03+09:00"
   }
  ],
  "news_summary": {
   "editorial": false,
-  "headline": "문샷AI, 100만 토큰 문맥을 지원하는 키미 K3.2 플래시 공개",
-  "text": "문샷AI는 12월 22일 공식 게시물에서 일상 작업의 속도와 비용 효율에 초점을 맞춘 첫 플래시 모델 키미 K3.2 플래시를 공개하고 키미 워크·코드·웹·앱에 순차 배포한다고 밝혔다. 키미 K3 출시 이후 더 빠르고 저렴한 모델을 원하는 이용자 요청을 반영했으며, 새 모델은 100만 토큰 문맥과 이미지·동영상 직접 입력을 지원한다. 문샷AI는 까다로운 작업에서 K3.1 프로가 여전히 더 강하다고 설명했다. API와 모델 가중치는 향후 몇 주 안에 공개할 계획이라고 밝혔다.",
+  "headline": "Kimi K3.2 Flash, Artificial Analysis 종합 평가서 K3.1 Pro와 동점",
+  "text": "YOBITSUGI AI는 2026년 12월 22일 보도에서 Artificial Analysis가 12월 21일 공개한 Kimi K3.2 Flash 평가 결과를 전했다. 문샷AI는 일상 작업용으로 설계한 플래시를 공개할 때 평가 그래프를 제시했고, 후속 평가에서 플래시는 종합 43점으로 Kimi K3.1 Pro와 동점을 기록했다. 지식 작업 평가는 1747 Elo였으며, 과제당 출력은 27만7000토큰으로 비교 대상 중앙값의 3.5배였다.",
   "sources": [
    {
-    "title": "@Kimi_Moonshot 원문(X)",
-    "url": "https://x.com/Kimi_Moonshot/status/2135195945151471724",
-    "kind": "x",
+    "title": "Kimi K3.2 Flashが総合43点、出力は中央値の3.5倍 | YOBITSUGI AI メディア",
+    "url": "https://media.yobitsugi.ai/articles/2026/12/aa-kimi-k3-2-flash-index",
+    "kind": "press",
     "tier": "secondary",
-    "published_at": "2026-12-22T11:09+09:00"
+    "published_at": "2026-12-22T12:03+09:00"
    }
   ]
  },
