@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261222-ai-acceleration-2027",
+  "title": "2027년 AI 가속과 보급 격차 전망",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T16:02+09:00",
+  "next_check_at": "2026-12-23T04:02+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "엘라드 길의 전망 글 공개에 따른 제품이나 이용 조건의 변경은 없다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "엘라드 길은 2027년 가속을 전망했으나 10배 가속은 미확인이다.",
+   "at": "2026-12-22T04:01+09:00"
+  },
+  "plausibility": "low"
+ },
+ {
   "id": "20261222-mistral-nemochonk-nano-flash-release",
   "title": "Mistral NemoChonk Nano·Flash 공개",
   "domain": "ai",
@@ -1337,27 +1358,6 @@
    "label": "미확인",
    "line": "12월 18일 X 게시물은 GPT-6.3 Astra가 화면을 가린 입력 문장을 거의 다 맞혔고 김도가 기존 다시보기를 모두 비공개로 돌렸다고 전했다.",
    "at": "2026-12-22T04:50+09:00"
-  },
-  "plausibility": "low"
- },
- {
-  "id": "20261222-ai-acceleration-2027",
-  "title": "2027년 AI 가속과 보급 격차 전망",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T10:01+09:00",
-  "next_check_at": "2026-12-22T16:01+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "industry"
-   ],
-   "note": "엘라드 길의 전망 글 공개에 따른 제품이나 이용 조건의 변경은 없다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "엘라드 길은 2027년 가속을 전망했으나 10배 가속은 미확인이다.",
-   "at": "2026-12-22T04:01+09:00"
   },
   "plausibility": "low"
  },
