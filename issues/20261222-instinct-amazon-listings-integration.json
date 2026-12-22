@@ -4,9 +4,9 @@
  "domain": "ai",
  "status": "monitoring",
  "first_seen_at": "2026-12-22T06:09+09:00",
- "updated_at": "2026-12-22T06:09+09:00",
+ "updated_at": "2026-12-22T12:17+09:00",
  "last_new_info_at": "2026-12-22T06:09+09:00",
- "next_check_at": "2026-12-22T12:09+09:00",
+ "next_check_at": "2026-12-22T18:17+09:00",
  "conclusion": "Amazon과 Instinct는 기존 쇼핑 조언 기능에 Amazon 상품을 추가해 미국 이용자의 상품 탐색을 돕고 결제는 Amazon에 남겼으며, The Verge가 보도한 승인 연동 최초 여부는 별도 확인이 필요하다.",
  "cautions": [
   "The Verge 원문은 이번 제휴를 다룬다. 제휴 발표로 확인되는 범위는 Instinct와의 연동이며, 다른 외부 AI 비서에 대한 Amazon의 접근 정책이 바뀌었는지는 공개 자료에서 확인되지 않는다.",

@@ -82,6 +82,48 @@
   "plausibility": "mid"
  },
  {
+  "id": "20261222-instinct-amazon-listings-integration",
+  "title": "Instinct, Amazon 상품 목록 연동 승인",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T12:17+09:00",
+  "next_check_at": "2026-12-22T18:17+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "self"
+   ],
+   "note": "미국 Instinct 이용자는 메시지나 앱에서 Amazon 상품을 찾아볼 수 있다. 구매를 완료하려면 Amazon으로 이동해야 한다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "Amazon은 Instinct와의 제휴를 발표했고 9to5Mac과 The Next Web은 상품 추천과 직접 결제 절차를 보도했으나, 승인 연동 최초 여부는 추가 근거가 필요하다.",
+   "at": "2026-12-22T06:09+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
+  "id": "20261222-sergey-brin-remaking-google",
+  "title": "파이낸셜타임스, 세르게이 브린의 구글 재편 보도",
+  "domain": "other",
+  "status": "paused",
+  "updated_at": "2026-12-22T12:17+09:00",
+  "next_check_at": null,
+  "impact": {
+   "level": "low",
+   "scope": [
+    "self"
+   ],
+   "note": "브린의 설명에 따르면 구글 내부 제한은 Gemini 개발 코드에도 적용됐다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "더 타임스 오브 인디아는 피차이 개입 요청을 보도했으며, 규정 개정일과 적용 범위는 미확인이다.",
+   "at": "2026-12-22T06:16+09:00"
+  },
+  "plausibility": "low"
+ },
+ {
   "id": "20261222-strata-0-2-35-claude-code-release",
   "title": "Strata 0.2.35 출시에서 Claude Code가 항목을 제거했다는 주장",
   "domain": "ai",
@@ -326,27 +368,6 @@
    "label": "미확인",
    "line": "12월 18일 X 게시물은 GPT-6.3 Astra가 화면을 가린 입력 문장을 거의 다 맞혔고 김도가 기존 다시보기를 모두 비공개로 돌렸다고 전했다.",
    "at": "2026-12-22T04:50+09:00"
-  },
-  "plausibility": "low"
- },
- {
-  "id": "20261222-sergey-brin-remaking-google",
-  "title": "파이낸셜타임스, 세르게이 브린의 구글 재편 보도",
-  "domain": "other",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T10:31+09:00",
-  "next_check_at": "2026-12-22T12:16+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "self"
-   ],
-   "note": "브린의 설명에 따르면 구글 내부 제한은 Gemini 개발 코드에도 적용됐다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "더 타임스 오브 인디아는 피차이 개입 요청을 보도했으며, 규정 개정일과 적용 범위는 미확인이다.",
-   "at": "2026-12-22T06:16+09:00"
   },
   "plausibility": "low"
  },
@@ -682,27 +703,6 @@
    "label": "사실",
    "line": "상원 통과와 하원 월요일 표결 전망이 보도됐다.",
    "at": "2026-12-21T12:01+09:00"
-  },
-  "plausibility": "high"
- },
- {
-  "id": "20261222-instinct-amazon-listings-integration",
-  "title": "Instinct, Amazon 상품 목록 연동 승인",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T06:09+09:00",
-  "next_check_at": "2026-12-22T12:09+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "self"
-   ],
-   "note": "미국 Instinct 이용자는 메시지나 앱에서 Amazon 상품을 찾아볼 수 있다. 구매를 완료하려면 Amazon으로 이동해야 한다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "Amazon은 Instinct와의 제휴를 발표했고 9to5Mac과 The Next Web은 상품 추천과 직접 결제 절차를 보도했으나, 승인 연동 최초 여부는 추가 근거가 필요하다.",
-   "at": "2026-12-22T06:09+09:00"
   },
   "plausibility": "high"
  },
