@@ -1,18 +1,5 @@
 [
  {
-  "id": "cl-fe2b50f704b0",
-  "title": "앤스로픽, 적격 요금제 이용량 2배 행사 1월 3일까지 진행",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135122482495365293"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-claude-research-safeguards"
- },
- {
   "id": "cl-bcd0f49efb37",
   "title": "인스팅트, 아마존 상품 목록에 접근한 첫 AI 에이전트",
   "first_captured_at": "2026-12-21T23:16+09:00",
@@ -43,6 +30,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-fe2b50f704b0",
+  "title": "앤스로픽, 적격 요금제 이용량 2배 행사 1월 3일까지 진행",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135122482495365293"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-claude-research-safeguards"
+ },
+ {
   "id": "cl-11d85952e3c5",
   "title": "수론·복잡도·양자 알고리즘·대수기하 발견 기회가 닫혔다고 밝혀",
   "first_captured_at": "2026-12-22T07:16+09:00",
@@ -54,27 +54,6 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
- },
- {
-  "id": "cl-8b8647253cb0",
-  "title": "Claude의 헌법 개정",
-  "first_captured_at": "2026-12-22T03:01+09:00",
-  "sources": [
-   {
-    "name": "hn",
-    "url": "https://www.anthropic.com/news/updating-claudes-constitution"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135074711528988687"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135074782743876060"
-   }
-  ],
-  "stage_hint": "공식",
-  "linked_issue": "20261222-anthropic-constitution-v2-agent"
  },
  {
   "id": "cl-e001e4c38400",
@@ -127,6 +106,27 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
+  "id": "cl-8b8647253cb0",
+  "title": "Claude의 헌법 개정",
+  "first_captured_at": "2026-12-22T03:01+09:00",
+  "sources": [
+   {
+    "name": "hn",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135074711528988687"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135074782743876060"
+   }
+  ],
+  "stage_hint": "공식",
+  "linked_issue": "20261222-anthropic-constitution-v2-agent"
  },
  {
   "id": "cl-2a421eaae3e4",
@@ -314,19 +314,6 @@
   "linked_issue": null
  },
  {
-  "id": "cl-e38aa5484125",
-  "title": "AI 일자리 경쟁에서는 이길 수 없다",
-  "first_captured_at": "2026-12-22T08:31+09:00",
-  "sources": [
-   {
-    "name": "hn",
-    "url": "https://hyperkube.org/blog/there-is-no-winning-in-the-ai-jobs-race"
-   }
-  ],
-  "stage_hint": "보도",
-  "linked_issue": null
- },
- {
   "id": "cl-c2d8e95abb40",
   "title": "Anthropic, Claude Opus 5.6·Sonnet 5.6 공식 출시 — 가격 동일·Sonnet 무료 기본·3D Builds·연말 사용량 최대 2배 [강점]",
   "first_captured_at": "2026-12-21T22:16+09:00",
@@ -362,32 +349,6 @@
   ],
   "stage_hint": "공식",
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
- },
- {
-  "id": "cl-eec799fbaf0f",
-  "title": "> They won't allow open source models with no guardrails to match the capabilities the closed labs are reaching now in December 2026.",
-  "first_captured_at": "2026-12-22T03:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/teortaxesTex/status/2135066100564205797"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-555f0d8cb609",
-  "title": "The Biological Computing Co. has launched mischief 2, a video model that can generate clips with audio for 2 cents per second.",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135112905896976401"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
  },
  {
   "id": "cl-da057bc8ae54",
@@ -437,6 +398,45 @@
   ],
   "stage_hint": "공식",
   "linked_issue": "20261221-openai-voyager-announcement"
+ },
+ {
+  "id": "cl-e38aa5484125",
+  "title": "AI 일자리 경쟁에서는 이길 수 없다",
+  "first_captured_at": "2026-12-22T08:31+09:00",
+  "sources": [
+   {
+    "name": "hn",
+    "url": "https://hyperkube.org/blog/there-is-no-winning-in-the-ai-jobs-race"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-eec799fbaf0f",
+  "title": "> They won't allow open source models with no guardrails to match the capabilities the closed labs are reaching now in December 2026.",
+  "first_captured_at": "2026-12-22T03:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/teortaxesTex/status/2135066100564205797"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-555f0d8cb609",
+  "title": "The Biological Computing Co. has launched mischief 2, a video model that can generate clips with audio for 2 cents per second.",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135112905896976401"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
  },
  {
   "id": "cl-5c2747a7e266",
