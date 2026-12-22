@@ -309,6 +309,16 @@ body:has(.studio:is([data-view="news"], [data-view="threads"])) .reader-home {di
 .reader-now {border-inline-start: 3px solid var(--line-strong) !important; padding-inline-start: .85rem !important;}
 .reader-status {color: var(--muted); font-size: .9375rem;}
 .reader-status strong {color: var(--ink);}
+.reader-check-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .85rem 1.25rem; margin-top: .5rem;}
+.reader-check-grid > div {padding: .75rem .9rem; border: 1px solid var(--line); border-radius: 8px; background: var(--surface);}
+.reader-check-grid h3 {margin: 0 0 .35rem; font-size: .9375rem;}
+.reader-check-grid ul, .reader-cautions ul {margin: .25rem 0 0; padding-left: 1.1rem;}
+.reader-cautions {padding: .65rem .85rem; border-inline-start: 3px solid var(--line); background: var(--surface-2, var(--surface)); font-size: .9375rem;}
+.related-issues ul {list-style: none; padding: 0; margin: .5rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .6rem;}
+.related-issues li {padding: .65rem .8rem; border: 1px solid var(--line); border-radius: 8px; background: var(--surface);}
+.related-issues a {display: block; font-weight: 600; color: var(--ink); text-decoration: none; line-height: 1.4;}
+.related-issues a:hover {color: var(--link); text-decoration: underline;}
+.related-issues small {display: block; margin-top: .25rem; color: var(--muted); font-size: .8125rem;}
 @media (max-width: 700px) {
   .reader-home {width: calc(100% - 1.5rem); padding-top: 1.5rem;}
   .reader-picks {display: block;}
