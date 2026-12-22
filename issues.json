@@ -63,6 +63,27 @@
   "plausibility": "mid"
  },
  {
+  "id": "20261222-anthropic-constitution-v2-agent",
+  "title": "Anthropic 헌법 v2의 다른 AI 에이전트 불법 작업 신고 지침",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T12:32+09:00",
+  "next_check_at": "2026-12-22T15:32+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "앤트로픽은 여러 AI 에이전트가 함께 수행하는 장시간 자율 작업에서 Claude가 사람의 승인을 구하고 문제를 보고할 때 따를 훈련 기준을 구체화했다. 실제 적용 모델과 신고 경로는 공개 발표에서 특정하지 않았다."
+  },
+  "verdict": {
+   "label": "부풀려짐",
+   "line": "앤트로픽은 자율 협업 중 불법 행위의 거부·보고 지침을 발표했으며, 브리핑 제목의 ‘자사 내부 고발 억제’는 보도된 승인 없는 독자 고발 제한보다 넓은 해석이다.",
+   "at": "2026-12-22T06:31+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261222-math-solved-timeline-update",
   "title": "수학 문제 해결 일정에 새 데이터 반영",
   "domain": "science",
@@ -539,27 +560,6 @@
    "at": "2026-12-22T09:46+09:00"
   },
   "plausibility": "low"
- },
- {
-  "id": "20261222-anthropic-constitution-v2-agent",
-  "title": "Anthropic 헌법 v2의 다른 AI 에이전트 불법 작업 신고 지침",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T09:31+09:00",
-  "next_check_at": "2026-12-22T12:31+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "앤트로픽은 여러 AI 에이전트가 함께 수행하는 장시간 자율 작업에서 Claude가 사람의 승인을 구하고 문제를 보고할 때 따를 훈련 기준을 구체화했다. 실제 적용 모델과 신고 경로는 공개 발표에서 특정하지 않았다."
-  },
-  "verdict": {
-   "label": "부풀려짐",
-   "line": "앤트로픽은 자율 협업 중 불법 행위의 거부·보고 지침을 발표했으며, 브리핑 제목의 ‘자사 내부 고발 억제’는 보도된 승인 없는 독자 고발 제한보다 넓은 해석이다.",
-   "at": "2026-12-22T06:31+09:00"
-  },
-  "plausibility": "high"
  },
  {
   "id": "20261222-muse-glimmer-1-5-release",

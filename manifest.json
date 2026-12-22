@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T03:33:06Z",
- "rev": "92c0d7c765f3",
+ "updated_at": "2026-12-22T03:33:25Z",
+ "rev": "6298a2e3a726",
  "count": 250,
  "latest": [
   {
@@ -29,6 +29,20 @@
     "at": "2026-12-16T09:02+09:00"
    },
    "status": "paused",
+   "category": "",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-anthropic-constitution-v2-agent",
+   "title": "Anthropic 헌법 v2의 다른 AI 에이전트 불법 작업 신고 지침",
+   "summary": "",
+   "updated_at": "2026-12-22T12:32+09:00",
+   "verdict": {
+    "label": "부풀려짐",
+    "line": "앤트로픽은 자율 협업 중 불법 행위의 거부·보고 지침을 발표했으며, 브리핑 제목의 ‘자사 내부 고발 억제’는 보도된 승인 없는 독자 고발 제한보다 넓은 해석이다.",
+    "at": "2026-12-22T06:31+09:00"
+   },
+   "status": "monitoring",
    "category": "",
    "events_count": 0
   },
@@ -349,20 +363,6 @@
     "label": "미확인",
     "line": "X 게시물에는 WellSky 로그인 실패와 전화 지원 불만이 담겼으나 다중 인증 링크가 실제로 발송되지 않았는지는 확인되지 않았다.",
     "at": "2026-12-22T09:46+09:00"
-   },
-   "status": "monitoring",
-   "category": "",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-constitution-v2-agent",
-   "title": "Anthropic 헌법 v2의 다른 AI 에이전트 불법 작업 신고 지침",
-   "summary": "",
-   "updated_at": "2026-12-22T09:31+09:00",
-   "verdict": {
-    "label": "부풀려짐",
-    "line": "앤트로픽은 자율 협업 중 불법 행위의 거부·보고 지침을 발표했으며, 브리핑 제목의 ‘자사 내부 고발 억제’는 보도된 승인 없는 독자 고발 제한보다 넓은 해석이다.",
-    "at": "2026-12-22T06:31+09:00"
    },
    "status": "monitoring",
    "category": "",
