@@ -34,7 +34,7 @@
    "grade": "B",
    "stage": "보도",
    "core": false,
-   "basis": "IBM 발표를 서로 다른 언론 3곳 이상이 교차 보도",
+   "basis": "IBM 발표를 언론 3곳 이상이 보도",
    "upgrade_condition": ""
   },
   {

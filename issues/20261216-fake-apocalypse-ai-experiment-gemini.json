@@ -164,7 +164,7 @@
   "scenarios": [
    {
     "name": "개발사 해명",
-    "condition": "Google DeepMind이 실험 사례를 언급하며 에이전트 행동 가이드라인이나 안전 설명을 발표하면",
+    "condition": "에이전트 행동 가이드라인이나 안전 설명을 발표하면",
     "impact": "단순 바이럴 후기가 모델 안전 정책 이슈로 전환된다",
     "probability": null
    }

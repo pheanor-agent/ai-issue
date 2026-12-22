@@ -19,6 +19,28 @@
   "plausibility": null
  },
  {
+  "id": "20261216-barnes-noble-hack",
+  "title": "Barnes & Noble 해킹 및 고객 정보 유출 의혹",
+  "domain": "security",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T15:31+09:00",
+  "next_check_at": "2026-12-23T03:31+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry",
+    "self"
+   ],
+   "note": "Barnes & Noble과 Paper Source 고객, 유출 경로는 Yotpo 플랫폼으로 소매업 서드파티 벤더 리스크 사례"
+  },
+  "verdict": {
+   "label": "사실",
+   "line": "해킹은 자사 시스템이 아닌 서드파티 마케팅 업체 Yotpo에서 발생했고 결제 정보는 유출되지 않았다.",
+   "at": "2026-12-18T21:03+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261215-openai-preserving-human-understanding",
   "title": "OpenAI, 초지능 시대 인간의 이해 보존 원칙 발표",
   "domain": "ai",
@@ -39,6 +61,27 @@
    "at": "2026-12-19T08:03+09:00"
   },
   "plausibility": "high"
+ },
+ {
+  "id": "20261222-december-cybersecurity-incidents",
+  "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
+  "domain": "security",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T15:16+09:00",
+  "next_check_at": "2026-12-22T17:01+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "skills.sh에서 윈도우 이용자에게 정보 탈취용으로 의심되는 스킬 약 5천 개가 노출됐다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
+   "at": "2026-12-22T14:16+09:00"
+  },
+  "plausibility": "mid"
  },
  {
   "id": "20261222-muse-glimmer-1-5-release",
@@ -81,27 +124,6 @@
    "at": "2026-12-22T12:01+09:00"
   },
   "plausibility": "high"
- },
- {
-  "id": "20261222-december-cybersecurity-incidents",
-  "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
-  "domain": "security",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T15:01+09:00",
-  "next_check_at": "2026-12-22T17:01+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "skills.sh에서 윈도우 이용자에게 정보 탈취용으로 의심되는 스킬 약 5천 개가 노출됐다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
-   "at": "2026-12-22T14:16+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261222-xai-grok-model-roadmap",
@@ -1541,7 +1563,7 @@
     "industry",
     "global"
    ],
-   "note": "미국 대형 보험사 올스테이트를 중심으로 보험업 전반의 AI 기반 사이버 공격 대응 문제로 확장될 수 있다."
+   "note": "미국 대형 보험사 올스테이트의 AI 기반 사이버 공격 대응 문제를 다룬다."
   },
   "verdict": {
    "label": "사실",
@@ -1678,28 +1700,6 @@
    "at": "2026-12-21T09:39+09:00"
   },
   "plausibility": "mid"
- },
- {
-  "id": "20261216-barnes-noble-hack",
-  "title": "Barnes & Noble 해킹 및 고객 정보 유출 의혹",
-  "domain": "security",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T01:02+09:00",
-  "next_check_at": "2026-12-22T09:00+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry",
-    "self"
-   ],
-   "note": "Barnes & Noble과 Paper Source 고객, 유출 경로는 Yotpo 플랫폼으로 소매업 서드파티 벤더 리스크 사례"
-  },
-  "verdict": {
-   "label": "사실",
-   "line": "해킹은 자사 시스템이 아닌 서드파티 마케팅 업체 Yotpo에서 발생했고 결제 정보는 유출되지 않았다.",
-   "at": "2026-12-18T21:03+09:00"
-  },
-  "plausibility": "high"
  },
  {
   "id": "20261220-grok-model-release-plans",

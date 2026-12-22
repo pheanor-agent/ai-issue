@@ -58,7 +58,7 @@
    "grade": "A",
    "stage": "공식",
    "core": false,
-   "basis": "DesignArena는 Muse Video 2가 자사 영상 평가에서 1위였으며 평균 생성 시간이 36초라고 발표했다.",
+   "basis": "DesignArena는 Muse Video 2의 생성 시간이 36초라고 발표했다.",
    "upgrade_condition": "DesignArena가 새 표본 또는 측정 조건으로 순위와 속도를 갱신하는지 확인한다."
   },
   {

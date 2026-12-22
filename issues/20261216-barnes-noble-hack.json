@@ -4,9 +4,9 @@
  "domain": "security",
  "status": "monitoring",
  "first_seen_at": "2026-12-16T00:04+09:00",
- "updated_at": "2026-12-22T01:02+09:00",
+ "updated_at": "2026-12-22T15:31+09:00",
  "last_new_info_at": "2026-12-21T22:02+09:00",
- "next_check_at": "2026-12-22T09:00+09:00",
+ "next_check_at": "2026-12-23T03:31+09:00",
  "conclusion": "마케팅 업체 Yotpo에서 해킹이 발생했다.",
  "cautions": [
   "원문 트윗은 '해킹당했다'고만 표현하지만 실제 침해는 자사 시스템이 아닌 서드파티 업체 Yotpo에서 발생한 것으로 보도됐다",
@@ -86,7 +86,7 @@
      "published_at": null
     }
    ],
-   "text": "스트레이츠타임스는 Yotpo가 12월 10일 침입을 확인했다고 보도했다.",
+   "text": "스트레이츠타임스는 Yotpo의 침입 확인을 보도했다.",
    "occurred_at": null,
    "reported_at": "2026-12-18T10:00:00+09:00",
    "recorded_at": null,

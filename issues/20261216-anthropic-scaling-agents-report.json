@@ -352,7 +352,7 @@
      "published_at": "2026-12-15T22:03+09:00"
     }
    ],
-   "text": "뉴스 집계 매체가 Anthropic 발표를 인용해 43,000개 에이전트가 5,300명 직원과 함께 일한다고 전했다.",
+   "text": "뉴스 집계 매체가 Anthropic 발표를 인용해 에이전트 팀의 연구 방식 변화와 관련 내용을 전했다.",
    "occurred_at": null,
    "reported_at": "2026-12-15T22:03:00+09:00",
    "recorded_at": null,
@@ -373,33 +373,12 @@
      "published_at": "2026-12-15T23:00+09:00"
     }
    ],
-   "text": "The Hindu BusinessLine이 Anthropic의 에이전트가 직원 수의 8배라는 발표를 별도로 보도했다.",
+   "text": "The Hindu BusinessLine이 Anthropic의 에이전트 운용 발표를 별도로 보도했다.",
    "occurred_at": "2026-12-15T23:00:00+09:00",
    "reported_at": "2026-12-15T23:00:00+09:00",
    "recorded_at": null,
    "occurred_on": "2026-12-15",
    "reported_on": "2026-12-15",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "46ceea38e802397722aff184",
-   "sources": [
-    {
-     "title": "Anthropic’s AI agents now outnumber its employees eight to one, handle weeks of work",
-     "url": "https://smefutures.com/anthropic-ai-agents-outnumber-employees-future-of-work/",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-16T01:00+09:00"
-    }
-   ],
-   "text": "SME Futures가 에이전트 팀이 수주 단위 작업을 처리한다고 Anthropic 발표를 인용해 보도했다.",
-   "occurred_at": "2026-12-16T01:00:00+09:00",
-   "reported_at": "2026-12-16T01:00:00+09:00",
-   "recorded_at": null,
-   "occurred_on": "2026-12-16",
-   "reported_on": "2026-12-16",
    "recorded_on": null,
    "grade": "C",
    "background": false
@@ -465,27 +444,6 @@
    "reported_on": "2026-12-16",
    "recorded_on": null,
    "grade": "D",
-   "background": false
-  },
-  {
-   "event_key": "d7636533010c7a0bc3847b41",
-   "sources": [
-    {
-     "title": "Anthropic's 43,000 AI agents at work: The takeaways - Constellation Research",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzlvTmlzUHdfMFQ5akZ3N200ZXliU2I0TlB5R2VYMlBkMFRNOFZqXzdvaDhrLUpyZzB5dUtyclZuRWFyT01teHBIZkdBRUI0T2NhZGdfY3FjU0FENmFKQ01nZmE3a2c2WDNmLUQ0djA0ZnJSZWtZNTJjMk83ay1kRjVHMHA2ZEdaMlIwRWRrYw?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-16T07:24+09:00"
-    }
-   ],
-   "text": "Constellation Research가 보고서 핵심을 정리하며 확장의 한계를 짚었다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-16T07:24:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-16",
-   "recorded_on": null,
-   "grade": "C",
    "background": false
   },
   {

@@ -60,7 +60,7 @@
    "stage": "공식",
    "core": false,
    "basis": "Artificial Analysis의 실물 로봇 팔 벤치마크 AA-Robotics v0.1에서 GPT-6.3 Astra가 96점을 기록했고 작업당 평균 22분이 걸렸다.",
-   "upgrade_condition": "같은 과제에서 반복 실험과 전용 로봇 모델과의 비교가 공개되는지 확인한다."
+   "upgrade_condition": "같은 과제에서 반복 실험과 전용 로봇 모델 비교 결과를 근거로 삼는다."
   },
   {
    "text": "OpenAI가 공개한 Skydive Fastest의 최대 26배는 같은 모델(GPT-6.1 Terra)을 쓴 기존 ChatGPT와의 화면 클릭 응답 속도 비교다.",
@@ -68,7 +68,7 @@
    "stage": "공식",
    "core": false,
    "basis": "OpenAI가 공개한 Skydive Fastest의 최대 26배는 같은 모델(GPT-6.1 Terra)을 쓴 기존 ChatGPT와의 화면 클릭 응답 속도 비교다.",
-   "upgrade_condition": "새 비교에서 사용 모델과 측정 과제가 같은지 확인한다."
+   "upgrade_condition": "사용 모델과 측정 과제가 모두 같은 비교 결과를 근거로 삼는다."
   },
   {
    "text": "TechCrunch는 OpenAI 연구진이 Fastest 모드에서 분당 300회, 즉 초당 약 5회의 화면 클릭이 가능하다고 설명했다고 보도했다.",
@@ -76,7 +76,7 @@
    "stage": "보도",
    "core": false,
    "basis": "TechCrunch는 OpenAI 연구진이 Fastest 모드에서 분당 300회, 즉 초당 약 5회의 화면 클릭이 가능하다고 설명했다고 보도했다.",
-   "upgrade_condition": "독립적인 화면 조작 측정 결과가 나오는지 확인한다."
+   "upgrade_condition": "독립적인 화면 조작 측정 결과를 근거로 삼는다."
   }
  ],
  "reactions": [

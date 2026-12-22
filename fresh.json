@@ -111,74 +111,6 @@
   "linked_issue": null
  },
  {
-  "id": "cl-ca42718b71bf",
-  "title": "Google Antigravity, Android·iOS 네이티브 앱 출시 — 에이전트 원격 제어, EEA·영국·스위스 제외",
-  "first_captured_at": "2026-12-22T06:35+09:00",
-  "sources": [
-   {
-    "name": "pickle_mail",
-    "url": "https://antigravity.google/blog/antigravity-mobile/"
-   },
-   {
-    "name": "hn",
-    "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe"
-   },
-   {
-    "name": "pickle_mail",
-    "url": "https://pluto.security/blog/ai-ides-zero-click-rce/"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/GeekNewsHada/status/2135214723839021102"
-   }
-  ],
-  "stage_hint": "보도",
-  "linked_issue": "20261201-google-antigravity-tos-cross-tool"
- },
- {
-  "id": "cl-3bebf7c38d74",
-  "title": "Claude, 사진 속 억만장자 식별 거부",
-  "first_captured_at": "2026-12-22T14:31+09:00",
-  "sources": [
-   {
-    "name": "hn",
-    "url": "https://claude.ai/share/822a82f4-f4ae-4fe1-aa7e-f116a79eb5c3"
-   }
-  ],
-  "stage_hint": "보도",
-  "linked_issue": null
- },
- {
-  "id": "cl-46e510059501",
-  "title": "비용·성능 파레토 프론티어를 Claude가 전부 차지한 대참사",
-  "first_captured_at": "2026-12-22T10:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/yulmu_coffee/status/2135165593670352905"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-bcd0f49efb37",
-  "title": "인스팅트, 아마존 상품 목록에 접근한 첫 AI 에이전트",
-  "first_captured_at": "2026-12-21T23:16+09:00",
-  "sources": [
-   {
-    "name": "rss",
-    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135029878361591884"
-   }
-  ],
-  "stage_hint": "보도",
-  "linked_issue": "20261222-instinct-amazon-listings-integration"
- },
- {
   "id": "cl-f673bf9e3a10",
   "title": "Claude Opus 5.6 + Higgsfield recreated New York’s original Penn Station, demolished 60 years ago.",
   "first_captured_at": "2026-12-22T10:31+09:00",
@@ -225,6 +157,31 @@
   "linked_issue": null
  },
  {
+  "id": "cl-ca42718b71bf",
+  "title": "Google Antigravity, Android·iOS 네이티브 앱 출시 — 에이전트 원격 제어, EEA·영국·스위스 제외",
+  "first_captured_at": "2026-12-22T06:35+09:00",
+  "sources": [
+   {
+    "name": "pickle_mail",
+    "url": "https://antigravity.google/blog/antigravity-mobile/"
+   },
+   {
+    "name": "hn",
+    "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe"
+   },
+   {
+    "name": "pickle_mail",
+    "url": "https://pluto.security/blog/ai-ides-zero-click-rce/"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/GeekNewsHada/status/2135214723839021102"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": "20261201-google-antigravity-tos-cross-tool"
+ },
+ {
   "id": "cl-0497bce5211d",
   "title": "Claude Opus 5.6 업무 흐름 상세 시험 보고서 (Zapier)",
   "first_captured_at": "2026-12-22T13:46+09:00",
@@ -238,17 +195,47 @@
   "linked_issue": "20261222-anthropic-claude-research-safeguards"
  },
  {
-  "id": "cl-1650bcc237d6",
-  "title": "Opus 5.6이 원샷 프롬프트로 만든 레이싱 영상",
+  "id": "cl-3bebf7c38d74",
+  "title": "Claude, 사진 속 억만장자 식별 거부",
+  "first_captured_at": "2026-12-22T14:31+09:00",
+  "sources": [
+   {
+    "name": "hn",
+    "url": "https://claude.ai/share/822a82f4-f4ae-4fe1-aa7e-f116a79eb5c3"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-46e510059501",
+  "title": "비용·성능 파레토 프론티어를 Claude가 전부 차지한 대참사",
   "first_captured_at": "2026-12-22T10:16+09:00",
   "sources": [
    {
     "name": "x_watch",
-    "url": "https://x.com/yulmu_coffee/status/2135168801994129774"
+    "url": "https://x.com/yulmu_coffee/status/2135165593670352905"
    }
   ],
   "stage_hint": "소문",
   "linked_issue": null
+ },
+ {
+  "id": "cl-bcd0f49efb37",
+  "title": "인스팅트, 아마존 상품 목록에 접근한 첫 AI 에이전트",
+  "first_captured_at": "2026-12-21T23:16+09:00",
+  "sources": [
+   {
+    "name": "rss",
+    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135029878361591884"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": "20261222-instinct-amazon-listings-integration"
  },
  {
   "id": "cl-8548e12d388d",
@@ -347,6 +334,19 @@
    {
     "name": "x_watch",
     "url": "https://x.com/AndrewCurran_/status/2135112841594282331"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261216-fake-apocalypse-ai-experiment-gemini"
+ },
+ {
+  "id": "cl-1650bcc237d6",
+  "title": "Opus 5.6이 원샷 프롬프트로 만든 레이싱 영상",
+  "first_captured_at": "2026-12-22T10:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/yulmu_coffee/status/2135168801994129774"
    }
   ],
   "stage_hint": "소문",
@@ -499,6 +499,23 @@
   "linked_issue": null
  },
  {
+  "id": "cl-4c48d1ff376b",
+  "title": "미 상원 민주당 의원들, 엔비디아 인수 차단 촉구",
+  "first_captured_at": "2026-12-22T12:31+09:00",
+  "sources": [
+   {
+    "name": "pickle_mail",
+    "url": "https://www.commerce.senate.gov/press/dem/release/cantwell-warren-schumer-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-block-transaction-if-it-finds-violations-of-antitrust-law/"
+   },
+   {
+    "name": "pickle_mail",
+    "url": "https://thehill.com/policy/technology/6295545-huggingface-ceo-urges-warren-back-off-nvidia-deal-scrutiny/"
+   }
+  ],
+  "stage_hint": "공식",
+  "linked_issue": null
+ },
+ {
   "id": "cl-594f6ed3bc99",
   "title": "중국에서 무료 AI 채팅이 곧 종료될 전망",
   "first_captured_at": "2026-12-22T14:46+09:00",
@@ -641,17 +658,30 @@
   "linked_issue": null
  },
  {
-  "id": "cl-6164b6749041",
-  "title": "Gemini 4 Krypton·Grok 4.8 — 공식 등재 없음, @grok \"Grok 4.8은 미출시\", Krypton 기대 글만",
-  "first_captured_at": "2026-12-22T12:31+09:00",
+  "id": "cl-f94045aa1a3f",
+  "title": "구글 딥마인드 해석가능성 팀장 사직, 안전 여유 3~12개월 언급",
+  "first_captured_at": "2026-12-22T15:31+09:00",
   "sources": [
    {
     "name": "pickle_mail",
-    "url": "https://x.com/grok/status/2135211483608809917"
+    "url": "https://dnyuz.com/2026/12/21/an-insane-gamble-google-researcher-quits-citing-danger-of-a-i-race/"
    }
   ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-xai-grok-model-roadmap"
+  "stage_hint": "보도",
+  "linked_issue": "20261222-sergey-brin-remaking-google"
+ },
+ {
+  "id": "cl-3d4ac4a481b7",
+  "title": "Trmnl MCP 서버, AI 에이전트에 비밀번호 필드 노출",
+  "first_captured_at": "2026-12-22T10:01+09:00",
+  "sources": [
+   {
+    "name": "hn",
+    "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
  },
  {
   "id": "cl-735ebb580d74",
@@ -665,19 +695,6 @@
    {
     "name": "x_watch",
     "url": "https://x.com/AndrewCurran_/status/2135196320298332267"
-   }
-  ],
-  "stage_hint": "보도",
-  "linked_issue": null
- },
- {
-  "id": "cl-3d4ac4a481b7",
-  "title": "Trmnl MCP 서버, AI 에이전트에 비밀번호 필드 노출",
-  "first_captured_at": "2026-12-22T10:01+09:00",
-  "sources": [
-   {
-    "name": "hn",
-    "url": "https://blog.cynexia.com/responsible-disclosure-trmnl-mcp-server-leaks-password-fields-to-ai-agents"
    }
   ],
   "stage_hint": "보도",
@@ -847,74 +864,5 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
- },
- {
-  "id": "cl-da057bc8ae54",
-  "title": "GPT-6.3 Astra 시스템 카드 부록: GPT-Ada [PDF]",
-  "first_captured_at": "2026-12-21T23:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/imjustnewatai/status/2135016435294568604"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/adilinthewild/status/2135034264077103560"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/higgsfield/status/2135015587298615445"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135022862821961764"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135019412579381627"
-   },
-   {
-    "name": "hn",
-    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/superalesha/status/2135030495675289767"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/imjustnewatai/status/2135049567217258653"
-   },
-   {
-    "name": "hn",
-    "url": "https://kodus.io/en/claude-fable-vs-gpt-astra/"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/imjustnewatai/status/2135115269672759734"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/nick88886666/status/2135152800262950992"
-   },
-   {
-    "name": "hn",
-    "url": "https://www.youtube.com/watch?v=2ErFHrJO0-c"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/higgsfield_ai/status/2135134921291399597"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/superalesha/status/2135196210420171024"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/nick88886666/status/2135199543637823930"
-   }
-  ],
-  "stage_hint": "공식",
-  "linked_issue": "20261221-openai-voyager-announcement"
  }
 ]
