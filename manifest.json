@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T10:02:49Z",
- "rev": "ce68c5780944",
+ "updated_at": "2026-12-22T10:02:58Z",
+ "rev": "fb9715418513",
  "count": 258,
  "latest": [
   {
@@ -30,6 +30,20 @@
    },
    "status": "monitoring",
    "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-wellsky-mfa-support-access",
+   "title": "WellSky MFA 링크 미도착 및 지원 전화 연결 문제",
+   "summary": "12월 22일 X 게시자는 WellSky 다중 인증 링크를 받지 못해 로그인할 수 없었고 지원 전화에서도 도움을 받지 못했다고 했으나, 링크 미발송 여부와 장애 범위는 확인되지 않았으며 AdvancedMD 중단을 뒷받침하는 근거도 없다.",
+   "updated_at": "2026-12-22T19:01+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "12월 22일 X 게시자는 WellSky 다중 인증 링크를 받지 못해 로그인할 수 없었고 지원 전화에서도 도움을 받지 못했다고 했으나, 링크 미발송 여부와 장애 범위는 확인되지 않았으며 AdvancedMD 중단을 뒷받침하는 근거도 없다.",
+    "at": "2026-12-22T12:50+09:00"
+   },
+   "status": "monitoring",
+   "category": "incident",
    "events_count": 0
   },
   {
@@ -405,20 +419,6 @@
     "label": "핵심은 사실",
     "line": "연구 모델 공개는 복수 매체가 보도했고, 작업당 비용 비교와 100GB 미만 파일은 미확인이다.",
     "at": "2026-12-22T04:03+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-ai-acceleration-2027",
-   "title": "2027년 AI 가속과 보급 격차 전망",
-   "summary": "엘라드 길은 2027년 가속을 전망했으나 10배 가속은 미확인이다.",
-   "updated_at": "2026-12-22T16:02+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "엘라드 길은 2027년 가속을 전망했으나 10배 가속은 미확인이다.",
-    "at": "2026-12-22T04:01+09:00"
    },
    "status": "monitoring",
    "category": "ai",
