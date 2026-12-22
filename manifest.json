@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T09:32:52Z",
- "rev": "e69cf3dfbf4d",
+ "updated_at": "2026-12-22T09:47:09Z",
+ "rev": "1df7d8fcc918",
  "count": 258,
  "latest": [
   {
@@ -364,7 +364,7 @@
     "line": "비로그인 데스크톱 구글 검색에서 4페이지를 열 때 로그인 요청이 나타났고 일부 순위 추적 도구도 접근 문제를 겪었다. 정확히 30개에서 차단된다는 설명은 부정확하며 전 세계 적용 범위는 확인되지 않았다.",
     "at": "2026-12-19T18:46+09:00"
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "other",
    "events_count": 0
   },

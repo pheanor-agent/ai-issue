@@ -26,15 +26,19 @@
  },
  {
   "id": "cl-86743c44e095",
-  "title": "인텔, 중국과 AI 칩 200만 개 이상 공급 약속 확보 보도",
+  "title": "엔비디아 부진 속 인텔, 중국서 AI 칩 대규모 공급 약속 확보",
   "first_captured_at": "2026-12-22T17:16+09:00",
   "sources": [
    {
     "name": "x_watch",
     "url": "https://x.com/AIStockSavvy/status/2135263905492701322"
+   },
+   {
+    "name": "hn",
+    "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
    }
   ],
-  "stage_hint": "소문",
+  "stage_hint": "보도",
   "linked_issue": null
  },
  {
@@ -49,6 +53,19 @@
    {
     "name": "pickle_mail",
     "url": "https://www.testingcatalog.com/mistral-launches-voxtral-3-1-transcription-and-voice-models/"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-f6dd69ccc0cb",
+  "title": "엔비디아 스캔들 이후 반도체 수출 제한 법안, 하원서 331대 0 통과",
+  "first_captured_at": "2026-12-22T18:46+09:00",
+  "sources": [
+   {
+    "name": "hn",
+    "url": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310"
    }
   ],
   "stage_hint": "보도",
@@ -200,6 +217,23 @@
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
  },
  {
+  "id": "cl-69660bfceeb5",
+  "title": "AI 검색·트래픽 블로그 삭제에 구글, ‘편집상 실수’ 탓으로 돌려",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "hn",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/lunamoth/status/2135305178631004616"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
   "id": "cl-f25e70072f49",
   "title": "단국대 기말고사, 챗GPT 계정에 시험지 올렸다 적발",
   "first_captured_at": "2026-12-22T18:16+09:00",
@@ -213,6 +247,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-aab5062ebe7b",
+  "title": "앤트로픽, 클로드 오푸스·소넷 5.6 출시 발표",
+  "first_captured_at": "2026-12-22T18:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/lunamoth/status/2135307062683075052"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261220-anthropic-llm-research-safeguards"
+ },
+ {
   "id": "cl-3bebf7c38d74",
   "title": "Claude, 사진 속 억만장자 식별 거부",
   "first_captured_at": "2026-12-22T14:31+09:00",
@@ -223,6 +270,19 @@
    }
   ],
   "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-fb143b9e8c5c",
+  "title": "한국 AI 에이전트 피클, 1,000억 원 투자 유치·이용자 25배 증가",
+  "first_captured_at": "2026-12-22T18:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/nick88886666/status/2135306611350782431"
+   }
+  ],
+  "stage_hint": "소문",
   "linked_issue": null
  },
  {
@@ -254,6 +314,32 @@
   ],
   "stage_hint": "보도",
   "linked_issue": "20261222-instinct-amazon-listings-integration"
+ },
+ {
+  "id": "cl-ba7010de7a9c",
+  "title": "미국 AI 반도체 수출 통제 법안 하원 만장일치 통과, 중국 보복 예고",
+  "first_captured_at": "2026-12-22T18:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/fednmad/status/2135305780396224975"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-b4df40e36059",
+  "title": "구글, AI 검색 클릭 감소 인정 글 삭제 후 편집 실수 사과",
+  "first_captured_at": "2026-12-22T18:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/lunamoth/status/2135305176688775268"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
  },
  {
   "id": "cl-ca42718b71bf",
@@ -323,27 +409,6 @@
   "linked_issue": null
  },
  {
-  "id": "cl-a4110d457867",
-  "title": "Gemini로 9개 시뮬레이션 도구 가속",
-  "first_captured_at": "2026-12-21T23:46+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/GoogleDeepMind/status/2135015329130844295"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/GoogleDeepMind/status/2135015344989261907"
-   },
-   {
-    "name": "pickle_mail",
-    "url": "https://x.com/xx64644443/status/2135073342881464485"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261210-google-ai-ultra-third-party-coding"
- },
- {
   "id": "cl-fe2b50f704b0",
   "title": "앤스로픽, 적격 요금제 이용량 2배 행사 1월 3일까지 진행",
   "first_captured_at": "2026-12-22T08:16+09:00",
@@ -393,6 +458,19 @@
    {
     "name": "x_watch",
     "url": "https://x.com/AndrewCurran_/status/2135252441994305742"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-0b3db5538b39",
+  "title": "그록도 한 수 준비해 뒀기를 바란다는 기대",
+  "first_captured_at": "2026-12-22T18:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/nick88886666/status/2135293387372994806"
    }
   ],
   "stage_hint": "소문",
@@ -550,6 +628,27 @@
   "linked_issue": null
  },
  {
+  "id": "cl-a4110d457867",
+  "title": "Gemini로 9개 시뮬레이션 도구 가속",
+  "first_captured_at": "2026-12-21T23:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/GoogleDeepMind/status/2135015329130844295"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/GoogleDeepMind/status/2135015344989261907"
+   },
+   {
+    "name": "pickle_mail",
+    "url": "https://x.com/xx64644443/status/2135073342881464485"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261210-google-ai-ultra-third-party-coding"
+ },
+ {
   "id": "cl-bc9f64fac6ab",
   "title": "연말에 남는 시간에 Spark와 놀아보니 생각보다 재밌다",
   "first_captured_at": "2026-12-22T16:01+09:00",
@@ -665,100 +764,5 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
- },
- {
-  "id": "cl-79d55ef274f9",
-  "title": "최초의 오픈소스 AV2 동영상 인코더 등장",
-  "first_captured_at": "2026-12-22T17:01+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/lunamoth/status/2135266470359961841"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-9f2fca3d3912",
-  "title": "[모건스탠리: 미국이 반도체를 무기화하면 중국은 희토류로 맞선다… 미중 어느 쪽도 상대방을 완전히 배제할 수 없다]",
-  "first_captured_at": "2026-12-22T15:46+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/nick88886666/status/2135242089713828099"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-f20fcaf4a003",
-  "title": "인텔, 오픈AI 모델 격차 3~4개월에 불과하다고 밝혀",
-  "first_captured_at": "2026-12-22T15:46+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/nick88886666/status/2135265611613909450"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-b9ede0237972",
-  "title": "대통령, 국민이 AI 지적하면 보상하라는데 칭찬해야 상품권 받는 현실",
-  "first_captured_at": "2026-12-22T15:01+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/koreabuldak/status/2135240587582283909"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-4c48d1ff376b",
-  "title": "미 상원 민주당 의원들, 엔비디아 인수 차단 촉구",
-  "first_captured_at": "2026-12-22T12:31+09:00",
-  "sources": [
-   {
-    "name": "pickle_mail",
-    "url": "https://www.commerce.senate.gov/press/dem/release/cantwell-warren-schumer-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-block-transaction-if-it-finds-violations-of-antitrust-law/"
-   },
-   {
-    "name": "pickle_mail",
-    "url": "https://thehill.com/policy/technology/6295545-huggingface-ceo-urges-warren-back-off-nvidia-deal-scrutiny/"
-   }
-  ],
-  "stage_hint": "공식",
-  "linked_issue": null
- },
- {
-  "id": "cl-594f6ed3bc99",
-  "title": "중국에서 무료 AI 채팅이 곧 종료될 전망",
-  "first_captured_at": "2026-12-22T14:46+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/superalesha/status/2135248257244950583"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-520f7b42b7b8",
-  "title": "미국 하원의 대중국 반도체 수출 제한 법안 통과에 SK하이닉스가 4.5%, 삼성전자가 3.3% 하락했습니다.",
-  "first_captured_at": "2026-12-22T15:46+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/jinseongeo83473/status/2135254004347076877"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261221-senate-ai-chip-export-controls"
  }
 ]
