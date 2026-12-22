@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261222-brin-google-ai-intervention",
+  "title": "브린의 구글 AI 조직 개입과 내부 갈등 보도",
+  "domain": "ai",
+  "status": "paused",
+  "updated_at": "2026-12-22T20:46+09:00",
+  "next_check_at": null,
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "이데일리에 따르면 구글의 일부 연구팀은 배정받던 연산 자원이 줄었다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "파이낸셜타임스는 일선에서 물러났던 브린이 구글 AI 칩 배분에 관여해 상업적 성과에 무게를 뒀다고 보도했다.",
+   "at": "2026-12-22T05:19+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261222-cyberattack-vulnerability-trends",
   "title": "사이버 공격·취약점 추세 지표 분석 보도",
   "domain": "security",
@@ -904,27 +925,6 @@
    "label": "핵심은 사실",
    "line": "머스크는 Grok Bot 한도의 운영 원칙으로 비용 충당 또는 학습 동의를 제시했고, 동의에 따른 한도 증가량은 밝히지 않았다.",
    "at": "2026-12-22T08:32+09:00"
-  },
-  "plausibility": "mid"
- },
- {
-  "id": "20261222-brin-google-ai-intervention",
-  "title": "브린의 구글 AI 조직 개입과 내부 갈등 보도",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T14:46+09:00",
-  "next_check_at": "2026-12-22T20:46+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "이데일리에 따르면 구글의 일부 연구팀은 배정받던 연산 자원이 줄었다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "파이낸셜타임스는 일선에서 물러났던 브린이 구글 AI 칩 배분에 관여해 상업적 성과에 무게를 뒀다고 보도했다.",
-   "at": "2026-12-22T05:19+09:00"
   },
   "plausibility": "mid"
  },
@@ -3290,7 +3290,7 @@
   "id": "20261204-minimax-m4-technical-report",
   "title": "MiniMax M4 테크니컬 리포트 공개·LLM 전 분야 교재 평가",
   "domain": "ai",
-  "status": "paused",
+  "status": "closed",
   "updated_at": "2026-12-20T09:02+09:00",
   "next_check_at": null,
   "impact": {

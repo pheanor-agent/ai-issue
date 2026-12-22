@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T11:32:07Z",
- "rev": "1a1fe03888f2",
+ "updated_at": "2026-12-22T11:47:02Z",
+ "rev": "1252e00578eb",
  "count": 258,
  "latest": [
+  {
+   "id": "20261222-brin-google-ai-intervention",
+   "title": "브린의 구글 AI 조직 개입과 내부 갈등 보도",
+   "summary": "파이낸셜타임스는 일선에서 물러났던 브린이 구글 AI 칩 배분에 관여해 상업적 성과에 무게를 뒀다고 보도했다.",
+   "updated_at": "2026-12-22T20:46+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "파이낸셜타임스는 일선에서 물러났던 브린이 구글 AI 칩 배분에 관여해 상업적 성과에 무게를 뒀다고 보도했다.",
+    "at": "2026-12-22T05:19+09:00"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261222-cyberattack-vulnerability-trends",
    "title": "사이버 공격·취약점 추세 지표 분석 보도",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261218-google-search-sign-in-limit",
-   "title": "구글 검색, 데스크톱 비로그인 이용자에게 결과 4페이지부터 로그인 요청",
-   "summary": "비로그인 데스크톱 구글 검색에서 4페이지를 열 때 로그인 요청이 나타났고 일부 순위 추적 도구도 접근 문제를 겪었다. 정확히 30개에서 차단된다는 설명은 부정확하며 전 세계 적용 범위는 확인되지 않았다.",
-   "updated_at": "2026-12-22T16:16+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "비로그인 데스크톱 구글 검색에서 4페이지를 열 때 로그인 요청이 나타났고 일부 순위 추적 도구도 접근 문제를 겪었다. 정확히 30개에서 차단된다는 설명은 부정확하며 전 세계 적용 범위는 확인되지 않았다.",
-    "at": "2026-12-19T18:46+09:00"
-   },
-   "status": "paused",
-   "category": "other",
    "events_count": 0
   }
  ]
