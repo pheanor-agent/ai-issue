@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T09:32:19Z",
- "rev": "a143f6472515",
+ "updated_at": "2026-12-22T09:32:52Z",
+ "rev": "e69cf3dfbf4d",
  "count": 258,
  "latest": [
   {
@@ -13,6 +13,20 @@
     "label": "사실",
     "line": "미 의회는 엔비디아 AI 칩의 중국 유출을 막기 위한 법안을 검토 중이다.",
     "at": "2026-12-22T15:31+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-openai-gpt-62-cyber-daybreak",
+   "title": "OpenAI GPT‑6.2 Cyber 및 Daybreak 사이버 모델 발표",
+   "summary": "OpenAI 공식 발표에 모델 공개와 일부 Daybreak Red 고객 대상 제공이 명시돼 있다.",
+   "updated_at": "2026-12-22T18:31+09:00",
+   "verdict": {
+    "label": "사실",
+    "line": "OpenAI 공식 발표에 모델 공개와 일부 Daybreak Red 고객 대상 제공이 명시돼 있다.",
+    "at": "2026-12-22T06:07+09:00"
    },
    "status": "monitoring",
    "category": "ai",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-mistral-nemochonk-nano-flash-release",
-   "title": "Mistral NemoChonk Nano·Flash 공개",
-   "summary": "미스트랄은 두 모델을 공개했으며, 폐쇄형까지 포함한 가격 대비 성능 우위는 미확인이다.",
-   "updated_at": "2026-12-22T16:02+09:00",
-   "verdict": {
-    "label": "부풀려짐",
-    "line": "미스트랄은 두 모델을 공개했으며, 폐쇄형까지 포함한 가격 대비 성능 우위는 미확인이다.",
-    "at": "2026-12-22T03:47+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]

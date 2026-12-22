@@ -41,6 +41,27 @@
   "plausibility": "mid"
  },
  {
+  "id": "20261222-openai-gpt-62-cyber-daybreak",
+  "title": "OpenAI GPT‑6.2 Cyber 및 Daybreak 사이버 모델 발표",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T18:31+09:00",
+  "next_check_at": "2026-12-23T06:31+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "OpenAI의 제공 대상에 포함된 보안팀은 소스가 없는 바이너리와 펌웨어의 취약점 분석과 패치 검증에 새 모델을 활용할 수 있다. Amazon Bedrock은 OpenAI가 발표한 제공 경로 중 하나다."
+  },
+  "verdict": {
+   "label": "사실",
+   "line": "OpenAI 공식 발표에 모델 공개와 일부 Daybreak Red 고객 대상 제공이 명시돼 있다.",
+   "at": "2026-12-22T06:07+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261222-anthropic-rattle-antt-release",
   "title": "Anthropic 연구진, Rattle과 AnTT 공개",
   "domain": "ai",
@@ -755,27 +776,6 @@
    "label": "사실",
    "line": "Meta가 차세대 영상 생성 모델 Muse Video 2와 이미지 모델 Muse Image 2를 공식 발표하고, Meta Model API와 Muse 및 자사 앱 전반에 순차 출시를 시작했다.",
    "at": "2026-12-18T23:03+09:00"
-  },
-  "plausibility": "high"
- },
- {
-  "id": "20261222-openai-gpt-62-cyber-daybreak",
-  "title": "OpenAI GPT‑6.2 Cyber 및 Daybreak 사이버 모델 발표",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T15:31+09:00",
-  "next_check_at": "2026-12-22T18:31+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "OpenAI의 제공 대상에 포함된 보안팀은 소스가 없는 바이너리와 펌웨어의 취약점 분석과 패치 검증에 새 모델을 활용할 수 있다. Amazon Bedrock은 OpenAI가 발표한 제공 경로 중 하나다."
-  },
-  "verdict": {
-   "label": "사실",
-   "line": "OpenAI 공식 발표에 모델 공개와 일부 Daybreak Red 고객 대상 제공이 명시돼 있다.",
-   "at": "2026-12-22T06:07+09:00"
   },
   "plausibility": "high"
  },
