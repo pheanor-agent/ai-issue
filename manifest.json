@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T02:03:01Z",
- "rev": "c0b3ed99302c",
+ "updated_at": "2026-12-22T02:17:25Z",
+ "rev": "dc601efe91a9",
  "count": 249,
  "latest": [
+  {
+   "id": "20261201-google-antigravity-tos-cross-tool",
+   "title": "Google Antigravity, 크로스툴 호출 허용 약관 개정 보도",
+   "summary": "",
+   "updated_at": "2026-12-22T11:16+09:00",
+   "verdict": {
+    "label": "사실",
+    "line": "ACP 연동은 공식 기능으로 문서화됐으나 약관 개정은 커뮤니티 보도 수준이다. OAuth 토큰 금지 조항은 이번 검색 범위에 없었다.",
+    "at": "2026-12-15T09:06+09:00"
+   },
+   "status": "paused",
+   "category": "",
+   "events_count": 0
+  },
   {
    "id": "20261222-anthropic-claude-research-safeguards",
    "title": "Anthropic, Claude 연구 안전장치 확대 발표",
@@ -407,20 +421,6 @@
     "at": "2026-12-21T17:32+09:00"
    },
    "status": "paused",
-   "category": "",
-   "events_count": 0
-  },
-  {
-   "id": "20261209-levent-alpoge-abc-vojta-conjectures",
-   "title": "Levent Alpöge, abc·Vojta 추측 수학 난제 해결 보도",
-   "summary": "",
-   "updated_at": "2026-12-22T03:18+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "MIT 서덜랜드 주도 독립 검증에서 Alpöge-Claude 프로젝트의 41개 Lean 명제 전부가 커널 승인을 통과했다.",
-    "at": "2026-12-22T00:06+09:00"
-   },
-   "status": "monitoring",
    "category": "",
    "events_count": 0
   }

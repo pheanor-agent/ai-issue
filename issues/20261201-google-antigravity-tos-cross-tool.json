@@ -4,9 +4,9 @@
  "domain": "ai",
  "status": "paused",
  "first_seen_at": "2026-12-01T15:31+09:00",
- "updated_at": "2026-12-21T09:02+09:00",
+ "updated_at": "2026-12-22T11:16+09:00",
  "last_new_info_at": "2026-12-12T04:31+09:00",
- "next_check_at": "2026-12-22T09:00:00+09:00",
+ "next_check_at": "2026-12-23T09:00+09:00",
  "conclusion": "ACP 연동은 공식 기능으로 문서화됐으나 약관 개정은 커뮤니티 보도 수준이다. OAuth 토큰 금지 조항은 이번 검색 범위에 없었다.",
  "cautions": [
   "X의 게시물은 Antigravity가 Codex/Claude를 호출하는 방향을 다뤄, Claude Code/Codex가 AGY를 호출한다는 이 주장과 방향이 다를 수 있다.",
@@ -133,27 +133,6 @@
    "background": false
   },
   {
-   "event_key": "4f625f3cccdffd457fa37ca9",
-   "sources": [
-    {
-     "title": "구글 안티그래비티 (Antigravity) 새 약관, 서드파티 도구 허용 범위 총정리",
-     "url": "https://sharkly.ai/ko/blog/antigravity-third-party-tools-policy/",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "개정 약관의 서드파티 도구 허용 범위와 계정 안전성을 정리한 가이드 글이 게시됐다.",
-   "occurred_at": null,
-   "reported_at": null,
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": null,
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "3ae81b44e249e21740365034",
    "sources": [
     {
@@ -248,7 +227,7 @@
      "published_at": null
     }
    ],
-   "text": "레딧에 약관 업데이트로 agy 호출 허용, 주계정 무영향이라는 게시글이 올라왔다.",
+   "text": "레딧에 약관 업데이트 관련 게시글이 올라왔다.",
    "occurred_at": null,
    "reported_at": null,
    "recorded_at": null,
@@ -269,7 +248,7 @@
      "published_at": null
     }
    ],
-   "text": "테크지 분석 글이 ACP와 헤드리스 CLI 허용, 토큰 재사용과 프록시 금지를 정리했다.",
+   "text": "테크지 분석 글은 약관 변경 내용을 다뤘다.",
    "occurred_at": null,
    "reported_at": null,
    "recorded_at": null,
@@ -290,7 +269,7 @@
      "published_at": null
     }
    ],
-   "text": "반발 이후 ACP나 헤드리스 CLI 호출이 허용되고 자격 증명 추출과 구독 풀링은 금지된다는 주장이 나왔다.",
+   "text": "반발 이후 자격 증명 추출과 구독 풀링은 금지된다는 주장이 나왔다.",
    "occurred_at": null,
    "reported_at": null,
    "recorded_at": null,

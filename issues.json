@@ -19,6 +19,25 @@
   "plausibility": null
  },
  {
+  "id": "20261201-google-antigravity-tos-cross-tool",
+  "title": "Google Antigravity, 크로스툴 호출 허용 약관 개정 보도",
+  "domain": "ai",
+  "status": "paused",
+  "updated_at": "2026-12-22T11:16+09:00",
+  "next_check_at": "2026-12-23T09:00+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [],
+   "note": "약관 해석과 계정 제한 이슈가 있으나 상충 자료가 있어 공유 시 판단 근거를 함께 밝혀야 한다."
+  },
+  "verdict": {
+   "label": "사실",
+   "line": "ACP 연동은 공식 기능으로 문서화됐으나 약관 개정은 커뮤니티 보도 수준이다. OAuth 토큰 금지 조항은 이번 검색 범위에 없었다.",
+   "at": "2026-12-15T09:06+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261222-anthropic-claude-research-safeguards",
   "title": "Anthropic, Claude 연구 안전장치 확대 발표",
   "domain": "ai",
@@ -2068,25 +2087,6 @@
    "at": "2026-12-15T09:06+09:00"
   },
   "plausibility": "low"
- },
- {
-  "id": "20261201-google-antigravity-tos-cross-tool",
-  "title": "Google Antigravity, 크로스툴 호출 허용 약관 개정 보도",
-  "domain": "ai",
-  "status": "paused",
-  "updated_at": "2026-12-21T09:02+09:00",
-  "next_check_at": "2026-12-22T09:00:00+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [],
-   "note": "약관 해석과 계정 제한 이슈가 있으나 상충 자료가 있어 공유 시 판단 근거를 함께 밝혀야 한다."
-  },
-  "verdict": {
-   "label": "사실",
-   "line": "ACP 연동은 공식 기능으로 문서화됐으나 약관 개정은 커뮤니티 보도 수준이다. OAuth 토큰 금지 조항은 이번 검색 범위에 없었다.",
-   "at": "2026-12-15T09:06+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261204-hinton-ai-superintelligence-chernobyl",

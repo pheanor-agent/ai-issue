@@ -296,27 +296,6 @@
    "background": false
   },
   {
-   "event_key": "7bf9ddd116ecc72b89d97149",
-   "sources": [
-    {
-     "title": "QWEN 4? New Gaming Model Lumine 2, Working, Chatting, etc.",
-     "url": "https://www.youtube.com/watch?v=1gVwSnxiBoI",
-     "kind": "community",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "유튜브 리뷰에서 게임별 키 바인딩 입력 방식을 소개하고 실사용 시연도 보여줬다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-03T09:00:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-03",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "a7cc4fc8a6595f3f0c61654d",
    "sources": [
     {
@@ -448,45 +427,11 @@
    "background": false
   },
   {
-   "event_key": "d97d2f9a2e302f410266a833",
-   "sources": [],
-   "text": "Superpowerdaily가 1만 시간 이상 데이터로 학습됐다고 보도해 8,788시간과 불일치가 확인됐다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-07T06:40:10+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-07",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "694f0b1c0128ff7105463c71",
    "sources": [],
    "text": "Superpowerdaily가 미학습 확장팩 팬텀 리버티 본편 스토리 클리어 보고를 이름과 미학습 상태를 명시해 전했다.",
    "occurred_at": "2026-12-07T06:40:10+09:00",
    "reported_at": "2026-12-07T06:40:10+09:00",
-   "recorded_at": null,
-   "occurred_on": "2026-12-07",
-   "reported_on": "2026-12-07",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "d847a12afbf19e81cd884e87",
-   "sources": [
-    {
-     "title": "Lumine 2 uses the screen to play video games with a mouse and ...",
-     "url": "https://www.ilpunto-ai.it/en/news/lumine-2-uses-the-screen-to-play-video-games-with-a-mouse-and-keyboard",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "IlPunto.AI가 Apache-2.0 별 1,120개 저장소를 전하며 성능 수치에 독립 검증이 없다고 지적했다.",
-   "occurred_at": "2026-12-07T16:17:00+09:00",
-   "reported_at": "2026-12-07T16:17:00+09:00",
    "recorded_at": null,
    "occurred_on": "2026-12-07",
    "reported_on": "2026-12-07",
@@ -506,27 +451,6 @@
     }
    ],
    "text": "넥덕이 인간 평균보다 빠른 23.7시간, 초당 5장 관찰 30회 입력, 워크래프트 31레벨, PvP 불가 한계를 보도했다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-09T12:27:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-09",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "d8de142d62f59c3af6b80ea7",
-   "sources": [
-    {
-     "title": "9B 소형 모델이 24시간 만에 '사이버펑크 2077' 클리어, 게임 대리 육...",
-     "url": "https://nexduck.com/news/lumine-2-ai-agent-cyberpunk-2077-clear-game-boosting",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "Lumine 2가 워크래프트에서 새 계정 21시간 만에 31레벨에 도달했다는 수치가 국내 보도로 전해졌다.",
    "occurred_at": null,
    "reported_at": "2026-12-09T12:27:00+09:00",
    "recorded_at": null,
