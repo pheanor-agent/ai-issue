@@ -26,7 +26,7 @@
    "stage": null,
    "core": false,
    "basis": "노아비주얼스가 월 1,000개, 12일까지 800개 PR을 보고했으나 두 수치 모두 독립 확인이 없다.",
-   "upgrade_condition": "원 발표 영상이나 공식 Cursor 글에서 수치가 확인되면."
+   "upgrade_condition": "원 발표 영상이나 공식 Cursor 글에 수치가 실리는 경우다."
   },
   {
    "text": "Lauren은 수면 중 에이전트가 PR 20개를 자동 병합했다고 말했다.",
@@ -34,7 +34,7 @@
    "stage": null,
    "core": false,
    "basis": "노아비주얼스가 약 20개 PR 야간 병합을 전했으나 품질 확인 발언은 원문에서 찾지 못했다.",
-   "upgrade_condition": "원 영상이나 공식 글에서 20개 병합과 품질 확인이 함께 나오면."
+   "upgrade_condition": "원 영상이나 공식 글에 20개 병합과 품질 확인이 함께 담기는 경우다."
   },
   {
    "text": "Lauren은 과거 Meta에서 근무한 적이 있다.",
@@ -50,7 +50,7 @@
    "stage": null,
    "core": false,
    "basis": "600개 이상의 PR 규모로 Dune 리팩터링을 수행했고, 세부 CI 규칙은 Cursor 블로그에 설명되어 있다.",
-   "upgrade_condition": "Cursor 블로그나 언론 2곳이 세부 CI 규칙을 확인하면."
+   "upgrade_condition": "Cursor 블로그나 언론 2곳에 세부 CI 규칙이 실리는 경우다."
   },
   {
    "text": "AI 코딩 생산성의 핵심은 강제 가드레일과 자동 검증에 있다는 의견이다.",

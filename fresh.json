@@ -42,19 +42,6 @@
   "linked_issue": null
  },
  {
-  "id": "cl-8b658c0c3060",
-  "title": "Every week Anthropic picks 200 of its own employees at random and sends AI agents through their team channels and shared docs to log everything they worked on.",
-  "first_captured_at": "2026-12-22T10:46+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135171943531692229"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
   "id": "cl-2f9f6974b782",
   "title": "Anthropic이 Opus 5.6의 이 부분을 손보지 못했다는 반응",
   "first_captured_at": "2026-12-22T09:16+09:00",
@@ -75,6 +62,19 @@
    {
     "name": "x_watch",
     "url": "https://x.com/yulmu_coffee/status/2135162874213646717"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-8b658c0c3060",
+  "title": "Every week Anthropic picks 200 of its own employees at random and sends AI agents through their team channels and shared docs to log everything they worked on.",
+  "first_captured_at": "2026-12-22T10:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135171943531692229"
    }
   ],
   "stage_hint": "소문",
@@ -105,6 +105,27 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
+ },
+ {
+  "id": "cl-f673bf9e3a10",
+  "title": "Claude Opus 5.6 + Higgsfield recreated New York’s original Penn Station, demolished 60 years ago.",
+  "first_captured_at": "2026-12-22T10:31+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/madmadhere/status/2135145770320048140"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/higgsfield_ai/status/2135134712155042273"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/adilinthewild/status/2135131690951712842"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-model-restrictions-safety"
  },
  {
   "id": "cl-46e510059501",
@@ -141,6 +162,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-fe2b50f704b0",
+  "title": "앤스로픽, 적격 요금제 이용량 2배 행사 1월 3일까지 진행",
+  "first_captured_at": "2026-12-22T08:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135122482495365293"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-claude-research-safeguards"
+ },
+ {
   "id": "cl-bcd0f49efb37",
   "title": "인스팅트, 아마존 상품 목록에 접근한 첫 AI 에이전트",
   "first_captured_at": "2026-12-21T23:16+09:00",
@@ -158,53 +192,6 @@
   "linked_issue": "20261222-instinct-amazon-listings-integration"
  },
  {
-  "id": "cl-f673bf9e3a10",
-  "title": "Claude Opus 5.6 + Higgsfield recreated New York’s original Penn Station, demolished 60 years ago.",
-  "first_captured_at": "2026-12-22T10:31+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/madmadhere/status/2135145770320048140"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/higgsfield_ai/status/2135134712155042273"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/adilinthewild/status/2135131690951712842"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-model-restrictions-safety"
- },
- {
-  "id": "cl-fe2b50f704b0",
-  "title": "앤스로픽, 적격 요금제 이용량 2배 행사 1월 3일까지 진행",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135122482495365293"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-claude-research-safeguards"
- },
- {
-  "id": "cl-11d85952e3c5",
-  "title": "수론·복잡도·양자 알고리즘·대수기하 발견 기회가 닫혔다고 밝혀",
-  "first_captured_at": "2026-12-22T07:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135112841594282331"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
   "id": "cl-8548e12d388d",
   "title": "딥시크 V4.1 플래시, 웹앱 침투·데이터 탈취 가능 보도",
   "first_captured_at": "2026-12-22T06:35+09:00",
@@ -219,53 +206,6 @@
    }
   ],
   "stage_hint": "보도",
-  "linked_issue": null
- },
- {
-  "id": "cl-cff37bd77066",
-  "title": "Anthropic, 다자 연애 에이전트 결혼도 발표하려 서둘러",
-  "first_captured_at": "2026-12-22T07:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/growing_daniel/status/2135115258490704050"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-17e2e36399fd",
-  "title": "스캔 → 패치 → 테스트 → 배포",
-  "first_captured_at": "2026-12-22T07:45+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/OpenAI/status/2135114767421653372"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-ab0b034405b2",
-  "title": "속도 제한 시범 운영",
-  "first_captured_at": "2026-12-22T09:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135163660675010668"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135170396869792148"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135172514217345173"
-   }
-  ],
-  "stage_hint": "소문",
   "linked_issue": null
  },
  {
@@ -293,6 +233,19 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
+  "id": "cl-11d85952e3c5",
+  "title": "수론·복잡도·양자 알고리즘·대수기하 발견 기회가 닫혔다고 밝혀",
+  "first_captured_at": "2026-12-22T07:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AndrewCurran_/status/2135112841594282331"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
  },
  {
   "id": "cl-1650bcc237d6",
@@ -361,6 +314,53 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261210-google-ai-ultra-third-party-coding"
+ },
+ {
+  "id": "cl-cff37bd77066",
+  "title": "Anthropic, 다자 연애 에이전트 결혼도 발표하려 서둘러",
+  "first_captured_at": "2026-12-22T07:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/growing_daniel/status/2135115258490704050"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-17e2e36399fd",
+  "title": "스캔 → 패치 → 테스트 → 배포",
+  "first_captured_at": "2026-12-22T07:45+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/OpenAI/status/2135114767421653372"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-ab0b034405b2",
+  "title": "속도 제한 시범 운영",
+  "first_captured_at": "2026-12-22T09:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135163660675010668"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135170396869792148"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AndrewCurran_/status/2135172514217345173"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
  },
  {
   "id": "cl-8443a9564210",

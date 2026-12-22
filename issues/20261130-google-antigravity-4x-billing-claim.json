@@ -204,27 +204,6 @@
    "background": false
   },
   {
-   "event_key": "0fcd4e4270ba82f5ef41e1f9",
-   "sources": [
-    {
-     "title": "Google Antigravity 降额度了？ - 开发调优 - LINUX DO",
-     "url": "https://linux.do/t/topic/3288951",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "일본 리전 Google AI Pro 사용자가 주간 쿼터가 120달러 상당에서 80달러 미만으로 줄었다고 보고.",
-   "occurred_at": null,
-   "reported_at": null,
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": null,
-   "recorded_on": null,
-   "grade": "D",
-   "background": false
-  },
-  {
    "event_key": "34f5014916ef9d38aa65a7a6",
    "sources": [
     {
@@ -375,7 +354,7 @@
      "published_at": null
     }
    ],
-   "text": "Dataconomy는 책임자 Varun Mohan이 12월 5일 이 소식을 직접 밝혔다고 전했다.",
+   "text": "Dataconomy는 12월 5일 이 소식을 다뤘다.",
    "occurred_at": "2026-12-05",
    "reported_at": null,
    "recorded_at": null,
