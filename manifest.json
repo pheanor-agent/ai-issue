@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T05:19:08Z",
- "rev": "c5b3d0c1f8d7",
+ "updated_at": "2026-12-22T05:19:18Z",
+ "rev": "6df79d91870b",
  "count": 253,
  "latest": [
   {
@@ -16,6 +16,20 @@
    },
    "status": "paused",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261213-blacklight-random-seed-paper-fraud",
+   "title": "Blacklight, 논문 약 500편 데이터 선별 결과 보도",
+   "summary": "Blacklight의 AI 검사로 약 500편의 논문 데이터가 난수 생성기 출력과 일치하는 것이 확인됐고 David Baker 팀의 Nature 논문이 포함됐으며, 실험실이 사과하고 재측정 데이터를 공개한 것은 사실이나 추가 2편 논문 의혹과 구체적 수치는 미확인이다.",
+   "updated_at": "2026-12-22T14:16+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "Blacklight의 AI 검사로 약 500편의 논문 데이터가 난수 생성기 출력과 일치하는 것이 확인됐고 David Baker 팀의 Nature 논문이 포함됐으며, 실험실이 사과하고 재측정 데이터를 공개한 것은 사실이나 추가 2편 논문 의혹과 구체적 수치는 미확인이다.",
+    "at": "2026-12-20T12:03+09:00"
+   },
+   "status": "monitoring",
+   "category": "science",
    "events_count": 0
   },
   {
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-instinct-amazon-listings-integration",
-   "title": "Instinct, Amazon 상품 목록 연동 승인",
-   "summary": "Amazon은 Instinct와의 제휴를 발표했고 9to5Mac과 The Next Web은 상품 추천과 직접 결제 절차를 보도했으나, 승인 연동 최초 여부는 추가 근거가 필요하다.",
-   "updated_at": "2026-12-22T12:17+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "Amazon은 Instinct와의 제휴를 발표했고 9to5Mac과 The Next Web은 상품 추천과 직접 결제 절차를 보도했으나, 승인 연동 최초 여부는 추가 근거가 필요하다.",
-    "at": "2026-12-22T06:09+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]

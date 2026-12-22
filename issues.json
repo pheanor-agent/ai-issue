@@ -41,6 +41,27 @@
   "plausibility": "low"
  },
  {
+  "id": "20261213-blacklight-random-seed-paper-fraud",
+  "title": "Blacklight, 논문 약 500편 데이터 선별 결과 보도",
+  "domain": "science",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T14:16+09:00",
+  "next_check_at": "2026-12-23T14:16+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "노벨화학상 수상자 연구실의 논문 검증에 영향"
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "Blacklight의 AI 검사로 약 500편의 논문 데이터가 난수 생성기 출력과 일치하는 것이 확인됐고 David Baker 팀의 Nature 논문이 포함됐으며, 실험실이 사과하고 재측정 데이터를 공개한 것은 사실이나 추가 2편 논문 의혹과 구체적 수치는 미확인이다.",
+   "at": "2026-12-20T12:03+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261213-checkpoint-forensics-blackwell-china",
   "title": "중국 AI 실험실 Blackwell GPU 사용 지문 적발 의혹",
   "domain": "security",
@@ -2328,27 +2349,6 @@
    "at": "2026-12-20T09:02+09:00"
   },
   "plausibility": "low"
- },
- {
-  "id": "20261213-blacklight-random-seed-paper-fraud",
-  "title": "Blacklight, 논문 약 500편 데이터 선별 결과 보도",
-  "domain": "science",
-  "status": "monitoring",
-  "updated_at": "2026-12-21T12:32+09:00",
-  "next_check_at": "2026-12-22T12:32+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "노벨화학상 수상자 연구실의 논문 검증에 영향"
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "Blacklight의 AI 검사로 약 500편의 논문 데이터가 난수 생성기 출력과 일치하는 것이 확인됐고 David Baker 팀의 Nature 논문이 포함됐으며, 실험실이 사과하고 재측정 데이터를 공개한 것은 사실이나 추가 2편 논문 의혹과 구체적 수치는 미확인이다.",
-   "at": "2026-12-20T12:03+09:00"
-  },
-  "plausibility": "high"
  },
  {
   "id": "20261215-mediatek-mtwifi-saenguine-router-poc",
