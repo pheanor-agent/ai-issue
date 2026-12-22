@@ -134,18 +134,32 @@
       return it.id && !existing.has(it.id);
     });
     if (!freshItems.length) return;
+    var statusKo = { monitoring: "확인 중", paused: "잠시 멈춤", closed: "종료" };
     freshItems.reverse().forEach(function (it) {
       var li = document.createElement("li");
+      var day = (it.updated_at || "").slice(0, 10);
+      var dayLabel = day ? (parseInt(day.slice(5, 7), 10) + "월 " + parseInt(day.slice(8, 10), 10) + "일") : "오늘";
+      var st = it.status || "monitoring";
+      var stLabel = statusKo[st] || st;
+      var title = it.title || it.id;
+      var summary = it.summary || "";
       li.className = "ia-row";
       li.setAttribute("data-id", it.id);
+      li.setAttribute("data-date", day);
+      li.setAttribute("data-first-seen", day);
+      li.setAttribute("data-topic", it.category || "etc");
+      li.setAttribute("data-status", st);
+      li.setAttribute("data-terms", [title, summary, it.id, stLabel].join(" "));
       li.setAttribute("data-live", "1");
       li.innerHTML =
-        '<a class="ia-link" href="issues/' + encodeURIComponent(it.id) + '.html">' +
-        '<span class="ia-title">' + esc(it.title || it.id) + '</span>' +
-        '<span class="ia-meta">방금 반영 · ' + esc(shortDate(it.updated_at)) + '</span>' +
-        '</a>';
+        '<div class="ia-meta"><span>등록·갱신 <time datetime="' + esc(day) + '">' + esc(dayLabel) + '</time></span>' +
+        '<span>' + esc(stLabel) + '</span><span class="ia-stage">방금 반영</span></div>' +
+        '<h2><a href="issues/' + encodeURIComponent(it.id) + '.html">' + esc(title) + '</a></h2>' +
+        (summary ? '<p>' + esc(summary) + '</p>' : '');
       list.insertBefore(li, list.firstChild);
     });
+    var cnt = document.getElementById("ia-count");
+    if (cnt) cnt.textContent = "전체 " + list.querySelectorAll(".ia-row").length + "건";
   }
 
   function init() {
