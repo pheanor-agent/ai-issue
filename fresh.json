@@ -279,6 +279,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-d645d5a60828",
+  "title": "ChatGPT Claude Gemini Grok Muse Dots 사용자가 있다. 개새갸",
+  "first_captured_at": "2026-12-22T20:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/fednmad/status/2135314768437354582"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-36f7f6356f17",
   "title": "앤트로픽, 새 모델에 14일간 안전 작업만 허용하는 속도 제한 시험",
   "first_captured_at": "2026-12-22T20:16+09:00",
@@ -398,19 +411,6 @@
    {
     "name": "x_watch",
     "url": "https://x.com/BSPK_/status/2135292498692186258"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-d645d5a60828",
-  "title": "ChatGPT Claude Gemini Grok Muse Dots 사용자가 있다. 개새갸",
-  "first_captured_at": "2026-12-22T20:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/fednmad/status/2135314768437354582"
    }
   ],
   "stage_hint": "소문",

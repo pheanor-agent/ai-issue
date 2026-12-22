@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T11:47:17Z",
- "rev": "36b0eaa0f33e",
+ "updated_at": "2026-12-22T12:02:31Z",
+ "rev": "3a1be4ed0eb7",
  "count": 258,
  "latest": [
+  {
+   "id": "20261222-openai-bsd-proof-report",
+   "title": "OpenAI의 BSD 추측 증명 발표 보도",
+   "summary": "조선비즈는 랭크 증명 원고 공개를 보도했으며, 원고의 상세 검토는 남아 있다.",
+   "updated_at": "2026-12-22T21:01+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "조선비즈는 랭크 증명 원고 공개를 보도했으며, 원고의 상세 검토는 남아 있다.",
+    "at": "2026-12-22T17:35+09:00"
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261222-brin-google-ai-intervention",
    "title": "브린의 구글 AI 조직 개입과 내부 갈등 보도",
@@ -58,20 +72,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-openai-bsd-proof-report",
-   "title": "OpenAI의 BSD 추측 증명 발표 보도",
-   "summary": "조선비즈는 랭크 증명 원고 공개를 보도했으며, 원고의 상세 검토는 남아 있다.",
-   "updated_at": "2026-12-22T19:47+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "조선비즈는 랭크 증명 원고 공개를 보도했으며, 원고의 상세 검토는 남아 있다.",
-    "at": "2026-12-22T17:35+09:00"
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   },
   {

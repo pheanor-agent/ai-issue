@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261222-openai-bsd-proof-report",
+  "title": "OpenAI의 BSD 추측 증명 발표 보도",
+  "domain": "science",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T21:01+09:00",
+  "next_check_at": "2026-12-23T00:01+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "global"
+   ],
+   "note": "조선비즈에 따르면 오픈AI가 공개한 원고는 유리수체 위 모든 타원곡선의 랭크를 다룬다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "조선비즈는 랭크 증명 원고 공개를 보도했으며, 원고의 상세 검토는 남아 있다.",
+   "at": "2026-12-22T17:35+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261222-brin-google-ai-intervention",
   "title": "브린의 구글 AI 조직 개입과 내부 갈등 보도",
   "domain": "ai",
@@ -101,27 +122,6 @@
    "at": "2026-12-22T16:54+09:00"
   },
   "plausibility": "high"
- },
- {
-  "id": "20261222-openai-bsd-proof-report",
-  "title": "OpenAI의 BSD 추측 증명 발표 보도",
-  "domain": "science",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T19:47+09:00",
-  "next_check_at": "2026-12-22T20:47+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "global"
-   ],
-   "note": "조선비즈에 따르면 오픈AI가 공개한 원고는 유리수체 위 모든 타원곡선의 랭크를 다룬다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "조선비즈는 랭크 증명 원고 공개를 보도했으며, 원고의 상세 검토는 남아 있다.",
-   "at": "2026-12-22T17:35+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261207-bitcoin-quantum-transition-pqc",
