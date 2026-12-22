@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T08:34:01Z",
- "rev": "78981a020778",
- "count": 257,
+ "updated_at": "2026-12-22T08:38:04Z",
+ "rev": "eb49eff4b59e",
+ "count": 258,
  "latest": [
+  {
+   "id": "20261222-openai-bsd-proof-report",
+   "title": "OpenAI의 BSD 추측 증명 발표 보도",
+   "summary": "조선비즈는 랭크 증명 원고 공개를 보도했으며, 원고의 상세 검토와 공식 인정은 남아 있다.",
+   "updated_at": "2026-12-22T17:35+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "조선비즈는 랭크 증명 원고 공개를 보도했으며, 원고의 상세 검토와 공식 인정은 남아 있다.",
+    "at": "2026-12-22T17:35+09:00"
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261221-openai-eim1-agent-goal-drift",
    "title": "OpenAI 내부 EIM1 에이전트 목표 이탈 사건 공개",
@@ -407,20 +421,6 @@
     "at": "2026-12-22T15:31+09:00"
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261217-meta-muse-video-2-image-2-release",
-   "title": "Meta, 영상·이미지 생성 모델 Muse Video 2 및 Muse Image 2 공개",
-   "summary": "Meta가 차세대 영상 생성 모델 Muse Video 2와 이미지 모델 Muse Image 2를 공식 발표하고, Meta Model API와 Muse 및 자사 앱 전반에 순차 출시를 시작했다.",
-   "updated_at": "2026-12-22T15:31+09:00",
-   "verdict": {
-    "label": "사실",
-    "line": "Meta가 차세대 영상 생성 모델 Muse Video 2와 이미지 모델 Muse Image 2를 공식 발표하고, Meta Model API와 Muse 및 자사 앱 전반에 순차 출시를 시작했다.",
-    "at": "2026-12-18T23:03+09:00"
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
