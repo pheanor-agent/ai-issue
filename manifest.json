@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T07:03:06Z",
- "rev": "164f4d1d39b3",
+ "updated_at": "2026-12-22T07:03:15Z",
+ "rev": "6d7097c29fe0",
  "count": 256,
  "latest": [
   {
@@ -36,7 +36,7 @@
    "id": "20261222-openai-anthropic-eth-refutation-report",
    "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
    "summary": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
-   "updated_at": "2026-12-22T15:57+09:00",
+   "updated_at": "2026-12-22T16:02+09:00",
    "verdict": {
     "label": "미확인",
     "line": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
