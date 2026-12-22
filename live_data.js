@@ -76,7 +76,7 @@
       var meta = [shortDate(it.updated_at), "방금 반영"].filter(Boolean).join(" · ");
       var summary = it.summary ? esc(it.summary) : "방금 수집·등록된 최신 이슈입니다.";
       li.innerHTML =
-        '<h3><a href="issue.html?id=' + encodeURIComponent(it.id) + '">' + esc(it.title || it.id) + '</a></h3>' +
+        '<h3><a href="issues/' + encodeURIComponent(it.id) + '.html">' + esc(it.title || it.id) + '</a></h3>' +
         '<ol class="news-changes"><li class="news-change">' +
         '<p>' + summary + '</p>' +
         '<p class="news-meta" style="font-size:0.85em;opacity:0.75;">' + esc(meta) + '</p>' +
@@ -105,7 +105,7 @@
       li.setAttribute("data-id", it.id);
       li.setAttribute("data-live", "1");
       li.innerHTML =
-        '<a class="ia-link" href="issue.html?id=' + encodeURIComponent(it.id) + '">' +
+        '<a class="ia-link" href="issues/' + encodeURIComponent(it.id) + '.html">' +
         '<span class="ia-title">' + esc(it.title || it.id) + '</span>' +
         '<span class="ia-meta">방금 반영 · ' + esc(shortDate(it.updated_at)) + '</span>' +
         '</a>';
