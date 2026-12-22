@@ -167,19 +167,6 @@
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
  },
  {
-  "id": "cl-f25e70072f49",
-  "title": "단국대 기말고사, 챗GPT 계정에 시험지 올렸다 적발",
-  "first_captured_at": "2026-12-22T18:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/koreabuldak/status/2135282003801260347"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
   "id": "cl-f673bf9e3a10",
   "title": "Claude Opus 5.6 + Higgsfield recreated New York’s original Penn Station, demolished 60 years ago.",
   "first_captured_at": "2026-12-22T10:31+09:00",
@@ -211,6 +198,19 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
+  "id": "cl-f25e70072f49",
+  "title": "단국대 기말고사, 챗GPT 계정에 시험지 올렸다 적발",
+  "first_captured_at": "2026-12-22T18:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/koreabuldak/status/2135282003801260347"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
  },
  {
   "id": "cl-3bebf7c38d74",
@@ -321,6 +321,27 @@
   ],
   "stage_hint": "보도",
   "linked_issue": null
+ },
+ {
+  "id": "cl-a4110d457867",
+  "title": "Gemini로 9개 시뮬레이션 도구 가속",
+  "first_captured_at": "2026-12-21T23:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/GoogleDeepMind/status/2135015329130844295"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/GoogleDeepMind/status/2135015344989261907"
+   },
+   {
+    "name": "pickle_mail",
+    "url": "https://x.com/xx64644443/status/2135073342881464485"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261210-google-ai-ultra-third-party-coding"
  },
  {
   "id": "cl-fe2b50f704b0",
@@ -527,27 +548,6 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
- },
- {
-  "id": "cl-a4110d457867",
-  "title": "Gemini로 9개 시뮬레이션 도구 가속",
-  "first_captured_at": "2026-12-21T23:46+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/GoogleDeepMind/status/2135015329130844295"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/GoogleDeepMind/status/2135015344989261907"
-   },
-   {
-    "name": "pickle_mail",
-    "url": "https://x.com/xx64644443/status/2135073342881464485"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261210-google-ai-ultra-third-party-coding"
  },
  {
   "id": "cl-bc9f64fac6ab",

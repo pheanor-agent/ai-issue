@@ -19,6 +19,28 @@
   "plausibility": null
  },
  {
+  "id": "20261216-nvidia-one-millisecond-china-export",
+  "title": "엔비디아 AI 칩 대중 반출 차단용 1밀리초 검증 방식 소문",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T18:31+09:00",
+  "next_check_at": "2026-12-23T00:31+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry",
+    "kr"
+   ],
+   "note": "엔비디아와 대중 수출통제 전반에 영향. 한국은 AI 칩 공급망·데이터센터 산업이 간접 영향권이다."
+  },
+  "verdict": {
+   "label": "사실",
+   "line": "미 의회는 엔비디아 AI 칩의 중국 유출을 막기 위한 법안을 검토 중이다.",
+   "at": "2026-12-22T15:31+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261222-anthropic-rattle-antt-release",
   "title": "Anthropic 연구진, Rattle과 AnTT 공개",
   "domain": "ai",
@@ -713,28 +735,6 @@
    "at": "2026-12-18T21:03+09:00"
   },
   "plausibility": "high"
- },
- {
-  "id": "20261216-nvidia-one-millisecond-china-export",
-  "title": "엔비디아 AI 칩 대중 반출 차단용 1밀리초 검증 방식 소문",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T15:31+09:00",
-  "next_check_at": "2026-12-22T18:31+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry",
-    "kr"
-   ],
-   "note": "엔비디아와 대중 수출통제 전반에 영향. 한국은 AI 칩 공급망·데이터센터 산업이 간접 영향권이다."
-  },
-  "verdict": {
-   "label": "사실",
-   "line": "미 의회는 엔비디아 AI 칩의 중국 유출을 막기 위한 법안을 검토 중이다.",
-   "at": "2026-12-22T15:31+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261217-meta-muse-video-2-image-2-release",
