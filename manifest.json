@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T08:03:23Z",
- "rev": "97aef7b91c46",
+ "updated_at": "2026-12-22T08:03:58Z",
+ "rev": "ad49cf997e49",
  "count": 256,
  "latest": [
   {
@@ -44,6 +44,20 @@
    },
    "status": "paused",
    "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-neel-nanda-google-departure-ai-safety",
+   "title": "Neel Nanda, Google 퇴사와 AI 안전 경고",
+   "summary": "난다는 가디언에 사임을 밝혔고, 제미나이 4 아르곤의 컴파일러 사례는 미확인이다.",
+   "updated_at": "2026-12-22T17:02+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "난다는 가디언에 사임을 밝혔고, 제미나이 4 아르곤의 컴파일러 사례는 미확인이다.",
+    "at": "2026-12-22T05:01+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
    "events_count": 0
   },
   {
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-openai-skydive-security-privacy",
-   "title": "OpenAI Skydive 보안·개인정보 우려 보도",
-   "summary": "디지털포커스는 화면 전송을 보도했고, 실제 송금과 자기 복제 웜은 확인되지 않았다.",
-   "updated_at": "2026-12-22T14:46+09:00",
-   "verdict": {
-    "label": "부풀려짐",
-    "line": "디지털포커스는 화면 전송을 보도했고, 실제 송금과 자기 복제 웜은 확인되지 않았다.",
-    "at": "2026-12-22T05:33+09:00"
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]

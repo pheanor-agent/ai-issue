@@ -82,6 +82,27 @@
   "plausibility": "mid"
  },
  {
+  "id": "20261222-neel-nanda-google-departure-ai-safety",
+  "title": "Neel Nanda, Google 퇴사와 AI 안전 경고",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T17:02+09:00",
+  "next_check_at": "2026-12-23T05:02+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "AI타임스는 난다가 구글의 모델 해석 연구에서 METR의 AI 위험 평가로 옮길 계획이라고 전했다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "난다는 가디언에 사임을 밝혔고, 제미나이 4 아르곤의 컴파일러 사례는 미확인이다.",
+   "at": "2026-12-22T05:01+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261222-moonshot-kimi-k3-2-flash-launch",
   "title": "Moonshot AI, Kimi K3.2 Flash 공개",
   "domain": "ai",
@@ -1425,27 +1446,6 @@
    "at": "2026-12-22T07:46+09:00"
   },
   "plausibility": "mid"
- },
- {
-  "id": "20261222-neel-nanda-google-departure-ai-safety",
-  "title": "Neel Nanda, Google 퇴사와 AI 안전 경고",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T11:01+09:00",
-  "next_check_at": "2026-12-22T17:01+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "industry"
-   ],
-   "note": "AI타임스는 난다가 구글의 모델 해석 연구에서 METR의 AI 위험 평가로 옮길 계획이라고 전했다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "난다는 가디언에 사임을 밝혔고, 제미나이 4 아르곤의 컴파일러 사례는 미확인이다.",
-   "at": "2026-12-22T05:01+09:00"
-  },
-  "plausibility": "high"
  },
  {
   "id": "20261221-rattle-deletion-pr",
