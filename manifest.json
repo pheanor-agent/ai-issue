@@ -1,14 +1,28 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T00:18:20Z",
- "rev": "bf2f59e5220d",
+ "updated_at": "2026-12-22T00:32:26Z",
+ "rev": "99cb2caea0ca",
  "count": 248,
  "latest": [
+  {
+   "id": "20261222-anthropic-constitution-v2-agent",
+   "title": "Anthropic 헌법 v2의 다른 AI 에이전트 불법 작업 신고 지침",
+   "summary": "",
+   "updated_at": "2026-12-22T09:31+09:00",
+   "verdict": {
+    "label": "부풀려짐",
+    "line": "앤트로픽은 자율 협업 중 불법 행위의 거부·보고 지침을 발표했으며, 브리핑 제목의 ‘자사 내부 고발 억제’는 보도된 승인 없는 독자 고발 제한보다 넓은 해석이다.",
+    "at": "2026-12-22T06:31+09:00"
+   },
+   "status": "monitoring",
+   "category": "",
+   "events_count": 0
+  },
   {
    "id": "20261222-anthropic-model-restrictions-safety",
    "title": "앤트로픽 모델 제한·안전 논란과 나스닥100 편입 전망",
    "summary": "",
-   "updated_at": "2026-12-22T09:16+09:00",
+   "updated_at": "2026-12-22T09:31+09:00",
    "verdict": {
     "label": "핵심은 사실",
     "line": "앤트로픽은 위험한 AI 확산을 막겠다며 차기 오퍼스의 외부 사전학습 지원을 제한하고, 내부 모델과 일반 코딩은 대상에서 뺐다.",
@@ -64,7 +78,7 @@
    "id": "20261222-xai-grok-model-roadmap",
    "title": "xAI Grok 신모델 출시 및 훈련 일정 공개",
    "summary": "",
-   "updated_at": "2026-12-22T09:01+09:00",
+   "updated_at": "2026-12-22T09:16+09:00",
    "verdict": {
     "label": "핵심은 사실",
     "line": "머스크는 Grok Bot 한도의 운영 원칙으로 비용 충당 또는 학습 동의를 제시했고, 동의에 따른 한도 증가량은 밝히지 않았다.",
@@ -237,20 +251,6 @@
     "label": "부풀려짐",
     "line": "미스트랄은 두 모델을 공개했으며, 폐쇄형까지 포함한 가격 대비 성능 우위는 미확인이다.",
     "at": "2026-12-22T03:47+09:00"
-   },
-   "status": "monitoring",
-   "category": "",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-constitution-v2-agent",
-   "title": "Anthropic 헌법 v2의 다른 AI 에이전트 불법 작업 신고 지침",
-   "summary": "",
-   "updated_at": "2026-12-22T06:31+09:00",
-   "verdict": {
-    "label": "부풀려짐",
-    "line": "앤트로픽은 자율 협업 중 불법 행위의 거부·보고 지침을 발표했으며, 브리핑 제목의 ‘자사 내부 고발 억제’는 보도된 승인 없는 독자 고발 제한보다 넓은 해석이다.",
-    "at": "2026-12-22T06:31+09:00"
    },
    "status": "monitoring",
    "category": "",
