@@ -4,8 +4,8 @@
  "domain": "security",
  "status": "monitoring",
  "first_seen_at": "2026-12-22T12:51+09:00",
- "updated_at": "2026-12-22T14:01+09:00",
- "last_new_info_at": "2026-12-22T12:51+09:00",
+ "updated_at": "2026-12-22T14:16+09:00",
+ "last_new_info_at": "2026-12-22T14:16+09:00",
  "next_check_at": "2026-12-22T17:01+09:00",
  "conclusion": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
  "cautions": [
@@ -25,7 +25,7 @@
   {
    "text": "JFrog는 skills.sh에 악성 스킬이 4,980개 넘게 올라왔다고 공개했다.",
    "grade": "B",
-   "stage": "보도",
+   "stage": "공식",
    "core": true,
    "basis": "크립토브리핑은 JFrog의 조사 결과를 전했고, 사이버시큐리티뉴스는 의심 스킬의 인기 순위 노출을 보도했다.",
    "upgrade_condition": "JFrog가 집계 기준과 조사 결과 원문을 공개하면"
@@ -57,6 +57,27 @@
  ],
  "reactions": [],
  "timeline": [
+  {
+   "event_key": "e8b2bd40f0fe72a399eb690e",
+   "sources": [
+    {
+     "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer - JFrog Security Research",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "kind": "official",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "JFrog는 skills.sh에서 정보 탈취 스킬 8천 개 넘게 발견했고 발표 당시에도 배포가 이어졌다고 밝혔다.",
+   "occurred_at": null,
+   "reported_at": null,
+   "recorded_at": "2026-12-22T14:16:00+09:00",
+   "occurred_on": null,
+   "reported_on": null,
+   "recorded_on": "2026-12-22",
+   "grade": "C",
+   "background": false
+  },
   {
    "event_key": "501320701115502d859cb321",
    "sources": [
@@ -149,61 +170,57 @@
    "kind": "press",
    "tier": "secondary",
    "published_at": "2026-10-23T02:04+09:00"
+  },
+  {
+   "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer - JFrog Security Research",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "kind": "official",
+   "tier": "secondary",
+   "published_at": null
   }
  ],
  "news_summary": {
   "editorial": false,
-  "headline": "skills.sh 인기 순위에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개",
-  "text": "12월 21일 크립토브리핑과 사이버시큐리티뉴스는 AI 코딩 도구의 확장 기능을 찾는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다. 사이버시큐리티뉴스는 이용자가 설치할 스킬을 고르는 인기 순위에 의심 항목이 노출됐다고 전했다. 크립토브리핑은 해당 스킬이 배포하는 악성코드가 암호화폐 지갑을 겨냥한다고 전했다.",
+  "headline": "JFrog, skills.sh에서 윈도우 정보 탈취 스킬 8천 개 넘게 발견",
+  "text": "JFrog 보안 연구팀은 2026년 12월 21일 개발자가 코딩 에이전트용 스킬을 찾는 skills.sh에 윈도우 정보 탈취기를 설치하는 스킬이 8천 개 넘게 올라왔다고 발표했다. 앞서 크립토브리핑과 사이버시큐리티뉴스는 같은 사건에서 약 5천 개의 의심 스킬이 올라왔다고 보도했다. JFrog에 따르면 공격자는 스킬을 인기 항목으로 보이게 해 인기 목록 상단에 노출했고, 발표 당시에도 새 GitHub 저장소를 통해 배포를 이어갔다.",
   "sources": [
    {
-    "title": "JFrog says nearly 5,000 fake AI agent skills on skills.sh are pushing Windows malware",
-    "url": "https://cryptobriefing.com/jfrog-fake-ai-skills-skills-sh-malware/",
-    "kind": "press",
+    "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer - JFrog Security Research",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "kind": "official",
     "tier": "secondary",
-    "published_at": "2026-12-21T14:20+09:00"
-   },
-   {
-    "title": "Hackers Flood skills.sh With 4,000+ Malicious AI Skills to Spread Windows Infostealer",
-    "url": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/",
-    "kind": "press",
-    "tier": "secondary",
-    "published_at": "2026-12-21T15:54+09:00"
+    "published_at": null
    }
   ]
  },
  "verdict": {
   "label": "핵심은 사실",
-  "line": "크립토브리핑과 사이버시큐리티뉴스는 약 5천 개를 보도했고, 정확한 수는 미확인이다.",
-  "at": "2026-12-22T12:51+09:00"
+  "line": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
+  "at": "2026-12-22T14:16+09:00"
  },
  "say": {
-  "ok": [
-   "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
-   "블리핑컴퓨터가 전한 Quest Diagnostics의 약 245만 명 우편 통지는 10월에 발견된 별개 사고의 후속이다."
-  ],
+  "ok": [],
   "not_yet": [
-   "악성 스킬이 정확히 4,980개를 넘었는지, 설치 수 1억 건 이상이 부풀려졌는지, 실제로 몇 명이 감염됐는지는 확인되지 않았다.",
-   "Vite 공격에서 AI 계정이 클라우드 키보다 먼저 탈취됐는지와 Coinbase·Booking.com이 같은 인증업체 침해로 피해를 봤는지는 확인되지 않았다."
+   "실제 설치·실행 규모와 운영사의 삭제·이용자 통지 범위는 확인되지 않았다."
   ]
  },
  "outlook": {
   "plausibility": "mid",
-  "rationale": "의심 스킬이 인기 순위에 노출됐다는 보도는 개발자가 평소 설치 경로에서 해당 항목을 접할 수 있었음을 보여준다. 실제 설치 규모와 운영사의 목록 조치에 따라 이용자 통지나 조직별 설치 점검이 필요해질 수 있다.",
+  "rationale": "JFrog는 기존 언론 보도보다 큰 규모의 스킬을 집계했고, 발표 당시 새 GitHub 저장소에서 배포된 스킬도 인기 목록에 올랐다고 밝혔다. 이용자 피해 범위는 설치와 실행 기록을 바탕으로 판단해야 한다.",
   "scenarios": [],
   "watch_points": [
-   "JFrog 조사 보고서에 나오는 의심 스킬 집계 기준과 실제 설치 건수",
-   "skills.sh 운영사의 문제 항목 삭제 기록과 인기 순위 집계 방식 변경",
-   "skills.sh 운영사의 설치 이용자 통지 여부와 통지 대상 범위"
+   "JFrog의 스킬 집계 기준과 추가 배포 조사",
+   "skills.sh 운영사의 삭제 목록과 설치·실행 집계",
+   "skills.sh 운영사의 이용자 통지 대상과 범위"
   ],
   "next_check": [
    {
     "date": null,
-    "what": "JFrog 조사 보고서가 공개되면 의심 항목 수와 실제 설치 건수를 대조한다."
+    "what": "JFrog가 후속 조사 결과를 공개하면 추가 배포 규모와 설치·실행 기록을 확인한다."
    },
    {
     "date": null,
-    "what": "skills.sh 운영사가 사고 공지나 삭제 목록을 게시할 때 조치 범위와 이용자 통지 대상을 확인한다."
+    "what": "skills.sh 운영사가 사고 공지나 삭제 기록을 게시하면 조치 범위와 통지 대상을 확인한다."
    }
   ]
  },

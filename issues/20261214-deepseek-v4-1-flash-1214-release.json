@@ -84,7 +84,7 @@
    "grade": "B",
    "stage": "공식",
    "core": false,
-   "basis": "The Decoder는 DeepSeek 모델과 폐쇄 모델의 성능 비교를 인용 보도했다.",
+   "basis": "The Decoder는 DeepSeek 모델과 폐쇄 모델의 성능 비교를 다뤘다.",
    "upgrade_condition": "공식 문서 원문 확인 시 A."
   }
  ],
@@ -192,7 +192,7 @@
      "published_at": "2026-12-14"
     }
    ],
-   "text": "DeepSeek 공식 계정이 V4.1-Flash-1214의 웹·앱·API 출시와 병렬 도구 호출 강화를 발표했다.",
+   "text": "DeepSeek 공식 계정이 V4.1-Flash-1214의 웹·앱·API 출시를 발표했다.",
    "occurred_at": null,
    "reported_at": "2026-12-14",
    "recorded_at": null,
@@ -571,7 +571,7 @@
      "published_at": "2026-12-15T10:44+09:00"
     }
    ],
-   "text": "GIGAZINE이 MIT 라이선스 무료 공개를 확인했다.",
+   "text": "GIGAZINE이 MIT 라이선스 무료 공개를 다뤘다.",
    "occurred_at": null,
    "reported_at": "2026-12-15T10:44:00+09:00",
    "recorded_at": null,
@@ -599,7 +599,7 @@
      "published_at": "2026-12-15T08:00+09:00"
     }
    ],
-   "text": "Tech Times는 Computer Use 탑재를 별도 기사로 다뤘다.",
+   "text": "Tech Times는 Computer Use 탑재를 다뤘다.",
    "occurred_at": null,
    "reported_at": "2026-12-15T16:00:00+09:00",
    "recorded_at": null,
