@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T03:32:20Z",
- "rev": "9058f465eab3",
+ "updated_at": "2026-12-22T03:32:38Z",
+ "rev": "b712d07860d8",
  "count": 250,
  "latest": [
+  {
+   "id": "20261206-cxmt-hbm3e-mass-production-yield",
+   "title": "CXMT, HBM3e 양산 시작과 40% 수율 보도",
+   "summary": "",
+   "updated_at": "2026-12-22T12:32+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "모건스탠리 보고서 인용 보도가 CXMT의 11월 HBM3e 양산과 수율 약 40%, 2027년 2분기 50~70% 전망을 전했다. 회사 공식 확인은 없다.",
+    "at": null
+   },
+   "status": "paused",
+   "category": "",
+   "events_count": 0
+  },
   {
    "id": "20261204-flux-3-1-image-release",
    "title": "FLUX 3.1 Image 공개, 3초 생성·편집과 가중치 라이선스 발표",
@@ -407,20 +421,6 @@
     "at": "2026-12-22T06:18+09:00"
    },
    "status": "monitoring",
-   "category": "",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-local-ai-hardware-question-flagged",
-   "title": "로컬 AI 하드웨어 질문을 위험 표시했다는 게시",
-   "summary": "",
-   "updated_at": "2026-12-22T07:17+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "위험 표시는 X 이용자 제보에 머물며 실제 응답 모델과 적용 정책은 확인되지 않았다.",
-    "at": "2026-12-22T06:46+09:00"
-   },
-   "status": "closed",
    "category": "",
    "events_count": 0
   }
