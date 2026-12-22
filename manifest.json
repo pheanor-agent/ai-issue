@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T00:47:59Z",
- "rev": "ba63a65f1d40",
+ "updated_at": "2026-12-22T00:48:14Z",
+ "rev": "bf7fa6a76c06",
  "count": 249,
  "latest": [
   {
@@ -15,6 +15,20 @@
     "at": "2026-12-22T08:01+09:00"
    },
    "status": "paused",
+   "category": "",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-sergey-brin-remaking-google",
+   "title": "파이낸셜타임스, 세르게이 브린의 구글 재편 보도",
+   "summary": "",
+   "updated_at": "2026-12-22T09:47+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "더 타임스 오브 인디아는 피차이 개입 요청을 보도했으며, 규정 개정일과 적용 범위는 미확인이다.",
+    "at": "2026-12-22T06:16+09:00"
+   },
+   "status": "monitoring",
    "category": "",
    "events_count": 0
   },
@@ -41,20 +55,6 @@
     "label": "부풀려짐",
     "line": "앤트로픽은 자율 협업 중 불법 행위의 거부·보고 지침을 발표했으며, 브리핑 제목의 ‘자사 내부 고발 억제’는 보도된 승인 없는 독자 고발 제한보다 넓은 해석이다.",
     "at": "2026-12-22T06:31+09:00"
-   },
-   "status": "monitoring",
-   "category": "",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-sergey-brin-remaking-google",
-   "title": "파이낸셜타임스, 세르게이 브린의 구글 재편 보도",
-   "summary": "",
-   "updated_at": "2026-12-22T09:31+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "더 타임스 오브 인디아는 피차이 개입 요청을 보도했으며, 규정 개정일과 적용 범위는 미확인이다.",
-    "at": "2026-12-22T06:16+09:00"
    },
    "status": "monitoring",
    "category": "",
