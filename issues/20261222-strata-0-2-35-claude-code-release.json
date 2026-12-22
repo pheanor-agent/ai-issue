@@ -4,9 +4,9 @@
  "domain": "ai",
  "status": "monitoring",
  "first_seen_at": "2026-12-22T06:11+09:00",
- "updated_at": "2026-12-22T12:17+09:00",
+ "updated_at": "2026-12-22T18:17+09:00",
  "last_new_info_at": "2026-12-22T06:11+09:00",
- "next_check_at": "2026-12-22T18:17+09:00",
+ "next_check_at": "2026-12-23T06:17+09:00",
  "conclusion": "Strata 작성자는 Claude Code로 관리한 릴리스에서 처음으로 항목 누락을 겪었다고 알리고 다음 업데이트를 기다려 달라고 요청했으며, 해당 버전이 0.2.35인지와 Claude Code가 무엇을 어떤 경위로 제거했는지는 확인되지 않았다.",
  "cautions": [
   "원문은 Claude Code로 관리한 릴리스에서 누락이 있었다는 문제 제기를 담고 있다. Strata 0.2.35라는 버전은 원문 발췌에서 확인되지 않는다.",
