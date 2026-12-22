@@ -19,6 +19,28 @@
   "plausibility": null
  },
  {
+  "id": "20261211-amodei-time-2026-person-of-year",
+  "title": "다리오 아모데이, 타임 2026 올해의 인물 선정과 내부 정렬 우려 보도",
+  "domain": "ai",
+  "status": "paused",
+  "updated_at": "2026-12-22T14:01+09:00",
+  "next_check_at": "2027-01-05T09:00+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry",
+    "global"
+   ],
+   "note": "Anthropic CEO 선정이 언론의 주목을 받았다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "타임지 2026년 올해의 인물 선정은 로이터·가디언 등이 확인한 사실이다. 프로필 세부 주장은 익명 소식통 기반 타임지 보도라 추가 확인이 남았다.",
+   "at": "2026-12-16T10:46+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
   "domain": "ai",
@@ -2365,28 +2387,6 @@
   "plausibility": "mid"
  },
  {
-  "id": "20261211-amodei-time-2026-person-of-year",
-  "title": "다리오 아모데이, 타임 2026 올해의 인물 선정과 내부 정렬 우려 보도",
-  "domain": "ai",
-  "status": "paused",
-  "updated_at": "2026-12-21T09:02+09:00",
-  "next_check_at": "2026-12-22T09:00:00+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry",
-    "global"
-   ],
-   "note": "Anthropic CEO 선정이 AI 안전·규제 논의와 함께 언론의 주목을 받았다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "타임지 2026년 올해의 인물 선정은 로이터·가디언 등이 확인한 사실이다. 프로필 세부 주장은 익명 소식통 기반 타임지 보도라 추가 확인이 남았다.",
-   "at": "2026-12-16T10:46+09:00"
-  },
-  "plausibility": "mid"
- },
- {
   "id": "20261211-anthropic-risk-report-update-alignment",
   "title": "Anthropic 보고서, 정렬 불일치 위험 '낮음' 재평가",
   "domain": "ai",
@@ -4649,7 +4649,7 @@
    "scope": [
     "self"
    ],
-   "note": "r/ClaudeAI의 개인 시연 게시물로 확인된 사실이 없어 외부 파급은 없는 것으로 본다."
+   "note": "r/ClaudeAI의 개인 시연 게시물로, 게시물에 공개 근거가 없다."
   },
   "verdict": {
    "label": "미확인",

@@ -34,7 +34,7 @@
    "grade": "B",
    "stage": null,
    "core": false,
-   "basis": "arXiv 논문과 RedHat, DataCamp, Martin Fowler 등 독립 출처가 코드와 하네스 결합 관점을 다룬다.",
+   "basis": "arXiv 논문과 RedHat, DataCamp, Martin Fowler 자료는 코드와 하네스의 결합 관점을 다룬다.",
    "upgrade_condition": "글쓴이 주장과 동일한 표현(언어 선택 곧 하네스)을 주요 기관이 공식 문서로 채택하면 A 상향 가능"
   },
   {

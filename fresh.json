@@ -111,36 +111,6 @@
   "linked_issue": null
  },
  {
-  "id": "cl-46e510059501",
-  "title": "비용·성능 파레토 프론티어를 Claude가 전부 차지한 대참사",
-  "first_captured_at": "2026-12-22T10:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/yulmu_coffee/status/2135165593670352905"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-bcd0f49efb37",
-  "title": "인스팅트, 아마존 상품 목록에 접근한 첫 AI 에이전트",
-  "first_captured_at": "2026-12-21T23:16+09:00",
-  "sources": [
-   {
-    "name": "rss",
-    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135029878361591884"
-   }
-  ],
-  "stage_hint": "보도",
-  "linked_issue": "20261222-instinct-amazon-listings-integration"
- },
- {
   "id": "cl-f673bf9e3a10",
   "title": "Claude Opus 5.6 + Higgsfield recreated New York’s original Penn Station, demolished 60 years ago.",
   "first_captured_at": "2026-12-22T10:31+09:00",
@@ -172,19 +142,6 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
- },
- {
-  "id": "cl-50e79f0ba0b7",
-  "title": "Anthropic admits it rewrote Claude's private thoughts so it would look less distressed, then trained Opus 5.6 on the edited version.",
-  "first_captured_at": "2026-12-22T07:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135127943055856033"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
  },
  {
   "id": "cl-ca42718b71bf",
@@ -223,6 +180,36 @@
   ],
   "stage_hint": "보도",
   "linked_issue": "20261222-anthropic-claude-research-safeguards"
+ },
+ {
+  "id": "cl-46e510059501",
+  "title": "비용·성능 파레토 프론티어를 Claude가 전부 차지한 대참사",
+  "first_captured_at": "2026-12-22T10:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/yulmu_coffee/status/2135165593670352905"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-bcd0f49efb37",
+  "title": "인스팅트, 아마존 상품 목록에 접근한 첫 AI 에이전트",
+  "first_captured_at": "2026-12-21T23:16+09:00",
+  "sources": [
+   {
+    "name": "rss",
+    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135029878361591884"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": "20261222-instinct-amazon-listings-integration"
  },
  {
   "id": "cl-8548e12d388d",
@@ -306,13 +293,13 @@
   "linked_issue": null
  },
  {
-  "id": "cl-11d85952e3c5",
-  "title": "수론·복잡도·양자 알고리즘·대수기하 발견 기회가 닫혔다고 밝혀",
+  "id": "cl-50e79f0ba0b7",
+  "title": "Anthropic admits it rewrote Claude's private thoughts so it would look less distressed, then trained Opus 5.6 on the edited version.",
   "first_captured_at": "2026-12-22T07:16+09:00",
   "sources": [
    {
     "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135112841594282331"
+    "url": "https://x.com/dummerspast39/status/2135127943055856033"
    }
   ],
   "stage_hint": "소문",
@@ -339,6 +326,19 @@
    {
     "name": "x_watch",
     "url": "https://x.com/yulmu_coffee/status/2135168801994129774"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-11d85952e3c5",
+  "title": "수론·복잡도·양자 알고리즘·대수기하 발견 기회가 닫혔다고 밝혀",
+  "first_captured_at": "2026-12-22T07:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AndrewCurran_/status/2135112841594282331"
    }
   ],
   "stage_hint": "소문",

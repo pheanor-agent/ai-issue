@@ -53,7 +53,7 @@
    "stage": "정황",
    "core": false,
    "basis": "",
-   "upgrade_condition": "작성자 외 독립적 매체나 전문가가 유사한 비판을 정식으로 제기하면 B."
+   "upgrade_condition": "작성자 외 전문가가 유사한 비판을 정식으로 제기하면 B."
   }
  ],
  "reactions": [
@@ -300,7 +300,7 @@
      "published_at": null
     }
    ],
-   "text": "술레이만이 훈련 중 의식 징후가 나타나면 제거까지 개발을 중단해야 한다고 밝혔고 이 차이가 언론에 보도됐다.",
+   "text": "술레이만이 훈련 중 의식 징후가 나타나면 개발을 중단해야 한다고 밝혔다.",
    "occurred_at": null,
    "reported_at": "2026-11-03",
    "recorded_at": null,

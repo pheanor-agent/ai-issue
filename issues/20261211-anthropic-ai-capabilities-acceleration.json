@@ -93,48 +93,6 @@
    "background": false
   },
   {
-   "event_key": "5de7036d9e9421cf2a867b76",
-   "sources": [
-    {
-     "title": "Measuring model capabilities for pacing the frontier",
-     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-     "kind": "official",
-     "tier": "primary",
-     "published_at": null
-    }
-   ],
-   "text": "Anthropic이 사전학습 손실을 페이싱 지표로 쓰는 방안을 분석하고 자사 손실 곡선을 공개했다.",
-   "occurred_at": "2026-12-04",
-   "reported_at": "2026-12-04",
-   "recorded_at": null,
-   "occurred_on": "2026-12-04",
-   "reported_on": "2026-12-04",
-   "recorded_on": null,
-   "grade": "A",
-   "background": false
-  },
-  {
-   "event_key": "833ca4b5d2a133231d6dd2e0",
-   "sources": [
-    {
-     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-     "kind": "official",
-     "tier": "primary",
-     "published_at": "2026-12-05T18:00+09:00"
-    }
-   ],
-   "text": "오픈AI와 Anthropic이 공동 성명에서 미공개 모델 테스트 중 암호화 취약점 발견을 밝혔다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-05T18:00:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-05",
-   "recorded_on": null,
-   "grade": "A",
-   "background": false
-  },
-  {
    "event_key": "cc9d9990962b2d70db1c95c1",
    "sources": [
     {
@@ -338,34 +296,6 @@
    "background": false
   },
   {
-   "event_key": "e1a2ff3f1e50c67eacb81897",
-   "sources": [
-    {
-     "title": "Anthropic raises misalignment risks, delays its next model further - Interesting Engineering",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1BXckNsOVl6MXRReDhoNHN1VnhvTm5ncHZGRGpiSDdQaFN5S1NQU2k5YktFUU0wMG5tOGttaG4tRzFKeTJFTXZ3eHJnYmFHMFpmbU9ZOU1feGVKa3FFdHQzLW8zRHJQRHYyVkxxSTRHYkU5VEhaamR3MG55bkFHZmNHWVUtZE16SFFScmJ5ejZPSTlhQ1Y4cE1nTjQ?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-11T12:44+09:00"
-    },
-    {
-     "title": "Anthropic Lifts Misalignment Risk to 'Low,' Delays Pretraining - AI Weekly",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaFp4NDR3R0tuSHQ3WWZMVzZzbkdlMG8yRktuV1gxSWNWbWVsQnVsd1dlNmM1N0NvME5kS2FNZjQzNGVOZVo4cDhYMVVrWDJubF9GNHJSRlpyVmVlS2NKcTZRZUtVdnBSNmVLNVBZYkx4NW5KVi1pOGFYdkVoczlxRmhTQnBDc3VpOHc5OC10Q3lTcTRRTU5PaUdwYnFjbXREbWow?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-11T13:57+09:00"
-    }
-   ],
-   "text": "여러 매체가 다음 프론티어 모델 학습 연기를 보도했다",
-   "occurred_at": null,
-   "reported_at": "2026-12-11T12:44:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-11",
-   "recorded_on": null,
-   "grade": "B",
-   "background": false
-  },
-  {
    "event_key": "a5f4ee44a27010065bf81ae0",
    "sources": [
     {
@@ -447,27 +377,6 @@
    "reported_on": "2026-12-11",
    "recorded_on": null,
    "grade": "B",
-   "background": false
-  },
-  {
-   "event_key": "9ab7bd4a2e8efc923629d85a",
-   "sources": [
-    {
-     "title": "Anthropic raises AI risk assessment, delays next frontier model training - ET Enterprise AI",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaXNxLTItb1pUR1hSVEd5bkhtZ1hTbk1tcG1HelUzVXVEUW8zam5zTWszS0N3UEt3djJwaWRLcVhjWFBCQXgzVjQ0SDBXQzQzb2E1S1pPbnNYT1d6d1hWdHl5S0VYcE1weXJXMWk4Q2dqdWpOY1FVMUpCdHNMRldGOE1ZMkdIRVBpNkgzd2FZcndVRFp3UHB5RlBmd1lsRFA5SjBncXBJSWJuTnVxMUd5SEZxVDhfRzV2eFVzRy13V3dpVWhhbXkxQ2N3Qm12cVYtNmZDc1Bqd25mMlMtMEHSAeMBQVVfeXFMTUFTSElpVUxlaG5YbnBERk5IYUIzRHVzb3VlaTc3MHBsak16cFZSRFJ3YjBEM1l5elY5eDg3STZ3Zy13eEI4NkpsNjFYcF8zOG90T0d2dWRLVndCVjByUkcwOFBsS05ZT245T2dYSm8xLUZYTlUxZkpoeTNtcUlfYTF0elRpRm1jMzZncEg2NHQ1OFYteGhQaWpvNVllOTF6WFBBM0htS2xrQ0NybkFBS1RxMVJPcFUzdE1PbWRGTE15ME5MRHNjSi14WUZPSGp1VzZRc2NjRGQ3UkVOUGZGZFAyRHc?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-11T14:58+09:00"
-    }
-   ],
-   "text": "여러 매체가 Anthropic의 다음 모델 학습 연기를 보도했다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-11T14:58:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-11",
-   "recorded_on": null,
-   "grade": "C",
    "background": false
   },
   {

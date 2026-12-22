@@ -267,27 +267,6 @@
    "background": false
   },
   {
-   "event_key": "94bf3b298d01129e43593452",
-   "sources": [
-    {
-     "title": "Meta Universal Brain Model: One Open Encoder, 5 Devices - explainx.ai",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeW5OYkMxN3pVd2ZYUVhoQ21TQnJlQzhQMVhxcXZwdXMxOHRlZVFvY0ZNWDRTNVlidFBIVlNpNXNETS1iaENnMkZ2eE1fTnFVTTVBRy1reWc4alpxWGJka19RUXN6NXU3b2pkWmo2UjRaT19uLVQwVERReC01WUczNUVGR3FNVGIwMkZCTzRkNVhrLU5ONzY4UXhMZ1dxWXNpd0dITmtKSWJDVTcwN0NOZUNfWDA?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-09T09:00+09:00"
-    }
-   ],
-   "text": "Universal Brain Model에 대한 온라인 언급이 처음으로 나타났다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-09T09:00:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-09",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "57c9e6d8e8f5200f50860ae7",
    "sources": [
     {
@@ -521,27 +500,6 @@
    "recorded_at": null,
    "occurred_on": null,
    "reported_on": "2026-12-12",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "eb60c00dcec59d6b97b6786e",
-   "sources": [
-    {
-     "title": "Meta's Universal Brain Model: an open foundation model for EEG, MEG and fMRI, and how to use it - OpenTools",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3ZDRmlXU29XZkFkWEdlVzExNHZ6Z1laZFhOZHhFdVJpam55Sy1UQjBVbzVYN0pmbWR4bTVZbEdkQjdYVV9mNzJZVERhY0Zsa3QxQzFHYUV3NDBONjZuU1o5YVM0U2J2bjhfWFpJbk1JWEJrTm5wem4xbzdjdGhXNER0N0VCVjllNEhuLVdha3F2SExBa1hwdExEWnJDUFVzZmlUdVVtWnVjSFBI?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-13T03:51+09:00"
-    }
-   ],
-   "text": "OpenTools가 EEG, MEG, fMRI 활용법 가이드 글을 올렸고 Meta 발표 재전달 수준이다",
-   "occurred_at": null,
-   "reported_at": "2026-12-13T03:51:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-13",
    "recorded_on": null,
    "grade": "C",
    "background": false

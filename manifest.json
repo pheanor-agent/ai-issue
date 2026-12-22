@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T04:48:14Z",
- "rev": "261cf49fb7a9",
+ "updated_at": "2026-12-22T05:02:26Z",
+ "rev": "ace9435102c6",
  "count": 253,
  "latest": [
+  {
+   "id": "20261211-amodei-time-2026-person-of-year",
+   "title": "다리오 아모데이, 타임 2026 올해의 인물 선정과 내부 정렬 우려 보도",
+   "summary": "타임지 2026년 올해의 인물 선정은 로이터·가디언 등이 확인한 사실이다. 프로필 세부 주장은 익명 소식통 기반 타임지 보도라 추가 확인이 남았다.",
+   "updated_at": "2026-12-22T14:01+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "타임지 2026년 올해의 인물 선정은 로이터·가디언 등이 확인한 사실이다. 프로필 세부 주장은 익명 소식통 기반 타임지 보도라 추가 확인이 남았다.",
+    "at": "2026-12-16T10:46+09:00"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261222-anthropic-claude-opus-sonnet-5-6",
    "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
@@ -405,20 +419,6 @@
     "label": "핵심은 사실",
     "line": "앤트로픽은 차기 오퍼스의 사전학습 연구 차단을 예고했고, 출시일과 실제 오탐률은 미확인이다.",
     "at": "2026-12-22T04:48+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-neel-nanda-google-departure-ai-safety",
-   "title": "Neel Nanda, Google 퇴사와 AI 안전 경고",
-   "summary": "난다는 가디언에 사임을 밝혔고, 제미나이 4 아르곤의 컴파일러 사례는 미확인이다.",
-   "updated_at": "2026-12-22T11:01+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "난다는 가디언에 사임을 밝혔고, 제미나이 4 아르곤의 컴파일러 사례는 미확인이다.",
-    "at": "2026-12-22T05:01+09:00"
    },
    "status": "monitoring",
    "category": "ai",
