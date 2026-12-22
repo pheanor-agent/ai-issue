@@ -25,6 +25,19 @@
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
  },
  {
+  "id": "cl-86743c44e095",
+  "title": "인텔, 중국과 AI 칩 200만 개 이상 공급 약속 확보 보도",
+  "first_captured_at": "2026-12-22T17:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AIStockSavvy/status/2135263905492701322"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-e001e4c38400",
   "title": "Mistral, Voxtral 3.1 전사·음성·실시간 모델 출시",
   "first_captured_at": "2026-12-22T08:16+09:00",
@@ -128,29 +141,30 @@
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
  },
  {
-  "id": "cl-ca42718b71bf",
-  "title": "Google Antigravity, Android·iOS 네이티브 앱 출시 — 에이전트 원격 제어, EEA·영국·스위스 제외",
-  "first_captured_at": "2026-12-22T06:35+09:00",
+  "id": "cl-3bebf7c38d74",
+  "title": "Claude, 사진 속 억만장자 식별 거부",
+  "first_captured_at": "2026-12-22T14:31+09:00",
   "sources": [
    {
-    "name": "pickle_mail",
-    "url": "https://antigravity.google/blog/antigravity-mobile/"
-   },
-   {
     "name": "hn",
-    "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe"
-   },
-   {
-    "name": "pickle_mail",
-    "url": "https://pluto.security/blog/ai-ides-zero-click-rce/"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/GeekNewsHada/status/2135214723839021102"
+    "url": "https://claude.ai/share/822a82f4-f4ae-4fe1-aa7e-f116a79eb5c3"
    }
   ],
   "stage_hint": "보도",
-  "linked_issue": "20261201-google-antigravity-tos-cross-tool"
+  "linked_issue": null
+ },
+ {
+  "id": "cl-46e510059501",
+  "title": "비용·성능 파레토 프론티어를 Claude가 전부 차지한 대참사",
+  "first_captured_at": "2026-12-22T10:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/yulmu_coffee/status/2135165593670352905"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
  },
  {
   "id": "cl-f673bf9e3a10",
@@ -186,32 +200,6 @@
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
  },
  {
-  "id": "cl-3bebf7c38d74",
-  "title": "Claude, 사진 속 억만장자 식별 거부",
-  "first_captured_at": "2026-12-22T14:31+09:00",
-  "sources": [
-   {
-    "name": "hn",
-    "url": "https://claude.ai/share/822a82f4-f4ae-4fe1-aa7e-f116a79eb5c3"
-   }
-  ],
-  "stage_hint": "보도",
-  "linked_issue": null
- },
- {
-  "id": "cl-46e510059501",
-  "title": "비용·성능 파레토 프론티어를 Claude가 전부 차지한 대참사",
-  "first_captured_at": "2026-12-22T10:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/yulmu_coffee/status/2135165593670352905"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
   "id": "cl-bcd0f49efb37",
   "title": "인스팅트, 아마존 상품 목록에 접근한 첫 AI 에이전트",
   "first_captured_at": "2026-12-21T23:16+09:00",
@@ -227,6 +215,31 @@
   ],
   "stage_hint": "보도",
   "linked_issue": "20261222-instinct-amazon-listings-integration"
+ },
+ {
+  "id": "cl-ca42718b71bf",
+  "title": "Google Antigravity, Android·iOS 네이티브 앱 출시 — 에이전트 원격 제어, EEA·영국·스위스 제외",
+  "first_captured_at": "2026-12-22T06:35+09:00",
+  "sources": [
+   {
+    "name": "pickle_mail",
+    "url": "https://antigravity.google/blog/antigravity-mobile/"
+   },
+   {
+    "name": "hn",
+    "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe"
+   },
+   {
+    "name": "pickle_mail",
+    "url": "https://pluto.security/blog/ai-ides-zero-click-rce/"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/GeekNewsHada/status/2135214723839021102"
+   }
+  ],
+  "stage_hint": "보도",
+  "linked_issue": "20261201-google-antigravity-tos-cross-tool"
  },
  {
   "id": "cl-8548e12d388d",
@@ -419,6 +432,19 @@
   ],
   "stage_hint": "공식",
   "linked_issue": "20261222-anthropic-constitution-v2-agent"
+ },
+ {
+  "id": "cl-e4a7fbd16050",
+  "title": "스티브 아이스먼, 에이전틱 AI의 표적은 인간 노동시장이라고 단정",
+  "first_captured_at": "2026-12-22T17:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/nick88886666/status/2135270030908809583"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261214-wef-future-of-jobs-report-2027"
  },
  {
   "id": "cl-2a421eaae3e4",
@@ -730,95 +756,5 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
- },
- {
-  "id": "cl-de1c57e0fd81",
-  "title": "Anthropic just released 2 self-congratulatory \"alignment\" reports that basically say we won, our Claude models have \"near zero\" misalignment and you should trust us.",
-  "first_captured_at": "2026-12-22T08:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/superalesha/status/2135078310254354887"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-claude-research-safeguards"
- },
- {
-  "id": "cl-cf4858aab30d",
-  "title": "OpenAI, 보이저 발표",
-  "first_captured_at": "2026-12-21T23:01+09:00",
-  "sources": [
-   {
-    "name": "hn",
-    "url": "https://openai.com/index/voyager/"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135014379338747966"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135016169098850465"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135016170940154304"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/lunamoth/status/2135014018272399571"
-   },
-   {
-    "name": "rss",
-    "url": "https://openai.com/index/voyager"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/OpenAI/status/2135014448427565210"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135015453332254931"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/testingcatalog/status/2135021010244002244"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/imjustnewatai/status/2135020456482619589"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/BSPK_/status/2135031395508691177"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/BSPK_/status/2135026070860791980"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/higgsfield_ai/status/2135038979842154564"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/polynoamial/status/2135017304492564807"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/imjustnewatai/status/2135107921931288825"
-   },
-   {
-    "name": "pickle_mail",
-    "url": "https://www.straitstimes.com/business/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/GeekNewsHada/status/2135203951217930510"
-   }
-  ],
-  "stage_hint": "공식",
-  "linked_issue": "20261221-openai-voyager-announcement"
  }
 ]

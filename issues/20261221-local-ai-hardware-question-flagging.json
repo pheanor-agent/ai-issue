@@ -2,11 +2,11 @@
  "id": "20261221-local-ai-hardware-question-flagging",
  "title": "로컬 AI 하드웨어 질문 위험 분류 논란",
  "domain": "ai",
- "status": "monitoring",
+ "status": "paused",
  "first_seen_at": "2026-12-21T10:00+09:00",
- "updated_at": "2026-12-22T03:18+09:00",
+ "updated_at": "2026-12-22T17:17+09:00",
  "last_new_info_at": "2026-12-21T10:00+09:00",
- "next_check_at": "2026-12-22T13:02+09:00",
+ "next_check_at": null,
  "conclusion": "X 게시자는 로컬 AI 실행용 장비를 묻자 모델이 질문을 위험하다고 분류했다고 전했다.",
  "cautions": [
   "장비 추천 질문을 위험으로 표시하는 것과 개인 장비에서 AI 실행을 제한하는 것은 적용 대상이 다르다.",
@@ -31,7 +31,7 @@
   {
    "text": "더 엄격한 보호 장치가 적용된 Opus 5.6이 응답했을 가능성이 있다.",
    "grade": "D",
-   "stage": "소문",
+   "stage": "정황",
    "core": false,
    "basis": "X 게시자는 Opus 5.6이 응답에 배정됐고 안전 기준도 더 엄격했을 것으로 추정했다.",
    "upgrade_condition": "Anthropic의 해당 응답 모델과 안전 기준 기록이 나오면"
@@ -58,7 +58,7 @@
      "published_at": "2026-12-20T15:48+09:00"
     }
    ],
-   "text": "로컬 AI 실행용 하드웨어를 묻자 모델이 위험한 질문으로 분류했다는 경험담이다.",
+   "text": "로컬 AI 실행용 하드웨어를 묻자 모델이 위험한 질문으로 분류했다.",
    "occurred_at": null,
    "reported_at": "2026-12-20T15:48:00+09:00",
    "recorded_at": "2026-12-21T10:00:00+09:00",
@@ -97,11 +97,18 @@
    "kind": "x",
    "tier": "secondary",
    "published_at": "2026-12-20T15:48+09:00"
+  },
+  {
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": "2026-12-22T05:02+09:00"
   }
  ],
  "verdict": {
   "label": "미확인",
-  "line": "X에 장비 질문이 위험으로 분류됐다는 경험담이 올라왔으나 모델과 제한 정책은 미확인이다.",
+  "line": "X에 장비 질문이 위험으로 분류됐다는 경험담이 올라왔다.",
   "at": "2026-12-21T10:00+09:00"
  },
  "say": {
