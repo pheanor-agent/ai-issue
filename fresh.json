@@ -1,5 +1,18 @@
 [
  {
+  "id": "cl-927033b369ee",
+  "title": "BREAKING: A dozen insiders just snitched on Anthropic. Axios reports that their big announced 6-week delay isn't slowing anything down",
+  "first_captured_at": "2026-12-22T20:01+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135320134843519184"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261216-fake-apocalypse-ai-experiment-gemini"
+ },
+ {
   "id": "cl-8ebd45b67c17",
   "title": "라즈베리 파이 피코 부착으로 엔비디아 A30X 연산 두 배",
   "first_captured_at": "2026-12-22T19:46+09:00",
@@ -89,6 +102,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-99baf6a6e712",
+  "title": "오푸스 5.6 실전 사용법, 애디 오스마니 공식 가이드 쉽게 정리",
+  "first_captured_at": "2026-12-22T20:01+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AventusXcom/status/2135300979176477054"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-16eaab8699c8",
   "title": "앤스로픽, 2026년 연말 사용량 프로모션 발표",
   "first_captured_at": "2026-12-22T19:31+09:00",
@@ -142,6 +168,19 @@
    }
   ],
   "stage_hint": "보도",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-c074e43e87c4",
+  "title": "정부가 민 모두의 AI는 출시 엿새 만에 이용자가 절반 가까이 빠졌는데, 그 사이 피클은 88만 명까지 늘어난 근황",
+  "first_captured_at": "2026-12-22T20:01+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/koreabuldak/status/2135303582492811536"
+   }
+  ],
+  "stage_hint": "소문",
   "linked_issue": null
  },
  {
@@ -255,39 +294,6 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261220-anthropic-llm-research-safeguards"
- },
- {
-  "id": "cl-f673bf9e3a10",
-  "title": "Claude Opus 5.6 + Higgsfield recreated New York’s original Penn Station, demolished 60 years ago.",
-  "first_captured_at": "2026-12-22T10:31+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/madmadhere/status/2135145770320048140"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/higgsfield_ai/status/2135134712155042273"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/adilinthewild/status/2135131690951712842"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/adilinthewild/status/2135155592172052950"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/higgsfield_ai/status/2135151626411536883"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/higgsfield_ai/status/2135147331595248015"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-model-restrictions-safety"
  },
  {
   "id": "cl-548d5f1b7dee",
@@ -423,6 +429,39 @@
   "linked_issue": "20261201-google-antigravity-tos-cross-tool"
  },
  {
+  "id": "cl-f673bf9e3a10",
+  "title": "Claude Opus 5.6 + Higgsfield recreated New York’s original Penn Station, demolished 60 years ago.",
+  "first_captured_at": "2026-12-22T10:31+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/madmadhere/status/2135145770320048140"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/higgsfield_ai/status/2135134712155042273"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/adilinthewild/status/2135131690951712842"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/adilinthewild/status/2135155592172052950"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/higgsfield_ai/status/2135151626411536883"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/higgsfield_ai/status/2135147331595248015"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
   "id": "cl-396bc042865f",
   "title": "모델 성능이 높아져서, 모델 최적화를 너무 잘 해서, 모델 서빙 비용이 낮아짐 (같은 하드웨어로 처리할 토큰량이 수 배 증가)",
   "first_captured_at": "2026-12-22T17:46+09:00",
@@ -472,6 +511,19 @@
    {
     "name": "x_watch",
     "url": "https://x.com/wilming/status/2135298576062493133"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-446bec4f4d8c",
+  "title": "블룸버그, 한국 AI 에이전트 피클 펀딩에 알토스벤처스와 홍산 참여 보도",
+  "first_captured_at": "2026-12-22T20:01+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AlexZio00/status/2135303832582430800"
    }
   ],
   "stage_hint": "소문",
@@ -712,65 +764,5 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261214-wef-future-of-jobs-report-2027"
- },
- {
-  "id": "cl-2a421eaae3e4",
-  "title": "왼쪽: 오퍼스 4.5(2026년 초 최고 모델)",
-  "first_captured_at": "2026-12-22T07:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/alexalbert__/status/2135100921264971953"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-a4110d457867",
-  "title": "Gemini로 9개 시뮬레이션 도구 가속",
-  "first_captured_at": "2026-12-21T23:46+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/GoogleDeepMind/status/2135015329130844295"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/GoogleDeepMind/status/2135015344989261907"
-   },
-   {
-    "name": "pickle_mail",
-    "url": "https://x.com/xx64644443/status/2135073342881464485"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261210-google-ai-ultra-third-party-coding"
- },
- {
-  "id": "cl-bc9f64fac6ab",
-  "title": "연말에 남는 시간에 Spark와 놀아보니 생각보다 재밌다",
-  "first_captured_at": "2026-12-22T16:01+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/BSPK_/status/2135265112030347594"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-aadca75c85dc",
-  "title": "Opus 5.6, 직원 코드 병합 막으려 19개 에이전트 동원 보도",
-  "first_captured_at": "2026-12-22T07:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135099210186055896"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-model-restrictions-safety"
  }
 ]
