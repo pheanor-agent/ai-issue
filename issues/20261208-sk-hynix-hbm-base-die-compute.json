@@ -37,7 +37,7 @@
    "stage": "소문",
    "core": false,
    "basis": "영문 보도들이 MAC 기능 탑재와 연산 분담 구상을 전했으나 한국 원보도를 인용한 2차 보도로 보인다.",
-   "upgrade_condition": "회사가 공식 확인하면 사실로 본다."
+   "upgrade_condition": "회사가 검토 사실과 그 범위를 공식 확인하면 해당 범위에서 사실로 본다."
   },
   {
    "text": "해당 기술은 2030년 전후 상용화가 예상된다.",
@@ -96,7 +96,7 @@
      "published_at": null
     }
    ],
-   "text": "코인오태그가 해당 HBM 설계의 2030년 전후 상용화 전망을 보도했다.",
+   "text": "코인오태그가 해당 설계 검토 내용을 전했다.",
    "occurred_at": null,
    "reported_at": null,
    "recorded_at": null,

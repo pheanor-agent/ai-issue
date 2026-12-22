@@ -487,19 +487,6 @@
    "background": false
   },
   {
-   "event_key": "de3611afcba6825ee80ec7af",
-   "sources": [],
-   "text": "Black Falcon이 1196 Elo로 1위, 12월 8일 HappyWan과 HappyWan Prime 출시라는 보도",
-   "occurred_at": "2026-12-07T03:28:03+09:00",
-   "reported_at": "2026-12-07T03:28:03+09:00",
-   "recorded_at": null,
-   "occurred_on": "2026-12-07",
-   "reported_on": "2026-12-07",
-   "recorded_on": null,
-   "grade": "D",
-   "background": false
-  },
-  {
    "event_key": "2268ecbf323f66c3cd0fdb94",
    "sources": [],
    "text": "단일 프롬프트로 1080p 45초 영상을 만드는 Arena 1위 모델 소개가 별도 소스에서도 나왔으나 회사 발표 의존이다.",

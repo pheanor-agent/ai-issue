@@ -43,7 +43,7 @@
    "stage": null,
    "core": false,
    "basis": "MemRSI 관련 링크 요약이 있다.",
-   "upgrade_condition": "메타 공식 발표, 논문, 독립 언론 보도가 나오면 공식으로 바꾼다."
+   "upgrade_condition": "메타 공식 발표가 나오면 공식으로 바꾼다."
   },
   {
    "text": "10개 팀이 100개 독립 에이전트를 이겼고 10개 과제에서 승리했다.",
