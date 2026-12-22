@@ -4,9 +4,9 @@
  "domain": "security",
  "status": "paused",
  "first_seen_at": "2026-12-04T08:04+09:00",
- "updated_at": "2026-12-21T09:02+09:00",
+ "updated_at": "2026-12-22T12:17+09:00",
  "last_new_info_at": "2026-12-17T04:01+09:00",
- "next_check_at": "2026-12-22T09:00+09:00",
+ "next_check_at": "2026-12-24T09:00+09:00",
  "conclusion": "Axios가 행정부와 NSA의 암호 연구 중단 요청을 보도했다. NSA 모델 지연, MiniMax 수치, 2027년 전망은 아직 보도가 없다.",
  "cautions": [
   "42PB에서 58MB로 줄었다는 내용은 솔버 행렬 축소로 설명되지만, 공격 전체 비용이나 복구 시간을 2초 미만으로 단정하면 과장될 수 있다.",
@@ -46,7 +46,7 @@
    "grade": "C",
    "stage": "정황",
    "core": false,
-   "basis": "ARADI 키 복구 5→8라운드와 1코어 16초 수치는 원문에서 다룬 내용이다.",
+   "basis": "ARADI 키 복구 8라운드 결과는 원문에서 다룬 내용이다.",
    "upgrade_condition": "미니맥스 연구 원문과 재현 결과가 공개되면 검토한다."
   },
   {
@@ -54,7 +54,7 @@
    "grade": "C",
    "stage": "정황",
    "core": false,
-   "basis": "MiniMax 블로그가 42PB→58MB와 약 2초 복구를 담았고 코드 공개 여부는 남았다.",
+   "basis": "MiniMax 블로그는 42PB→58MB와 약 2초 복구를 담았다.",
    "upgrade_condition": "GitHub 저장소와 2초 미만·전체 공격 비용을 1차 문서로 확인하면 A."
   },
   {
@@ -78,7 +78,7 @@
    "grade": "B",
    "stage": "보도",
    "core": false,
-   "basis": "보도와 원문에서 연구소들이 충분한 컴퓨팅으로 현대 암호를 깰 수 있다는 전언이 있으나 당사자 확인은 없다.",
+   "basis": "보도와 원문에는 연구소들이 충분한 컴퓨팅으로 현대 암호를 깰 수 있다는 전언이 담겼다.",
    "upgrade_condition": "관계사나 NSA가 공식 확인하거나 독립 취재가 나오면 검토한다."
   },
   {
@@ -683,27 +683,6 @@
    "background": false
   },
   {
-   "event_key": "1c643150e152a82708732c8c",
-   "sources": [
-    {
-     "title": "\"美정부, Ai 기업들에 암호 해독 관련 연구 중단 요청\" - 파이낸셜뉴스",
-     "url": "https://www.fnnews.com/news/202612062327591241",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "중복 항목이다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-06",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-06",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "17b1e0336ea1f8a7c09098d9",
    "sources": [
     {
@@ -781,27 +760,6 @@
    "background": false
   },
   {
-   "event_key": "3c1a5b920c8dadc4212af11c",
-   "sources": [
-    {
-     "title": "Labs told NSA they could plausibly break encryption with more compute - The Next Web",
-     "url": "https://thenextweb.com/news/nsa-ai-labs-encryption-pause-axios",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "중복 항목이다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-06T14:40:07+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-06",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "b61d7ab98b89befc27651f30",
    "sources": [
     {
@@ -841,48 +799,6 @@
    "reported_on": "2026-12-07",
    "recorded_on": null,
    "grade": "B",
-   "background": false
-  },
-  {
-   "event_key": "b8bdc864ee43450ae86707a9",
-   "sources": [
-    {
-     "title": "미국 Ai기업들, 정부 요청에 암호학 연구 중단 - Sbs 뉴스 인쇄하기",
-     "url": "https://news.sbs.co.kr/news/endPagePrintPopup.do?news_id=N1008880401",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "중복 항목이다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-07",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-07",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "1acbf1e75ac762f10c955a79",
-   "sources": [
-    {
-     "title": "Exclusive US NSA weighing restrictions on AI-powered cryptography work",
-     "url": "https://www.msn.com/en-us/technology/artificial-intelligence/exclusive-us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/ar-AA2iZEzK",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-07T02:06+09:00"
-    }
-   ],
-   "text": "중복 항목이다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-07T02:06:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-07",
-   "recorded_on": null,
-   "grade": "C",
    "background": false
   },
   {
@@ -934,27 +850,6 @@
    "text": "뉴시스는 구글의 11월 암호 연구 중단과 NSA 규제안의 보안인가·사전검토 내용을 전했다.",
    "occurred_at": null,
    "reported_at": "2026-12-07T15:19:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-07",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "ff7bf92269da47b9417c4261",
-   "sources": [
-    {
-     "title": "Google, OpenAI and Anthropic reportedly pause AI cryptography research as NSA eyes strict rules",
-     "url": "https://www.msn.com/en-us/technology/artificial-intelligence/google-openai-and-anthropic-reportedly-pause-ai-cryptography-research-as-nsa-eyes-strict-rules/ar-AA2j2O2B",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-07T17:06+09:00"
-    }
-   ],
-   "text": "중복 항목이다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-07T17:06:00+09:00",
    "recorded_at": null,
    "occurred_on": null,
    "reported_on": "2026-12-07",

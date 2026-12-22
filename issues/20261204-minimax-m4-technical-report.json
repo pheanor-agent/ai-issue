@@ -64,7 +64,7 @@
      "published_at": null
     }
    ],
-   "text": "레딧 r/LocalLLaMA에 M4 리포트 독후 글이 올라왔고 API 전용 정보가 담겼다.",
+   "text": "레딧 r/LocalLLaMA에 M4 리포트 독후 글이 올라왔다.",
    "occurred_at": null,
    "reported_at": null,
    "recorded_at": null,
@@ -264,34 +264,6 @@
    "background": false
   },
   {
-   "event_key": "9c43063a7020fb74fda2dcac",
-   "sources": [
-    {
-     "title": "MiniMax M4 기술 보고서 공개, 가중치는 아직 - News - Cocoloop",
-     "url": "https://news.cocoloop.cn/ko/2026/12/minimax-m4-technical-report/",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    },
-    {
-     "title": "MiniMax Launches M4 for Efficient Serving on Chinese Accelerators",
-     "url": "https://www.unite.ai/minimax-launches-m4-for-efficient-serving-on-chinese-accelerators/",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "중국 매체가 12월 3일 미니맥스의 M4 관련 소식을 기사로 실었다.",
-   "occurred_at": "2026-12-03",
-   "reported_at": null,
-   "recorded_at": null,
-   "occurred_on": "2026-12-03",
-   "reported_on": null,
-   "recorded_on": null,
-   "grade": "B",
-   "background": false
-  },
-  {
    "event_key": "c07a7095bf4b578c74f11851",
    "sources": [
     {
@@ -407,7 +379,7 @@
      "published_at": null
     }
    ],
-   "text": "일본 기술 블로그가 리포트를 읽고 SWE-Marathon 44.0점이라 정리했다.",
+   "text": "일본 기술 블로그가 리포트를 읽고 내용을 정리했다.",
    "occurred_at": null,
    "reported_at": "2026-12-03T23:03:22+09:00",
    "recorded_at": null,
@@ -446,27 +418,6 @@
    "background": false
   },
   {
-   "event_key": "11c8feef68d64cc17979d433",
-   "sources": [
-    {
-     "title": "@AM09_21 원문(X)",
-     "url": "https://x.com/AM09_21/status/2128524985849520465",
-     "kind": "x",
-     "tier": "secondary",
-     "published_at": "2026-12-04T01:21+09:00"
-    }
-   ],
-   "text": "원문 작성자가 M4 리포트를 현대 LLM 거의 전 분야를 다루는 좋은 교재라 강력 추천했다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-04T01:21:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-04",
-   "recorded_on": null,
-   "grade": "D",
-   "background": false
-  },
-  {
    "event_key": "77c9f1c42112b25044355a88",
    "sources": [
     {
@@ -498,7 +449,7 @@
      "published_at": null
     }
    ],
-   "text": "미니맥스가 M4의 암호 공략, 미지 취약점 발견, 샌드박스 탈출 능력을 밝혔고 공개 버전은 이를 제한한다고 했다.",
+   "text": "미니맥스는 M4의 암호 해독 능력에 관한 내용을 밝혔고, 공개 버전은 이를 제한한다고 했다.",
    "occurred_at": null,
    "reported_at": "2026-12-04T03:48:00+09:00",
    "recorded_at": null,
@@ -1577,7 +1528,7 @@
  ],
  "verdict": {
   "label": "핵심은 사실",
-  "line": "리포트 PDF는 공식 GitHub로 확인된다. 다분야 다룸은 공식 블로그와 서드파티 보도로 일부 확인된다.",
+  "line": "리포트 PDF의 GitHub 게시와 다분야 주제 구성은 공식 GitHub와 공식 블로그에서 확인된다.",
   "at": "2026-12-18T09:03+09:00"
  },
  "outlook": {

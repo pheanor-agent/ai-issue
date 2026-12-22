@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T03:04:26Z",
- "rev": "22197da66c8d",
+ "updated_at": "2026-12-22T03:17:33Z",
+ "rev": "0b14532583b0",
  "count": 250,
  "latest": [
+  {
+   "id": "20261204-nsa-ai-crypto-halt-minimax-aradi-locker",
+   "title": "NSA 암호 연구 중단 요청과 MiniMax 공격 공개",
+   "summary": "",
+   "updated_at": "2026-12-22T12:17+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "Axios가 행정부와 NSA의 암호 연구 중단 요청을 보도했다. NSA 모델 지연, MiniMax 수치, 2027년 전망은 아직 보도가 없다.",
+    "at": "2026-12-16T23:32+09:00"
+   },
+   "status": "paused",
+   "category": "",
+   "events_count": 0
+  },
   {
    "id": "20261222-anthropic-rattle-antt-release",
    "title": "Anthropic 연구진, Rattle과 AnTT 공개",
@@ -405,20 +419,6 @@
     "label": "핵심 미확인",
     "line": "Strata 작성자의 누락 제기와 업데이트 요청은 X 게시물에 나오며, 0.2.35와의 연결 및 고의적 제거를 뒷받침하는 배포 기록은 확인되지 않았다.",
     "at": "2026-12-22T06:11+09:00"
-   },
-   "status": "monitoring",
-   "category": "",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-instinct-amazon-listings-integration",
-   "title": "Instinct, Amazon 상품 목록 연동 승인",
-   "summary": "",
-   "updated_at": "2026-12-22T06:09+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "Amazon은 Instinct와의 제휴를 발표했고 9to5Mac과 The Next Web은 상품 추천과 직접 결제 절차를 보도했으나, 승인 연동 최초 여부는 추가 근거가 필요하다.",
-    "at": "2026-12-22T06:09+09:00"
    },
    "status": "monitoring",
    "category": "",

@@ -7,7 +7,7 @@
  "updated_at": "2026-12-21T10:53+09:00",
  "last_new_info_at": "2026-12-19T07:18+09:00",
  "next_check_at": "2026-12-22T10:53+09:00",
- "conclusion": "취약점 발견과 2027년 상반기 PQC 전환 앞당김은 공식 성명으로 확인된다. 다만 RSA-2048 실제 붕괴는 확인된 바 없다.",
+ "conclusion": "RSA-2048의 실제 붕괴는 확인된 바 없다.",
  "cautions": [
   "RSA-2048이 실제로 깨졌다는 주장은 공개 증거가 없으며, 앤트로픽·오픈AI의 발견은 기존부터 존재하던 수학적 약점으로 공식 성명이 즉각적 위협이 아니라고 명시했다.",
   "이더리움 BN254 경고는 이번 앤트로픽·오픈AI 성명 사건과 별개 사건으로, 한 글에 묶어 인과관계가 있는 것처럼 서술하면 안 된다.",
@@ -111,7 +111,7 @@
    "at": "2026-12-20T10:32+09:00",
    "region": "x",
    "main_view": "Anthropic과 OpenAI를 비교하거나 Anthropic 배제를 주장하는 글이 있다.",
-   "counter_view": "암호 위협과 양자컴퓨팅 돌파구를 뒷받침하는 내용은 제시되지 않았다."
+   "counter_view": "양자컴퓨팅 돌파구를 뒷받침하는 내용은 제시되지 않았다."
   }
  ],
  "timeline": [
@@ -218,27 +218,6 @@
     }
    ],
    "text": "NSA가 전수조사·위험 평가 포함 PQC 전환 즉시 시작을 권고했다.",
-   "occurred_at": null,
-   "reported_at": null,
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": null,
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "2e253093a53ffde918209133",
-   "sources": [
-    {
-     "title": "Did AI Break RSA-2048? No. Here's What Really Happened",
-     "url": "https://www.terra.security/blog/ai-did-not-break-rsa-2048",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "RSA-2048 실제 붕괴는 아니며 2026년 루머 경과를 정리한 분석이 테라시큐리티에 게시됐다.",
    "occurred_at": null,
    "reported_at": null,
    "recorded_at": null,
@@ -463,34 +442,6 @@
    "reported_on": "2026-12-07",
    "recorded_on": null,
    "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "0bc203b8114619be16e6bc90",
-   "sources": [
-    {
-     "title": "Quantum XChange and Carahsoft Partner to Bring Quantum-Safe Cryptographic Management to the Public Sector",
-     "url": "https://www.morningstar.com/news/business-wire/20260922496123/quantum-xchange-and-carahsoft-partner-to-bring-quantum-safe-cryptographic-management-to-the-public-sector",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-09-22T13:00+09:00"
-    },
-    {
-     "title": "ZeroTier and Carahsoft Partner to Bring Post-Quantum Secure, Software-Defined Networking to the Public Sector",
-     "url": "https://finance.yahoo.com/technology/ai/articles/zerotier-carahsoft-partner-bring-post-173000080.html",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-08-06T19:30+09:00"
-    }
-   ],
-   "text": "퀀텀엑스체인지와 제로티어가 정부 조달 채널로 양자안전 솔루션 공급에 나서며 공공 부문 조달 채널 구축이 확인됐다.",
-   "occurred_at": "2026-09-22T13:00:00+09:00",
-   "reported_at": "2026-09-22T13:00:00+09:00",
-   "recorded_at": null,
-   "occurred_on": "2026-09-22",
-   "reported_on": "2026-09-22",
-   "recorded_on": null,
-   "grade": "B",
    "background": false
   },
   {
@@ -939,27 +890,6 @@
    "reported_on": "2026-12-07",
    "recorded_on": null,
    "grade": "B",
-   "background": false
-  },
-  {
-   "event_key": "04dcd6c3e9c39d178f455995",
-   "sources": [
-    {
-     "title": "하나증권 미국주식 강재구 – Telegram",
-     "url": "https://t.me/s/hana_us_stock?before=11274",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "The Verge는 빅테크 8개사가 낸 시급한 전환 촉구 공동 성명을 주요 보도 대상으로 삼았다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-03T07:54:21+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-03",
-   "recorded_on": null,
-   "grade": "C",
    "background": false
   },
   {
