@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T05:18:09Z",
- "rev": "dec888066636",
+ "updated_at": "2026-12-22T05:18:34Z",
+ "rev": "8b535c52fd02",
  "count": 253,
  "latest": [
   {
@@ -44,6 +44,20 @@
    },
    "status": "paused",
    "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261213-us-gov-open-weights-crackdown-rumor",
+   "title": "미국 정부·프론티어 연구소의 오픈 웨이트 KYC 규제 추진 의혹",
+   "summary": "오픈 웨이트 모델 차단 공모 주장은 익명 소스의 소문 단계다. TRACE Act 등 실명 인증 법안과 빅테크 반발은 언론 보도 사실이다.",
+   "updated_at": "2026-12-22T14:16+09:00",
+   "verdict": {
+    "label": "핵심 미확인",
+    "line": "오픈 웨이트 모델 차단 공모 주장은 익명 소스의 소문 단계다. TRACE Act 등 실명 인증 법안과 빅테크 반발은 언론 보도 사실이다.",
+    "at": "2026-12-17T03:17+09:00"
+   },
+   "status": "paused",
+   "category": "ai",
    "events_count": 0
   },
   {
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-strata-0-2-35-claude-code-release",
-   "title": "Strata 0.2.35 출시에서 Claude Code가 항목을 제거했다는 주장",
-   "summary": "Strata 작성자의 누락 제기와 업데이트 요청은 X 게시물에 나오며, 0.2.35와의 연결 및 고의적 제거를 뒷받침하는 배포 기록은 확인되지 않았다.",
-   "updated_at": "2026-12-22T12:17+09:00",
-   "verdict": {
-    "label": "핵심 미확인",
-    "line": "Strata 작성자의 누락 제기와 업데이트 요청은 X 게시물에 나오며, 0.2.35와의 연결 및 고의적 제거를 뒷받침하는 배포 기록은 확인되지 않았다.",
-    "at": "2026-12-22T06:11+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]

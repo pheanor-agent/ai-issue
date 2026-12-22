@@ -85,6 +85,28 @@
   "plausibility": "low"
  },
  {
+  "id": "20261213-us-gov-open-weights-crackdown-rumor",
+  "title": "미국 정부·프론티어 연구소의 오픈 웨이트 KYC 규제 추진 의혹",
+  "domain": "ai",
+  "status": "paused",
+  "updated_at": "2026-12-22T14:16+09:00",
+  "next_check_at": "2026-12-23T09:00+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry",
+    "global"
+   ],
+   "note": "미국의 AI 규제 방향이 Hugging Face·GitHub 등 오픈 웨이트 배포 전반에 영향을 준다."
+  },
+  "verdict": {
+   "label": "핵심 미확인",
+   "line": "오픈 웨이트 모델 차단 공모 주장은 익명 소스의 소문 단계다. TRACE Act 등 실명 인증 법안과 빅테크 반발은 언론 보도 사실이다.",
+   "at": "2026-12-17T03:17+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261211-amodei-time-2026-person-of-year",
   "title": "다리오 아모데이, 타임 2026 올해의 인물 선정과 내부 정렬 우려 보도",
   "domain": "ai",
@@ -2514,28 +2536,6 @@
    "label": "핵심은 사실",
    "line": "에세이 발표와 Claude 헌법 명시는 확인되나 일부 해석은 과장 가능",
    "at": "2026-12-15T05:36+09:00"
-  },
-  "plausibility": "mid"
- },
- {
-  "id": "20261213-us-gov-open-weights-crackdown-rumor",
-  "title": "미국 정부·프론티어 연구소의 오픈 웨이트 KYC 규제 추진 의혹",
-  "domain": "ai",
-  "status": "paused",
-  "updated_at": "2026-12-21T09:02+09:00",
-  "next_check_at": "2026-12-22T09:00:00+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry",
-    "global"
-   ],
-   "note": "미국의 AI 규제 방향이 Hugging Face·GitHub 등 오픈 웨이트 배포 전반에 영향을 준다."
-  },
-  "verdict": {
-   "label": "핵심 미확인",
-   "line": "오픈 웨이트 모델 차단 공모 주장은 익명 소스의 소문 단계다. TRACE Act 등 실명 인증 법안과 빅테크 반발은 언론 보도 사실이다.",
-   "at": "2026-12-17T03:17+09:00"
   },
   "plausibility": "mid"
  },
