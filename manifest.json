@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T05:02:45Z",
- "rev": "99cc35078828",
+ "updated_at": "2026-12-22T05:03:06Z",
+ "rev": "2c6eee674a29",
  "count": 253,
  "latest": [
   {
@@ -13,6 +13,20 @@
     "label": "핵심은 사실",
     "line": "타임지 2026년 올해의 인물 선정은 로이터·가디언 등이 확인한 사실이다. 프로필 세부 주장은 익명 소식통 기반 타임지 보도라 추가 확인이 남았다.",
     "at": "2026-12-16T10:46+09:00"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261211-anthropic-ai-capabilities-acceleration",
+   "title": "Anthropic, 2028년 AI 급도약 전망 논문 발표",
+   "summary": "Anthropic 경제학 팀 작업 논문이 공식 발표됐고 2028년까지 급격한 도약 전망을 제시했다. 가속이 실제 일어날지는 모델 기반 추정으로 남아 있다.",
+   "updated_at": "2026-12-22T14:01+09:00",
+   "verdict": {
+    "label": "사실",
+    "line": "Anthropic 경제학 팀 작업 논문이 공식 발표됐고 2028년까지 급격한 도약 전망을 제시했다. 가속이 실제 일어날지는 모델 기반 추정으로 남아 있다.",
+    "at": "2026-12-15T14:47+09:00"
    },
    "status": "paused",
    "category": "ai",
@@ -407,20 +421,6 @@
     "at": "2026-12-15T09:06+09:00"
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-meta-muse-interest-ad-personalization",
-   "title": "Meta, Muse 관심사 정보의 광고 활용 계획 발표",
-   "summary": "ITmedia는 메타가 광고와 분리해 온 뮤즈 대화에서 관심사를 뽑아 광고에 활용할 계획이며, 기능을 꺼도 이미 공유한 정보는 계속 쓰일 수 있다고 보도했다.",
-   "updated_at": "2026-12-22T11:16+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "ITmedia는 메타가 광고와 분리해 온 뮤즈 대화에서 관심사를 뽑아 광고에 활용할 계획이며, 기능을 꺼도 이미 공유한 정보는 계속 쓰일 수 있다고 보도했다.",
-    "at": "2026-12-22T07:46+09:00"
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }

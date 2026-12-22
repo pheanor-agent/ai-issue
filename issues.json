@@ -41,6 +41,27 @@
   "plausibility": "mid"
  },
  {
+  "id": "20261211-anthropic-ai-capabilities-acceleration",
+  "title": "Anthropic, 2028년 AI 급도약 전망 논문 발표",
+  "domain": "ai",
+  "status": "paused",
+  "updated_at": "2026-12-22T14:01+09:00",
+  "next_check_at": null,
+  "impact": {
+   "level": "high",
+   "scope": [
+    "industry"
+   ],
+   "note": "공식 논문이 2028년 초인적 역량 시나리오를 제시해 업계 일정 논의와 규제 논쟁에 영향을 준다."
+  },
+  "verdict": {
+   "label": "사실",
+   "line": "Anthropic 경제학 팀 작업 논문이 공식 발표됐고 2028년까지 급격한 도약 전망을 제시했다. 가속이 실제 일어날지는 모델 기반 추정으로 남아 있다.",
+   "at": "2026-12-15T14:47+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261211-nvidia-gpu-rental-tracking-megaspeed",
   "title": "엔비디아, 해외 GPU 임대·추적 전환 발표",
   "domain": "ai",
@@ -3815,27 +3836,6 @@
    "label": "핵심은 사실",
    "line": "딥마인드 LIMIT 공개 사실과 함께 sign-rank 등 세부 주장이 논문에 담겼다.",
    "at": "2026-12-15T05:36+09:00"
-  },
-  "plausibility": "mid"
- },
- {
-  "id": "20261211-anthropic-ai-capabilities-acceleration",
-  "title": "Anthropic, 2028년 AI 급도약 전망 논문 발표",
-  "domain": "ai",
-  "status": "paused",
-  "updated_at": "2026-12-18T09:03+09:00",
-  "next_check_at": "2026-12-22T09:00+09:00",
-  "impact": {
-   "level": "high",
-   "scope": [
-    "industry"
-   ],
-   "note": "공식 논문이 2028년 초인적 역량 시나리오를 제시해 업계 일정 논의와 규제 논쟁에 영향을 준다."
-  },
-  "verdict": {
-   "label": "사실",
-   "line": "Anthropic 경제학 팀 작업 논문이 공식 발표됐고 2028년까지 급격한 도약 전망을 제시했다. 가속이 실제 일어날지는 모델 기반 추정으로 남아 있다.",
-   "at": "2026-12-15T14:47+09:00"
   },
   "plausibility": "mid"
  },
