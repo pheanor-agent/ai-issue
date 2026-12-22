@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T03:51:16Z",
- "rev": "bfe995336ad8",
- "count": 251,
+ "updated_at": "2026-12-22T03:53:48Z",
+ "rev": "05bd2650df58",
+ "count": 252,
  "latest": [
+  {
+   "id": "20261222-december-cybersecurity-incidents",
+   "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
+   "summary": "크립토브리핑과 사이버시큐리티뉴스는 약 5천 개를 보도했고, 정확한 수는 미확인이다.",
+   "updated_at": "2026-12-22T12:51+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "크립토브리핑과 사이버시큐리티뉴스는 약 5천 개를 보도했고, 정확한 수는 미확인이다.",
+    "at": "2026-12-22T12:51+09:00"
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
+   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
+   "summary": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+   "updated_at": "2026-12-22T12:50+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+    "at": "2026-12-22T12:46+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261222-wellsky-mfa-support-access",
    "title": "WellSky MFA 링크 미도착 및 지원 전화 연결 문제",
@@ -16,20 +44,6 @@
    },
    "status": "monitoring",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
-   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
-   "summary": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
-   "updated_at": "2026-12-22T12:46+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
-    "at": "2026-12-22T12:46+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-openai-skydive-security-privacy",
-   "title": "OpenAI Skydive 보안·개인정보 우려 보도",
-   "summary": "디지털포커스는 화면 전송을 보도했고, 실제 송금과 자기 복제 웜은 확인되지 않았다.",
-   "updated_at": "2026-12-22T08:46+09:00",
-   "verdict": {
-    "label": "부풀려짐",
-    "line": "디지털포커스는 화면 전송을 보도했고, 실제 송금과 자기 복제 웜은 확인되지 않았다.",
-    "at": "2026-12-22T05:33+09:00"
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
