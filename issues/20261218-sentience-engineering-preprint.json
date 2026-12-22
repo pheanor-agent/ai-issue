@@ -29,36 +29,7 @@
   }
  ],
  "reactions": [],
- "timeline": [
-  {
-   "event_key": "a611b1f47d7ba5bb4f9ae24d",
-   "sources": [
-    {
-     "title": "등록 X 게시물",
-     "url": "https://x.com/HowToPrompt__/status/2133559151330807842",
-     "kind": "x",
-     "tier": "secondary",
-     "published_at": "2026-12-17T22:45+09:00"
-    },
-    {
-     "title": "Sentience Engineering arXiv 사전논문",
-     "url": "https://arxiv.org/abs/2612.25026",
-     "kind": "paper",
-     "tier": "primary",
-     "published_at": null
-    }
-   ],
-   "text": "해당 실험의 일반 성능은 대부분 유지됐다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-17T22:45:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-17",
-   "recorded_on": null,
-   "grade": "A",
-   "background": false
-  }
- ],
+ "timeline": [],
  "sources": [
   {
    "title": "등록 X 게시물",

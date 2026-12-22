@@ -2313,9 +2313,9 @@
   "id": "20261218-pickle-poppy-korea-partners",
   "title": "피클의 포피 공통 식별 방식 도입 계획과 국내 기업 20여 곳의 설계 파트너 합류",
   "domain": "ai",
-  "status": "monitoring",
+  "status": "paused",
   "updated_at": "2026-12-21T16:46+09:00",
-  "next_check_at": "2026-12-22T04:46+09:00",
+  "next_check_at": null,
   "impact": {
    "level": "mid",
    "scope": [
@@ -2581,8 +2581,8 @@
   },
   "verdict": {
    "label": "핵심은 사실",
-   "line": "빌드 속도 수치는 목표이며 별도 실측 수치는 공개 자료에 없다.",
-   "at": null
+   "line": "Anthropic이 AI 생성 코드의 형식 검증을 위한 Rattle 연구 미리보기를 공개한 사실은 복수 매체가 보도했으며, Rust 대비 디버그 빌드 10배와 증분 빌드 100밀리초 미만은 목표이고 Rust 대체 전망은 근거가 부족하다.",
+   "at": "2026-12-20T03:16+09:00"
   },
   "plausibility": "mid"
  },
