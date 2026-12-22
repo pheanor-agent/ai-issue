@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T03:17:33Z",
- "rev": "0b14532583b0",
+ "updated_at": "2026-12-22T03:17:55Z",
+ "rev": "a4bf11d66883",
  "count": 250,
  "latest": [
+  {
+   "id": "20261204-flux-3-1-image-release",
+   "title": "FLUX 3.1 Image 공개, 3초 생성·편집과 가중치 라이선스 발표",
+   "summary": "",
+   "updated_at": "2026-12-22T12:17+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "공식 블로그가 3초 생성·편집과 기업용 가중치 라이선스를 발표했으나 품질 우위는 벤치마크 평가가 엇갈린다.",
+    "at": "2026-12-15T02:46+09:00"
+   },
+   "status": "paused",
+   "category": "",
+   "events_count": 0
+  },
   {
    "id": "20261204-nsa-ai-crypto-halt-minimax-aradi-locker",
    "title": "NSA 암호 연구 중단 요청과 MiniMax 공격 공개",
@@ -407,20 +421,6 @@
     "at": "2026-12-21T12:01+09:00"
    },
    "status": "paused",
-   "category": "",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-strata-0-2-35-claude-code-release",
-   "title": "Strata 0.2.35 출시에서 Claude Code가 항목을 제거했다는 주장",
-   "summary": "",
-   "updated_at": "2026-12-22T06:11+09:00",
-   "verdict": {
-    "label": "핵심 미확인",
-    "line": "Strata 작성자의 누락 제기와 업데이트 요청은 X 게시물에 나오며, 0.2.35와의 연결 및 고의적 제거를 뒷받침하는 배포 기록은 확인되지 않았다.",
-    "at": "2026-12-22T06:11+09:00"
-   },
-   "status": "monitoring",
    "category": "",
    "events_count": 0
   }
