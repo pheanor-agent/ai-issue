@@ -1,0 +1,160 @@
+{
+ "id": "20261222-ai-college-completion-confession-review",
+ "title": "AI 대리 대학 이수 고백 후 학술 윤리 심사 착수 보도",
+ "domain": "other",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-22T15:53+09:00",
+ "updated_at": "2026-12-22T15:53+09:00",
+ "last_new_info_at": "2026-12-22T15:53+09:00",
+ "next_check_at": "2026-12-22T18:53+09:00",
+ "conclusion": "이코노믹타임스는 월즈의 22과목 AI 사용 주장을 전했고, 로코멘터리는 학교의 학업 윤리 검토 계획을 보도했다.",
+ "cautions": [
+  "엑스 게시물은 전 과정이 완전 자동이었다고 표현했으나, 이코노믹타임스는 월즈가 구술시험에 직접 참석했다고 보도했다.",
+  "엑스 게시물의 심사 착수 표현과 로코멘터리의 검토 계획 보도는 절차의 서로 다른 시점을 가리킨다."
+ ],
+ "impact": {
+  "level": "low",
+  "scope": [
+   "self"
+  ],
+  "note": "로코멘터리가 보도한 학업 윤리 검토 계획은 미국 뉴레인대 졸업생 한 명을 대상으로 한다."
+ },
+ "claims": [
+  {
+   "text": "뉴욕타임스는 AI로 대학 과정을 이수한 졸업생의 고백을 보도했다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": true,
+   "basis": "엑스 게시물은 뉴욕타임스를 인용했고, 이코노믹타임스는 월즈의 22과목 AI 사용 주장을 전했다.",
+   "upgrade_condition": "월즈의 고백을 담은 뉴욕타임스 기사 원문이 나오면"
+  },
+  {
+   "text": "게시물은 학교가 학술 윤리 심사에 착수했다고 전한다.",
+   "grade": "D",
+   "stage": "소문",
+   "core": false,
+   "basis": "엑스 게시물은 심사 착수를 전했고, 로코멘터리는 검토 계획을 보도했다.",
+   "upgrade_condition": "뉴레인대가 심사 개시일을 명시한 공식 문서를 내면"
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "ec0697caf9cec46b26e3e4c1",
+   "sources": [
+    {
+     "title": "@SHAyesbullshi 원문(X)",
+     "url": "https://x.com/SHAyesbullshi/status/2135034869822689352",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-22T00:29+09:00"
+    }
+   ],
+   "text": "중국어 게시물은 AI로 대학 과정을 이수한 프로그래머의 졸업 후 고백과 학교의 심사 착수를 뉴욕타임스 보도라며 전했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-22T00:29:00+09:00",
+   "recorded_at": "2026-12-22T15:53:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-22",
+   "recorded_on": "2026-12-22",
+   "grade": "D",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@SHAyesbullshi 원문(X)",
+   "url": "https://x.com/SHAyesbullshi/status/2135034869822689352",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-22T00:29+09:00"
+  },
+  {
+   "title": "AI Agent earns $1,500 college degree as its owner reads along",
+   "url": "https://hr.economictimes.indiatimes.com/news/industry/ai-agent-earns-1500-college-degree-as-its-owner-reads-along/136758126",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-15T13:07+09:00"
+  },
+  {
+   "title": "AI Agent Earns College Degree After Passing 22 Courses Undetected",
+   "url": "https://www.lawcommentary.com/articles/ai-agent-earns-college-degree-undetected",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-14T18:09+09:00"
+  },
+  {
+   "title": "A Man Graduated from College with AI, Barely Studying",
+   "url": "https://fakti.bg/en/technozone/1111768-a-man-graduated-from-college-with-ai-barely-studying",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-16T08:07+09:00"
+  }
+ ],
+ "news_summary": {
+  "editorial": false,
+  "headline": "미국 온라인대 학위에 AI 사용 주장, 학교는 학업 윤리 검토 계획",
+  "text": "12월 14일 로코멘터리는 미국 온라인대 졸업생이 과제와 시험에 AI를 사용했다고 밝힌 뒤 학교가 학업 윤리 검토를 계획하고 있다고 보도했다. 이코노믹타임스에 따르면 소프트웨어 엔지니어 라일리 월즈는 2025년 5월부터 2026년 9월까지 뉴레인대 온라인 준학사 과정 22개 과목에 AI를 사용했다고 밝혔으며, 구술시험에는 본인이 직접 참석했다. 12월 22일 엑스 게시물은 학교가 이미 심사에 착수했다고 전했다.",
+  "sources": [
+   {
+    "title": "@SHAyesbullshi 원문(X)",
+    "url": "https://x.com/SHAyesbullshi/status/2135034869822689352",
+    "kind": "x",
+    "tier": "secondary",
+    "published_at": "2026-12-22T00:29+09:00"
+   },
+   {
+    "title": "AI Agent earns $1,500 college degree as its owner reads along",
+    "url": "https://hr.economictimes.indiatimes.com/news/industry/ai-agent-earns-1500-college-degree-as-its-owner-reads-along/136758126",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-15T13:07+09:00"
+   },
+   {
+    "title": "AI Agent Earns College Degree After Passing 22 Courses Undetected",
+    "url": "https://www.lawcommentary.com/articles/ai-agent-earns-college-degree-undetected",
+    "kind": "press",
+    "tier": "secondary",
+    "published_at": "2026-12-14T18:09+09:00"
+   }
+  ]
+ },
+ "verdict": {
+  "label": "미확인",
+  "line": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다.",
+  "at": "2026-12-22T15:53+09:00"
+ },
+ "say": {
+  "ok": [
+   "이코노믹타임스는 라일리 월즈가 뉴레인대 준학사 과정 22개 과목에 AI를 사용했다고 밝혔다고 보도했다.",
+   "로코멘터리는 학교가 해당 졸업생의 학업 윤리를 검토할 계획이라고 보도했다."
+  ],
+  "not_yet": [
+   "뉴욕타임스가 월즈의 고백을 보도했거나 월즈가 뉴욕타임스에 직접 기고했다는 주장.",
+   "AI가 과정 전부를 사람 개입 없이 이수했고 학교가 이미 심사에 착수했다는 주장."
+  ]
+ },
+ "outlook": {
+  "plausibility": "mid",
+  "rationale": "로코멘터리가 학업 윤리 검토 계획을 보도해, 뉴레인대가 과제와 구술시험에서의 AI 사용을 학칙에 따라 다룰 가능성이 있다.",
+  "scenarios": [],
+  "watch_points": [
+   "뉴레인대가 공식 입장에서 검토 계획과 실제 개시를 구분하는지",
+   "뉴레인대가 과제와 구술시험에 적용한 AI 사용 규정 및 학위 처리 결과를 공개하는지"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "뉴레인대의 다음 공식 입장이 나오면 심사 개시일과 적용 학칙을 확인한다."
+   },
+   {
+    "date": null,
+    "what": "학교가 심사 결정을 공개하면 학위 처리 결과를 확인한다."
+   }
+  ]
+ },
+ "affects": [
+  "일반 이용자"
+ ],
+ "origin_account": "SHAyesbullshi"
+}

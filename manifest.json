@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T06:47:44Z",
- "rev": "25eb648eb599",
- "count": 253,
+ "updated_at": "2026-12-22T06:55:43Z",
+ "rev": "91b53dd2e86f",
+ "count": 254,
  "latest": [
+  {
+   "id": "20261222-ai-college-completion-confession-review",
+   "title": "AI 대리 대학 이수 고백 후 학술 윤리 심사 착수 보도",
+   "summary": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다.",
+   "updated_at": "2026-12-22T15:53+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다.",
+    "at": "2026-12-22T15:53+09:00"
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261222-anthropic-claude-opus-sonnet-5-6",
    "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261211-amodei-time-2026-person-of-year",
-   "title": "다리오 아모데이, 타임 2026 올해의 인물 선정과 내부 정렬 우려 보도",
-   "summary": "타임지 2026년 올해의 인물 선정은 로이터·가디언 등이 확인한 사실이다. 프로필 세부 주장은 익명 소식통 기반 타임지 보도라 추가 확인이 남았다.",
-   "updated_at": "2026-12-22T14:01+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "타임지 2026년 올해의 인물 선정은 로이터·가디언 등이 확인한 사실이다. 프로필 세부 주장은 익명 소식통 기반 타임지 보도라 추가 확인이 남았다.",
-    "at": "2026-12-16T10:46+09:00"
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
