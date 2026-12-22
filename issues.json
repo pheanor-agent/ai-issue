@@ -19,6 +19,46 @@
   "plausibility": null
  },
  {
+  "id": "20261221-rattle-deletion-pr",
+  "title": "Anthropic Rattle 무단 연구 활용 반발과 삭제 PR 확산설",
+  "domain": "ai",
+  "status": "paused",
+  "updated_at": "2026-12-22T10:31+09:00",
+  "next_check_at": null,
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "앤스로픽이 공개한 Rattle 미리보기는 x86-64 리눅스에서만 실행된다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "The Next Web과 TheTechHacker가 공개를 보도했고, 성능 목표 달성은 미확인이다.",
+   "at": "2026-12-22T04:31+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
+  "id": "20261222-korean-streamer-keystroke-audio",
+  "title": "김도 방송에서 타건음으로 입력 문장을 추정했다는 보도",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T10:31+09:00",
+  "next_check_at": "2026-12-22T16:31+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [],
+   "note": "X 게시물은 김도 방송의 기존 다시보기 전체가 비공개로 바뀌었다고 전했다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "12월 18일 X 게시물은 GPT-6.3 Astra가 화면을 가린 입력 문장을 거의 다 맞혔고 김도가 기존 다시보기를 모두 비공개로 돌렸다고 전했다.",
+   "at": "2026-12-22T04:50+09:00"
+  },
+  "plausibility": "low"
+ },
+ {
   "id": "20261222-perplexity-hydra-1-flash-release",
   "title": "Perplexity Hydra 1 Flash 공개",
   "domain": "ai",
@@ -541,46 +581,6 @@
    "at": "2026-12-21T17:32+09:00"
   },
   "plausibility": "high"
- },
- {
-  "id": "20261222-korean-streamer-keystroke-audio",
-  "title": "김도 방송에서 타건음으로 입력 문장을 추정했다는 보도",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T05:37+09:00",
-  "next_check_at": "2026-12-22T10:17+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [],
-   "note": "X 게시물은 김도 방송의 기존 다시보기 전체가 비공개로 바뀌었다고 전했다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "12월 18일 X 게시물은 GPT-6.3 Astra가 화면을 가린 입력 문장을 거의 다 맞혔고 김도가 기존 다시보기를 모두 비공개로 돌렸다고 전했다.",
-   "at": "2026-12-22T04:50+09:00"
-  },
-  "plausibility": "low"
- },
- {
-  "id": "20261221-rattle-deletion-pr",
-  "title": "Anthropic Rattle 무단 연구 활용 반발과 삭제 PR 확산설",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T05:06+09:00",
-  "next_check_at": "2026-12-22T10:31+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "industry"
-   ],
-   "note": "앤스로픽이 공개한 Rattle 미리보기는 x86-64 리눅스에서만 실행된다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "The Next Web과 TheTechHacker가 공개를 보도했고, 성능 목표 달성은 미확인이다.",
-   "at": "2026-12-22T04:31+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261222-neel-nanda-google-departure-ai-safety",
