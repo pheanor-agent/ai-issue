@@ -42,6 +42,32 @@
   "linked_issue": null
  },
  {
+  "id": "cl-2f9f6974b782",
+  "title": "Anthropic이 Opus 5.6의 이 부분을 손보지 못했다는 반응",
+  "first_captured_at": "2026-12-22T09:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135162778608394578"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
+  "id": "cl-7881d9f46b49",
+  "title": "Opus 5.6, GPT-6.3 Astra와 미공개 ADA까지 앞서",
+  "first_captured_at": "2026-12-22T10:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/yulmu_coffee/status/2135162874213646717"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261212-openai-gpt-6-3-astra-announcement"
+ },
+ {
   "id": "cl-8b658c0c3060",
   "title": "Every week Anthropic picks 200 of its own employees at random and sends AI agents through their team channels and shared docs to log everything they worked on.",
   "first_captured_at": "2026-12-22T10:46+09:00",
@@ -70,32 +96,6 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
- },
- {
-  "id": "cl-2f9f6974b782",
-  "title": "Anthropic이 Opus 5.6의 이 부분을 손보지 못했다는 반응",
-  "first_captured_at": "2026-12-22T09:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135162778608394578"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-model-restrictions-safety"
- },
- {
-  "id": "cl-7881d9f46b49",
-  "title": "Opus 5.6, GPT-6.3 Astra와 미공개 ADA까지 앞서",
-  "first_captured_at": "2026-12-22T10:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/yulmu_coffee/status/2135162874213646717"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261212-openai-gpt-6-3-astra-announcement"
  },
  {
   "id": "cl-17bf367c3c86",
@@ -259,35 +259,6 @@
   "linked_issue": "20261222-anthropic-claude-research-safeguards"
  },
  {
-  "id": "cl-ab0b034405b2",
-  "title": "속도 제한 시범 운영",
-  "first_captured_at": "2026-12-22T09:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135163660675010668"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/dummerspast39/status/2135170396869792148"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135172514217345173"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135227253055496241"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/AndrewCurran_/status/2135252441994305742"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
   "id": "cl-50e79f0ba0b7",
   "title": "Anthropic admits it rewrote Claude's private thoughts so it would look less distressed, then trained Opus 5.6 on the edited version.",
   "first_captured_at": "2026-12-22T07:16+09:00",
@@ -334,6 +305,56 @@
    {
     "name": "x_watch",
     "url": "https://x.com/alexalbert__/status/2135100921264971953"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-a4110d457867",
+  "title": "Gemini로 9개 시뮬레이션 도구 가속",
+  "first_captured_at": "2026-12-21T23:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/GoogleDeepMind/status/2135015329130844295"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/GoogleDeepMind/status/2135015344989261907"
+   },
+   {
+    "name": "pickle_mail",
+    "url": "https://x.com/xx64644443/status/2135073342881464485"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261210-google-ai-ultra-third-party-coding"
+ },
+ {
+  "id": "cl-ab0b034405b2",
+  "title": "속도 제한 시범 운영",
+  "first_captured_at": "2026-12-22T09:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135163660675010668"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/dummerspast39/status/2135170396869792148"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AndrewCurran_/status/2135172514217345173"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AndrewCurran_/status/2135227253055496241"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/AndrewCurran_/status/2135252441994305742"
    }
   ],
   "stage_hint": "소문",
@@ -411,27 +432,6 @@
   ],
   "stage_hint": "공식",
   "linked_issue": "20261222-anthropic-constitution-v2-agent"
- },
- {
-  "id": "cl-a4110d457867",
-  "title": "Gemini로 9개 시뮬레이션 도구 가속",
-  "first_captured_at": "2026-12-21T23:46+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/GoogleDeepMind/status/2135015329130844295"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/GoogleDeepMind/status/2135015344989261907"
-   },
-   {
-    "name": "pickle_mail",
-    "url": "https://x.com/xx64644443/status/2135073342881464485"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261210-google-ai-ultra-third-party-coding"
  },
  {
   "id": "cl-bc9f64fac6ab",

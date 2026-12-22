@@ -16,7 +16,7 @@
   "scope": [
    "industry"
   ],
-  "note": "3D 생성 AI 오픈소스 생태계 관련. 소형 모델로 로컬 3D 에셋 생성이 가능해지면 게임·그래픽 개발 워크플로에 영향 가능."
+  "note": "3D 생성 AI 오픈소스 생태계 관련."
  },
  "claims": [
   {
@@ -117,27 +117,6 @@
    "text": "explainx.ai가 샌드플로우의 오픈 3D 생성 모델 Dust 2B~9B 공개를 보도했다.",
    "occurred_at": null,
    "reported_at": "2026-12-15T09:00:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-15",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "9f32055e02c831455a651b1f",
-   "sources": [
-    {
-     "title": "Sandflow, le petit français qui voulait devenir le roi de l'IA pour la modélisation 3D",
-     "url": "https://www.lesechos.fr/tech-medias/intelligence-artificielle/sandflow-le-petit-francais-qui-voulait-devenir-le-roi-de-lia-pour-la-modelisation-3d-2267966",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-15T14:00+09:00"
-    }
-   ],
-   "text": "Les Echos가 3D 모델링 AI 시장에 진출하는 프랑스 스타트업 Sandflow를 소개하는 기사를 실었다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-15T14:00:00+09:00",
    "recorded_at": null,
    "occurred_on": null,
    "reported_on": "2026-12-15",

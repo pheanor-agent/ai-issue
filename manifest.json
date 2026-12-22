@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T07:03:27Z",
- "rev": "d3c7db7eaa40",
+ "updated_at": "2026-12-22T07:16:52Z",
+ "rev": "043824c7610f",
  "count": 256,
  "latest": [
+  {
+   "id": "20261217-nemesiis-iis-ransomware-scale",
+   "title": "NemesIIS 랜섬웨어 확산 규모 갱신: IIS 서버 1,600대·1,200 고급 고객 및 제2 계열 확산(검증 전)",
+   "summary": "NemesIIS(CVE-2026-142748) 악용 확산과 랜섬웨어 전환은 소포스, 헌트리스, 유닛42 등 복수 보안기관 분석과 여러 언론 보도로 확인되며, 특정 숫자(1,600대·1,200 고객 등)는 관측 범위 한정 수치라 전체 피해로 확대해 해석하면 과장이다.",
+   "updated_at": "2026-12-22T16:16+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "NemesIIS(CVE-2026-142748) 악용 확산과 랜섬웨어 전환은 소포스, 헌트리스, 유닛42 등 복수 보안기관 분석과 여러 언론 보도로 확인되며, 특정 숫자(1,600대·1,200 고객 등)는 관측 범위 한정 수치라 전체 피해로 확대해 해석하면 과장이다.",
+    "at": "2026-12-21T18:47+09:00"
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261222-ai-acceleration-2027",
    "title": "2027년 AI 가속과 보급 격차 전망",
@@ -16,6 +30,20 @@
    },
    "status": "monitoring",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-ai-college-completion-confession-review",
+   "title": "AI 대리 대학 이수 고백 후 학술 윤리 심사 착수 보도",
+   "summary": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다.",
+   "updated_at": "2026-12-22T16:02+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다.",
+    "at": "2026-12-22T15:53+09:00"
+   },
+   "status": "monitoring",
+   "category": "other",
    "events_count": 0
   },
   {
@@ -55,20 +83,6 @@
     "label": "미확인",
     "line": "코인뷰로가 주장한 제록스의 하루 42% 상승과 상승 배경은 미확인이다.",
     "at": "2026-12-22T15:55+09:00"
-   },
-   "status": "monitoring",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-ai-college-completion-confession-review",
-   "title": "AI 대리 대학 이수 고백 후 학술 윤리 심사 착수 보도",
-   "summary": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다.",
-   "updated_at": "2026-12-22T15:53+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다.",
-    "at": "2026-12-22T15:53+09:00"
    },
    "status": "monitoring",
    "category": "other",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261213-checkpoint-forensics-blackwell-china",
-   "title": "중국 AI 실험실 Blackwell GPU 사용 지문 적발 의혹",
-   "summary": "전 OpenAI 연구자 Will DePue가 이끄는 Unemployment Labs의 분석에서 중국 AI 기업 4곳의 공개 모델 6개에서 수출 금지 NVIDIA Blackwell 칩의 수치적 지문이 발견됐다는 것은 여러 독립 언론이 확인했으나, 12만 6천 장 GPU 규모 추산과 개별 모델별 GPU 사양 일치, 흔적 은폐 시도 등 세부 주장은 연구 보고서",
-   "updated_at": "2026-12-22T14:16+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "전 OpenAI 연구자 Will DePue가 이끄는 Unemployment Labs의 분석에서 중국 AI 기업 4곳의 공개 모델 6개에서 수출 금지 NVIDIA Blackwell 칩의 수치적 지문이 발견됐다는 것은 여러 독립 언론이 확인했으나, 12만 6천 장 GPU 규모 추산과 개별 모델별 GPU 사양 일치, 흔적 은폐 시도 등 세부 주장은 연구 보고서",
-    "at": "2026-12-20T00:18+09:00"
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]

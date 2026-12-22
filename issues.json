@@ -19,6 +19,29 @@
   "plausibility": null
  },
  {
+  "id": "20261217-nemesiis-iis-ransomware-scale",
+  "title": "NemesIIS 랜섬웨어 확산 규모 갱신: IIS 서버 1,600대·1,200 고급 고객 및 제2 계열 확산(검증 전)",
+  "domain": "security",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T16:16+09:00",
+  "next_check_at": "2026-12-23T04:16+09:00",
+  "impact": {
+   "level": "high",
+   "scope": [
+    "industry",
+    "global",
+    "kr"
+   ],
+   "note": "마이크로소프트 IIS·ASP.NET 서버 운영 조직 전반, 한국 기업 피해 정황(제약기업, 트렌드마이크로 파트너 포털)도 보도됨"
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "NemesIIS(CVE-2026-142748) 악용 확산과 랜섬웨어 전환은 소포스, 헌트리스, 유닛42 등 복수 보안기관 분석과 여러 언론 보도로 확인되며, 특정 숫자(1,600대·1,200 고객 등)는 관측 범위 한정 수치라 전체 피해로 확대해 해석하면 과장이다.",
+   "at": "2026-12-21T18:47+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261222-ai-acceleration-2027",
   "title": "2027년 AI 가속과 보급 격차 전망",
   "domain": "ai",
@@ -38,6 +61,27 @@
    "at": "2026-12-22T04:01+09:00"
   },
   "plausibility": "low"
+ },
+ {
+  "id": "20261222-ai-college-completion-confession-review",
+  "title": "AI 대리 대학 이수 고백 후 학술 윤리 심사 착수 보도",
+  "domain": "other",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T16:02+09:00",
+  "next_check_at": "2026-12-22T18:53+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "self"
+   ],
+   "note": "로코멘터리가 보도한 학업 윤리 검토 계획은 미국 뉴레인대 졸업생 한 명을 대상으로 한다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다.",
+   "at": "2026-12-22T15:53+09:00"
+  },
+  "plausibility": "mid"
  },
  {
   "id": "20261222-mistral-nemochonk-nano-flash-release",
@@ -102,27 +146,6 @@
    "at": "2026-12-22T15:55+09:00"
   },
   "plausibility": "low"
- },
- {
-  "id": "20261222-ai-college-completion-confession-review",
-  "title": "AI 대리 대학 이수 고백 후 학술 윤리 심사 착수 보도",
-  "domain": "other",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T15:53+09:00",
-  "next_check_at": "2026-12-22T18:53+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "self"
-   ],
-   "note": "로코멘터리가 보도한 학업 윤리 검토 계획은 미국 뉴레인대 졸업생 한 명을 대상으로 한다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다.",
-   "at": "2026-12-22T15:53+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
@@ -308,7 +331,7 @@
     "industry",
     "global"
    ],
-   "note": "OpenAI의 안전·정렬 방침 공개로, AI 개발 속도 조절과 인간 통제 논의에 영향. 미국 및 글로벌 AI 산업 전반과 관련."
+   "note": "AI 개발 속도 조절과 인간 통제를 다룬 방침이다."
   },
   "verdict": {
    "label": "사실",
@@ -1914,29 +1937,6 @@
   "plausibility": "mid"
  },
  {
-  "id": "20261217-nemesiis-iis-ransomware-scale",
-  "title": "NemesIIS 랜섬웨어 확산 규모 갱신: IIS 서버 1,600대·1,200 고급 고객 및 제2 계열 확산(검증 전)",
-  "domain": "security",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T00:06+09:00",
-  "next_check_at": "2026-12-22T06:06+09:00",
-  "impact": {
-   "level": "high",
-   "scope": [
-    "industry",
-    "global",
-    "kr"
-   ],
-   "note": "마이크로소프트 IIS·ASP.NET 서버 운영 조직 전반, 한국 기업 피해 정황(제약기업, 트렌드마이크로 파트너 포털)도 보도됨"
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "NemesIIS(CVE-2026-142748) 악용 확산과 랜섬웨어 전환은 소포스, 헌트리스, 유닛42 등 복수 보안기관 분석과 여러 언론 보도로 확인되며, 특정 숫자(1,600대·1,200 고객 등)는 관측 범위 한정 수치라 전체 피해로 확대해 해석하면 과장이다.",
-   "at": "2026-12-21T18:47+09:00"
-  },
-  "plausibility": "high"
- },
- {
   "id": "20261220-commerce-entity-list-47-entities",
   "title": "미 상무부, 47개 기관을 Entity List에 추가 예정",
   "domain": "security",
@@ -2259,7 +2259,7 @@
    "scope": [
     "industry"
    ],
-   "note": "3D 생성 AI 오픈소스 생태계 관련. 소형 모델로 로컬 3D 에셋 생성이 가능해지면 게임·그래픽 개발 워크플로에 영향 가능."
+   "note": "3D 생성 AI 오픈소스 생태계 관련."
   },
   "verdict": {
    "label": "핵심은 사실",

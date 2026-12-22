@@ -4,9 +4,9 @@
  "domain": "security",
  "status": "monitoring",
  "first_seen_at": "2026-12-17T00:05+09:00",
- "updated_at": "2026-12-22T00:06+09:00",
+ "updated_at": "2026-12-22T16:16+09:00",
  "last_new_info_at": "2026-12-21T18:47+09:00",
- "next_check_at": "2026-12-22T06:06+09:00",
+ "next_check_at": "2026-12-23T04:16+09:00",
  "conclusion": "NemesIIS(CVE-2026-142748) 악용 확산과 랜섬웨어 전환은 소포스, 헌트리스, 유닛42 등 복수 보안기관 분석과 여러 언론 보도로 확인되며, 특정 숫자(1,600대·1,200 고객 등)는 관측 범위 한정 수치라 전체 피해로 확대해 해석하면 과장이다.",
  "cautions": [
   "침해 서버 수는 헌트리스 보안관제 범위 내 관측치라 전 세계 실제 피해보다 작을 수 있으며, 특정 숫자를 전체 규모처럼 표현하면 과장이다",
@@ -391,27 +391,6 @@
    "background": false
   },
   {
-   "event_key": "dbb686a92850ecf9c154aeec",
-   "sources": [
-    {
-     "title": "Trend Micro Confirms Customer Data Breach After NemesIIS Exploitation · cyber.hendryadrian.com - Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFByMkc0NHFDM3RlY1hsS2g5MnJQa05DZkdtUnNRbHNJYlRTdGs0M1RnanhjSDFqay14eWdr?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-16T08:34+09:00"
-    }
-   ],
-   "text": "삭제",
-   "occurred_at": "2026-12-16T08:34:00+09:00",
-   "reported_at": "2026-12-16T08:34:00+09:00",
-   "recorded_at": null,
-   "occurred_on": "2026-12-16",
-   "reported_on": "2026-12-16",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "47a902b633bf8c5141ee5b12",
    "sources": [
     {
@@ -430,27 +409,6 @@
    "reported_on": "2026-12-16",
    "recorded_on": null,
    "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "4c4d8466c990242f8187fd6e",
-   "sources": [
-    {
-     "title": "NemesIIS attacks hit Trend Micro — Japanese operation affected in widespread attack",
-     "url": "https://www.msn.com/en-gb/technology/cybersecurity/nemesiis-attacks-hit-trend-micro-japanese-operation-affected-in-widespread-attack/ar-AA2jI2ah",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-16T16:25+09:00"
-    }
-   ],
-   "text": "삭제",
-   "occurred_at": null,
-   "reported_at": "2026-12-16T16:25:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-16",
-   "recorded_on": null,
-   "grade": "D",
    "background": false
   },
   {

@@ -67,7 +67,7 @@
    "stage": "공식",
    "core": false,
    "basis": "12월 18일 조회한 Artificial Analysis에서 Muse Video 2(720p)는 텍스트→영상 1위(1260 Elo), 이미지→영상 3위(1185 Elo, 순위 구간 1~3위)였다.",
-   "upgrade_condition": "같은 평가 분야와 해상도 조건에서 순위표 업데이트를 확인한다."
+   "upgrade_condition": "같은 평가 분야와 해상도 조건의 순위표를 다룬다."
   }
  ],
  "reactions": [
