@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T08:18:07Z",
- "rev": "8abc136be2d7",
+ "updated_at": "2026-12-22T08:18:28Z",
+ "rev": "bb2af8437135",
  "count": 256,
  "latest": [
   {
@@ -30,6 +30,20 @@
    },
    "status": "paused",
    "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-meta-muse-interest-ad-personalization",
+   "title": "Meta, Muse 관심사 정보의 광고 활용 계획 발표",
+   "summary": "ITmedia는 메타가 광고와 분리해 온 뮤즈 대화에서 관심사를 뽑아 광고에 활용할 계획이며, 기능을 꺼도 이미 공유한 정보는 계속 쓰일 수 있다고 보도했다.",
+   "updated_at": "2026-12-22T17:17+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "ITmedia는 메타가 광고와 분리해 온 뮤즈 대화에서 관심사를 뽑아 광고에 활용할 계획이며, 기능을 꺼도 이미 공유한 정보는 계속 쓰일 수 있다고 보도했다.",
+    "at": "2026-12-22T07:46+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
    "events_count": 0
   },
   {
@@ -407,20 +421,6 @@
     "at": "2026-12-22T06:03+09:00"
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-benchmarking-embodied-fluid-intelligence",
-   "title": "체화형 유동 지능 벤치마킹 주제 교차 확인",
-   "summary": "Flint 공개와 평가 수치는 연구진의 프로젝트 페이지에서 확인되며, Claude 공유 링크와 발표의 연결은 확인되지 않았다.",
-   "updated_at": "2026-12-22T15:01+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "Flint 공개와 평가 수치는 연구진의 프로젝트 페이지에서 확인되며, Claude 공유 링크와 발표의 연결은 확인되지 않았다.",
-    "at": "2026-12-22T12:01+09:00"
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }

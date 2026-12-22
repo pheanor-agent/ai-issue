@@ -62,6 +62,27 @@
   "plausibility": "mid"
  },
  {
+  "id": "20261222-meta-muse-interest-ad-personalization",
+  "title": "Meta, Muse 관심사 정보의 광고 활용 계획 발표",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T17:17+09:00",
+  "next_check_at": "2026-12-22T23:17+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "global"
+   ],
+   "note": "ITmedia에 따르면 메타는 뮤즈의 관심사 요약을 인스타그램과 페이스북 추천에 반영할 계획이다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "ITmedia는 메타가 광고와 분리해 온 뮤즈 대화에서 관심사를 뽑아 광고에 활용할 계획이며, 기능을 꺼도 이미 공유한 정보는 계속 쓰일 수 있다고 보도했다.",
+   "at": "2026-12-22T07:46+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261222-anthropic-claude-research-safeguards",
   "title": "Anthropic, Claude 연구 안전장치 확대 발표",
   "domain": "ai",
@@ -1466,27 +1487,6 @@
    "label": "사실",
    "line": "ACP 연동은 공식 기능으로 문서화됐으나 약관 개정은 커뮤니티 보도 수준이다. OAuth 토큰 금지 조항은 이번 검색 범위에 없었다.",
    "at": "2026-12-15T09:06+09:00"
-  },
-  "plausibility": "mid"
- },
- {
-  "id": "20261222-meta-muse-interest-ad-personalization",
-  "title": "Meta, Muse 관심사 정보의 광고 활용 계획 발표",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T11:16+09:00",
-  "next_check_at": "2026-12-22T17:16+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "global"
-   ],
-   "note": "ITmedia에 따르면 메타는 뮤즈의 관심사 요약을 인스타그램과 페이스북 추천에 반영할 계획이다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "ITmedia는 메타가 광고와 분리해 온 뮤즈 대화에서 관심사를 뽑아 광고에 활용할 계획이며, 기능을 꺼도 이미 공유한 정보는 계속 쓰일 수 있다고 보도했다.",
-   "at": "2026-12-22T07:46+09:00"
   },
   "plausibility": "mid"
  },
