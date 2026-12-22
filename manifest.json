@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T08:02:40Z",
- "rev": "30e68dd273d9",
+ "updated_at": "2026-12-22T08:03:23Z",
+ "rev": "97aef7b91c46",
  "count": 256,
  "latest": [
+  {
+   "id": "20261222-anthropic-claude-research-safeguards",
+   "title": "Anthropic, Claude 연구 안전장치 확대 발표",
+   "summary": "앤트로픽은 AI 개발 가속을 억제하려 차기 오퍼스의 사전학습 연구 차단을 예고했다. 일반 코딩은 대상에서 제외하며, 실제 적용 범위는 출시 때 살펴야 한다.",
+   "updated_at": "2026-12-22T17:02+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "앤트로픽은 AI 개발 가속을 억제하려 차기 오퍼스의 사전학습 연구 차단을 예고했다. 일반 코딩은 대상에서 제외하며, 실제 적용 범위는 출시 때 살펴야 한다.",
+    "at": "2026-12-22T14:01+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261222-cern-mistral-particle-physics-model",
    "title": "CERN·Mistral 입자물리 모델 개발 계획 보도",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261214-deepseek-v4-1-flash-1214-release",
-   "title": "DeepSeek, MIT 라이선스 V4.1-Flash-1214 공개 보도",
-   "summary": "V4.1-Flash-1214의 MIT 공개와 Terminal-Bench 61.1% 수치는 언론 보도에 실렸다.",
-   "updated_at": "2026-12-22T14:31+09:00",
-   "verdict": {
-    "label": "사실",
-    "line": "V4.1-Flash-1214의 MIT 공개와 Terminal-Bench 61.1% 수치는 언론 보도에 실렸다.",
-    "at": "2026-12-22T14:31+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
