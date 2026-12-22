@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T00:32:42Z",
- "rev": "bcec858b9d67",
- "count": 248,
+ "updated_at": "2026-12-22T00:47:11Z",
+ "rev": "c3ef094e758f",
+ "count": 249,
  "latest": [
+  {
+   "id": "20261222-wellsky-mfa-support-access",
+   "title": "WellSky MFA 링크 미도착 및 지원 전화 연결 문제",
+   "summary": "",
+   "updated_at": "2026-12-22T09:46+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "X 게시물에는 WellSky 로그인 실패와 전화 지원 불만이 담겼으나 다중 인증 링크가 실제로 발송되지 않았는지는 확인되지 않았다.",
+    "at": "2026-12-22T09:46+09:00"
+   },
+   "status": "monitoring",
+   "category": "",
+   "events_count": 0
+  },
   {
    "id": "20261222-anthropic-constitution-v2-agent",
    "title": "Anthropic 헌법 v2의 다른 AI 에이전트 불법 작업 신고 지침",
@@ -404,20 +418,6 @@
    "verdict": {
     "label": "핵심은 사실",
     "line": "MIT 서덜랜드 주도 독립 검증에서 Alpöge-Claude 프로젝트의 41개 Lean 명제 전부가 커널 승인을 통과했다.",
-    "at": "2026-12-22T00:06+09:00"
-   },
-   "status": "monitoring",
-   "category": "",
-   "events_count": 0
-  },
-  {
-   "id": "20261214-anthropic-490k-ai-survey-release",
-   "title": "Anthropic, 180개국 49만 명 AI 인식 조사 결과 공개",
-   "summary": "",
-   "updated_at": "2026-12-22T03:18+09:00",
-   "verdict": {
-    "label": "사실",
-    "line": "Anthropic이 2026년 10월 180개국 약 49만 명 대상 AI 인식 조사를 공개한 것은 보도로 확인됐다. 세부 수치 일부와 표본 대표성은 남아 있다.",
     "at": "2026-12-22T00:06+09:00"
    },
    "status": "monitoring",
