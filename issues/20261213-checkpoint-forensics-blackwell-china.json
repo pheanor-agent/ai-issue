@@ -4,9 +4,9 @@
  "domain": "security",
  "status": "monitoring",
  "first_seen_at": "2026-12-13T20:39+09:00",
- "updated_at": "2026-12-21T03:46+09:00",
+ "updated_at": "2026-12-22T14:16+09:00",
  "last_new_info_at": "2026-12-20T00:18+09:00",
- "next_check_at": "2026-12-22T03:46+09:00",
+ "next_check_at": "2026-12-23T14:16+09:00",
  "conclusion": "전 OpenAI 연구자 Will DePue가 이끄는 Unemployment Labs의 분석에서 중국 AI 기업 4곳의 공개 모델 6개에서 수출 금지 NVIDIA Blackwell 칩의 수치적 지문이 발견됐다는 것은 여러 독립 언론이 확인했으나, 12만 6천 장 GPU 규모 추산과 개별 모델별 GPU 사양 일치, 흔적 은폐 시도 등 세부 주장은 연구 보고서 단일 출처 위주라 아직 교차 확인이 부족하다.",
  "cautions": [
   "12만 6천 장 규모 추산은 연구진의 추정치이며 공식 물량 확인이 아니다.",
@@ -28,7 +28,7 @@
    "grade": "B",
    "stage": "보도",
    "core": true,
-   "basis": "언임플로이먼트 랩스 보고서를 인도 익스프레스·아웃룩 인디아·사이언티픽 아메리칸 등이 보도했다.",
+   "basis": "언임플로이먼트 랩스의 분석 보고서다.",
    "upgrade_condition": "언임플로이먼트 랩스 원보고서 공식 발표나 별도 검증 자료가 나오면"
   },
   {
@@ -162,27 +162,6 @@
    "reported_on": "2026-11-16",
    "recorded_on": null,
    "grade": "B",
-   "background": false
-  },
-  {
-   "event_key": "fe3aef2a674c453be70e248f",
-   "sources": [
-    {
-     "title": "Report: Chinese Operators Can Use 126,000 Nvidia Blackwells - FourWeekMBA",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGRlMDVXMVBJNWN1b0EzVUthc1lmaXZkcUx0dlhXcl9KME14bzk4MnR4dWlNWVVKUWdYbTMwVHJjTXJrZk91dGVvWXhKR1ZPSllxYlZNVW9OSHNnSnBTM0F0V2ZhXzRpaXJPNnJ3NFBrc2JKN3FjMGNFY3o3dlVnaXY0Yk0tVGVoZjU5QWFR?oc=5",
-     "kind": "community",
-     "tier": "secondary",
-     "published_at": "2026-12-13T09:25+09:00"
-    }
-   ],
-   "text": "FourWeekMBA가 중국 운영자가 접근 가능한 Blackwell 약 12만 6천 장 추산을 보도했다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-13T09:25:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-13",
-   "recorded_on": null,
-   "grade": "C",
    "background": false
   },
   {

@@ -162,27 +162,6 @@
    "background": false
   },
   {
-   "event_key": "255bd6795e5fc34588d930b1",
-   "sources": [
-    {
-     "title": "Reconstructing molecular structures with AI",
-     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-     "kind": "official",
-     "tier": "primary",
-     "published_at": "2026-12-10T17:00+09:00"
-    }
-   ],
-   "text": "OpenAI가 CryoAnalysisBench로 분자 구조 재구성 성능을 담은 연구 예행보고서를 발표했다.",
-   "occurred_at": "2026-12-10T17:00:00+09:00",
-   "reported_at": "2026-12-10T17:00:00+09:00",
-   "recorded_at": null,
-   "occurred_on": "2026-12-10",
-   "reported_on": "2026-12-10",
-   "recorded_on": null,
-   "grade": "A",
-   "background": false
-  },
-  {
    "event_key": "9f8340b209c6e9c8dc2ed385",
    "sources": [
     {

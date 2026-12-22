@@ -97,27 +97,6 @@
  ],
  "timeline": [
   {
-   "event_key": "55c6f3fd11c995d99f8a981f",
-   "sources": [
-    {
-     "title": "컴퓨터 생성 '난수'를 데이터로 제시한 논문 500편 공개…韓 참여 논문도 26건",
-     "url": "https://www.dongascience.com/ko/news/81437",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-16T03:13+09:00"
-    }
-   ],
-   "text": "삭제",
-   "occurred_at": "2026-12-10",
-   "reported_at": "2026-12-16T16:13:00+09:00",
-   "recorded_at": null,
-   "occurred_on": "2026-12-10",
-   "reported_on": "2026-12-16",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "d3fcb851cd1221fd5e91639a",
    "sources": [
     {
@@ -244,27 +223,6 @@
    "background": false
   },
   {
-   "event_key": "a36e7a165a4f46b227045001",
-   "sources": [
-    {
-     "title": "노벨상 베이커 논문에 '컴퓨터 난수'…\"네이처 등 500편서 같은 패턴\"",
-     "url": "https://www.gokorea.kr/news/articleView.html?idxno=889348",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-16T00:29+09:00"
-    }
-   ],
-   "text": "삭제",
-   "occurred_at": null,
-   "reported_at": "2026-12-15T16:34:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-15",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "c9730a15b0905b65548333b1",
    "sources": [
     {
@@ -297,27 +255,6 @@
     }
    ],
    "text": "Chosunbiz 보도로 카이스트, 포스텍, IBS 연구팀 4곳이 난수 데이터 오류를 인정했다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-16T11:25:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-16",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "11b71be36045d5e9f49913b9",
-   "sources": [
-    {
-     "title": "韓 과학계 덮친 '난수 데이터' 의혹… 카이스트·포스텍·IBS 연구팀 4곳 오류 인정",
-     "url": "https://biz.chosun.com/science-chosun/science/2026/12/16/JRQNYQ2QVZBCZHETATC2SZUWCU/",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-15T22:25+09:00"
-    }
-   ],
-   "text": "삭제",
    "occurred_at": null,
    "reported_at": "2026-12-16T11:25:00+09:00",
    "recorded_at": null,
@@ -422,7 +359,7 @@
      "published_at": "2026-12-16T03:13+09:00"
     }
    ],
-   "text": "데이비드 베이커가 성명을 내고 사과와 조사를 밝혔다.",
+   "text": "데이비드 베이커가 성명을 냈다.",
    "occurred_at": null,
    "reported_at": "2026-12-16T16:13:00+09:00",
    "recorded_at": null,

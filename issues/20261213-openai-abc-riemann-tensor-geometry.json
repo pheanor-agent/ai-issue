@@ -222,31 +222,10 @@
    "at": "2026-12-16T21:16+09:00",
    "region": "global",
    "main_view": "푸앵카레 반증 주장은 유클리드 공간 증명과 마찬가지로 과장으로 보며 저장소 직접 확인을 기다린다.",
-   "counter_view": "일부는 Lean 코드 공개 자체를 의미 있는 진전으로 보고 수학계 검증을 기다린다."
+   "counter_view": "일부는 Lean 코드 공개 자체를 의미 있는 진전으로 본다."
   }
  ],
  "timeline": [
-  {
-   "event_key": "19dada79f059c850590be2e9",
-   "sources": [
-    {
-     "title": "오픈AI, AI로 ABC 추측·확장 리만 가설 증명했다는 논문 공개",
-     "url": "https://startuprecipe.co.kr/archives/tech/5844879",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-14T07:14+09:00"
-    }
-   ],
-   "text": "그 전에도 OpenAI가 사내 모델 수학 성과 논문 여러 편을 깃허브에 올린 일이 있었다.",
-   "occurred_at": "2026-10-06",
-   "reported_at": "2026-12-14T07:14:00+09:00",
-   "recorded_at": null,
-   "occurred_on": "2026-10-06",
-   "reported_on": "2026-12-14",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
-  },
   {
    "event_key": "640cf2265e069d0bb8534a0b",
    "sources": [
@@ -510,7 +489,7 @@
      "published_at": "2026-12-13T10:27+09:00"
     }
    ],
-   "text": "MIT 검증이 OpenAI의 약 19만 9천 줄 규모 Lean 4 확장 리만 가설 형식화를 통과시켰다는 보도.",
+   "text": "보도는 MIT 검증과 OpenAI의 약 19만 9천 줄 규모 Lean 4 확장 리만 가설 형식화를 다뤘다.",
    "occurred_at": "2026-12-13T10:27:00+09:00",
    "reported_at": "2026-12-13T10:27:00+09:00",
    "recorded_at": null,

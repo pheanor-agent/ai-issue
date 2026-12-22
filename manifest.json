@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T05:04:32Z",
- "rev": "2f75ef100554",
+ "updated_at": "2026-12-22T05:17:17Z",
+ "rev": "5bb3754d0872",
  "count": 253,
  "latest": [
+  {
+   "id": "20261213-checkpoint-forensics-blackwell-china",
+   "title": "중국 AI 실험실 Blackwell GPU 사용 지문 적발 의혹",
+   "summary": "전 OpenAI 연구자 Will DePue가 이끄는 Unemployment Labs의 분석에서 중국 AI 기업 4곳의 공개 모델 6개에서 수출 금지 NVIDIA Blackwell 칩의 수치적 지문이 발견됐다는 것은 여러 독립 언론이 확인했으나, 12만 6천 장 GPU 규모 추산과 개별 모델별 GPU 사양 일치, 흔적 은폐 시도 등 세부 주장은 연구 보고서",
+   "updated_at": "2026-12-22T14:16+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "전 OpenAI 연구자 Will DePue가 이끄는 Unemployment Labs의 분석에서 중국 AI 기업 4곳의 공개 모델 6개에서 수출 금지 NVIDIA Blackwell 칩의 수치적 지문이 발견됐다는 것은 여러 독립 언론이 확인했으나, 12만 6천 장 GPU 규모 추산과 개별 모델별 GPU 사양 일치, 흔적 은폐 시도 등 세부 주장은 연구 보고서",
+    "at": "2026-12-20T00:18+09:00"
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261211-amodei-time-2026-person-of-year",
    "title": "다리오 아모데이, 타임 2026 올해의 인물 선정과 내부 정렬 우려 보도",
@@ -47,6 +61,20 @@
    "events_count": 0
   },
   {
+   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
+   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
+   "summary": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+   "updated_at": "2026-12-22T14:01+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+    "at": "2026-12-22T12:46+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
    "id": "20261222-anthropic-claude-research-safeguards",
    "title": "Anthropic, Claude 연구 안전장치 확대 발표",
    "summary": "앤트로픽은 AI 개발 가속을 억제하려 차기 오퍼스의 사전학습 연구 차단을 예고했다. 일반 코딩은 대상에서 제외하며, 실제 적용 범위는 출시 때 살펴야 한다.",
@@ -83,20 +111,6 @@
     "label": "미확인",
     "line": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
     "at": "2026-12-22T13:01+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
-   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
-   "summary": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
-   "updated_at": "2026-12-22T13:47+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
-    "at": "2026-12-22T12:46+09:00"
    },
    "status": "monitoring",
    "category": "ai",
@@ -407,20 +421,6 @@
     "at": "2026-12-22T12:01+09:00"
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-bob-3d-engine-rattle",
-   "title": "Anthropic Rattle로 만든 Bob 3D 엔진 소개",
-   "summary": "Anthropic이 검증용 언어 Rattle을 연구 공개했고, X의 속도 비교는 검증을 끈 미로 탐색 한 가지에 한정된다.",
-   "updated_at": "2026-12-22T11:31+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "Anthropic이 검증용 언어 Rattle을 연구 공개했고, X의 속도 비교는 검증을 끈 미로 탐색 한 가지에 한정된다.",
-    "at": "2026-12-22T07:06+09:00"
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
