@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261219-mistral-5-nano-flash-preview",
+  "title": "미스트랄 5 나노·플래시 공개 프리뷰",
+  "domain": "ai",
+  "status": "paused",
+  "updated_at": "2026-12-22T16:31+09:00",
+  "next_check_at": null,
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "미스트랄의 공식 나노 프리뷰를 로컬에서 실행하려는 개발자에게는 단일 GPU 지원이 의미가 있다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "미스트랄 API 릴리스 노트가 두 모델의 공개 프리뷰를 확인했다.",
+   "at": "2026-12-21T10:00+09:00"
+  },
+  "plausibility": "low"
+ },
+ {
   "id": "20261220-grok-model-release-plans",
   "title": "그록 4.8·4.9 출시 전망과 3.6T 학습 계획",
   "domain": "ai",
@@ -38,6 +59,25 @@
    "at": "2026-12-21T15:57+09:00"
   },
   "plausibility": "high"
+ },
+ {
+  "id": "20261222-korean-streamer-keystroke-audio",
+  "title": "김도 방송에서 타건음으로 입력 문장을 추정했다는 보도",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T16:31+09:00",
+  "next_check_at": "2026-12-22T22:31+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [],
+   "note": "X 게시물은 김도 방송의 기존 다시보기 전체가 비공개로 바뀌었다고 전했다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "12월 18일 X 게시물은 GPT-6.3 Astra가 화면을 가린 입력 문장을 거의 다 맞혔고 김도가 기존 다시보기를 모두 비공개로 돌렸다고 전했다.",
+   "at": "2026-12-22T04:50+09:00"
+  },
+  "plausibility": "low"
  },
  {
   "id": "20261217-nemesiis-iis-ransomware-scale",
@@ -1429,25 +1469,6 @@
   "plausibility": "mid"
  },
  {
-  "id": "20261222-korean-streamer-keystroke-audio",
-  "title": "김도 방송에서 타건음으로 입력 문장을 추정했다는 보도",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T10:31+09:00",
-  "next_check_at": "2026-12-22T16:31+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [],
-   "note": "X 게시물은 김도 방송의 기존 다시보기 전체가 비공개로 바뀌었다고 전했다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "12월 18일 X 게시물은 GPT-6.3 Astra가 화면을 가린 입력 문장을 거의 다 맞혔고 김도가 기존 다시보기를 모두 비공개로 돌렸다고 전했다.",
-   "at": "2026-12-22T04:50+09:00"
-  },
-  "plausibility": "low"
- },
- {
   "id": "20261222-anthropic-model-restrictions-safety",
   "title": "앤트로픽 모델 제한·안전 논란과 나스닥100 편입 전망",
   "domain": "ai",
@@ -2020,27 +2041,6 @@
    "at": "2026-12-21T13:19+09:00"
   },
   "plausibility": "high"
- },
- {
-  "id": "20261219-mistral-5-nano-flash-preview",
-  "title": "미스트랄 5 나노·플래시 공개 프리뷰",
-  "domain": "ai",
-  "status": "paused",
-  "updated_at": "2026-12-21T23:02+09:00",
-  "next_check_at": null,
-  "impact": {
-   "level": "low",
-   "scope": [
-    "industry"
-   ],
-   "note": "미스트랄의 공식 나노 프리뷰를 로컬에서 실행하려는 개발자에게는 단일 GPU 지원이 의미가 있다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "미스트랄 API 릴리스 노트가 두 모델의 공개 프리뷰를 확인했다.",
-   "at": "2026-12-21T10:00+09:00"
-  },
-  "plausibility": "low"
  },
  {
   "id": "20261221-rattle-lean-debate",

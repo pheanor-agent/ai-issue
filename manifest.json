@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T07:32:21Z",
- "rev": "4e1d830334d9",
+ "updated_at": "2026-12-22T07:32:31Z",
+ "rev": "12719a1601ef",
  "count": 256,
  "latest": [
+  {
+   "id": "20261219-mistral-5-nano-flash-preview",
+   "title": "미스트랄 5 나노·플래시 공개 프리뷰",
+   "summary": "미스트랄 API 릴리스 노트가 두 모델의 공개 프리뷰를 확인했다.",
+   "updated_at": "2026-12-22T16:31+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "미스트랄 API 릴리스 노트가 두 모델의 공개 프리뷰를 확인했다.",
+    "at": "2026-12-21T10:00+09:00"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261220-grok-model-release-plans",
    "title": "그록 4.8·4.9 출시 전망과 3.6T 학습 계획",
@@ -13,6 +27,20 @@
     "label": "핵심은 사실",
     "line": "머스크가 그록 4.8과 4.9의 출시 목표와 3.6조 매개변수 모델의 학습 계획을 공개했다.",
     "at": "2026-12-21T15:57+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-korean-streamer-keystroke-audio",
+   "title": "김도 방송에서 타건음으로 입력 문장을 추정했다는 보도",
+   "summary": "12월 18일 X 게시물은 GPT-6.3 Astra가 화면을 가린 입력 문장을 거의 다 맞혔고 김도가 기존 다시보기를 모두 비공개로 돌렸다고 전했다.",
+   "updated_at": "2026-12-22T16:31+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "12월 18일 X 게시물은 GPT-6.3 Astra가 화면을 가린 입력 문장을 거의 다 맞혔고 김도가 기존 다시보기를 모두 비공개로 돌렸다고 전했다.",
+    "at": "2026-12-22T04:50+09:00"
    },
    "status": "monitoring",
    "category": "ai",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261215-google-gemini-personal-proactive-agent",
-   "title": "구글, 개인화·능동형 새 Gemini 에이전트 출시 및 순차 배포 시작",
-   "summary": "새 Gemini 에이전트의 한국 포함 4개국 무료 배포와 연속 대화 지원은 공식 발표와 언론으로 확인. '큰 진전' 표현은 구글 자체 서사임.",
-   "updated_at": "2026-12-22T14:31+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "새 Gemini 에이전트의 한국 포함 4개국 무료 배포와 연속 대화 지원은 공식 발표와 언론으로 확인. '큰 진전' 표현은 구글 자체 서사임.",
-    "at": "2026-12-19T04:18+09:00"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261215-ios-hotd0g-shortcuts-sandbox-0day",
-   "title": "iOS 0-Day 취약점 'Hotd0g' 공개, 단기 검증 경유 샌드박스 우회와 패치 지연",
-   "summary": "iOS 샌드박스 탈출 취약점 'Hotd0g'의 공개와 다수 언론 보도는 확인되나, 영향 버전 범위와 무대응 140일 등 세부 수치는 연구자 주장 수준이고 애플 공식 확인은 없다.",
-   "updated_at": "2026-12-22T14:31+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "iOS 샌드박스 탈출 취약점 'Hotd0g'의 공개와 다수 언론 보도는 확인되나, 영향 버전 범위와 무대응 140일 등 세부 수치는 연구자 주장 수준이고 애플 공식 확인은 없다.",
-    "at": "2026-12-17T14:03+09:00"
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]
