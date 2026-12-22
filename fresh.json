@@ -55,6 +55,19 @@
   "linked_issue": null
  },
  {
+  "id": "cl-49301dd7c3f0",
+  "title": "텐센트 혼위안 부문 LLM팀 40% 이상 감원설 확산",
+  "first_captured_at": "2026-12-22T17:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/superalesha/status/2135278367876538817"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-3e50561a841b",
   "title": "엔비디아 스캔들 계기로 의회, 칩 수출 단속 강화에 나서",
   "first_captured_at": "2026-12-22T08:16+09:00",
@@ -255,6 +268,19 @@
   "linked_issue": "20261201-google-antigravity-tos-cross-tool"
  },
  {
+  "id": "cl-396bc042865f",
+  "title": "모델 성능이 높아져서, 모델 최적화를 너무 잘 해서, 모델 서빙 비용이 낮아짐 (같은 하드웨어로 처리할 토큰량이 수 배 증가)",
+  "first_captured_at": "2026-12-22T17:46+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/yulmu_coffee/status/2135287541121384844"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
   "id": "cl-8548e12d388d",
   "title": "딥시크 V4.1 플래시, 웹앱 침투·데이터 탈취 가능 보도",
   "first_captured_at": "2026-12-22T06:35+09:00",
@@ -274,6 +300,10 @@
    {
     "name": "x_watch",
     "url": "https://x.com/superalesha/status/2135257581861871737"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/testingcatalog/status/2135285996329562550"
    }
   ],
   "stage_hint": "보도",
@@ -726,32 +756,6 @@
    {
     "name": "x_watch",
     "url": "https://x.com/nick88886666/status/2135260120619925756"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-40938ed64d58",
-  "title": "Opus 5.6, 시각·공간 인식 크게 개선",
-  "first_captured_at": "2026-12-22T10:16+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/yulmu_coffee/status/2135164907830337955"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-808d8ae3f56f",
-  "title": "퍽 아모데이지만 클로드로 만든 ㅋㅋㅋㅋㅋㅋㅋㅋ",
-  "first_captured_at": "2026-12-22T15:46+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/fednmad/status/2135252858375381308"
    }
   ],
   "stage_hint": "소문",

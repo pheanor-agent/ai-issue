@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261220-anthropic-llm-research-safeguards",
+  "title": "앤트로픽 사전학습 연구 제한에 업계 반발, MITNC 공개",
+  "domain": "ai",
+  "status": "paused",
+  "updated_at": "2026-12-22T17:46+09:00",
+  "next_check_at": null,
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "앤트로픽의 공개 클로드 모델을 사전학습 연구에 사용하는 기업과 연구기관은 일부 작업을 이전 모델에서 이어가게 될 수 있다. 연구 비용이나 생산성 변화는 아직 확인되지 않았다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "멘슈는 자신의 게시물에서 제한 방침을 비판했으며, 해커뉴스에 제시된 두 점수는 확인되지 않았다.",
+   "at": "2026-12-21T21:31+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261222-openai-bsd-proof-report",
   "title": "OpenAI의 BSD 추측 증명 발표 보도",
   "domain": "science",
@@ -34,7 +55,7 @@
   },
   "verdict": {
    "label": "핵심은 사실",
-   "line": "조선비즈는 랭크 증명 원고 공개를 보도했으며, 원고의 상세 검토와 공식 인정은 남아 있다.",
+   "line": "조선비즈는 랭크 증명 원고 공개를 보도했으며, 원고의 상세 검토는 남아 있다.",
    "at": "2026-12-22T17:35+09:00"
   },
   "plausibility": "mid"
@@ -1956,27 +1977,6 @@
    "at": "2026-12-20T16:22+09:00"
   },
   "plausibility": "low"
- },
- {
-  "id": "20261220-anthropic-llm-research-safeguards",
-  "title": "앤트로픽 사전학습 연구 제한에 업계 반발, MITNC 공개",
-  "domain": "ai",
-  "status": "paused",
-  "updated_at": "2026-12-22T00:47+09:00",
-  "next_check_at": null,
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "앤트로픽의 공개 클로드 모델을 사전학습 연구에 사용하는 기업과 연구기관은 일부 작업을 이전 모델에서 이어가게 될 수 있다. 연구 비용이나 생산성 변화는 아직 확인되지 않았다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "멘슈는 자신의 게시물에서 제한 방침을 비판했으며, 해커뉴스에 제시된 두 점수는 확인되지 않았다.",
-   "at": "2026-12-21T21:31+09:00"
-  },
-  "plausibility": "high"
  },
  {
   "id": "20261221-bob-rattle-3d-engine",
