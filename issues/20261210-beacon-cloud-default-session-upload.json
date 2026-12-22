@@ -85,27 +85,6 @@
    "recorded_on": null,
    "grade": "D",
    "background": false
-  },
-  {
-   "event_key": "6069ac018b7d451fc4e312ae",
-   "sources": [
-    {
-     "title": "@unjeon_auto 원문(X)",
-     "url": "https://x.com/unjeon_auto/status/2130838979394388419",
-     "kind": "x",
-     "tier": "secondary",
-     "published_at": "2026-12-10T10:36+09:00"
-    }
-   ],
-   "text": "게시물이 X에 게시됐다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-10T10:36:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-10",
-   "recorded_on": null,
-   "grade": "D",
-   "background": false
   }
  ],
  "sources": [
