@@ -4,9 +4,9 @@
  "domain": "ai",
  "status": "monitoring",
  "first_seen_at": "2026-12-14T23:06+09:00",
- "updated_at": "2026-12-21T23:02+09:00",
+ "updated_at": "2026-12-22T14:31+09:00",
  "last_new_info_at": "2026-12-21T13:59+09:00",
- "next_check_at": "2026-12-22T05:02+09:00",
+ "next_check_at": "2026-12-23T14:31+09:00",
  "conclusion": "V4.1-Flash-1214의 MIT 공개와 Terminal-Bench 61.1% 수치는 언론 보도에 실렸다.",
  "cautions": [
   "OSWorld 83.3%는 Opus 5.5의 87.2%에 미달하므로 '선도 폐쇄 모델 전면 상회'로 확대 해석하면 안 된다.",
@@ -1016,12 +1016,19 @@
    "kind": "official",
    "tier": "primary",
    "published_at": "2026-12-14"
+  },
+  {
+   "title": "DeepSeek Trained V4.1-Flash on Nvidia and Huawei Ascend 950DT",
+   "url": "https://aiweekly.co/alerts/deepseek-trained-v41-flash-on-nvidia-and-huawei-ascend-950dt",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-22T01:27+09:00"
   }
  ],
  "verdict": {
   "label": "사실",
-  "line": "언론은 V4.1-Flash-1214의 MIT 공개와 Terminal-Bench 61.1%를 확인했다.",
-  "at": "2026-12-21T13:59+09:00"
+  "line": "V4.1-Flash-1214의 MIT 공개와 Terminal-Bench 61.1% 수치는 언론 보도에 실렸다.",
+  "at": "2026-12-22T14:31+09:00"
  },
  "say": {
   "ok": [],
@@ -1032,16 +1039,16 @@
  },
  "outlook": {
   "plausibility": "high",
-  "rationale": "Ascend 최적화 사례가 추가됐지만 학습 경로와 성능 수치의 독립 재현은 확인되지 않았다.",
+  "rationale": "AI Weekly가 Ascend 950DT 사용 보도를 추가했지만 학습 비중과 독립 재현은 여전히 공개되지 않았다.",
   "scenarios": [],
   "watch_points": [
-   "Ascend 최적화 성능의 제3자 재현 여부",
-   "NVIDIA와 Ascend 혼합 학습 경로의 추가 공개 여부"
+   "DeepSeek의 학습 구성 공식 설명",
+   "Ascend 최적화 성능의 제3자 재현"
   ],
   "next_check": [
    {
     "date": "2026-12-31T00:00+09:00",
-    "what": "Ascend 최적화 수치와 학습 경로에 대한 독립 검증을 확인"
+    "what": "DeepSeek의 학습 구성과 Ascend 성능 독립 검증 확인"
    }
   ]
  },

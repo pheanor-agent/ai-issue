@@ -132,7 +132,7 @@
      "published_at": "2026-12-14T13:14+09:00"
     }
    ],
-   "text": "MediaTek mt_wifi 드라이버 취약점 SAEnguine의 PoC가 공개됐고 공식 패치는 없다",
+   "text": "MediaTek mt_wifi 드라이버 취약점 PoC가 공개됐다.",
    "occurred_at": null,
    "reported_at": "2026-12-14T13:14:00+09:00",
    "recorded_at": null,
@@ -153,7 +153,7 @@
      "published_at": null
     }
    ],
-   "text": "연구원은 GL.iNet 4.11.5가 일부 문제를 고쳤지만 WPA2 우회와 재부팅 공격은 남았다고 밝혔다",
+   "text": "연구원은 WPA2 우회와 재부팅 공격이 남았다고 밝혔다.",
    "occurred_at": "2026-12-18T13:48:00+09:00",
    "reported_at": "2026-12-18",
    "recorded_at": null,

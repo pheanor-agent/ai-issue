@@ -345,27 +345,6 @@
    "recorded_on": null,
    "grade": "C",
    "background": false
-  },
-  {
-   "event_key": "c4d84701c3737de3ac37ef75",
-   "sources": [
-    {
-     "title": "Activists at Anthropic headquarters seeking to rein in AI: ‘The house is on fire. We have to warn people’ - EL PAÍS English",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQajZNUkd4RVkyTFg2bnd1STFIdWs3UW8tOTZ1TlR6ajBJNnkxbXdkMmVqVGVmSW12SjBYazU1STBGWmVSN3BKc3ZwVTVwNWc5T1JpSlppRDZuUEZRWnZ2Ti1aWGl3VzRPWHp4WnpJbFF2eW8yeHk4X3E1TGREVEhCZWF3MUZ1WE9Md1ZraW9SUHhFeGt4dVNKdXVCdUV0SUZNNVJGR2U1LVNuT3pBTDNKM1pxWFlwOFd0MWN6TGozMk42VGdkVXhIdVFNTVZidm9WbXBSWHVLMWEwckQ4QkYtdDF30gH2AUFVX3lxTE5aMFVKY3R6T1J0Ni1SSVM1aDVjeHpEbk0tUUlsdlU3ZTU0UUtveU1nNUg5UWFXa2ZNemR5V3pJNHh6UmphWkV0Zm9VVVZxVG5mVl9oakY2RmUxbFRqQkN1YnU0VW5kTFhfUl9QWG8xMzJRbXNNTU1qOHctc2VSc1J6OXI0Z1JZTWtuaW1YemxzQmFEYjV6dm5Ic1lPTlJ4NHRKN1B1dXBIQncycGNXc2VDV0MzR3JHVmtHUVB4YkhyajZJOE9HeEVPS2NQT2dVNEQ1b1pGYVlvUWc1RW1BUUFLV19PbFRWZDRFa2cxamt5WVJESUFoQQ?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-16T20:16+09:00"
-    }
-   ],
-   "text": "EL País가 별도 시위를 보도했다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-16T20:16:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-16",
-   "recorded_on": null,
-   "grade": "C",
-   "background": false
   }
  ],
  "sources": [

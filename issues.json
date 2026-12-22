@@ -19,6 +19,28 @@
   "plausibility": null
  },
  {
+  "id": "20261214-deepseek-v4-1-flash-1214-release",
+  "title": "DeepSeek, MIT 라이선스 V4.1-Flash-1214 공개 보도",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T14:31+09:00",
+  "next_check_at": "2026-12-23T14:31+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry",
+    "self"
+   ],
+   "note": "오픈웨이트 에이전트 모델 경쟁에 미국 폐쇄 모델과의 격차 논의가 다시 커진다."
+  },
+  "verdict": {
+   "label": "사실",
+   "line": "V4.1-Flash-1214의 MIT 공개와 Terminal-Bench 61.1% 수치는 언론 보도에 실렸다.",
+   "at": "2026-12-22T14:31+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261212-openai-gpt-6-3-astra-announcement",
   "title": "OpenAI GPT-6.3 Astra 공개 발표",
   "domain": "ai",
@@ -1720,28 +1742,6 @@
   "plausibility": "high"
  },
  {
-  "id": "20261214-deepseek-v4-1-flash-1214-release",
-  "title": "DeepSeek, MIT 라이선스 V4.1-Flash-1214 공개 보도",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-21T23:02+09:00",
-  "next_check_at": "2026-12-22T05:02+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry",
-    "self"
-   ],
-   "note": "오픈웨이트 에이전트 모델 경쟁에 미국 폐쇄 모델과의 격차 논의가 다시 커진다."
-  },
-  "verdict": {
-   "label": "사실",
-   "line": "언론은 V4.1-Flash-1214의 MIT 공개와 Terminal-Bench 61.1%를 확인했다.",
-   "at": "2026-12-21T13:59+09:00"
-  },
-  "plausibility": "high"
- },
- {
   "id": "20261219-mistral-5-nano-flash-preview",
   "title": "미스트랄 5 나노·플래시 공개 프리뷰",
   "domain": "ai",
@@ -3253,7 +3253,7 @@
     "industry",
     "global"
    ],
-   "note": "애플 iOS·iPadOS 사용자 전반과 앱 생태계(특히 암호화폐 지갑 앱)에 영향 가능성"
+   "note": "애플 iOS·iPadOS 사용자 전반과 앱 생태계에 영향 가능성"
   },
   "verdict": {
    "label": "핵심은 사실",

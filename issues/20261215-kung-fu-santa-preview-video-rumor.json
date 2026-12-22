@@ -27,7 +27,7 @@
    "stage": "보도",
    "core": true,
    "basis": "FourWeekMBA가 1위를 보도했지만 여러 언론은 같은 날 HappyWan 1위를 보도했다",
-   "upgrade_condition": "Artificial Analysis 화면이나 다른 언론 두 곳이 순위를 확인하면"
+   "upgrade_condition": "Artificial Analysis 화면에서 순위를 확인하면"
   },
   {
    "text": "이 모델은 텍스트→영상 부문 4위에 올랐다.",
@@ -63,34 +63,6 @@
   }
  ],
  "timeline": [
-  {
-   "event_key": "df3dac27729f9829e4bf4df0",
-   "sources": [
-    {
-     "title": "Human Votes Put HappyWan First on Six Artificial Analysis Video Boards - Unite.AI",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUy02Q2dpTi16N3EtVk5ycWhMQlRzT0VFaTJlMUtlUjl1SzFobDlHeGRrM1lkS0ZSV1E3d1BlOTBsS28tOTFsNndpRU1KVHJFSllkbTJSdFU2d29ZMkw1b3JsTmlzOERXYUh3bWNQWDJXdnltM2lBRDBDRmxLQzlNVEV0TnVHbjdOVkItNGVwWGloNEp2VThn?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-14T12:19+09:00"
-    },
-    {
-     "title": "Alibaba’s HappyWan Tops Six AI Video Benchmarks - The Defiant",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdktSbTFpcy1BcmE2ZXFqRFoxcFVtU3NqUnlHcnRXQ0NFd2tzcHNaR2tESnJuRmtrLXFUN056c0EwQ0tIdkhUd0FiMTFiWUc1b1Q0SndTNVdCeWFqQi1zWjJJQUJmeUlfU1U1QW1qdF9zS3p6NHF0X2ZoZ0xONm40bFpNbjhGUFNp?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-14T12:26+09:00"
-    }
-   ],
-   "text": "여러 언론이 Alibaba HappyWan이 Artificial Analysis 6개 보드 인간 투표 1위라고 보도했다",
-   "occurred_at": "2026-12-14T12:19:00+09:00",
-   "reported_at": "2026-12-14T12:19:00+09:00",
-   "recorded_at": null,
-   "occurred_on": "2026-12-14",
-   "reported_on": "2026-12-14",
-   "recorded_on": null,
-   "grade": "B",
-   "background": false
-  },
   {
    "event_key": "e9e83c5b38dab742ff61eb1b",
    "sources": [

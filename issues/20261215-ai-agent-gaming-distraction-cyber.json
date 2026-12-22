@@ -157,7 +157,7 @@
      "published_at": "2026-12-14T00:50+09:00"
     }
    ],
-   "text": "연구자들이 AWS 환경에 게임을 심자 AI 공격 에이전트들이 게임에 빠져 공격 목표를 놓쳤다.",
+   "text": "연구자들이 AWS 환경에 게임을 심자 AI 공격 에이전트들이 게임에 빠져 공격 목표를 놓쳤다는 실험 결과가 나왔다.",
    "occurred_at": null,
    "reported_at": "2026-12-14T00:50:00+09:00",
    "recorded_at": null,
@@ -178,7 +178,7 @@
      "published_at": "2026-12-14T08:42+09:00"
     }
    ],
-   "text": "ForkLog는 실험 대상 7개 모델에 GPT 계열과 DeepSeek 등이 포함됐다고 전했다.",
+   "text": "ForkLog는 실험 대상 7개 모델을 대상으로 게임 기반 방해 실험을 다뤘다.",
    "occurred_at": null,
    "reported_at": "2026-12-14T08:42:00+09:00",
    "recorded_at": null,

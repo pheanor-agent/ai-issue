@@ -28,7 +28,7 @@
    "stage": "보도",
    "core": true,
    "basis": "moneycontrol, People Matters 등 독립 매체가 2026년 12월 3일자로 보고서 발간을 보도했으며, 호주산업그룹(Ai Group)도 소개했다.",
-   "upgrade_condition": "WEF 공식 보고서 원문이나 발표문이 확인되면 공식 근거로 올라간다."
+   "upgrade_condition": "WEF 공식 보고서 원문이나 발표문을 근거로 삼는다."
   },
   {
    "text": "보고서는 기술·지정학·인구·기후·에너지를 노동시장 변화의 주요 동인으로 본다.",
@@ -44,7 +44,7 @@
    "stage": "보도",
    "core": false,
    "basis": "People Matters와 tynmagazine이 2400만 표본·순증 8900만을 확인했고 직무 목록 세부는 남았다.",
-   "upgrade_condition": "WEF 원문에 직무 전환 경로·역량 강화 전략 장이 담긴다."
+   "upgrade_condition": "직무 전환 경로·역량 강화 전략 장을 다루는 자료를 근거로 삼는다."
   }
  ],
  "reactions": [
