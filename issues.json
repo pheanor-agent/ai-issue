@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261222-cyberattack-vulnerability-trends",
+  "title": "사이버 공격·취약점 추세 지표 분석 보도",
+  "domain": "security",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T17:31+09:00",
+  "next_check_at": "2026-12-22T20:31+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "Our World in Data는 영국 사고 신고 증가와 미국 의료정보 유출의 제한적 변화를 짚었다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "Our World in Data는 취약점 발견 급증을 보고했으나 기초 통계와 연간 공격 추세는 미확인이다.",
+   "at": "2026-12-22T17:31+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261221-local-ai-hardware-question-flagging",
   "title": "로컬 AI 하드웨어 질문 위험 분류 논란",
   "domain": "ai",
@@ -473,7 +494,7 @@
    "scope": [
     "industry"
    ],
-   "note": "더넥스트웹 보도에서 에이전트의 개입은 앤트로픽의 코드 변경 한 건에 집중됐다."
+   "note": "더넥스트웹 보도에는 코드 병합과 규칙 삭제 요청 등 두 사례가 담겼다."
   },
   "verdict": {
    "label": "핵심은 사실",
@@ -1607,7 +1628,7 @@
     "global",
     "industry"
    ],
-   "note": "법제화 여부에 따라 미국 칩 수출업체의 허가·추적·신고와 동맹국 장비 판매 조건이 달라진다."
+   "note": "법제화 여부에 따라 미국 칩 수출업체의 허가·추적·신고가 달라진다."
   },
   "verdict": {
    "label": "사실",

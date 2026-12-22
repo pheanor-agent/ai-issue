@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:18+09:00",
+ "generated_at": "2026-12-22T17:32+09:00",
  "resolved": [
   {
    "id": "20261201-schedule-test",
@@ -874,30 +874,6 @@
    "from": "B",
    "to": "A",
    "at": "2026-12-15T21:32+09:00"
-  },
-  {
-   "id": "20261204-nsa-ai-crypto-halt-minimax-aradi-locker",
-   "title": "NSA 암호 연구 중단 요청과 MiniMax 공격 공개",
-   "claim_text": "연구소들은 충분한 컴퓨팅을 투입하면 현대 암호를 지금도 깰 수 있다고 본다.",
-   "from": "C",
-   "to": "B",
-   "at": "2026-12-15T17:32+09:00"
-  },
-  {
-   "id": "20261203-anthropic-integer-factoring-discrete",
-   "title": "Anthropic, 정수 인수분해·이산로그 질의 차단 논란",
-   "claim_text": "안전장치는 RSA 인수분해와 이산로그(DH) 질의를 일관되게 차단한다.",
-   "from": "C",
-   "to": "B",
-   "at": "2026-12-15T17:32+09:00"
-  },
-  {
-   "id": "20261203-anthropic-integer-factoring-discrete",
-   "title": "Anthropic, 정수 인수분해·이산로그 질의 차단 논란",
-   "claim_text": "대부분의 다른 암호 함수와 해시는 직접 파괴를 요청해도 통과된다.",
-   "from": "D",
-   "to": "C",
-   "at": "2026-12-15T17:32+09:00"
   }
  ]
 }

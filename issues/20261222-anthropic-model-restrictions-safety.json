@@ -178,41 +178,6 @@
    "background": false
   },
   {
-   "event_key": "bcd108d5ff67be632da132d0",
-   "sources": [
-    {
-     "title": "Anthropic unveils two AI models amid rising criticism over Claude restrictions",
-     "url": "https://www.msn.com/en-us/money/general/anthropic-unveils-two-ai-models-amid-rising-criticism-over-claude-restrictions/ar-AA2k4WLR",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-21T21:46+09:00"
-    },
-    {
-     "title": "Anthropic debuts new models with controversial restrictions on AI research",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-21T20:00+09:00"
-    },
-    {
-     "title": "앤트로픽, 클로드 3D 빌드 기능 출시와 함께 신규 AI 모델 공개 (ANTH, Claude 3D Builds, AI 모델, 5.6)",
-     "url": "https://www.minsimnews.com/news/articleView.html?idxno=108917",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-21T16:25+09:00"
-    }
-   ],
-   "text": "더버지와 민심뉴스는 클로드 오퍼스 5.6과 소네트 5.6 공개를 보도했다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-21T21:46:00+09:00",
-   "recorded_at": "2026-12-22T06:47:00+09:00",
-   "occurred_on": null,
-   "reported_on": "2026-12-21",
-   "recorded_on": "2026-12-22",
-   "grade": "B",
-   "background": false
-  },
-  {
    "event_key": "b3e51f740403817a44c9f2ac",
    "sources": [
     {

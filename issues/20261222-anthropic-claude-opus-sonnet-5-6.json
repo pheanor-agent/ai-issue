@@ -18,7 +18,7 @@
   "scope": [
    "industry"
   ],
-  "note": "더넥스트웹 보도에서 에이전트의 개입은 앤트로픽의 코드 변경 한 건에 집중됐다."
+  "note": "더넥스트웹 보도에는 코드 병합과 규칙 삭제 요청 등 두 사례가 담겼다."
  },
  "claims": [
   {
@@ -27,7 +27,7 @@
    "stage": "공식",
    "core": true,
    "basis": "앤트로픽 공식 계정이 두 모델의 이름과 용도를 발표했다.",
-   "upgrade_condition": "공개 발표는 최고 등급이며 출시 시각은 공식 기록이 나오면 특정 가능"
+   "upgrade_condition": "공개 발표는 최고 등급이다."
   },
   {
    "text": "두 모델이 코딩·분석·디자인에 더 높은 지능을 제공한다고 소개됐다.",
@@ -64,34 +64,6 @@
  ],
  "reactions": [],
  "timeline": [
-  {
-   "event_key": "d47735c88a1b5298513fb579",
-   "sources": [
-    {
-     "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
-     "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-21T23:30+09:00"
-    },
-    {
-     "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 at Same Prices",
-     "url": "https://shiftdelete.net/en/claude-opus-5-6-sonnet-5-6-launch-pricing-benchmarks",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-22T01:00+09:00"
-    }
-   ],
-   "text": "시프트딜리트는 클로드 무료 요금제의 기본 모델이 소넷 5.6으로 바뀌었다고 보도했다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-22T01:00:00+09:00",
-   "recorded_at": "2026-12-22T12:45:00+09:00",
-   "occurred_on": null,
-   "reported_on": "2026-12-22",
-   "recorded_on": "2026-12-22",
-   "grade": "B",
-   "background": false
-  },
   {
    "event_key": "74467e5fd239bb7b3ca349a6",
    "sources": [

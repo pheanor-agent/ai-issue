@@ -79,48 +79,6 @@
    "background": false
   },
   {
-   "event_key": "d912043fb26beb08b306abec",
-   "sources": [
-    {
-     "title": "Sergey Brin's remaking of Google | Dealroom News",
-     "url": "https://dealroom.co/news/other-j9t9qq-sergey-brins-remaking-of-google/",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-17"
-    }
-   ],
-   "text": "Dealroom은 허사비스가 딥마인드 의장 겸 알파벳 수석과학자로 자리를 옮겼다고 전했다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-17T09:00:00+09:00",
-   "recorded_at": "2026-12-22T05:19:00+09:00",
-   "occurred_on": null,
-   "reported_on": "2026-12-17",
-   "recorded_on": "2026-12-22",
-   "grade": "D",
-   "background": false
-  },
-  {
-   "event_key": "a5e3e0d15f76f17369bc0ce5",
-   "sources": [
-    {
-     "title": "Sergey Brin's remaking of Google | Dealroom News",
-     "url": "https://dealroom.co/news/other-j9t9qq-sergey-brins-remaking-of-google/",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-17"
-    }
-   ],
-   "text": "Dealroom은 구글 딥마인드의 AlphaFold 팀이 7월에 해체됐다고 전했다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-17T09:00:00+09:00",
-   "recorded_at": "2026-12-22T05:19:00+09:00",
-   "occurred_on": null,
-   "reported_on": "2026-12-17",
-   "recorded_on": "2026-12-22",
-   "grade": "D",
-   "background": false
-  },
-  {
    "event_key": "f8fbb59efaaf078323e34f72",
    "sources": [
     {

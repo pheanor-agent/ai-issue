@@ -119,27 +119,6 @@
    "background": false
   },
   {
-   "event_key": "48e098086d45edbe7e5368b8",
-   "sources": [
-    {
-     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-     "url": "https://news.ycombinator.com/item?id=51000903",
-     "kind": "community",
-     "tier": "secondary",
-     "published_at": null
-    }
-   ],
-   "text": "Hacker News 이용자들이 Opus 5.6 안전장치가 가계도 조사 요청을 막았다고 전했다.",
-   "occurred_at": "2026-12-21",
-   "reported_at": null,
-   "recorded_at": "2026-12-22T14:01:00+09:00",
-   "occurred_on": "2026-12-21",
-   "reported_on": null,
-   "recorded_on": "2026-12-22",
-   "grade": "C",
-   "background": false
-  },
-  {
    "event_key": "8dd40d81a17984f37806ef6b",
    "sources": [
     {
