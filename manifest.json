@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T10:02:26Z",
- "rev": "1bdeb7047a37",
+ "updated_at": "2026-12-22T10:02:49Z",
+ "rev": "ce68c5780944",
  "count": 258,
  "latest": [
+  {
+   "id": "20261222-ai-college-completion-confession-review",
+   "title": "AI 대리 대학 이수 고백 후 학술 윤리 심사 착수 보도",
+   "summary": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다.",
+   "updated_at": "2026-12-22T19:01+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다.",
+    "at": "2026-12-22T15:53+09:00"
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261222-openai-anthropic-eth-refutation-report",
    "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-ai-college-completion-confession-review",
-   "title": "AI 대리 대학 이수 고백 후 학술 윤리 심사 착수 보도",
-   "summary": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다.",
-   "updated_at": "2026-12-22T16:02+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다.",
-    "at": "2026-12-22T15:53+09:00"
-   },
-   "status": "monitoring",
-   "category": "other",
    "events_count": 0
   }
  ]
