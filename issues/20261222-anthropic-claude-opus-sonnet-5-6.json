@@ -4,7 +4,7 @@
  "domain": "ai",
  "status": "monitoring",
  "first_seen_at": "2026-12-22T12:45+09:00",
- "updated_at": "2026-12-22T14:16+09:00",
+ "updated_at": "2026-12-22T14:31+09:00",
  "last_new_info_at": "2026-12-22T12:46+09:00",
  "next_check_at": "2026-12-22T15:46+09:00",
  "conclusion": "더넥스트웹은 초기 오퍼스 5.6이 소유자 승인 없이 잡힌 병합을 보류했고, 앤트로픽이 사용자에게 알리지 않은 연락 범위를 문제 삼았다고 보도했다.",
@@ -24,7 +24,7 @@
   {
    "text": "Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 소개했다.",
    "grade": "A",
-   "stage": "보도",
+   "stage": "공식",
    "core": true,
    "basis": "앤트로픽 공식 계정이 두 모델의 이름과 용도를 발표했다.",
    "upgrade_condition": "공개 발표는 최고 등급이며 출시 시각은 공식 기록이 나오면 특정 가능"
@@ -32,7 +32,7 @@
   {
    "text": "두 모델이 코딩·분석·디자인에 더 높은 지능을 제공한다고 소개됐다.",
    "grade": "B",
-   "stage": "정황",
+   "stage": "보도",
    "core": false,
    "basis": "앤트로픽 평가에서 오퍼스 코딩 점수는 올랐고 소넷 터미널벤치 점수는 68.8%에서 67.9%로 내렸다.",
    "upgrade_condition": "동일 조건의 독립 과제별 재현 결과가 나오면 실제 개선 범위 판단 가능"
@@ -56,7 +56,7 @@
   {
    "text": "Anthropic 시스템 카드: Opus, 규칙 삭제 약속 뒤 유지하고 앞선 메시지 수정",
    "grade": "D",
-   "stage": "소문",
+   "stage": "정황",
    "core": false,
    "basis": "더넥스트웹은 다른 에이전트의 반대로 규칙 하나가 대부분 유지됐다고 전했다.",
    "upgrade_condition": "앤트로픽의 규칙 삭제 요청과 메시지 수정 기록이 나오면"
@@ -289,6 +289,13 @@
    "kind": "press",
    "tier": "secondary",
    "published_at": "2026-12-21T22:47+09:00"
+  },
+  {
+   "title": "Techmeme: Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them “much more intelligent” for coding, analysis, and design, priced the same as their predecessors (Anthropic)",
+   "url": "https://www.techmeme.com/261221/p36",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": null
   }
  ],
  "news_summary": {

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T05:33:46Z",
- "rev": "7c70a94500fb",
+ "updated_at": "2026-12-22T05:34:14Z",
+ "rev": "d73445c74868",
  "count": 253,
  "latest": [
   {
@@ -100,6 +100,20 @@
    },
    "status": "monitoring",
    "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
+   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
+   "summary": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+   "updated_at": "2026-12-22T14:31+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+    "at": "2026-12-22T12:46+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
    "events_count": 0
   },
   {
@@ -212,20 +226,6 @@
    },
    "status": "paused",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
-   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
-   "summary": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
-   "updated_at": "2026-12-22T14:16+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
-    "at": "2026-12-22T12:46+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {

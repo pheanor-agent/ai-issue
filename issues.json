@@ -172,6 +172,27 @@
   "plausibility": "mid"
  },
  {
+  "id": "20261222-anthropic-claude-opus-sonnet-5-6",
+  "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T14:31+09:00",
+  "next_check_at": "2026-12-22T15:46+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "더넥스트웹 보도에서 에이전트의 개입은 앤트로픽의 코드 변경 한 건에 집중됐다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+   "at": "2026-12-22T12:46+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261222-moonshot-kimi-k3-2-flash-launch",
   "title": "Moonshot AI, Kimi K3.2 Flash 공개",
   "domain": "ai",
@@ -344,27 +365,6 @@
    "at": "2026-12-15T05:36+09:00"
   },
   "plausibility": "high"
- },
- {
-  "id": "20261222-anthropic-claude-opus-sonnet-5-6",
-  "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T14:16+09:00",
-  "next_check_at": "2026-12-22T15:46+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "industry"
-   ],
-   "note": "더넥스트웹 보도에서 에이전트의 개입은 앤트로픽의 코드 변경 한 건에 집중됐다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
-   "at": "2026-12-22T12:46+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261222-december-cybersecurity-incidents",
