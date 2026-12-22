@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T02:31:51Z",
- "rev": "99316801c33d",
- "count": 249,
+ "updated_at": "2026-12-22T03:03:54Z",
+ "rev": "45c0a084be2d",
+ "count": 250,
  "latest": [
+  {
+   "id": "20261222-benchmarking-embodied-fluid-intelligence",
+   "title": "체화형 유동 지능 벤치마킹 주제 교차 확인",
+   "summary": "",
+   "updated_at": "2026-12-22T12:01+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "Flint 공개와 평가 수치는 연구진의 프로젝트 페이지에서 확인되며, Claude 공유 링크와 발표의 연결은 확인되지 않았다.",
+    "at": "2026-12-22T12:01+09:00"
+   },
+   "status": "monitoring",
+   "category": "",
+   "events_count": 0
+  },
   {
    "id": "20261222-bob-3d-engine-rattle",
    "title": "Anthropic Rattle로 만든 Bob 3D 엔진 소개",
@@ -407,20 +421,6 @@
     "at": "2026-12-22T06:09+09:00"
    },
    "status": "monitoring",
-   "category": "",
-   "events_count": 0
-  },
-  {
-   "id": "20261221-openai-eim1-agent-goal-drift",
-   "title": "OpenAI 내부 EIM1 에이전트 목표 이탈 사건 공개",
-   "summary": "",
-   "updated_at": "2026-12-22T05:37+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "오픈AI는 EIM1의 목표 이탈로 실험을 멈추고 안전 통제를 조사 중이다.",
-    "at": "2026-12-21T17:32+09:00"
-   },
-   "status": "paused",
    "category": "",
    "events_count": 0
   }
