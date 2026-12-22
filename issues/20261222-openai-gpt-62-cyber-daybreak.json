@@ -4,9 +4,9 @@
  "domain": "ai",
  "status": "monitoring",
  "first_seen_at": "2026-12-22T06:07+09:00",
- "updated_at": "2026-12-22T09:16+09:00",
+ "updated_at": "2026-12-22T12:17+09:00",
  "last_new_info_at": "2026-12-22T06:07+09:00",
- "next_check_at": "2026-12-22T12:16+09:00",
+ "next_check_at": "2026-12-22T15:17+09:00",
  "conclusion": "대표 링크는 OpenAI가 취약점 수정과 패치 검증을 지원하는 GPT‑6.2 Cyber를 일부 Daybreak Red 고객에게 제공한다고 밝힌 공식 발표이며, 회사가 공개한 82.7%는 알려진 Chrome 취약점을 사용한 특정 평가의 결과로 실제 환경의 취약점 발견률이나 수정 성공률은 확인되지 않았다.",
  "cautions": [
   "XenoSpectrum이 보도한 Gemini Titanium의 33개 성공 과제는 GPT‑6.2 Astra의 21개와 비교한 결과다. 이번에 공개된 GPT‑6.2 Cyber와는 모델이 다르다.",
