@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T05:17:37Z",
- "rev": "3e2109384ddc",
+ "updated_at": "2026-12-22T05:18:09Z",
+ "rev": "dec888066636",
  "count": 253,
  "latest": [
   {
@@ -30,6 +30,20 @@
    },
    "status": "monitoring",
    "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261213-openai-abc-riemann-tensor-geometry",
+   "title": "오픈AI 수학 논문 공개, abc·리만 가설 해결 해석은 미확인",
+   "summary": "OpenAI가 실제로 수학 논문을 공개한 것은 사실이지만, 이 글의 핵심 주장인 '자기 참조 프로그램과 클레인 재귀 정리로 고차원 유클리드 공간의 존재를 증명했다', '페르마·Beal·abc·리만을 모두 해결했다'는 근거가 확인되지 않은 과장이며, 유클리드 공간 존재는 애초에 증명이 필요 없는 기초 수학이다.",
+   "updated_at": "2026-12-22T14:16+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "OpenAI가 실제로 수학 논문을 공개한 것은 사실이지만, 이 글의 핵심 주장인 '자기 참조 프로그램과 클레인 재귀 정리로 고차원 유클리드 공간의 존재를 증명했다', '페르마·Beal·abc·리만을 모두 해결했다'는 근거가 확인되지 않은 과장이며, 유클리드 공간 존재는 애초에 증명이 필요 없는 기초 수학이다.",
+    "at": "2026-12-17T06:17+09:00"
+   },
+   "status": "paused",
+   "category": "science",
    "events_count": 0
   },
   {
@@ -405,20 +419,6 @@
     "label": "핵심 미확인",
     "line": "Strata 작성자의 누락 제기와 업데이트 요청은 X 게시물에 나오며, 0.2.35와의 연결 및 고의적 제거를 뒷받침하는 배포 기록은 확인되지 않았다.",
     "at": "2026-12-22T06:11+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-rattle-antt-release",
-   "title": "Anthropic 연구진, Rattle과 AnTT 공개",
-   "summary": "Anthropic 깃허브에 연구판이 공개됐고, X에 소개된 빌드 수치의 독립 재현은 미확인이다.",
-   "updated_at": "2026-12-22T12:04+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "Anthropic 깃허브에 연구판이 공개됐고, X에 소개된 빌드 수치의 독립 재현은 미확인이다.",
-    "at": "2026-12-22T05:47+09:00"
    },
    "status": "monitoring",
    "category": "ai",
