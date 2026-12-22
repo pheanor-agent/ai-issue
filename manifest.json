@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T03:48:01Z",
- "rev": "598530bb70e8",
+ "updated_at": "2026-12-22T03:49:47Z",
+ "rev": "536c340e416c",
  "count": 251,
  "latest": [
   {
    "id": "20261222-anthropic-claude-opus-sonnet-5-6",
    "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
-   "summary": "앤트로픽은 두 모델을 공개했으며 전반적 성능 우위와 안전장치 효과는 미확인이다.",
-   "updated_at": "2026-12-22T12:45+09:00",
+   "summary": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+   "updated_at": "2026-12-22T12:46+09:00",
    "verdict": {
-    "label": "사실",
-    "line": "앤트로픽은 두 모델을 공개했으며 전반적 성능 우위와 안전장치 효과는 미확인이다.",
-    "at": "2026-12-22T12:45+09:00"
+    "label": "핵심은 사실",
+    "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+    "at": "2026-12-22T12:46+09:00"
    },
    "status": "monitoring",
    "category": "ai",
