@@ -124,7 +124,7 @@
   {
    "issue_id": "20261209-microsoft-cloudflare-ai-vuln-alert",
    "title": "마이크로소프트 1,541개 패치와 Cloudflare AI 해킹설 보도",
-   "stage": "monitoring"
+   "stage": "paused"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-10-happywan-video-45s.html": [
@@ -212,7 +212,7 @@
   {
    "issue_id": "20261209-microsoft-cloudflare-ai-vuln-alert",
    "title": "마이크로소프트 1,541개 패치와 Cloudflare AI 해킹설 보도",
-   "stage": "monitoring"
+   "stage": "paused"
   }
  ],
  "https://ai.pheanor.com/insight/blogs/2026-12-15-deepseek-flash-1214.html": [

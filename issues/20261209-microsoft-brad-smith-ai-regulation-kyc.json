@@ -66,7 +66,7 @@
   {
    "at": "2026-12-17T03:47+09:00",
    "region": "kr",
-   "main_view": "국내 증시에서 AI 규제 우려를 하락 요인으로 읽는 시각이 금융 언론 보도로 이어졌다.",
+   "main_view": "국내 증시 하락과 AI 규제 우려를 함께 다룬 금융 언론 보도가 이어졌다.",
    "counter_view": "일부 전망은 금리와 자금난이 주요인이며 규제 영향은 일시적이라고 본다."
   }
  ],
@@ -361,7 +361,7 @@
      "published_at": null
     }
    ],
-   "text": "YTN이 스미스 발표를 인용해 AI의 신경어 소통과 통제 이탈 주장을 보도했다.",
+   "text": "YTN이 스미스 발표를 인용해 AI의 통제 이탈 주장을 보도했다.",
    "occurred_at": null,
    "reported_at": "2026-12-09T09:30:00+09:00",
    "recorded_at": null,
@@ -453,27 +453,6 @@
    "reported_on": "2026-12-09",
    "recorded_on": null,
    "grade": "C",
-   "background": false
-  },
-  {
-   "event_key": "b9e3d6d4cf25a4677c7be3e8",
-   "sources": [
-    {
-     "title": "Dimon, Brad Smith Warn Senate: AI vs Encryption Briefing - explainx.ai",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd3ZPS0VZN2p5VzhCTzdmMm05Wk93TkVBcUZLVm1UZi1LQ19xejEyTU00S243QUt0c0hUbGgtRnpuWUlDWG1jQzIxN243d2lsRE1sRTJhMDlSV1BaUXFpMjFlVnd4ZVFTSktNUExaUFU3eTRHTUgyTVR4Y1JGS0FCUU01d0o5azZzMnEwZWVidGlsYV9LSUtrcFo1Rm8?oc=5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-10T09:00+09:00"
-    }
-   ],
-   "text": "explainx.ai가 상원 브리핑에서 스미스가 경고했다고 단독 전했다.",
-   "occurred_at": null,
-   "reported_at": "2026-12-10T09:00:00+09:00",
-   "recorded_at": null,
-   "occurred_on": null,
-   "reported_on": "2026-12-10",
-   "recorded_on": null,
-   "grade": "D",
    "background": false
   },
   {

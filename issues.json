@@ -19,6 +19,28 @@
   "plausibility": null
  },
  {
+  "id": "20261209-microsoft-cloudflare-ai-vuln-alert",
+  "title": "마이크로소프트 1,541개 패치와 Cloudflare AI 해킹설 보도",
+  "domain": "security",
+  "status": "paused",
+  "updated_at": "2026-12-22T13:31+09:00",
+  "next_check_at": null,
+  "impact": {
+   "level": "high",
+   "scope": [
+    "global",
+    "industry"
+   ],
+   "note": "대규모 패치와 Cloudflare 공격설은 별개 이슈다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "패치 대규모 수정은 사실이나 규모는 1,329개로 원문 수치와 어긋난다. AI 발굴설과 Cloudflare 침해설은 확인 안 된 상태로 따로 둔다.",
+   "at": "2026-12-18T12:18+09:00"
+  },
+  "plausibility": "low"
+ },
+ {
   "id": "20261207-bitcoin-quantum-transition-pqc",
   "title": "비트코인 양자 전환, 양자내성 옵션 개발 합의",
   "domain": "security",
@@ -1259,7 +1281,7 @@
   },
   "verdict": {
    "label": "핵심은 사실",
-   "line": "잉여현금흐름 전망과 투자 중단 연쇄가 다음 쟁점이다.",
+   "line": "잉여현금흐름 전망이 다음 쟁점이다.",
    "at": "2026-12-20T16:22+09:00"
   },
   "plausibility": "mid"
@@ -2580,28 +2602,6 @@
    "at": "2026-12-16T15:01+09:00"
   },
   "plausibility": "high"
- },
- {
-  "id": "20261209-microsoft-cloudflare-ai-vuln-alert",
-  "title": "마이크로소프트 1,541개 패치와 Cloudflare AI 해킹설 보도",
-  "domain": "security",
-  "status": "monitoring",
-  "updated_at": "2026-12-21T06:47+09:00",
-  "next_check_at": "2026-12-22T06:47+09:00",
-  "impact": {
-   "level": "high",
-   "scope": [
-    "global",
-    "industry"
-   ],
-   "note": "대규모 패치와 Cloudflare 공격설은 별개 이슈다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "패치 대규모 수정은 사실이나 규모는 1,329개로 원문 수치와 어긋난다. AI 발굴설과 Cloudflare 침해설은 확인 안 된 상태로 따로 둔다.",
-   "at": "2026-12-18T12:18+09:00"
-  },
-  "plausibility": "low"
  },
  {
   "id": "20261219-claude-opus-5-6-release-rumor",

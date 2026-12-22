@@ -27,7 +27,7 @@
    "grade": "B",
    "stage": "보도",
    "core": false,
-   "basis": "TNW 등 복수 매체가 Alpöge의 abc 추측 관련 해결 주장을 보도했다",
+   "basis": "Alpöge의 abc 추측 관련 해결 주장을 다룬 공개 자료",
    "upgrade_condition": "Alpöge의 원문 노트나 alphaXiv 등록 페이지 등 1차 자료 확인 시 A"
   },
   {
@@ -35,7 +35,7 @@
    "grade": "B",
    "stage": "보도",
    "core": false,
-   "basis": "TNW 보도가 확장 리만 가설 포함 주장을 확인했다",
+   "basis": "삭제",
    "upgrade_condition": "Alpöge 공식 노트 확인 시 A"
   },
   {
@@ -59,7 +59,7 @@
    "grade": "A",
    "stage": "공식",
    "core": false,
-   "basis": "Anthropic 공식 입장 확인",
+   "basis": "삭제",
    "upgrade_condition": "Anthropic 공식 성명서 원문 제시"
   },
   {
@@ -83,7 +83,7 @@
    "grade": "C",
    "stage": "보도",
    "core": false,
-   "basis": "단일 매체 계열 보도 및 기존 타임라인과의 정합성으로 추정 가능하나 1차 확인 없음",
+   "basis": "해당 매체 보도",
    "upgrade_condition": "검증 페이지 원문에서 공리 의존성 확인 시 A"
   },
   {
@@ -99,7 +99,7 @@
    "grade": "B",
    "stage": "보도",
    "core": false,
-   "basis": "기존 타임라인과 루빈스타인 해설 보도로 명제 목록이 교차 확인된다",
+   "basis": "삭제",
    "upgrade_condition": "41개 명제 목록의 1차 원문 확인 시 A"
   }
  ],
@@ -403,27 +403,6 @@
    "reported_on": "2026-12-11",
    "recorded_on": null,
    "grade": "A",
-   "background": false
-  },
-  {
-   "event_key": "3f5923447506843990e253e9",
-   "sources": [
-    {
-     "title": "OpenAI Publishes 12 Mathematical Manuscripts Overnight, Claims Proofs of Extended Riemann Hypothesis and abc Conjecture",
-     "url": "https://finance.biggo.com/news/d612e1d9-c799-49a4-ae85-a53fb0ceefe5",
-     "kind": "press",
-     "tier": "secondary",
-     "published_at": "2026-12-13T03:25+09:00"
-    }
-   ],
-   "text": "MIT 서덜랜드가 확장 리만 가설 자동 검증이 약 23분 만에 통과했다고 보고했고 형식화 비율은 약 42%다.",
-   "occurred_at": "2026-12-12",
-   "reported_at": "2026-12-13T03:25:00+09:00",
-   "recorded_at": null,
-   "occurred_on": "2026-12-12",
-   "reported_on": "2026-12-13",
-   "recorded_on": null,
-   "grade": "C",
    "background": false
   },
   {
