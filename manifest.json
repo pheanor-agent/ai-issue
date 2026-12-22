@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T05:03:49Z",
- "rev": "99539acd1f62",
+ "updated_at": "2026-12-22T05:04:32Z",
+ "rev": "2f75ef100554",
  "count": 253,
  "latest": [
   {
@@ -43,6 +43,20 @@
     "at": "2026-12-15T02:46+09:00"
    },
    "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-anthropic-claude-research-safeguards",
+   "title": "Anthropic, Claude 연구 안전장치 확대 발표",
+   "summary": "앤트로픽은 AI 개발 가속을 억제하려 차기 오퍼스의 사전학습 연구 차단을 예고했다. 일반 코딩은 대상에서 제외하며, 실제 적용 범위는 출시 때 살펴야 한다.",
+   "updated_at": "2026-12-22T14:01+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "앤트로픽은 AI 개발 가속을 억제하려 차기 오퍼스의 사전학습 연구 차단을 예고했다. 일반 코딩은 대상에서 제외하며, 실제 적용 범위는 출시 때 살펴야 한다.",
+    "at": "2026-12-22T14:01+09:00"
+   },
+   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
@@ -405,20 +419,6 @@
     "label": "미확인",
     "line": "Anthropic이 검증용 언어 Rattle을 연구 공개했고, X의 속도 비교는 검증을 끈 미로 탐색 한 가지에 한정된다.",
     "at": "2026-12-22T07:06+09:00"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261201-google-antigravity-tos-cross-tool",
-   "title": "Google Antigravity, 크로스툴 호출 허용 약관 개정 보도",
-   "summary": "ACP 연동은 공식 기능으로 문서화됐으나 약관 개정은 커뮤니티 보도 수준이다. OAuth 토큰 금지 조항은 이번 검색 범위에 없었다.",
-   "updated_at": "2026-12-22T11:16+09:00",
-   "verdict": {
-    "label": "사실",
-    "line": "ACP 연동은 공식 기능으로 문서화됐으나 약관 개정은 커뮤니티 보도 수준이다. OAuth 토큰 금지 조항은 이번 검색 범위에 없었다.",
-    "at": "2026-12-15T09:06+09:00"
    },
    "status": "paused",
    "category": "ai",

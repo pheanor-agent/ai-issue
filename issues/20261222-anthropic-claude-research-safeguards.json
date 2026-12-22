@@ -4,9 +4,9 @@
  "domain": "ai",
  "status": "monitoring",
  "first_seen_at": "2026-12-22T04:48+09:00",
- "updated_at": "2026-12-22T11:01+09:00",
- "last_new_info_at": "2026-12-22T04:48+09:00",
- "next_check_at": "2026-12-22T14:01+09:00",
+ "updated_at": "2026-12-22T14:01+09:00",
+ "last_new_info_at": "2026-12-22T14:01+09:00",
+ "next_check_at": "2026-12-22T17:01+09:00",
  "conclusion": "앤트로픽은 AI 개발 가속을 억제하려 차기 오퍼스의 사전학습 연구 차단을 예고했다. 일반 코딩은 대상에서 제외하며, 실제 적용 범위는 출시 때 살펴야 한다.",
  "cautions": [
   "앤트로픽은 6월에 차단을 알리지 않고 응답을 약화했다가 이전 모델로 전환될 때 이를 표시하도록 바꿨다고 밝혔다. 차기 오퍼스에서도 차단 사실을 표시할 계획이지만 정상 연구나 관련 없는 요청에도 오탐이 생길 수 있다고 설명했다.",
@@ -46,7 +46,14 @@
    "upgrade_condition": "앤트로픽의 일정·외부 평가 계획 변경 공지가 나오면"
   }
  ],
- "reactions": [],
+ "reactions": [
+  {
+   "at": "2026-12-22T14:01+09:00",
+   "region": "global",
+   "main_view": "Hacker News 이용자들은 가계도 조사도 안전장치에 막혔다고 전했다.",
+   "counter_view": "이용자들은 차단이 계정과 요청에 따라 일관되지 않다고 말했다."
+  }
+ ],
  "timeline": [
   {
    "event_key": "4c3523566bae9cc204165a92",
@@ -112,6 +119,27 @@
    "background": false
   },
   {
+   "event_key": "48e098086d45edbe7e5368b8",
+   "sources": [
+    {
+     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+     "url": "https://news.ycombinator.com/item?id=51000903",
+     "kind": "community",
+     "tier": "secondary",
+     "published_at": null
+    }
+   ],
+   "text": "Hacker News 이용자들이 Opus 5.6 안전장치가 가계도 조사 요청을 막았다고 전했다.",
+   "occurred_at": "2026-12-21",
+   "reported_at": null,
+   "recorded_at": "2026-12-22T14:01:00+09:00",
+   "occurred_on": "2026-12-21",
+   "reported_on": null,
+   "recorded_on": "2026-12-22",
+   "grade": "C",
+   "background": false
+  },
+  {
    "event_key": "8dd40d81a17984f37806ef6b",
    "sources": [
     {
@@ -168,6 +196,20 @@
    "kind": "press",
    "tier": "secondary",
    "published_at": "2026-12-21T01:00+09:00"
+  },
+  {
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "kind": "community",
+   "tier": "secondary",
+   "published_at": null
+  },
+  {
+   "title": "Anthropic, Claude Opus 5.6·Sonnet 5.6 공식 출시 — 가격 동일·Sonnet 무료 기본·3D Builds·연말 사용량 최대 2배 [강점]",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "kind": "official",
+   "tier": "primary",
+   "published_at": null
   }
  ],
  "news_summary": {
@@ -207,8 +249,8 @@
  },
  "verdict": {
   "label": "핵심은 사실",
-  "line": "앤트로픽은 차기 오퍼스의 사전학습 연구 차단을 예고했고, 출시일과 실제 오탐률은 미확인이다.",
-  "at": "2026-12-22T04:48+09:00"
+  "line": "앤트로픽은 AI 개발 가속을 억제하려 차기 오퍼스의 사전학습 연구 차단을 예고했다. 일반 코딩은 대상에서 제외하며, 실제 적용 범위는 출시 때 살펴야 한다.",
+  "at": "2026-12-22T14:01+09:00"
  },
  "say": {
   "ok": [
@@ -222,25 +264,20 @@
  },
  "outlook": {
   "plausibility": "high",
-  "rationale": "앤트로픽은 차기 오퍼스를 적용 대상으로 지정하고 앱과 API에서 이전 모델로 전환하는 방식도 밝혔다. 공개 모델의 훈련 방식은 페이블 5.2부터 바꿨다고 밝혀, 새 모델이 출시되면 기존 조치에 요청 차단을 추가할 개연성이 높다.",
+  "rationale": "앤트로픽은 Opus 5.6을 출시하며 고위험 영역 안전장치를 밝혔고, Hacker News 이용자들은 가계도 조사 요청 차단 사례를 보고했다. 요청별 오탐과 실제 적용 범위는 추가 사례로 살펴야 한다.",
   "scenarios": [],
   "watch_points": [
-   "차기 오퍼스 출시 문서에 명시되는 사전학습 차단 범위와 예외",
-   "출시 후 사전학습과 무관한 요청이 잘못 차단되는 사례와 이전 모델 전환 동작",
-   "다음 주요 사전학습 착수 일정, 역량 연구 전 2주 대기 시험, 외부 평가자의 참여 범위"
+   "앤트로픽의 안전 문서와 출시 후 차단 기준 변경",
+   "가계도 등 비고위험 요청의 차단 사례와 이용자별 차이"
   ],
   "next_check": [
    {
     "date": null,
-    "what": "차기 오퍼스 출시 공지와 API 변경 기록이 게시될 때 차단 범위, 전환 대상 모델, API 설정 방법을 확인한다."
+    "what": "앤트로픽의 안전 문서와 API 변경 기록이 갱신되면 사전학습 연구 제한의 적용 범위를 확인한다."
    },
    {
     "date": null,
-    "what": "출시 후 첫 독립 사용 후기가 나오면 차단 대상 밖의 요청에 대한 오탐 사례와 앱의 전환 동작을 살핀다."
-   },
-   {
-    "date": null,
-    "what": "앤트로픽이 다음 주요 사전학습 일정을 공개하거나 외부 평가자가 보고서를 내면 실제 착수 시점과 평가 범위를 확인한다."
+    "what": "독립 이용 후기가 나오면 가계도 등 비고위험 요청의 차단과 계정별 차이를 살핀다."
    }
   ]
  },
