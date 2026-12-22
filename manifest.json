@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T06:34:42Z",
- "rev": "fbbaf9a5d949",
+ "updated_at": "2026-12-22T06:35:07Z",
+ "rev": "3c7f155409c6",
  "count": 253,
  "latest": [
   {
@@ -61,6 +61,20 @@
    "events_count": 0
   },
   {
+   "id": "20261222-december-cybersecurity-incidents",
+   "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
+   "summary": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
+   "updated_at": "2026-12-22T15:31+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
+    "at": "2026-12-22T14:16+09:00"
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
    "id": "20261222-openai-gpt-62-cyber-daybreak",
    "title": "OpenAI GPT‑6.2 Cyber 및 Daybreak 사이버 모델 발표",
    "summary": "OpenAI 공식 발표에 모델 공개와 일부 Daybreak Red 고객 대상 제공이 명시돼 있다.",
@@ -86,20 +100,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-december-cybersecurity-incidents",
-   "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
-   "summary": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
-   "updated_at": "2026-12-22T15:16+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
-    "at": "2026-12-22T14:16+09:00"
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {

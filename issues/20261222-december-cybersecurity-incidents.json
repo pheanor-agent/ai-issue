@@ -4,7 +4,7 @@
  "domain": "security",
  "status": "monitoring",
  "first_seen_at": "2026-12-22T12:51+09:00",
- "updated_at": "2026-12-22T15:16+09:00",
+ "updated_at": "2026-12-22T15:31+09:00",
  "last_new_info_at": "2026-12-22T14:16+09:00",
  "next_check_at": "2026-12-22T17:01+09:00",
  "conclusion": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
@@ -25,7 +25,7 @@
   {
    "text": "JFrog는 skills.sh에 악성 스킬이 4,980개 넘게 올라왔다고 공개했다.",
    "grade": "B",
-   "stage": "공식",
+   "stage": "보도",
    "core": true,
    "basis": "크립토브리핑은 JFrog의 조사 결과를 전했고, 사이버시큐리티뉴스는 의심 스킬의 인기 순위 노출을 보도했다.",
    "upgrade_condition": "JFrog가 집계 기준과 조사 결과 원문을 공개하면"
@@ -177,6 +177,13 @@
    "kind": "official",
    "tier": "secondary",
    "published_at": null
+  },
+  {
+   "title": "JFrog finds 4,980 fake AI agent skills pushing an infostealer on skills.sh",
+   "url": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T22:54+09:00"
   }
  ],
  "news_summary": {

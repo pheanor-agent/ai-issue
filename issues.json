@@ -106,6 +106,27 @@
   "plausibility": "high"
  },
  {
+  "id": "20261222-december-cybersecurity-incidents",
+  "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
+  "domain": "security",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T15:31+09:00",
+  "next_check_at": "2026-12-22T17:01+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "skills.sh에서 윈도우 이용자에게 정보 탈취용으로 의심되는 스킬 약 5천 개가 노출됐다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
+   "at": "2026-12-22T14:16+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261222-openai-gpt-62-cyber-daybreak",
   "title": "OpenAI GPT‑6.2 Cyber 및 Daybreak 사이버 모델 발표",
   "domain": "ai",
@@ -147,27 +168,6 @@
    "at": "2026-12-19T08:03+09:00"
   },
   "plausibility": "high"
- },
- {
-  "id": "20261222-december-cybersecurity-incidents",
-  "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
-  "domain": "security",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T15:16+09:00",
-  "next_check_at": "2026-12-22T17:01+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "skills.sh에서 윈도우 이용자에게 정보 탈취용으로 의심되는 스킬 약 5천 개가 노출됐다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
-   "at": "2026-12-22T14:16+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261222-muse-glimmer-1-5-release",
