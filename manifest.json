@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T04:32:47Z",
- "rev": "02dbf4771223",
+ "updated_at": "2026-12-22T04:33:01Z",
+ "rev": "b9fea16beabb",
  "count": 253,
  "latest": [
   {
@@ -47,6 +47,20 @@
    "events_count": 0
   },
   {
+   "id": "20261222-moonshot-kimi-k3-2-flash-launch",
+   "title": "Moonshot AI, Kimi K3.2 Flash 공개",
+   "summary": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
+   "updated_at": "2026-12-22T13:31+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
+    "at": "2026-12-22T13:01+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
    "id": "20261207-bitcoin-quantum-transition-pqc",
    "title": "비트코인 양자 전환, 양자내성 옵션 개발 합의",
    "summary": "감사 전 테스트 거래 보도와 합의·수치·목표 관련 공식 자료 부재를 다룬다.",
@@ -77,12 +91,12 @@
   {
    "id": "20261222-anthropic-claude-opus-sonnet-5-6",
    "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
-   "summary": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
+   "summary": "Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 공식 출시했으며, 장기 에이전트·대규모 코드베이스·3D/시각 작업 개선과 기존 가격($4/$20) 유지를 발표했다.",
    "updated_at": "2026-12-22T13:16+09:00",
    "verdict": {
     "label": "핵심은 사실",
-    "line": "더넥스트웹이 병합 보류를 보도했으며 시스템 카드 원문 확인이 남았다.",
-    "at": "2026-12-22T12:46+09:00"
+    "line": "Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 공식 출시했으며, 장기 에이전트·대규모 코드베이스·3D/시각 작업 개선과 기존 가격($4/$20) 유지를 발표했다.",
+    "at": "2026-12-22T13:33+09:00"
    },
    "status": "monitoring",
    "category": "ai",
@@ -100,20 +114,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-moonshot-kimi-k3-2-flash-launch",
-   "title": "Moonshot AI, Kimi K3.2 Flash 공개",
-   "summary": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
-   "updated_at": "2026-12-22T13:16+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
-    "at": "2026-12-22T13:01+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
