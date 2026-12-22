@@ -41,6 +41,47 @@
   "plausibility": "mid"
  },
  {
+  "id": "20261207-anthropic-ml-kem-ml-dsa-lattice",
+  "title": "Anthropic, 격자 암호 공격 더 빠른 접근법 발견",
+  "domain": "security",
+  "status": "paused",
+  "updated_at": "2026-12-22T12:32+09:00",
+  "next_check_at": null,
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "global",
+    "industry"
+   ],
+   "note": "ML-KEM과 ML-DSA는 NIST 표준이나 이번 결과는 큰 키 한정 이론 결과다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "빠른 알고리즘 발표는 NIST 입장과 기업 공동성명으로 확인된다. 큰 키 한정 이론 결과라는 점과 광범위한 돌파구 전망은 확인이 제한적이다.",
+   "at": "2026-12-16T09:02+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
+  "id": "20261222-math-solved-timeline-update",
+  "title": "수학 문제 해결 일정에 새 데이터 반영",
+  "domain": "science",
+  "status": "paused",
+  "updated_at": "2026-12-22T12:32+09:00",
+  "next_check_at": null,
+  "impact": {
+   "level": "low",
+   "scope": [],
+   "note": "X 게시물 두 글의 예상 기간은 29일 차이가 난다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "sir_lemmings가 X에서 제시한 41일의 산출 근거와 네 번째 문제의 풀이는 미확인이다.",
+   "at": "2026-12-22T06:18+09:00"
+  },
+  "plausibility": "low"
+ },
+ {
   "id": "20261204-flux-3-1-image-release",
   "title": "FLUX 3.1 Image 공개, 3초 생성·편집과 가중치 라이선스 발표",
   "domain": "ai",
@@ -620,25 +661,6 @@
    "label": "미확인",
    "line": "X 원문은 작성자의 바람을 전하며, 실제 논쟁 종결은 확인되지 않았다.",
    "at": "2026-12-22T05:46+09:00"
-  },
-  "plausibility": "low"
- },
- {
-  "id": "20261222-math-solved-timeline-update",
-  "title": "수학 문제 해결 일정에 새 데이터 반영",
-  "domain": "science",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T08:01+09:00",
-  "next_check_at": "2026-12-22T12:18+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [],
-   "note": "X 게시물 두 글의 예상 기간은 29일 차이가 난다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "sir_lemmings가 X에서 제시한 41일의 산출 근거와 네 번째 문제의 풀이는 미확인이다.",
-   "at": "2026-12-22T06:18+09:00"
   },
   "plausibility": "low"
  },
@@ -3708,28 +3730,6 @@
    "label": "핵심은 사실",
    "line": "클라우드 기본 권장은 공식 확인, 30일 전체 전송과 판매 조항은 미확인이다.",
    "at": "2026-12-15T05:36+09:00"
-  },
-  "plausibility": "mid"
- },
- {
-  "id": "20261207-anthropic-ml-kem-ml-dsa-lattice",
-  "title": "Anthropic, 격자 암호 공격 더 빠른 접근법 발견",
-  "domain": "security",
-  "status": "paused",
-  "updated_at": "2026-12-18T09:03+09:00",
-  "next_check_at": "2026-12-22T09:00:00+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "global",
-    "industry"
-   ],
-   "note": "ML-KEM과 ML-DSA는 NIST 표준이나 이번 결과는 큰 키 한정 이론 결과다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "빠른 알고리즘 발표는 NIST 입장과 기업 공동성명으로 확인된다. 큰 키 한정 이론 결과라는 점과 광범위한 돌파구 전망은 확인이 제한적이다.",
-   "at": "2026-12-16T09:02+09:00"
   },
   "plausibility": "mid"
  },

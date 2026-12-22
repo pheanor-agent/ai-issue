@@ -4,9 +4,9 @@
  "domain": "security",
  "status": "paused",
  "first_seen_at": "2026-12-07T00:09+09:00",
- "updated_at": "2026-12-18T09:03+09:00",
+ "updated_at": "2026-12-22T12:32+09:00",
  "last_new_info_at": "2026-12-16T09:02+09:00",
- "next_check_at": "2026-12-22T09:00:00+09:00",
+ "next_check_at": null,
  "conclusion": "빠른 알고리즘 발표는 NIST 입장과 기업 공동성명으로 확인된다. 큰 키 한정 이론 결과라는 점과 광범위한 돌파구 전망은 확인이 제한적이다.",
  "cautions": [
   "ML-DSA는 데이터 암호화보다 전자서명에 쓰이는 방식이므로 'ML-KEM과 ML-DSA가 모두 암호화 방식'이라는 표현은 부정확할 수 있다.",
