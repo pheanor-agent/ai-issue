@@ -129,6 +129,28 @@
   "plausibility": "mid"
  },
  {
+  "id": "20261214-deepmind-alphafold-kinome-release",
+  "title": "DeepMind, AlphaFold Kinome과 1억 5천만 건 공개",
+  "domain": "science",
+  "status": "paused",
+  "updated_at": "2026-12-22T14:16+09:00",
+  "next_check_at": "2026-12-23T09:00+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry",
+    "global"
+   ],
+   "note": "데이터는 전 세계 연구자에게 무료로 공개된다."
+  },
+  "verdict": {
+   "label": "사실",
+   "line": "DeepMind의 AlphaFold Kinome 공개는 공식 발표로 확인된다.",
+   "at": "2026-12-15T05:36+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261211-amodei-time-2026-person-of-year",
   "title": "다리오 아모데이, 타임 2026 올해의 인물 선정과 내부 정렬 우려 보도",
   "domain": "ai",
@@ -3966,28 +3988,6 @@
    "at": "2026-12-18T00:14+09:00"
   },
   "plausibility": "low"
- },
- {
-  "id": "20261214-deepmind-alphafold-kinome-release",
-  "title": "DeepMind, AlphaFold Kinome과 1억 5천만 건 공개",
-  "domain": "science",
-  "status": "paused",
-  "updated_at": "2026-12-17T21:48+09:00",
-  "next_check_at": "2026-12-22T09:00+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry",
-    "global"
-   ],
-   "note": "데이터는 전 세계 연구자에게 무료로 공개된다."
-  },
-  "verdict": {
-   "label": "사실",
-   "line": "DeepMind의 AlphaFold Kinome 공개는 공식 발표로 확인된다.",
-   "at": "2026-12-15T05:36+09:00"
-  },
-  "plausibility": "high"
  },
  {
   "id": "20261216-google-workspace-agent-data-restriction",

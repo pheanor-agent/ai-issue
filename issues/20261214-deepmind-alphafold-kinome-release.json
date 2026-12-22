@@ -4,9 +4,9 @@
  "domain": "science",
  "status": "paused",
  "first_seen_at": "2026-12-14T14:18+09:00",
- "updated_at": "2026-12-17T21:48+09:00",
+ "updated_at": "2026-12-22T14:16+09:00",
  "last_new_info_at": "2026-12-14T17:31+09:00",
- "next_check_at": "2026-12-22T09:00+09:00",
+ "next_check_at": "2026-12-23T09:00+09:00",
  "conclusion": "Google DeepMind가 AlphaFold Kinome을 공개하고 EMBL-EBI와 함께 6개 종 약 1억 5천만 건(정밀 수치 154.7M)의 키나아 신호 전달 예측을 AlphaFold Database에 공개한 것은 당사자 공식 발표로 확인되며, 95% 미확인 인산화 공백과 질병 연구 기여 가능성도 언론 보도로 교차 확인된다.",
  "cautions": [
   "예측 건수는 언론에 따라 150M과 154.7M로 표기가 갈리는데, 정밀 수치는 약 1억 5,470만 건으로 보도됐다.",
