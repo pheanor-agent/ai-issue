@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T05:03:34Z",
- "rev": "8d03f76b6b7c",
+ "updated_at": "2026-12-22T05:03:49Z",
+ "rev": "99539acd1f62",
  "count": 253,
  "latest": [
   {
@@ -47,6 +47,20 @@
    "events_count": 0
   },
   {
+   "id": "20261222-december-cybersecurity-incidents",
+   "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
+   "summary": "크립토브리핑과 사이버시큐리티뉴스는 약 5천 개를 보도했고, 정확한 수는 미확인이다.",
+   "updated_at": "2026-12-22T14:01+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "크립토브리핑과 사이버시큐리티뉴스는 약 5천 개를 보도했고, 정확한 수는 미확인이다.",
+    "at": "2026-12-22T12:51+09:00"
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
    "id": "20261222-moonshot-kimi-k3-2-flash-launch",
    "title": "Moonshot AI, Kimi K3.2 Flash 공개",
    "summary": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
@@ -86,20 +100,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-december-cybersecurity-incidents",
-   "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
-   "summary": "크립토브리핑과 사이버시큐리티뉴스는 약 5천 개를 보도했고, 정확한 수는 미확인이다.",
-   "updated_at": "2026-12-22T13:47+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "크립토브리핑과 사이버시큐리티뉴스는 약 5천 개를 보도했고, 정확한 수는 미확인이다.",
-    "at": "2026-12-22T12:51+09:00"
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
