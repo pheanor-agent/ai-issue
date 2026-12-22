@@ -318,7 +318,7 @@ body:has(.studio:is([data-view="map"],[data-view="threads"])){height:auto;min-he
   .m-bubble{font-size:10px;padding:4px}
 }
 </style>
-<meta name="issue-built-at" content="2026-12-22T12:20:05Z"></head>
+<meta name="issue-built-at" content="2026-12-22T12:24:07Z"></head>
 <body data-live-page="index">
 <a class="skip" href="#main">본문으로</a><header class="top u-bar"><div class="wrap"><div class="u-left"><a class="brand u-brand" href="https://ai.pheanor.com/insight/"><i></i>AI 소식</a><nav class="svc u-svc" aria-label="서비스"><a href="https://ai.pheanor.com/insight/">인사이트</a><a href="index.html" aria-current="page">이슈</a></nav></div><div class="u-right"><a class="u-link" href="find.html">링크 찾기</a><a class="u-link" href="feed.xml">RSS</a><button type="button" class="u-theme" id="ai-theme-btn" title="테마 전환">테마</button></div></div></header><nav class="insight-nav issue-nav" data-issue-nav="true" aria-label="이슈 탐색"><a href="index.html" data-issue-section="map" aria-current="page">한눈에 보기</a><a href="./?view=threads" data-issue-section="threads">타임라인</a><a href="archive.html" data-issue-section="archive">전체 이슈</a></nav>
 <h1 class="sr">한눈에 보기</h1>
@@ -580,28 +580,39 @@ body:has(.studio:is([data-view="map"],[data-view="threads"])){height:auto;min-he
     matrixBuilt = true;
     var canvas = g("matrix-canvas");
     if (!canvas) return;
-    var list = Object.values(ITEMS).slice(0, 24);
+    var list = Object.values(ITEMS).slice(0, 14);
+    var placed = [];
     list.forEach(function(it, idx) {
+      var stBase = it.st === "O" ? 76 : (it.st === "N" ? 54 : 24);
+      var plShift = ((it.pl || 1) - 1.5) * 6;
+      var bx = Math.max(12, Math.min(88, stBase + plShift));
+      var impBase = (it.imp || 2) === 3 ? 25 : ((it.imp || 2) === 2 ? 52 : 76);
+      var by = Math.max(16, Math.min(84, impBase));
+      var size = (it.imp || 2) === 3 ? 76 : ((it.imp || 2) === 2 ? 66 : 56);
+      var x = bx, y = by;
+      for (var step = 0; step < 48; step++) {
+        var ang = step * 2.399, rad = step === 0 ? 0 : (4 + step * 1.4);
+        var tx = Math.max(10, Math.min(90, bx + Math.cos(ang) * rad));
+        var ty = Math.max(14, Math.min(86, by + Math.sin(ang) * rad * 0.85));
+        var ok = placed.every(function(p) {
+          var dx = (tx - p.x) * 7.2, dy = (ty - p.y) * 4.6;
+          return Math.hypot(dx, dy) > (size + p.s) * 0.54;
+        });
+        if (ok) { x = tx; y = ty; break; }
+      }
+      placed.push({x: x, y: y, s: size});
       var b = document.createElement("button");
       b.type = "button";
       b.className = "m-bubble";
       b.dataset.id = it.id;
       b.dataset.topic = it.topic || "";
-      var stBase = it.st === "O" ? 76 : (it.st === "N" ? 54 : 24);
-      var plShift = ((it.pl || 1) - 1.5) * 6;
-      var jitterX = ((idx * 37) % 15) - 7;
-      var x = Math.max(11, Math.min(89, stBase + plShift + jitterX));
-      var impBase = (it.imp || 2) === 3 ? 24 : ((it.imp || 2) === 2 ? 52 : 76);
-      var jitterY = ((idx * 29) % 17) - 8;
-      var y = Math.max(14, Math.min(86, impBase + jitterY));
-      var size = (it.imp || 2) === 3 ? 86 : ((it.imp || 2) === 2 ? 72 : 60);
-      b.style.left = x + "%";
-      b.style.top = y + "%";
+      b.style.left = x.toFixed(1) + "%";
+      b.style.top = y.toFixed(1) + "%";
       b.style.width = size + "px";
       b.style.height = size + "px";
       b.style.background = TOPIC_COLORS[it.topic] || "#334155";
       var words = (it.title || "").split(/\s+/).slice(0, 3).join(" ");
-      b.textContent = words.length > 16 ? words.slice(0, 15) + "…" : words;
+      b.textContent = words.length > 14 ? words.slice(0, 13) + "…" : words;
       b.title = it.title || "";
       b.addEventListener("mouseenter", function(){ if (!pinnedId) show(it.id, null, true); });
       b.addEventListener("click", function(){
