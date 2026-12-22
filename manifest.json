@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T08:17:43Z",
- "rev": "e5efe500b7c7",
+ "updated_at": "2026-12-22T08:18:07Z",
+ "rev": "8abc136be2d7",
  "count": 256,
  "latest": [
   {
@@ -16,6 +16,20 @@
    },
    "status": "paused",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261221-openai-skydive-security-risks",
+   "title": "OpenAI Skydive 화면 노출·무단 실행 위험 제기",
+   "summary": "실시간 화면 처리는 보도됐고, Axios의 이체 시험은 사용자 제출을 요구했다.",
+   "updated_at": "2026-12-22T17:17+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "실시간 화면 처리는 보도됐고, Axios의 이체 시험은 사용자 제출을 요구했다.",
+    "at": "2026-12-21T09:39+09:00"
+   },
+   "status": "paused",
+   "category": "security",
    "events_count": 0
   },
   {
@@ -407,20 +421,6 @@
     "at": "2026-12-22T12:01+09:00"
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-xai-grok-model-roadmap",
-   "title": "xAI Grok 신모델 출시 및 훈련 일정 공개",
-   "summary": "머스크는 Grok Bot 한도의 운영 원칙으로 비용 충당 또는 학습 동의를 제시했고, 동의에 따른 한도 증가량은 밝히지 않았다.",
-   "updated_at": "2026-12-22T15:01+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "머스크는 Grok Bot 한도의 운영 원칙으로 비용 충당 또는 학습 동의를 제시했고, 동의에 따른 한도 증가량은 밝히지 않았다.",
-    "at": "2026-12-22T08:32+09:00"
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }

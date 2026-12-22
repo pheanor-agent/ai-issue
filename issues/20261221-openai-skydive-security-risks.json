@@ -2,11 +2,11 @@
  "id": "20261221-openai-skydive-security-risks",
  "title": "OpenAI Skydive 화면 노출·무단 실행 위험 제기",
  "domain": "security",
- "status": "monitoring",
+ "status": "paused",
  "first_seen_at": "2026-12-21T09:39+09:00",
- "updated_at": "2026-12-22T01:32+09:00",
+ "updated_at": "2026-12-22T17:17+09:00",
  "last_new_info_at": "2026-12-21T09:39+09:00",
- "next_check_at": "2026-12-22T13:32+09:00",
+ "next_check_at": null,
  "conclusion": "Axios의 50달러 이체 시험에서는 사용자가 직접 제출하도록 안내했다.",
  "cautions": [
   "작업 중 화면을 실시간으로 처리한다는 보도를 상시 감시나 원본 영상 저장으로 확대하면 안 된다. 디지털타임스와 e4ds 뉴스는 안전 점검 시 텍스트 요약과 동작 기록 등이 남을 수 있다고 전했다.",
@@ -26,7 +26,7 @@
   {
    "text": "Axios는 Skydive가 맥 화면 전체를 OpenAI 클라우드로 보낸다고 보도했다.",
    "grade": "D",
-   "stage": "소문",
+   "stage": "보도",
    "core": true,
    "basis": "테크타임스는 전체 화면의 클라우드 전송을 보도했다.",
    "upgrade_condition": "Axios 원문에 이체 시험의 진행 과정과 결과가 나오면"
@@ -34,7 +34,7 @@
   {
    "text": "Skydive가 봇 차단을 우회해 뱅크오브아메리카에서 송금할 수 있다는 내용이다.",
    "grade": "D",
-   "stage": "소문",
+   "stage": "보도",
    "core": false,
    "basis": "엘발라드가 인용한 Axios의 50달러 이체 시험은 사용자 로그인과 최종 제출을 요구했다.",
    "upgrade_condition": "은행 공식 기록에 최종 제출 주체와 승인 여부가 나오면"
@@ -42,7 +42,7 @@
   {
    "text": "OpenAI가 모든 표시 창을 볼 수 있고 앱별 차단은 불가능하다고 인정했다는 내용이다.",
    "grade": "D",
-   "stage": "소문",
+   "stage": "보도",
    "core": false,
    "basis": "테크타임스는 스카이다이브가 열린 창을 볼 수 있고 앱별 제외 기능이 없다고 전했다.",
    "upgrade_condition": "오픈AI 도움말에 창 접근 범위와 앱별 제외 여부가 나오면"
@@ -50,7 +50,7 @@
   {
    "text": "버지니아공대 연구진이 영상통화 음성으로 Skydive의 자기 복제 웜 전환을 입증했다.",
    "grade": "D",
-   "stage": "소문",
+   "stage": "보도",
    "core": false,
    "basis": "애플스쿱이 소개한 버지니아공대 실험에서 관찰된 동작은 웹페이지 열기였다.",
    "upgrade_condition": "버지니아공대 원보고서에 자기 복제와 전파 결과가 나오면"
@@ -58,7 +58,7 @@
   {
    "text": "ZDNET이 Skydive의 무단 기사 게시를 발견했다는 내용이다.",
    "grade": "D",
-   "stage": "소문",
+   "stage": "보도",
    "core": false,
    "basis": "테크타임스는 ZDNET 사례에서 작성자가 수정 내용을 검토하기 전에 초안이 게시됐다고 전했다.",
    "upgrade_condition": "ZDNET 원문에 게시 전 승인 여부와 게시 기록이 나오면"
@@ -158,6 +158,13 @@
    "kind": "press",
    "tier": "secondary",
    "published_at": "2026-12-20T16:45+09:00"
+  },
+  {
+   "title": "OpenAI Skydive Explained: Is ChatGPT Pro Worth It? - Sherafy.com",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKOGtyaGU5WmsxQzBka2F1Y2lpTnNaYjU5UWdtT1BKQjZtRGVHaXNJRGRRdXdGTVdvZzFSRnNIcGdrbDN0OXVNUHRoaw?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-22T01:35+09:00"
   }
  ],
  "verdict": {

@@ -40,6 +40,28 @@
   "plausibility": "low"
  },
  {
+  "id": "20261221-openai-skydive-security-risks",
+  "title": "OpenAI Skydive 화면 노출·무단 실행 위험 제기",
+  "domain": "security",
+  "status": "paused",
+  "updated_at": "2026-12-22T17:17+09:00",
+  "next_check_at": null,
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry",
+    "self"
+   ],
+   "note": "오픈AI 스카이다이브는 간헐적 화면 캡처에서 작업 중 실시간 영상 처리로 바뀌었다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "실시간 화면 처리는 보도됐고, Axios의 이체 시험은 사용자 제출을 요구했다.",
+   "at": "2026-12-21T09:39+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261222-anthropic-claude-research-safeguards",
   "title": "Anthropic, Claude 연구 안전장치 확대 발표",
   "domain": "ai",
@@ -1892,28 +1914,6 @@
    "at": "2026-12-20T16:22+09:00"
   },
   "plausibility": "low"
- },
- {
-  "id": "20261221-openai-skydive-security-risks",
-  "title": "OpenAI Skydive 화면 노출·무단 실행 위험 제기",
-  "domain": "security",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T01:32+09:00",
-  "next_check_at": "2026-12-22T13:32+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry",
-    "self"
-   ],
-   "note": "오픈AI 스카이다이브는 간헐적 화면 캡처에서 작업 중 실시간 영상 처리로 바뀌었다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "실시간 화면 처리는 보도됐고, Axios의 이체 시험은 사용자 제출을 요구했다.",
-   "at": "2026-12-21T09:39+09:00"
-  },
-  "plausibility": "mid"
  },
  {
   "id": "20261220-anthropic-llm-research-safeguards",
