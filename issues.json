@@ -19,6 +19,27 @@
   "plausibility": null
  },
  {
+  "id": "20261222-openai-anthropic-eth-refutation-report",
+  "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
+  "domain": "science",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T19:01+09:00",
+  "next_check_at": "2026-12-23T01:01+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "MLQ.ai가 전한 논점은 3SAT의 최악 경우 풀이 시간이다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
+   "at": "2026-12-22T15:57+09:00"
+  },
+  "plausibility": "low"
+ },
+ {
   "id": "20261222-openai-bsd-proof-report",
   "title": "OpenAI의 BSD 추측 증명 발표 보도",
   "domain": "science",
@@ -376,27 +397,6 @@
    "at": "2026-12-22T05:01+09:00"
   },
   "plausibility": "high"
- },
- {
-  "id": "20261222-openai-anthropic-eth-refutation-report",
-  "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
-  "domain": "science",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T17:02+09:00",
-  "next_check_at": "2026-12-22T18:57+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "industry"
-   ],
-   "note": "MLQ.ai가 전한 논점은 3SAT의 최악 경우 풀이 시간이다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
-   "at": "2026-12-22T15:57+09:00"
-  },
-  "plausibility": "low"
  },
  {
   "id": "20261222-moonshot-kimi-k3-2-flash-launch",
