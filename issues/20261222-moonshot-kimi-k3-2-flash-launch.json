@@ -4,7 +4,7 @@
  "domain": "ai",
  "status": "monitoring",
  "first_seen_at": "2026-12-22T12:53+09:00",
- "updated_at": "2026-12-22T14:01+09:00",
+ "updated_at": "2026-12-22T14:16+09:00",
  "last_new_info_at": "2026-12-22T14:01+09:00",
  "next_check_at": "2026-12-22T13:53+09:00",
  "conclusion": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
@@ -162,6 +162,13 @@
    "kind": "press",
    "tier": "secondary",
    "published_at": "2026-12-22T12:03+09:00"
+  },
+  {
+   "title": "Moonshot AI launches Kimi K3.2 Flash model, supporting 1 million context window and image and video input.",
+   "url": "https://techflowpost.com/en-US/newsletter/150773/moonshot-ai-launches-kimi-k3-2-flash-1m-context-image-video-input",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-22T11:13+09:00"
   }
  ],
  "news_summary": {
