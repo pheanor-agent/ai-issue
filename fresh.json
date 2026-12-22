@@ -184,39 +184,6 @@
   "linked_issue": "20261222-anthropic-model-restrictions-safety"
  },
  {
-  "id": "cl-f673bf9e3a10",
-  "title": "Claude Opus 5.6 + Higgsfield recreated New York’s original Penn Station, demolished 60 years ago.",
-  "first_captured_at": "2026-12-22T10:31+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/madmadhere/status/2135145770320048140"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/higgsfield_ai/status/2135134712155042273"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/adilinthewild/status/2135131690951712842"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/adilinthewild/status/2135155592172052950"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/higgsfield_ai/status/2135151626411536883"
-   },
-   {
-    "name": "x_watch",
-    "url": "https://x.com/higgsfield_ai/status/2135147331595248015"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": "20261222-anthropic-model-restrictions-safety"
- },
- {
   "id": "cl-69660bfceeb5",
   "title": "AI 검색·트래픽 블로그 삭제에 구글, ‘편집상 실수’ 탓으로 돌려",
   "first_captured_at": "2026-12-22T08:16+09:00",
@@ -258,6 +225,19 @@
   ],
   "stage_hint": "소문",
   "linked_issue": "20261220-anthropic-llm-research-safeguards"
+ },
+ {
+  "id": "cl-910f9f91634b",
+  "title": "DGX Spark와 Sonnet으로 멀티피직스 최적설계 구축 중",
+  "first_captured_at": "2026-12-22T19:16+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/BSPK_/status/2135292498692186258"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
  },
  {
   "id": "cl-3bebf7c38d74",
@@ -367,6 +347,39 @@
   "linked_issue": "20261201-google-antigravity-tos-cross-tool"
  },
  {
+  "id": "cl-f673bf9e3a10",
+  "title": "Claude Opus 5.6 + Higgsfield recreated New York’s original Penn Station, demolished 60 years ago.",
+  "first_captured_at": "2026-12-22T10:31+09:00",
+  "sources": [
+   {
+    "name": "x_watch",
+    "url": "https://x.com/madmadhere/status/2135145770320048140"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/higgsfield_ai/status/2135134712155042273"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/adilinthewild/status/2135131690951712842"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/adilinthewild/status/2135155592172052950"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/higgsfield_ai/status/2135151626411536883"
+   },
+   {
+    "name": "x_watch",
+    "url": "https://x.com/higgsfield_ai/status/2135147331595248015"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": "20261222-anthropic-model-restrictions-safety"
+ },
+ {
   "id": "cl-396bc042865f",
   "title": "모델 성능이 높아져서, 모델 최적화를 너무 잘 해서, 모델 서빙 비용이 낮아짐 (같은 하드웨어로 처리할 토큰량이 수 배 증가)",
   "first_captured_at": "2026-12-22T17:46+09:00",
@@ -458,6 +471,19 @@
    {
     "name": "x_watch",
     "url": "https://x.com/AndrewCurran_/status/2135252441994305742"
+   }
+  ],
+  "stage_hint": "소문",
+  "linked_issue": null
+ },
+ {
+  "id": "cl-6bf8c218bdb0",
+  "title": "Claude의 조용한 모델 라우팅 변경 정황",
+  "first_captured_at": "2026-12-22T19:16+09:00",
+  "sources": [
+   {
+    "name": "hn",
+    "url": "https://github.com/Francesco149/claude-routing-watch"
    }
   ],
   "stage_hint": "소문",
@@ -566,6 +592,23 @@
   ],
   "stage_hint": "소문",
   "linked_issue": null
+ },
+ {
+  "id": "cl-7fc71112dc85",
+  "title": "Apple, iOS·iPadOS 27.3.1·macOS 27.3.1 등 대규모 보안 업데이트 — MobileBackup CVE-2026-145459 \"표적 공격에 악용됐을 가능성\" [강점]",
+  "first_captured_at": "2026-12-22T09:47+09:00",
+  "sources": [
+   {
+    "name": "pickle_mail",
+    "url": "https://support.apple.com/en-us/150281"
+   },
+   {
+    "name": "rss",
+    "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+   }
+  ],
+  "stage_hint": "공식",
+  "linked_issue": "20261215-ios-hotd0g-shortcuts-sandbox-0day"
  },
  {
   "id": "cl-1650bcc237d6",
@@ -721,45 +764,6 @@
    {
     "name": "x_watch",
     "url": "https://x.com/db_goyoung/status/2135116990809584013"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-02bd41e9050f",
-  "title": "정밀도가 이미지 모델로 창작자가 만들 수 있는 것을 바꾼다",
-  "first_captured_at": "2026-12-22T07:45+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/NewsFromGoogle/status/2135093250557948039"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-72844c1509dc",
-  "title": "이달 초 가장 정밀한 이미지 모델 나노 바나나 3 출시",
-  "first_captured_at": "2026-12-22T07:45+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/Google/status/2135092984207302664"
-   }
-  ],
-  "stage_hint": "소문",
-  "linked_issue": null
- },
- {
-  "id": "cl-881c7af88a77",
-  "title": "아이폰·아이패드 운영체제 보안 취약점 패치 배포",
-  "first_captured_at": "2026-12-22T17:01+09:00",
-  "sources": [
-   {
-    "name": "x_watch",
-    "url": "https://x.com/lunamoth/status/2135263474603467008"
    }
   ],
   "stage_hint": "소문",

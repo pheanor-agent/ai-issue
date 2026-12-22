@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T10:02:58Z",
- "rev": "fb9715418513",
+ "updated_at": "2026-12-22T10:17:18Z",
+ "rev": "9f2310eae0ff",
  "count": 258,
  "latest": [
+  {
+   "id": "20261207-bitcoin-quantum-transition-pqc",
+   "title": "비트코인 양자 전환, 양자내성 옵션 개발 합의",
+   "summary": "감사 전 테스트 거래 보도와 합의·수치·목표 관련 공식 자료 부재를 다룬다.",
+   "updated_at": "2026-12-22T19:17+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "감사 전 테스트 거래 보도와 합의·수치·목표 관련 공식 자료 부재를 다룬다.",
+    "at": "2026-12-22T02:32+09:00"
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261222-ai-college-completion-confession-review",
    "title": "AI 대리 대학 이수 고백 후 학술 윤리 심사 착수 보도",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-perplexity-hydra-1-flash-release",
-   "title": "Perplexity Hydra 1 Flash 공개",
-   "summary": "연구 모델 공개는 복수 매체가 보도했고, 작업당 비용 비교와 100GB 미만 파일은 미확인이다.",
-   "updated_at": "2026-12-22T16:16+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "연구 모델 공개는 복수 매체가 보도했고, 작업당 비용 비교와 100GB 미만 파일은 미확인이다.",
-    "at": "2026-12-22T04:03+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
