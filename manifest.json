@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T03:53:48Z",
- "rev": "05bd2650df58",
- "count": 252,
+ "updated_at": "2026-12-22T03:55:16Z",
+ "rev": "cb9e145e670a",
+ "count": 253,
  "latest": [
+  {
+   "id": "20261222-moonshot-kimi-k3-2-flash-launch",
+   "title": "Moonshot AI, Kimi K3.2 Flash 공개",
+   "summary": "문샷AI가 플래시 공개와 순차 배포를 발표했으며 API·가중치 공개일은 제시하지 않았다.",
+   "updated_at": "2026-12-22T12:53+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "문샷AI가 플래시 공개와 순차 배포를 발표했으며 API·가중치 공개일은 제시하지 않았다.",
+    "at": "2026-12-22T12:53+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261222-december-cybersecurity-incidents",
    "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
@@ -405,20 +419,6 @@
     "label": "핵심은 사실",
     "line": "디지털포커스가 코딩 성능 향상을 보도했으며 Fable 5 우위는 미확인이다.",
     "at": "2026-12-22T06:03+09:00"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-xai-grok-model-roadmap",
-   "title": "xAI Grok 신모델 출시 및 훈련 일정 공개",
-   "summary": "머스크는 Grok Bot 한도의 운영 원칙으로 비용 충당 또는 학습 동의를 제시했고, 동의에 따른 한도 증가량은 밝히지 않았다.",
-   "updated_at": "2026-12-22T09:16+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "머스크는 Grok Bot 한도의 운영 원칙으로 비용 충당 또는 학습 동의를 제시했고, 동의에 따른 한도 증가량은 밝히지 않았다.",
-    "at": "2026-12-22T08:32+09:00"
    },
    "status": "monitoring",
    "category": "ai",

@@ -1,0 +1,169 @@
+{
+ "id": "20261222-moonshot-kimi-k3-2-flash-launch",
+ "title": "Moonshot AI, Kimi K3.2 Flash 공개",
+ "domain": "ai",
+ "status": "monitoring",
+ "first_seen_at": "2026-12-22T12:53+09:00",
+ "updated_at": "2026-12-22T12:53+09:00",
+ "last_new_info_at": "2026-12-22T12:53+09:00",
+ "next_check_at": "2026-12-22T13:53+09:00",
+ "conclusion": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
+ "cautions": [
+  "피멕스와 테크플로는 전체 배포에 최대 24시간을 예상했으나 문샷AI 기술 블로그는 최대 12시간으로 안내했다.",
+  "문샷AI가 제시한 캐시 입력 요금은 100만 토큰당 0.006달러로, 일반 입력보다 98% 낮다. 두 요금 모두 향후 출시할 API에 적용할 예정 단가다.",
+  "문샷AI는 까다로운 작업에서 K3.1 프로가 더 강하고 다른 최상위 모델과도 성능 차이가 남는다고 설명했다. 크립토 브리핑이 보도한 단일 종합 점수만으로 개별 작업의 성능을 판단하기는 어렵다."
+ ],
+ "impact": {
+  "level": "mid",
+  "scope": [
+   "industry"
+  ],
+  "note": "문샷AI의 키미 서비스 4곳에 100만 토큰 문맥을 지원하는 일상 작업용 모델이 추가된다."
+ },
+ "claims": [
+  {
+   "text": "Moonshot AI는 Kimi K3.2 Flash를 일상용 속도·비용 효율 모델로 공개",
+   "grade": "C",
+   "stage": "정황",
+   "core": true,
+   "basis": "문샷AI는 플래시를 더 작은 일상 작업용 모델로 소개하고 까다로운 작업에는 K3.1 프로가 더 강하다고 설명했다.",
+   "upgrade_condition": "같은 작업에서 비교한 독립 속도·비용 측정이 나오면"
+  },
+  {
+   "text": "Kimi K3.2 Flash는 1M 문맥과 이미지·동영상 입력을 지원합니다.",
+   "grade": "C",
+   "stage": "정황",
+   "core": false,
+   "basis": "문샷AI는 100만 토큰 문맥과 이미지·동영상 직접 입력을 모델 사양으로 명시했다.",
+   "upgrade_condition": "동영상 길이와 입력별 제한을 담은 공식 사양표가 나오면"
+  },
+  {
+   "text": "Kimi K3.2 Flash, Kimi Work·Code·앱과 Kimi.ai 순차 출시",
+   "grade": "C",
+   "stage": "정황",
+   "core": false,
+   "basis": "문샷AI는 키미 워크·코드·웹·앱에 순차 배포하며 전체 이용자 적용에 최대 12시간이 걸릴 수 있다고 밝혔다.",
+   "upgrade_condition": "문샷AI의 서비스별 배포 완료 공지가 나오면"
+  },
+  {
+   "text": "Moonshot AI는 API와 모델 가중치를 몇 주 안에 공개할 예정이라고 밝혔습니다.",
+   "grade": "C",
+   "stage": "정황",
+   "core": false,
+   "basis": "문샷AI는 API를 몇 주 내 제공하며 입력·출력 100만 토큰당 각각 0.30달러와 1.20달러를 예고했다.",
+   "upgrade_condition": "API 출시 기록과 가중치 다운로드 페이지가 나오면"
+  }
+ ],
+ "reactions": [],
+ "timeline": [
+  {
+   "event_key": "d612ede8edf8bf5926b0d1e9",
+   "sources": [
+    {
+     "title": "@Kimi_Moonshot 원문(X)",
+     "url": "https://x.com/Kimi_Moonshot/status/2135195945151471724",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-22T11:09+09:00"
+    }
+   ],
+   "text": "Moonshot AI가 1M 문맥과 이미지·동영상 입력을 지원하는 Kimi K3.2 Flash를 공개했습니다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-22T11:09:00+09:00",
+   "recorded_at": "2026-12-22T12:53:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-22",
+   "recorded_on": "2026-12-22",
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "14f36ef29014ef8f801f34fb",
+   "sources": [
+    {
+     "title": "@Kimi_Moonshot 원문(X)",
+     "url": "https://x.com/Kimi_Moonshot/status/2135195945151471724",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-22T11:09+09:00"
+    }
+   ],
+   "text": "문샷AI가 키미 K3.2 플래시를 공개하고 키미 서비스 4곳에 순차 배포한다고 밝혔다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-22T11:09:00+09:00",
+   "recorded_at": "2026-12-22T12:53:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-22",
+   "recorded_on": "2026-12-22",
+   "grade": "C",
+   "background": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "@Kimi_Moonshot 원문(X)",
+   "url": "https://x.com/Kimi_Moonshot/status/2135195945151471724",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-22T11:09+09:00"
+  }
+ ],
+ "news_summary": {
+  "editorial": false,
+  "headline": "문샷AI, 100만 토큰 문맥을 지원하는 키미 K3.2 플래시 공개",
+  "text": "문샷AI는 12월 22일 공식 게시물에서 일상 작업의 속도와 비용 효율에 초점을 맞춘 첫 플래시 모델 키미 K3.2 플래시를 공개하고 키미 워크·코드·웹·앱에 순차 배포한다고 밝혔다. 키미 K3 출시 이후 더 빠르고 저렴한 모델을 원하는 이용자 요청을 반영했으며, 새 모델은 100만 토큰 문맥과 이미지·동영상 직접 입력을 지원한다. 문샷AI는 까다로운 작업에서 K3.1 프로가 여전히 더 강하다고 설명했다. API와 모델 가중치는 향후 몇 주 안에 공개할 계획이라고 밝혔다.",
+  "sources": [
+   {
+    "title": "@Kimi_Moonshot 원문(X)",
+    "url": "https://x.com/Kimi_Moonshot/status/2135195945151471724",
+    "kind": "x",
+    "tier": "secondary",
+    "published_at": "2026-12-22T11:09+09:00"
+   }
+  ]
+ },
+ "verdict": {
+  "label": "미확인",
+  "line": "문샷AI가 플래시 공개와 순차 배포를 발표했으며 API·가중치 공개일은 제시하지 않았다.",
+  "at": "2026-12-22T12:53+09:00"
+ },
+ "say": {
+  "ok": [
+   "문샷AI는 키미 K3.2 플래시가 100만 토큰 문맥과 이미지·동영상 입력을 지원한다고 발표했다.",
+   "문샷AI는 키미 워크·코드·웹·앱에 순차 배포하고 API와 모델 가중치는 향후 몇 주 안에 공개할 계획이라고 밝혔다."
+  ],
+  "not_yet": [
+   "모든 계정에 배포가 완료됐거나 API와 모델 가중치를 지금 이용할 수 있다는 주장",
+   "실제 업무에서 기존 모델보다 얼마나 빠르고 저렴한지에 대한 단정"
+  ]
+ },
+ "outlook": {
+  "plausibility": "high",
+  "rationale": "문샷AI가 제품 배포 채널과 예정 API 단가를 공개했다. 서비스 내 순차 배포에 이어 프로그램에서 직접 호출하는 방식으로 접근이 확대될 가능성이 높다.",
+  "scenarios": [],
+  "watch_points": [
+   "문샷AI가 안내한 최대 12시간의 배포 구간이 지난 뒤 키미 서비스 4곳의 모델 선택 목록에 플래시가 표시되는지",
+   "향후 몇 주 안에 키미 API 문서에 모델 식별자와 실제 과금 조건이 게시되는지",
+   "모델 가중치 배포 페이지에 다운로드 파일과 이용 허가 조건이 함께 게시되는지"
+  ],
+  "next_check": [
+   {
+    "date": null,
+    "what": "문샷AI가 안내한 최대 12시간의 순차 배포 구간이 지난 뒤 제품별 모델 선택 목록과 이용 조건을 확인한다."
+   },
+   {
+    "date": null,
+    "what": "발표 후 몇 주 동안 키미 API 출시 기록과 모델 가중치 배포 페이지를 확인한다."
+   },
+   {
+    "date": null,
+    "what": "크립토 브리핑이 보도한 점수의 근거인 아티피셜 애널리시스 평가 원문에서 모델 버전과 시험 조건을 확인한다."
+   }
+  ]
+ },
+ "affects": [
+  "개발자",
+  "일반 이용자"
+ ],
+ "origin_account": "Kimi_Moonshot"
+}
