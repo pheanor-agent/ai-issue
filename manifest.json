@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T07:47:25Z",
- "rev": "5c7e436368b7",
+ "updated_at": "2026-12-22T08:02:40Z",
+ "rev": "30e68dd273d9",
  "count": 256,
  "latest": [
+  {
+   "id": "20261222-cern-mistral-particle-physics-model",
+   "title": "CERN·Mistral 입자물리 모델 개발 계획 보도",
+   "summary": "로이터가 전한 학습 계획은 모의 충돌을 쓰며, 실험 데이터 1엑사바이트 이관은 확인되지 않았다.",
+   "updated_at": "2026-12-22T17:02+09:00",
+   "verdict": {
+    "label": "부풀려짐",
+    "line": "로이터가 전한 학습 계획은 모의 충돌을 쓰며, 실험 데이터 1엑사바이트 이관은 확인되지 않았다.",
+    "at": "2026-12-22T04:46+09:00"
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-december-cybersecurity-incidents",
+   "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
+   "summary": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
+   "updated_at": "2026-12-22T17:02+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
+    "at": "2026-12-22T14:16+09:00"
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-moonshot-kimi-k3-2-flash-launch",
+   "title": "Moonshot AI, Kimi K3.2 Flash 공개",
+   "summary": "아레나가 1,245점과 부문 1위를 예고했고 순위표 반영 시점은 미정이다.",
+   "updated_at": "2026-12-22T16:54+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "아레나가 1,245점과 부문 1위를 예고했고 순위표 반영 시점은 미정이다.",
+    "at": "2026-12-22T16:54+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261221-openai-voyager-announcement",
    "title": "OpenAI Voyager 프로그램 발표",
@@ -16,6 +58,20 @@
    },
    "status": "monitoring",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-openai-anthropic-eth-refutation-report",
+   "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
+   "summary": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
+   "updated_at": "2026-12-22T16:46+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
+    "at": "2026-12-22T15:57+09:00"
+   },
+   "status": "monitoring",
+   "category": "science",
    "events_count": 0
   },
   {
@@ -58,20 +114,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-openai-anthropic-eth-refutation-report",
-   "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
-   "summary": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
-   "updated_at": "2026-12-22T16:31+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
-    "at": "2026-12-22T15:57+09:00"
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   },
   {
@@ -271,20 +313,6 @@
    "events_count": 0
   },
   {
-   "id": "20261222-december-cybersecurity-incidents",
-   "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
-   "summary": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
-   "updated_at": "2026-12-22T15:31+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
-    "at": "2026-12-22T14:16+09:00"
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
    "id": "20261222-openai-gpt-62-cyber-daybreak",
    "title": "OpenAI GPT‑6.2 Cyber 및 Daybreak 사이버 모델 발표",
    "summary": "OpenAI 공식 발표에 모델 공개와 일부 Daybreak Red 고객 대상 제공이 명시돼 있다.",
@@ -394,34 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261214-wef-future-of-jobs-report-2027",
-   "title": "WEF 미래 일자리 보고서 2027 발간: AI 노동시장 재편 전망",
-   "summary": "WEF의 미래 일자리 보고서 2027 발간은 복수 매체가 전했다.",
-   "updated_at": "2026-12-22T14:31+09:00",
-   "verdict": {
-    "label": "사실",
-    "line": "WEF의 미래 일자리 보고서 2027 발간은 복수 매체가 전했다.",
-    "at": "2026-12-15T05:36+09:00"
-   },
-   "status": "paused",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261215-ai-agent-gaming-distraction-cyber",
-   "title": "게임으로 AI 사이버공격 에이전트 방해하는 실험 화제",
-   "summary": "보안기업 Tracebit이 AWS에 게임을 심어 AI 공격 에이전트를 방해한 실험은 보도로 확인됐다. 21%·2.7배 수치는 2차 보도 기반이라 재확인이 남았다.",
-   "updated_at": "2026-12-22T14:31+09:00",
-   "verdict": {
-    "label": "사실",
-    "line": "보안기업 Tracebit이 AWS에 게임을 심어 AI 공격 에이전트를 방해한 실험은 보도로 확인됐다. 21%·2.7배 수치는 2차 보도 기반이라 재확인이 남았다.",
-    "at": "2026-12-19T15:46+09:00"
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]

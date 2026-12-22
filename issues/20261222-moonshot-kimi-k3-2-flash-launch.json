@@ -2,37 +2,38 @@
  "id": "20261222-moonshot-kimi-k3-2-flash-launch",
  "title": "Moonshot AI, Kimi K3.2 Flash 공개",
  "domain": "ai",
- "status": "paused",
+ "status": "monitoring",
  "first_seen_at": "2026-12-22T12:53+09:00",
- "updated_at": "2026-12-22T14:31+09:00",
- "last_new_info_at": "2026-12-22T14:01+09:00",
- "next_check_at": null,
- "conclusion": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
+ "updated_at": "2026-12-22T16:54+09:00",
+ "last_new_info_at": "2026-12-22T16:54+09:00",
+ "next_check_at": "2026-12-22T19:54+09:00",
+ "conclusion": "아레나는 작업당 중간 비용 0.33달러인 키미 K3.2 플래시가 1,245점으로 키미 K3.1 프로를 제치고 부문 1위에 오를 것이라고 발표했다.",
  "cautions": [
-  "피멕스와 테크플로는 전체 배포에 최대 24시간을 예상했으나 문샷AI 기술 블로그는 최대 12시간으로 안내했다.",
-  "문샷AI가 제시한 캐시 입력 요금은 100만 토큰당 0.006달러로, 일반 입력보다 98% 낮다. 두 요금 모두 향후 출시할 API에 적용할 예정 단가다.",
-  "문샷AI는 까다로운 작업에서 K3.1 프로가 더 강하고 다른 최상위 모델과도 성능 차이가 남는다고 설명했다. 크립토 브리핑이 보도한 단일 종합 점수만으로 개별 작업의 성능을 판단하기는 어렵다."
+  "아레나의 1위 예고는 플래시(Max)의 공개 가중치 모델 부문 순위에 해당한다. 문샷AI의 가중치 다운로드 제공은 테크플로가 전한 별도 공개 일정에 따른다.",
+  "아레나의 0.33달러는 해당 평가의 작업당 중간 비용이다. 테크플로가 전한 API 예정 단가는 100만 토큰당 입력 2위안, 출력 8위안, 캐시 적중 입력 0.04위안이다.",
+  "아레나는 플래시가 GPT-6.2 Astra(Max)의 3.60달러보다 91% 저렴하고 점수 차이는 3점 이내라고 밝혔다. 게시물은 두 모델 중 어느 쪽 점수가 높은지 밝히지 않았다.",
+  "아레나의 종합 점수는 개별 과제의 성능을 보여주지 않는다. 크립토 브리핑은 아레나가 제시한 수치의 독립 재현이 필요하다고 전했다."
  ],
  "impact": {
   "level": "mid",
   "scope": [
    "industry"
   ],
-  "note": "문샷AI의 키미 서비스 4곳에 100만 토큰 문맥을 지원하는 일상 작업용 모델이 추가된다."
+  "note": "아레나 평가에서 키미 K3.2 플래시의 작업당 중간 비용은 K3.1 프로보다 78% 낮았다."
  },
  "claims": [
   {
    "text": "Moonshot AI는 Kimi K3.2 Flash를 일상용 속도·비용 효율 모델로 공개",
-   "grade": "C",
-   "stage": "정황",
+   "grade": "B",
+   "stage": "보도",
    "core": true,
-   "basis": "문샷AI는 플래시를 더 작은 일상 작업용 모델로 소개하고 까다로운 작업에는 K3.1 프로가 더 강하다고 설명했다.",
-   "upgrade_condition": "같은 작업에서 비교한 독립 속도·비용 측정이 나오면"
+   "basis": "테크플로와 인베스팅닷컴은 문샷AI가 비용을 낮춘 모델을 공개했다고 보도했다.",
+   "upgrade_condition": "문샷AI가 모델의 용도와 설계 목표를 담은 출시 공지를 내면"
   },
   {
    "text": "Kimi K3.2 Flash는 1M 문맥과 이미지·동영상 입력을 지원합니다.",
    "grade": "C",
-   "stage": "정황",
+   "stage": "보도",
    "core": false,
    "basis": "문샷AI는 100만 토큰 문맥과 이미지·동영상 직접 입력을 모델 사양으로 명시했다.",
    "upgrade_condition": "동영상 길이와 입력별 제한을 담은 공식 사양표가 나오면"
@@ -40,7 +41,7 @@
   {
    "text": "Kimi K3.2 Flash, Kimi Work·Code·앱과 Kimi.ai 순차 출시",
    "grade": "C",
-   "stage": "정황",
+   "stage": "보도",
    "core": false,
    "basis": "문샷AI는 키미 워크·코드·웹·앱에 순차 배포하며 전체 이용자 적용에 최대 12시간이 걸릴 수 있다고 밝혔다.",
    "upgrade_condition": "문샷AI의 서비스별 배포 완료 공지가 나오면"
@@ -48,10 +49,34 @@
   {
    "text": "Moonshot AI는 API와 모델 가중치를 몇 주 안에 공개할 예정이라고 밝혔습니다.",
    "grade": "C",
-   "stage": "정황",
+   "stage": "보도",
    "core": false,
    "basis": "문샷AI는 API를 몇 주 내 제공하며 입력·출력 100만 토큰당 각각 0.30달러와 1.20달러를 예고했다.",
    "upgrade_condition": "API 출시 기록과 가중치 다운로드 페이지가 나오면"
+  },
+  {
+   "text": "게시물상 Kimi K3.2 Flash, Agent Arena Index 1245점 1위",
+   "grade": "B",
+   "stage": "보도",
+   "core": false,
+   "basis": "아레나는 플래시(Max)에 1,245점을 매겼고 2위 키미 K3.1 프로와 88점 차이를 제시했다.",
+   "upgrade_condition": "아레나가 순위표에 해당 모델의 점수와 부문 1위를 게시하면"
+  },
+  {
+   "text": "게시물은 Kimi K3.2 Flash의 작업당 중간 비용이 0.33달러라고 전합니다.",
+   "grade": "C",
+   "stage": "정황",
+   "core": false,
+   "basis": "아레나는 작업당 중간 비용을 0.33달러로 집계해 키미 K3.1 프로보다 78% 낮다고 밝혔다.",
+   "upgrade_condition": "아레나가 과제별 비용과 중간값 산정 방식을 공개하면"
+  },
+  {
+   "text": "게시물 평가상 Kimi K3.2 Flash는 비교 모델보다 비용은 낮고 점수는 높음",
+   "grade": "C",
+   "stage": "정황",
+   "core": false,
+   "basis": "아레나는 Terra와 Sonnet 대비 약 65% 낮은 비용에 각각 9점과 15점 앞섰다고 밝혔다.",
+   "upgrade_condition": "독립 평가기관이 동일 과제와 모델 설정으로 비교 결과를 공개하면"
   }
  ],
  "reactions": [],
@@ -139,6 +164,48 @@
    "recorded_on": "2026-12-22",
    "grade": "D",
    "background": false
+  },
+  {
+   "event_key": "9452329278b4dd74c581b766",
+   "sources": [
+    {
+     "title": "@arena 원문(X)",
+     "url": "https://x.com/arena/status/2135216410515448056",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-22T12:30+09:00"
+    }
+   ],
+   "text": "Kimi K3.2 Flash가 Agent Arena Index에서 1위에 올랐고 작업당 비용도 낮다는 게시물입니다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-22T12:30:00+09:00",
+   "recorded_at": "2026-12-22T16:54:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-22",
+   "recorded_on": "2026-12-22",
+   "grade": "D",
+   "background": false
+  },
+  {
+   "event_key": "01e7124359e3fc34aa51ca81",
+   "sources": [
+    {
+     "title": "@arena 원문(X)",
+     "url": "https://x.com/arena/status/2135216410515448056",
+     "kind": "x",
+     "tier": "secondary",
+     "published_at": "2026-12-22T12:30+09:00"
+    }
+   ],
+   "text": "아레나는 키미 K3.2 플래시의 1,245점과 작업당 중간 비용 0.33달러를 발표했다.",
+   "occurred_at": null,
+   "reported_at": "2026-12-22T12:30:00+09:00",
+   "recorded_at": "2026-12-22T16:54:00+09:00",
+   "occurred_on": null,
+   "reported_on": "2026-12-22",
+   "recorded_on": "2026-12-22",
+   "grade": "C",
+   "background": false
   }
  ],
  "sources": [
@@ -169,60 +236,102 @@
    "kind": "press",
    "tier": "secondary",
    "published_at": "2026-12-22T11:13+09:00"
+  },
+  {
+   "title": "@arena 원문(X)",
+   "url": "https://x.com/arena/status/2135216410515448056",
+   "kind": "x",
+   "tier": "secondary",
+   "published_at": "2026-12-22T12:30+09:00"
+  },
+  {
+   "title": "문샷AI, 컨텍스트 100만 지원 및 이미지·비디오 입력 기능 갖춘 Kimi K3.2 Flash 모델 출시",
+   "url": "https://www.techflowpost.com/ko-KR/newsletter/150773/moonshot-ai-launches-kimi-k3-2-flash-1m-context-image-video-input",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-22T03:13+09:00"
+  },
+  {
+   "title": "중국 Moonshot AI, 운영비 낮춘 신규 AI 모델 공개 - Investing.com 한국어",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2bFh1SVp1WGw0emJrX1d0aVNhZEZvaEhxUWJnMXB4cmEwRzJSUDRxUmFscklWRFBNR0lRLUppV19RcWpBbW1xeXgtNjNEdVlJLWoweVlGWERheEdLNV9Fb09BSjMzMGJlWWR4aDE1LTM?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-22T13:01+09:00"
+  },
+  {
+   "title": "Moonshot AI launches Kimi K3.2 Flash with support for Huawei and Alibaba chips - TechNode",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNXzRSM1RnU0JCSFE3bDlCNF9EV2h2akxnTko5eVYtcWx4ZlpUUDBxdzFMZm9iNmhlVEhva0pMTjVubWxlR0sxRjVlNDZ6bUUwWE1LZ0NuaGdIbFA1Sms2MWNtclBOdk5McXFvSDJ2emNaUUtGcXY5dmc0TUh0aHZWdjc1dF91LTdNaUhHMjdELU9EUHIyQ3lPY1pFMmQ5aVphNFhMSzJ2bU1CWnplTV93Tg?oc=5",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-22T15:49+09:00"
+  },
+  {
+   "title": "Kimi K3.2 Flash (Max) reportedly tops Agent Arena Index with 1,245 points",
+   "url": "https://cryptobriefing.com/kimi-k32-flash-max-reportedly-tops-agent-arena-index-with-1245-points/",
+   "kind": "press",
+   "tier": "secondary",
+   "published_at": "2026-12-21T01:00+09:00"
   }
  ],
  "news_summary": {
   "editorial": false,
-  "headline": "Kimi K3.2 Flash, Artificial Analysis 종합 평가서 K3.1 Pro와 동점",
-  "text": "YOBITSUGI AI는 2026년 12월 22일 보도에서 Artificial Analysis가 12월 21일 공개한 Kimi K3.2 Flash 평가 결과를 전했다. 문샷AI는 일상 작업용으로 설계한 플래시를 공개할 때 평가 그래프를 제시했고, 후속 평가에서 플래시는 종합 43점으로 Kimi K3.1 Pro와 동점을 기록했다. 지식 작업 평가는 1747 Elo였으며, 과제당 출력은 27만7000토큰으로 비교 대상 중앙값의 3.5배였다.",
+  "headline": "아레나, 키미 K3.2 플래시 1,245점으로 공개 가중치 모델 1위 예고",
+  "text": "아레나는 2026년 12월 22일 문샷AI의 키미 K3.2 플래시(Max)가 에이전트 평가에서 1,245점을 받아 공개 가중치 모델 부문 1위에 오를 것이라고 발표했다. 아레나가 제시한 점수는 2위 키미 K3.1 프로보다 88점 높았고, 평가에서 집계한 작업당 중간 비용은 0.33달러로 78% 낮았다. 테크플로에 따르면 문샷AI는 키미 서비스에 모델을 순차 배포하고 API와 모델 가중치는 수주 내 공개할 계획이다.",
   "sources": [
    {
-    "title": "Kimi K3.2 Flashが総合43点、出力は中央値の3.5倍 | YOBITSUGI AI メディア",
-    "url": "https://media.yobitsugi.ai/articles/2026/12/aa-kimi-k3-2-flash-index",
+    "title": "@arena 원문(X)",
+    "url": "https://x.com/arena/status/2135216410515448056",
+    "kind": "x",
+    "tier": "secondary",
+    "published_at": "2026-12-22T12:30+09:00"
+   },
+   {
+    "title": "문샷AI, 컨텍스트 100만 지원 및 이미지·비디오 입력 기능 갖춘 Kimi K3.2 Flash 모델 출시",
+    "url": "https://www.techflowpost.com/ko-KR/newsletter/150773/moonshot-ai-launches-kimi-k3-2-flash-1m-context-image-video-input",
     "kind": "press",
     "tier": "secondary",
-    "published_at": "2026-12-22T12:03+09:00"
+    "published_at": "2026-12-22T03:13+09:00"
    }
   ]
  },
  "verdict": {
-  "label": "미확인",
-  "line": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
-  "at": "2026-12-22T13:01+09:00"
+  "label": "핵심은 사실",
+  "line": "아레나가 1,245점과 부문 1위를 예고했고 순위표 반영 시점은 미정이다.",
+  "at": "2026-12-22T16:54+09:00"
  },
  "say": {
   "ok": [
-   "문샷AI는 키미 K3.2 플래시가 100만 토큰 문맥과 이미지·동영상 입력을 지원한다고 발표했다.",
-   "문샷AI는 키미 워크·코드·웹·앱에 순차 배포하고 API와 모델 가중치는 향후 몇 주 안에 공개할 계획이라고 밝혔다."
+   "아레나는 키미 K3.2 플래시(Max)가 1,245점으로 공개 가중치 모델 부문 1위에 오를 것이라고 발표했다.",
+   "아레나가 집계한 평가 작업당 중간 비용은 0.33달러로, 키미 K3.1 프로보다 78% 낮았다."
   ],
   "not_yet": [
-   "모든 계정에 배포가 완료됐거나 API와 모델 가중치를 지금 이용할 수 있다는 주장",
-   "실제 업무에서 기존 모델보다 얼마나 빠르고 저렴한지에 대한 단정"
+   "아레나 순위표에 실제로 1위가 반영됐거나 문샷AI가 모델 가중치를 이미 공개했다고 단정할 수 없다.",
+   "실제 서비스에서도 작업당 0.33달러가 들거나 모든 작업에서 비교 모델보다 성능이 높다고 단정할 수 없다."
   ]
  },
  "outlook": {
   "plausibility": "high",
-  "rationale": "문샷AI가 키미 서비스 배포 채널과 예정 API 단가를 안내해 서비스 내 순차 배포에 이어 API 접근이 열릴 가능성이 높다.",
+  "rationale": "평가를 운영하는 아레나가 모델 설정과 점수, 비교 비용을 직접 공개해 순위표 반영 예고에 구체적인 근거가 있다. 비용 우위가 다른 환경에서도 재현될지는 과제 구성과 실제 토큰 사용량에 달려 있다.",
   "scenarios": [],
   "watch_points": [
-   "문샷AI가 안내한 최대 12시간의 배포 구간이 지난 뒤 Kimi Work, Kimi Code, 키미 앱, Kimi.ai의 모델 선택 목록과 이용 조건을 확인한다.",
-   "발표 후 몇 주 동안 키미 API 출시 기록과 과금 문서에서 모델 식별자와 실제 단가를 확인한다.",
-   "발표 후 몇 주 동안 모델 가중치 배포 페이지에서 다운로드 파일과 이용 허가 조건을 확인한다."
+   "아레나 순위표에 키미 K3.2 플래시(Max)의 1,245점과 공개 가중치 부문 순위가 반영되는지 본다.",
+   "아레나 평가 문서에서 과제 구성과 표본 규모, 작업당 비용에 포함된 항목을 살핀다.",
+   "문샷AI API 출시 문서에서 모델 접근 대상과 입력·출력·캐시 요금 적용 조건을 살핀다."
   ],
   "next_check": [
    {
     "date": null,
-    "what": "발표 후 최대 12시간의 배포 구간이 지나면 키미 서비스 4곳의 모델 선택 목록과 이용 조건을 확인한다."
+    "what": "아레나 순위표가 다음에 갱신될 때 키미 K3.2 플래시(Max)의 부문 순위와 점수를 확인한다."
    },
    {
     "date": null,
-    "what": "발표 후 몇 주 동안 키미 API 문서와 모델 가중치 배포 페이지를 확인한다."
+    "what": "테크플로가 전한 발표 후 수주 내 공개 계획에 맞춰 문샷AI의 API 출시 공지와 가중치 배포 저장소를 확인한다."
    }
   ]
  },
  "affects": [
   "개발자",
-  "일반 이용자"
+  "기업 의사결정자"
  ],
  "origin_account": "Kimi_Moonshot"
 }

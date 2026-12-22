@@ -19,6 +19,69 @@
   "plausibility": null
  },
  {
+  "id": "20261222-cern-mistral-particle-physics-model",
+  "title": "CERN·Mistral 입자물리 모델 개발 계획 보도",
+  "domain": "science",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T17:02+09:00",
+  "next_check_at": "2026-12-22T23:02+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "로이터는 CERN이 2030년 무렵 개량 후 충돌량이 약 10배로 늘 것으로 전망한다고 전했다."
+  },
+  "verdict": {
+   "label": "부풀려짐",
+   "line": "로이터가 전한 학습 계획은 모의 충돌을 쓰며, 실험 데이터 1엑사바이트 이관은 확인되지 않았다.",
+   "at": "2026-12-22T04:46+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
+  "id": "20261222-december-cybersecurity-incidents",
+  "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
+  "domain": "security",
+  "status": "paused",
+  "updated_at": "2026-12-22T17:02+09:00",
+  "next_check_at": null,
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "skills.sh에서 윈도우 이용자에게 정보 탈취용으로 의심되는 스킬 약 5천 개가 노출됐다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
+   "at": "2026-12-22T14:16+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
+  "id": "20261222-moonshot-kimi-k3-2-flash-launch",
+  "title": "Moonshot AI, Kimi K3.2 Flash 공개",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T16:54+09:00",
+  "next_check_at": "2026-12-22T19:54+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "아레나 평가에서 키미 K3.2 플래시의 작업당 중간 비용은 K3.1 프로보다 78% 낮았다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "아레나가 1,245점과 부문 1위를 예고했고 순위표 반영 시점은 미정이다.",
+   "at": "2026-12-22T16:54+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261221-openai-voyager-announcement",
   "title": "OpenAI Voyager 프로그램 발표",
   "domain": "ai",
@@ -38,6 +101,27 @@
    "at": "2026-12-21T23:20+09:00"
   },
   "plausibility": "high"
+ },
+ {
+  "id": "20261222-openai-anthropic-eth-refutation-report",
+  "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
+  "domain": "science",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T16:46+09:00",
+  "next_check_at": "2026-12-22T18:57+09:00",
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "MLQ.ai가 전한 논점은 3SAT의 최악 경우 풀이 시간이다."
+  },
+  "verdict": {
+   "label": "미확인",
+   "line": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
+   "at": "2026-12-22T15:57+09:00"
+  },
+  "plausibility": "low"
  },
  {
   "id": "20261219-mistral-5-nano-flash-preview",
@@ -97,27 +181,6 @@
    "label": "미확인",
    "line": "12월 18일 X 게시물은 GPT-6.3 Astra가 화면을 가린 입력 문장을 거의 다 맞혔고 김도가 기존 다시보기를 모두 비공개로 돌렸다고 전했다.",
    "at": "2026-12-22T04:50+09:00"
-  },
-  "plausibility": "low"
- },
- {
-  "id": "20261222-openai-anthropic-eth-refutation-report",
-  "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
-  "domain": "science",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T16:31+09:00",
-  "next_check_at": "2026-12-22T18:57+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "industry"
-   ],
-   "note": "MLQ.ai가 전한 논점은 3SAT의 최악 경우 풀이 시간이다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
-   "at": "2026-12-22T15:57+09:00"
   },
   "plausibility": "low"
  },
@@ -422,27 +485,6 @@
   "plausibility": "high"
  },
  {
-  "id": "20261222-december-cybersecurity-incidents",
-  "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
-  "domain": "security",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T15:31+09:00",
-  "next_check_at": "2026-12-22T17:01+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "skills.sh에서 윈도우 이용자에게 정보 탈취용으로 의심되는 스킬 약 5천 개가 노출됐다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "크립토브리핑과 사이버시큐리티뉴스는 skills.sh에 윈도우 정보 탈취용으로 의심되는 스킬 약 5천 개가 올라왔다고 보도했다.",
-   "at": "2026-12-22T14:16+09:00"
-  },
-  "plausibility": "mid"
- },
- {
   "id": "20261222-openai-gpt-62-cyber-daybreak",
   "title": "OpenAI GPT‑6.2 Cyber 및 Daybreak 사이버 모델 발표",
   "domain": "ai",
@@ -744,27 +786,6 @@
   "plausibility": "mid"
  },
  {
-  "id": "20261222-moonshot-kimi-k3-2-flash-launch",
-  "title": "Moonshot AI, Kimi K3.2 Flash 공개",
-  "domain": "ai",
-  "status": "paused",
-  "updated_at": "2026-12-22T14:31+09:00",
-  "next_check_at": null,
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "문샷AI의 키미 서비스 4곳에 100만 토큰 문맥을 지원하는 일상 작업용 모델이 추가된다."
-  },
-  "verdict": {
-   "label": "미확인",
-   "line": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
-   "at": "2026-12-22T13:01+09:00"
-  },
-  "plausibility": "high"
- },
- {
   "id": "20261212-openai-gpt-6-3-astra-announcement",
   "title": "OpenAI GPT-6.3 Astra 공개 발표",
   "domain": "ai",
@@ -1000,27 +1021,6 @@
    "label": "핵심은 사실",
    "line": "앤트로픽은 AI 개발 가속을 억제하려 차기 오퍼스의 사전학습 연구 차단을 예고했다. 일반 코딩은 대상에서 제외하며, 실제 적용 범위는 출시 때 살펴야 한다.",
    "at": "2026-12-22T14:01+09:00"
-  },
-  "plausibility": "high"
- },
- {
-  "id": "20261222-cern-mistral-particle-physics-model",
-  "title": "CERN·Mistral 입자물리 모델 개발 계획 보도",
-  "domain": "science",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T13:47+09:00",
-  "next_check_at": "2026-12-22T16:47+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "로이터는 CERN이 2030년 무렵 개량 후 충돌량이 약 10배로 늘 것으로 전망한다고 전했다."
-  },
-  "verdict": {
-   "label": "부풀려짐",
-   "line": "로이터가 전한 학습 계획은 모의 충돌을 쓰며, 실험 데이터 1엑사바이트 이관은 확인되지 않았다.",
-   "at": "2026-12-22T04:46+09:00"
   },
   "plausibility": "high"
  },
