@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T06:02:05Z",
- "rev": "b35c873574ce",
+ "updated_at": "2026-12-22T06:02:43Z",
+ "rev": "1c76e03ea183",
  "count": 253,
  "latest": [
+  {
+   "id": "20261222-benchmarking-embodied-fluid-intelligence",
+   "title": "체화형 유동 지능 벤치마킹 주제 교차 확인",
+   "summary": "Flint 공개와 평가 수치는 연구진의 프로젝트 페이지에서 확인되며, Claude 공유 링크와 발표의 연결은 확인되지 않았다.",
+   "updated_at": "2026-12-22T15:01+09:00",
+   "verdict": {
+    "label": "미확인",
+    "line": "Flint 공개와 평가 수치는 연구진의 프로젝트 페이지에서 확인되며, Claude 공유 링크와 발표의 연결은 확인되지 않았다.",
+    "at": "2026-12-22T12:01+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261222-xai-grok-model-roadmap",
    "title": "xAI Grok 신모델 출시 및 훈련 일정 공개",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261208-sk-hynix-hbm-base-die-compute",
-   "title": "SK하이닉스, HBM 베이스 다이에 연산 통합하는 차세대 설계 검토",
-   "summary": "차세대 HBM 설계 검토 보도는 있으나 회사 공식 확인은 없다.",
-   "updated_at": "2026-12-22T13:16+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "차세대 HBM 설계 검토 보도는 있으나 회사 공식 확인은 없다.",
-    "at": "2026-12-15T05:36+09:00"
-   },
-   "status": "paused",
-   "category": "other",
    "events_count": 0
   }
  ]
