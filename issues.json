@@ -106,6 +106,28 @@
   "plausibility": "high"
  },
  {
+  "id": "20261215-ios-hotd0g-shortcuts-sandbox-0day",
+  "title": "iOS 0-Day 취약점 'Hotd0g' 공개, 단기 검증 경유 샌드박스 우회와 패치 지연",
+  "domain": "security",
+  "status": "paused",
+  "updated_at": "2026-12-22T14:31+09:00",
+  "next_check_at": "2026-12-23T09:00+09:00",
+  "impact": {
+   "level": "high",
+   "scope": [
+    "industry",
+    "global"
+   ],
+   "note": "애플 iOS·iPadOS 사용자 전반과 앱 생태계에 영향 가능성"
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "iOS 샌드박스 탈출 취약점 'Hotd0g'의 공개와 다수 언론 보도는 확인되나, 영향 버전 범위와 무대응 140일 등 세부 수치는 연구자 주장 수준이고 애플 공식 확인은 없다.",
+   "at": "2026-12-17T14:03+09:00"
+  },
+  "plausibility": "mid"
+ },
+ {
   "id": "20261212-openai-gpt-6-3-astra-announcement",
   "title": "OpenAI GPT-6.3 Astra 공개 발표",
   "domain": "ai",
@@ -3237,28 +3259,6 @@
    "label": "미확인",
    "line": "당사자 발표와 GitHub 공개는 확인되나 성능 수치의 독립 검증은 없다.",
    "at": "2026-12-15T05:36+09:00"
-  },
-  "plausibility": "mid"
- },
- {
-  "id": "20261215-ios-hotd0g-shortcuts-sandbox-0day",
-  "title": "iOS 0-Day 취약점 'Hotd0g' 공개, 단기 검증 경유 샌드박스 우회와 패치 지연",
-  "domain": "security",
-  "status": "paused",
-  "updated_at": "2026-12-20T09:02+09:00",
-  "next_check_at": "2026-12-22T09:00+09:00",
-  "impact": {
-   "level": "high",
-   "scope": [
-    "industry",
-    "global"
-   ],
-   "note": "애플 iOS·iPadOS 사용자 전반과 앱 생태계에 영향 가능성"
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "iOS 샌드박스 탈출 취약점 'Hotd0g'의 공개와 다수 언론 보도는 확인되나, 영향 버전 범위와 무대응 140일 등 세부 수치는 연구자 주장 수준이고 애플 공식 확인은 없다.",
-   "at": "2026-12-17T14:03+09:00"
   },
   "plausibility": "mid"
  },
