@@ -42,6 +42,27 @@
   "plausibility": "high"
  },
  {
+  "id": "20261217-sandflow-dust-3d-code-model-release",
+  "title": "Sandflow, 코드로 3D 에셋 생성하는 소형 오픈 모델 Dust 공개",
+  "domain": "ai",
+  "status": "paused",
+  "updated_at": "2026-12-22T16:16+09:00",
+  "next_check_at": null,
+  "impact": {
+   "level": "low",
+   "scope": [
+    "industry"
+   ],
+   "note": "3D 생성 AI 오픈소스 생태계 관련."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "샌드플로우가 코드 형태 3D 에셋을 생성하는 오픈 소소 모델 Dust(2B~9B)를 공개했다는 핵심 주장은 복수 매체 보도로 확인되지만, 벤치마크 수위, 라이선스, 코퍼스 규모 등 세부 주장은 검색으로 확인되지 않았다.",
+   "at": "2026-12-17T14:48+09:00"
+  },
+  "plausibility": "high"
+ },
+ {
   "id": "20261218-google-search-sign-in-limit",
   "title": "구글 검색, 데스크톱 비로그인 이용자에게 결과 4페이지부터 로그인 요청",
   "domain": "other",
@@ -61,6 +82,27 @@
    "at": "2026-12-19T18:46+09:00"
   },
   "plausibility": "high"
+ },
+ {
+  "id": "20261222-perplexity-hydra-1-flash-release",
+  "title": "Perplexity Hydra 1 Flash 공개",
+  "domain": "ai",
+  "status": "monitoring",
+  "updated_at": "2026-12-22T16:16+09:00",
+  "next_check_at": "2026-12-22T22:16+09:00",
+  "impact": {
+   "level": "mid",
+   "scope": [
+    "industry"
+   ],
+   "note": "퍼플렉시티의 3,210억 매개변수 가중치 공개로 웹 연구 모델 선택지가 늘었다."
+  },
+  "verdict": {
+   "label": "핵심은 사실",
+   "line": "연구 모델 공개는 복수 매체가 보도했고, 작업당 비용 비교와 100GB 미만 파일은 미확인이다.",
+   "at": "2026-12-22T04:03+09:00"
+  },
+  "plausibility": "mid"
  },
  {
   "id": "20261222-ai-acceleration-2027",
@@ -1007,27 +1049,6 @@
    "label": "핵심은 사실",
    "line": "차세대 HBM 설계 검토 보도는 있으나 회사 공식 확인은 없다.",
    "at": "2026-12-15T05:36+09:00"
-  },
-  "plausibility": "mid"
- },
- {
-  "id": "20261222-perplexity-hydra-1-flash-release",
-  "title": "Perplexity Hydra 1 Flash 공개",
-  "domain": "ai",
-  "status": "monitoring",
-  "updated_at": "2026-12-22T13:16+09:00",
-  "next_check_at": "2026-12-22T16:16+09:00",
-  "impact": {
-   "level": "mid",
-   "scope": [
-    "industry"
-   ],
-   "note": "퍼플렉시티의 3,210억 매개변수 가중치 공개로 웹 연구 모델 선택지가 늘었다."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "연구 모델 공개는 복수 매체가 보도했고, 작업당 비용 비교와 100GB 미만 파일은 미확인이다.",
-   "at": "2026-12-22T04:03+09:00"
   },
   "plausibility": "mid"
  },
@@ -2246,27 +2267,6 @@
    "at": "2026-12-16T22:47+09:00"
   },
   "plausibility": "mid"
- },
- {
-  "id": "20261217-sandflow-dust-3d-code-model-release",
-  "title": "Sandflow, 코드로 3D 에셋 생성하는 소형 오픈 모델 Dust 공개",
-  "domain": "ai",
-  "status": "paused",
-  "updated_at": "2026-12-21T17:40+09:00",
-  "next_check_at": "2026-12-22T09:00+09:00",
-  "impact": {
-   "level": "low",
-   "scope": [
-    "industry"
-   ],
-   "note": "3D 생성 AI 오픈소스 생태계 관련."
-  },
-  "verdict": {
-   "label": "핵심은 사실",
-   "line": "샌드플로우가 코드 형태 3D 에셋을 생성하는 오픈 소소 모델 Dust(2B~9B)를 공개했다는 핵심 주장은 복수 매체 보도로 확인되지만, 벤치마크 수위, 라이선스, 코퍼스 규모 등 세부 주장은 검색으로 확인되지 않았다.",
-   "at": "2026-12-17T14:48+09:00"
-  },
-  "plausibility": "high"
  },
  {
   "id": "20261220-meta-muse-glimmer-1-5-release",

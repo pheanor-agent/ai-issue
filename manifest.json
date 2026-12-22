@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T07:17:04Z",
- "rev": "0eb91c12e15e",
+ "updated_at": "2026-12-22T07:17:20Z",
+ "rev": "4c1417ac66c1",
  "count": 256,
  "latest": [
   {
@@ -19,6 +19,20 @@
    "events_count": 0
   },
   {
+   "id": "20261217-sandflow-dust-3d-code-model-release",
+   "title": "Sandflow, 코드로 3D 에셋 생성하는 소형 오픈 모델 Dust 공개",
+   "summary": "샌드플로우가 코드 형태 3D 에셋을 생성하는 오픈 소소 모델 Dust(2B~9B)를 공개했다는 핵심 주장은 복수 매체 보도로 확인되지만, 벤치마크 수위, 라이선스, 코퍼스 규모 등 세부 주장은 검색으로 확인되지 않았다.",
+   "updated_at": "2026-12-22T16:16+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "샌드플로우가 코드 형태 3D 에셋을 생성하는 오픈 소소 모델 Dust(2B~9B)를 공개했다는 핵심 주장은 복수 매체 보도로 확인되지만, 벤치마크 수위, 라이선스, 코퍼스 규모 등 세부 주장은 검색으로 확인되지 않았다.",
+    "at": "2026-12-17T14:48+09:00"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
    "id": "20261218-google-search-sign-in-limit",
    "title": "구글 검색, 데스크톱 비로그인 이용자에게 결과 4페이지부터 로그인 요청",
    "summary": "비로그인 데스크톱 구글 검색에서 4페이지를 열 때 로그인 요청이 나타났고 일부 순위 추적 도구도 접근 문제를 겪었다. 정확히 30개에서 차단된다는 설명은 부정확하며 전 세계 적용 범위는 확인되지 않았다.",
@@ -30,6 +44,20 @@
    },
    "status": "monitoring",
    "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-perplexity-hydra-1-flash-release",
+   "title": "Perplexity Hydra 1 Flash 공개",
+   "summary": "연구 모델 공개는 복수 매체가 보도했고, 작업당 비용 비교와 100GB 미만 파일은 미확인이다.",
+   "updated_at": "2026-12-22T16:16+09:00",
+   "verdict": {
+    "label": "핵심은 사실",
+    "line": "연구 모델 공개는 복수 매체가 보도했고, 작업당 비용 비교와 100GB 미만 파일은 미확인이다.",
+    "at": "2026-12-22T04:03+09:00"
+   },
+   "status": "monitoring",
+   "category": "ai",
    "events_count": 0
   },
   {
@@ -394,34 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-moonshot-kimi-k3-2-flash-launch",
-   "title": "Moonshot AI, Kimi K3.2 Flash 공개",
-   "summary": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
-   "updated_at": "2026-12-22T14:31+09:00",
-   "verdict": {
-    "label": "미확인",
-    "line": "문샷AI는 키미 K3보다 가벼운 일상 작업용 플래시를 공개했다. 키미 서비스 4곳에 순차 배포하고 API와 가중치는 추후 공개한다.",
-    "at": "2026-12-22T13:01+09:00"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261212-openai-gpt-6-3-astra-announcement",
-   "title": "OpenAI GPT-6.3 Astra 공개 발표",
-   "summary": "AI 평가 플랫폼 Intelligence의 자체 테스트에 따르면 GPT-6.3 Astra가 화면이 가려진 영상 5개 중 4개에서 4자리 비밀번호를 상위 10개 추측 안에 맞혔다고 보도됐다. 단, 이는 제3자 테스트 결과이며 테스트 조건과 재현 가능성은 아직 검증되지 않았다.",
-   "updated_at": "2026-12-22T14:16+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "AI 평가 플랫폼 Intelligence의 자체 테스트에 따르면 GPT-6.3 Astra가 화면이 가려진 영상 5개 중 4개에서 4자리 비밀번호를 상위 10개 추측 안에 맞혔다고 보도됐다. 단, 이는 제3자 테스트 결과이며 테스트 조건과 재현 가능성은 아직 검증되지 않았다.",
-    "at": "2026-12-20T17:27+09:00"
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
