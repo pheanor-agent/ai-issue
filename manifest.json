@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-22T06:34:11Z",
- "rev": "a5ebb750f7e5",
+ "updated_at": "2026-12-22T06:34:42Z",
+ "rev": "fbbaf9a5d949",
  "count": 253,
  "latest": [
   {
@@ -57,6 +57,20 @@
     "at": "2026-12-18T23:03+09:00"
    },
    "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-openai-gpt-62-cyber-daybreak",
+   "title": "OpenAI GPT‑6.2 Cyber 및 Daybreak 사이버 모델 발표",
+   "summary": "OpenAI 공식 발표에 모델 공개와 일부 Daybreak Red 고객 대상 제공이 명시돼 있다.",
+   "updated_at": "2026-12-22T15:31+09:00",
+   "verdict": {
+    "label": "사실",
+    "line": "OpenAI 공식 발표에 모델 공개와 일부 Daybreak Red 고객 대상 제공이 명시돼 있다.",
+    "at": "2026-12-22T06:07+09:00"
+   },
+   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
@@ -405,20 +419,6 @@
     "label": "사실",
     "line": "Anthropic 경제학 팀 작업 논문이 공식 발표됐고 2028년까지 급격한 도약 전망을 제시했다. 가속이 실제 일어날지는 모델 기반 추정으로 남아 있다.",
     "at": "2026-12-15T14:47+09:00"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261211-nvidia-gpu-rental-tracking-megaspeed",
-   "title": "엔비디아, 해외 GPU 임대·추적 전환 발표",
-   "summary": "젠황의 칩 임대·추적 전환 제안은 로이터 보도로 확인, 사임 요구와 주가 5% 하락 주장은 남았다.",
-   "updated_at": "2026-12-22T14:01+09:00",
-   "verdict": {
-    "label": "핵심은 사실",
-    "line": "젠황의 칩 임대·추적 전환 제안은 로이터 보도로 확인, 사임 요구와 주가 5% 하락 주장은 남았다.",
-    "at": "2026-12-15T02:46+09:00"
    },
    "status": "paused",
    "category": "ai",
