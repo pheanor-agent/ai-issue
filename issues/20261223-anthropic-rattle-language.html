@@ -1,0 +1,267 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Anthropic, 증명 기반 언어 Rattle 공개 | AI 소식 이슈</title><meta name="description" content="앤트로픽 연구진은 12월 17일 미국 현지 기준으로 Rust와 비슷한 시스템 언어 Rattle과 증명 보조 도구 AnTT를 깃허브에 연구용 미리보기로 공개하고 의견을 요청했다. 연구진은 AI가 작성한 코드가 개발자가 명시한 조건을 따르는지 검사하기 위해, 컴파일러의 중간 표현부터 x86-64 리눅스 실행 파일까지 프로그램의 동작이 보존되는지 증명하는 방식을 제시했다. 12월 20일 X 게시물이 압축 속도로 소개한 약 1.5배 차이는 헬프넷시큐리티와 마틴 시드 매거진이 보도한 연구팀의 전체 파일 압축 해제 예비 실험 수치다. 마틴 시드 매거진에 따르면 새 프로세스에서 4KB 한 조각을 압축 해제할 때는 libdeflate의 약 3분의 1 속도였다."><link rel="icon" href="../favicon.svg?v=6feb46da" type="image/svg+xml"><link rel="icon" href="../favicon.ico?v=6feb46da" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=6feb46da"><link rel="alternate" type="application/rss+xml" title="AI 이슈" href="../feed.xml"><link rel="preload" href="../fonts/PretendardSubset.woff2" as="font" type="font/woff2" crossorigin><script>(function(){try{var t=localStorage.getItem("ai-news-theme")||localStorage.getItem("ai-issue-theme");if(t==="dark"||t==="light"){document.documentElement.setAttribute("data-theme",t);return;}}catch(e){}if(window.matchMedia&&window.matchMedia("(prefers-color-scheme:dark)").matches)document.documentElement.setAttribute("data-theme","dark");else document.documentElement.setAttribute("data-theme","light");})();</script><link rel="stylesheet" href="../ai-base.css?v=0d221107"><link rel="stylesheet" href="../ai.css?v=0d221107"><link rel="stylesheet" href="../insight-mast.css?v=0d221107"><link rel="stylesheet" href="../issue_cards.css?v=0d221107"></head><body><a class="skip" href="#main">본문으로</a><header class="top u-bar"><div class="wrap"><div class="u-left"><a class="brand u-brand" href="https://ai.pheanor.com/insight/"><i></i>AI 소식</a><nav class="svc u-svc" aria-label="서비스"><a href="https://ai.pheanor.com/insight/">인사이트</a><a href="../index.html" aria-current="page">이슈</a></nav></div><div class="u-right"><a class="u-link" href="../find.html">원문으로 찾기</a><a class="u-link" href="../feed.xml">RSS</a><button type="button" class="u-theme" id="ai-theme-btn" title="테마 전환">테마</button></div></div></header><nav class="insight-nav issue-nav" data-issue-nav="true" aria-label="이슈 탐색"><a href="../index.html" data-issue-section="map" aria-current="page">이슈 지도</a><a href="../index.html?view=threads" data-issue-section="threads">타임라인</a><a href="../archive.html" data-issue-section="archive">전체 이슈</a></nav><main id="main" class="wrap"><article class="read issue-detail"><nav class="crumb issue-location" aria-label="위치"><span>AI</span><a href="../index.html#focus=20261223-anthropic-rattle-language">지도에서 이 이슈 보기</a></nav><h1>Anthropic, 증명 기반 언어 Rattle 공개</h1><div class="reader-detail"><p class="reader-intro">앤트로픽 연구진은 12월 17일 미국 현지 기준으로 Rust와 비슷한 시스템 언어 Rattle과 증명 보조 도구 AnTT를 깃허브에 연구용 미리보기로 공개하고 의견을 요청했다. 연구진은 AI가 작성한 코드가 개발자가 명시한 조건을 따르는지 검사하기 위해, 컴파일러의 중간 표현부터 x86-64 리눅스 실행 파일까지 프로그램의 동작이 보존되는지 증명하는 방식을 제시했다. 12월 20일 X 게시물이 압축 속도로 소개한 약 1.5배 차이는 헬프넷시큐리티와 마틴 시드 매거진이 보도한 연구팀의 전체 파일 압축 해제 예비 실험 수치다. 마틴 시드 매거진에 따르면 새 프로세스에서 4KB 한 조각을 압축 해제할 때는 libdeflate의 약 3분의 1 속도였다.</p><section class="reader-checks"><h2>핵심 확인 사항</h2><div class="reader-check-grid"><div><h3>확인된 내용</h3><ul><li>36Kr는 앤트로픽 연구진이 Rattle과 AnTT를 연구용으로 공개하고 의견을 요청했다고 보도했다.</li><li>헬프넷시큐리티는 연구팀의 전체 파일 압축 해제 예비 실험에서 Rattle의 zlib 구현이 libdeflate보다 약 1.5배 빨랐다고 보도했다.</li></ul></div><div><h3>아직 단정하면 안 되는 것</h3><ul><li>전체 파일 압축 해제 결과를 압축 속도나 작은 입력의 처리 속도로 일반화할 수 없다.</li><li>저장소의 증명 파일 비중 75%, Mathlib 검사 시간 6분, 디버그 빌드 5~7배와 증분 빌드 2~5밀리초는 게시자의 설명이다.</li></ul></div></div></section><section class="reader-cautions"><h3>읽을 때 주의할 점</h3><ul><li>마틴 시드 매거진에 따르면 새 프로세스에서 4KB 한 조각을 압축 해제할 때는 libdeflate의 약 3분의 1 속도였다.</li><li>오피스차이와 디지털투데이는 디버그 빌드 10배와 수정 후 바이너리 생성 100밀리초 미만을 개발 목표로 설명했다.</li></ul></section><section class="reader-turns"><h2>주요 보도와 발표</h2><ol><li><a class="reader-date" href="#ev=2026-12-18&amp;event=bca24dbdcce63fc44517a1b6"><time datetime="2026-12-18">2026-12-18</time></a><div><p>HackerNoon은 앤트로픽이 12월 17일 Rattle 연구용 미리보기를 깃허브에 공개했다고 보도했다.</p><div class="reader-sources"><a href="https://hackernoon.com/rattle-vs-rust-anthropics-new-programming-language-proves-code-correct-down-to-the-x86-bytes" rel="noopener">hackernoon.com 보도</a> <a href="https://thetechhacker.com/news/anthropic-rattle-programming-language-verify-ai-code/" rel="noopener">thetechhacker.com 보도</a></div></div></li><li><a class="reader-date" href="#ev=2026-12-19&amp;event=4196a00b804f1f9cbc8cad52"><time datetime="2026-12-19">2026-12-19</time></a><div><p>미확인 주장 · 게시물 작성자는 Rattle 코드가 Rust에서도 실행됐고 성능 비교에서 더 빨랐다고 보고했다.</p><div class="reader-sources"><a href="https://x.com/bebuu_ai/status/2134286077263544618" rel="noopener">@bebuu_ai 게시물</a></div></div></li><li><a class="reader-date" href="#ev=2026-12-20&amp;event=a8ba20d5d7e1c249d7439a52"><time datetime="2026-12-20">2026-12-20</time></a><div><p>미확인 주장 · Anthropic 연구진이 Rust용 검증 도구 Rattle과 AnTT를 공개하고 커뮤니티 피드백을 요청했다.</p><div class="reader-sources"><a href="https://x.com/harsh_ps2003/status/2134380303196037177" rel="noopener">@harsh_ps2003 게시물</a></div></div></li><li><a class="reader-date" href="#ev=2026-12-20&amp;event=75ef88938cb353dabffa15b3"><time datetime="2026-12-20">2026-12-20</time></a><div><p>미확인 주장 · 원문은 앤트로픽의 Rattle 저장소를 겨냥한 삭제 PR이 GitHub 역사상 최다 추천을 받았다고 전한다.</p><div class="reader-sources"><a href="https://x.com/dummerspast39/status/2134654183387136052" rel="noopener">@dummerspast39 게시물</a></div></div></li></ol></section><section class="reader-now"><h2>현재 상황</h2><p class="reader-status">현재 판정 <strong>부풀려짐</strong></p><h3>남은 쟁점</h3><ul><li>앤트로픽이 깃허브의 유지보수 및 외부 기여 안내를 바꾸는지</li></ul></section></div><section class="issue-background"><h2>이슈 배경</h2><p>앞서 공개된 Rattle 미리보기는 Rust와 유사한 문법에 함수의 실행 전 조건과 실행 후 보장을 명시하는 기능을 더했다.</p><p>AnTT는 그 조건을 뒷받침하는 증명을 검사하며, 컴파일러 후단의 증명은 실제 칩과 커널의 동작을 표현한 모델에 의존한다.</p></section><section><h2>반응</h2><div class="react"><div><h3>우세한 시각</h3><p>@bebuu_ai는 Rattle과 Rust의 속도 차이가 언어보다 할당자 차이에서 왔을 수 있다고 지적했다.</p></div><div><h3>반대 시각</h3><p>기록된 반대 의견이 없습니다.</p></div></div></section><div class="issue-detail-folds"><details class="issue-detail-fold"><summary>판정 근거와 평가</summary><section class="issue-verdict" aria-labelledby="h-current-verdict"><h2 id="h-current-verdict">현재 판정</h2><p class="issue-verdict-status">부풀려짐</p><p>연구용 공개는 보도됐고, 약 1.5배를 기록한 작업은 전체 파일 압축 해제였다.</p></section><p class="obs">출처 19건</p><div class="meta"><b>잠시 멈춤</b><span>이슈 최초 포착 2026-12-23 04:03 KST</span></div><section class="vg-sec" aria-labelledby="h-eval-viz"><h2 id="h-eval-viz" class="vg-detail-heading">이슈 평가</h2>
+    <div class="vg-metrics">
+      <div class="vg-mcard"><div class="vg-mlab"><span>이슈 근거 단계</span><span>누적 11건</span></div><div class="vg-mval"><b>보도</b> 단계</div><div class="vg-steps4"><span class="on">소문</span><span class="on">정황</span><span class="cur">보도</span><span class="">공식</span></div></div>
+      <div class="vg-mcard"><div class="vg-mlab"><span>파급력 등급</span></div><div class="vg-mval"><b>작음</b></div></div>
+      <div class="vg-mcard"><div class="vg-mlab"><span>개연성 등급</span></div><div class="vg-mval"><b>낮음</b></div></div>
+    </div></section><section><h2>얼마나 번지고, 얼마나 그럴듯한가</h2><dl class="kv"><div><dt>파급</dt><dd><b>작음 (산업)</b>개발자와 연구자가 x86-64 리눅스용 형식 검증 도구를 시험할 수 있게 됐다.</dd></div><div><dt>개연성</dt><dd><b>낮음</b>공개된 코드와 시연은 후속 연구의 출발점이다. 디지털투데이에 따르면 앤트로픽은 현 단계에서 유지보수나 외부 기여 접수 계획을 제시하지 않아 실서비스 도입으로 이어질 가능성은 낮다.</dd></div></dl></section></details><details class="issue-detail-fold"><summary>항목별 근거 15개</summary><ol class="claims"><li><span class="origin">언론 보도</span><div><div class="txt">Anthropic이 Rattle이라는 새 프로그래밍 언어 저장소를 공개했다는 게시물 내용<span class=core>핵심</span></div><p>오피스차이는 12월 17일 첫 공개 기록을 보도했고, 헬프넷시큐리티는 깃허브 공개를 보도했다.</p><p>추가 확인에 필요한 근거: 앤트로픽의 최초 공개 커밋 원본이 나오면</p></div></li><li><span class="origin">언론 보도</span><div><div class="txt">게시물은 Rattle이 코드 안전성을 기계로 증명하고 x86 실행도 검증한다고 설명한다</div><p>헬프넷시큐리티와 마틴 시드 매거진은 중간 표현부터 x86 실행 파일까지의 증명 범위를 설명했다.</p><p>추가 확인에 필요한 근거: 앤트로픽의 컴파일러 증명 명세 원본이 나오면</p></div></li><li><span class="origin">언론 보도</span><div><div class="txt">게시물은 Rattle이 연구 미리보기이며 보안 감사를 받지 않았다고 설명한다</div><p>디지털포커스와 36Kr는 앤트로픽이 보안 감사 없이 연구용으로 공개했다고 전했다.</p><p>추가 확인에 필요한 근거: 앤트로픽의 공개 당시 보안 안내 원본이 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">No Thanks PR은 48시간에 추천 4,946개로 GitHub 역대 최다다.</div><p>OfficeChai는 12월 19일까지 찬성 3,100개 이상을 집계했고, Hi-Tech Mail은 전체 반응을 비교했다.</p><p>추가 확인에 필요한 근거: 깃허브의 48시간 찬성 기록과 전체 비교 자료</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">Rattle은 연구자에게 알리거나 상의 없이 기존 연구를 바탕으로 만들었다는 주장이다.</div><p>Hi-Tech Mail은 연구 성과 활용 방식에 대한 PR 작성자의 불만을 전했다.</p><p>추가 확인에 필요한 근거: 관련 연구자와 앤트로픽의 연락 기록</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">PR은 코드 13,271,239줄 삭제, 검토 승인 1,280건·댓글 1,030개 이상</div><p>OfficeChai는 13,271,239줄 삭제 제안과 수백 건의 승인 리뷰를 보도했다.</p><p>추가 확인에 필요한 근거: 깃허브의 시점별 승인·댓글 집계 기록</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">작성자는 Rattle 코드와 동일한 파일이 Rust 컴파일러에서 실행됐다고 보고했다.</div><p>X 작성자는 Rattle용 미로 탐색 파일을 한 글자도 바꾸지 않고 Rust로 컴파일했다고 밝혔다.</p><p>추가 확인에 필요한 근거: 원본 파일과 두 컴파일러의 빌드 기록이 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">작성자는 반복 실행에서 Rattle 241ms, Rust 465ms를 기록했다고 보고했다.</div><p>X 작성자는 노트북에서 미로 탐색을 25만 회 실행해 Rattle 241밀리초와 Rust 465밀리초를 기록했다고 밝혔다.</p><p>추가 확인에 필요한 근거: 같은 최적화 조건의 독립 재현 결과가 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">작성자는 벤치마크에서 Rattle의 수학적 검증 기능을 껐다고 밝혔다.</div><p>X 작성자는 미로 탐색 실행 시간을 잴 때 Rattle의 수학적 검증 기능을 껐다고 밝혔다.</p><p>추가 확인에 필요한 근거: 해당 검증 주장의 설정이 적힌 빌드 명령과 로그가 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">작성자는 비공식 커뮤니티 빌드 컴파일러와 Windows WSL을 사용했다고 밝혔다.</div><p>X 작성자는 Windows의 WSL에서 커뮤니티가 미리 빌드한 비공식 Rattle 컴파일러를 썼다고 밝혔다.</p><p>추가 확인에 필요한 근거: 사용한 컴파일러 배포본과 실행 환경 기록이 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">Rattle과 Lean 논쟁이 끝나길 바란다는 의견이다.</div><p>X 원문에는 작성자의 바람 한 문장이 담겼다.</p><p>추가 확인에 필요한 근거: 해당 비교 주장의 기준과 결과를 담은 당사자 기술 문서가 나오면</p></div></li><li><span class="origin">언론 보도</span><div><div class="txt">Anthropic 연구진이 Rattle과 AnTT를 공개하고 초기 피드백을 요청했다.</div><p>오피스차이가 두 도구의 공개를 보도했고, 36Kr는 공동 개발자의 의견 요청을 전했다.</p><p>추가 확인에 필요한 근거: 앤트로픽의 공개 안내와 공동 개발자 게시물 원본이 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">작성자는 Rattle 저장소 코드의 약 75%가 증명 파일이라고 설명했다.</div><p>X 게시자는 저장소를 살펴본 뒤 증명 파일 75%, Rattle 코드 6%라고 적었다.</p><p>추가 확인에 필요한 근거: 해당 반응 집계의 기준을 공개한 독립 분석 결과가 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">작성자는 검증된 zlib가 전체 파일 압축에서 libdeflate보다 약 1.5배 빠르다고 보고했다.</div><p>헬프넷시큐리티와 마틴 시드 매거진은 약 1.5배 수치를 전체 파일 압축 해제 실험으로 설명했다.</p><p>추가 확인에 필요한 근거: 전체 파일 압축 해제 시간을 별도로 측정한 비교 결과가 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">AnTT가 Lean Mathlib 정리 23만 개 이상을 6분 만에 검사했다고 밝혔다</div><p>헬프넷시큐리티와 마틴 시드 매거진은 연구팀이 정리 23만 개 이상을 변환해 검사했다고 보도했다.</p><p>추가 확인에 필요한 근거: 실행 환경과 검사 시간이 담긴 원본 기록이 나오면</p></div></li></ol></details><details class="issue-detail-fold"><summary>전망과 확인할 것</summary><section><h2>확인할 것</h2><p class="h2note">아래 자료가 나오면 다시 검토합니다.</p><ul class="watch"><li>깃허브 변경 기록이 갱신되면 증명 범위와 지원 환경의 변경 사항을 살핀다.</li><li>독립 벤치마크가 공개되면 입력 크기와 프로세스 시작 조건별 압축 해제 속도를 비교한다.</li><li>앤트로픽이 깃허브의 유지보수 및 외부 기여 안내를 바꾸는지</li><li>독립 실험에서 전체 파일과 4KB 입력을 구분해 압축 해제 결과를 공개하는지</li><li>검증 범위 문서에 컴파일러 앞단이나 새 지원 환경이 추가되는지</li></ul></section></details></div><section class="issue-trajectory" aria-labelledby="h-issue-trajectory"><h2 id="h-issue-trajectory">날짜별 소식과 근거 단계</h2><p class="vg-thdesc">보도·발표일(한국시간) 기준입니다. 선은 그날의 가장 높은 근거 단계, 막대는 출처가 있는 보도 기록 수입니다. 점을 선택하면 대표 기록을 볼 수 있습니다.</p><div class="vg-panel vg-stage" data-traj-viz="1"><svg class="vg-desk" viewBox="0 0 920 220" role="group" aria-label="날짜별 소식과 근거 단계"><line x1="64" y1="188.0" x2="892" y2="188.0" stroke="var(--vg-grid)" stroke-width="1"/><text x="51" y="192.0" text-anchor="end" font-size="18" font-weight="650" fill="var(--muted)">소문</text><line x1="64" y1="132.7" x2="892" y2="132.7" stroke="var(--vg-grid)" stroke-width="1"/><text x="51" y="136.7" text-anchor="end" font-size="18" font-weight="650" fill="var(--muted)">정황</text><line x1="64" y1="77.3" x2="892" y2="77.3" stroke="var(--vg-grid)" stroke-width="1"/><text x="51" y="81.3" text-anchor="end" font-size="18" font-weight="650" fill="var(--muted)">보도</text><line x1="64" y1="22.0" x2="892" y2="22.0" stroke="var(--vg-grid)" stroke-width="1"/><text x="51" y="26.0" text-anchor="end" font-size="18" font-weight="650" fill="var(--muted)">공식</text><rect x="58.0" y="179.7" width="12" height="8.3" rx="2" fill="var(--vg-bar)" opacity="0.65"/><rect x="472.0" y="146.5" width="12" height="41.5" rx="2" fill="var(--vg-bar)" opacity="0.65"/><rect x="886.0" y="146.5" width="12" height="41.5" rx="2" fill="var(--vg-bar)" opacity="0.65"/><path d="M64.0 188.0 L64.0 77.3 L478.0 77.3 L478.0 77.3 L892.0 77.3 L892.0 77.3 L892.0 188.0 Z" fill="var(--vg-acc-soft)" opacity="0.45"/><path d="M64.0 77.3 L478.0 77.3 L478.0 77.3 L892.0 77.3 L892.0 77.3" fill="none" stroke="var(--vg-acc)" stroke-width="2.2"/><g class="vg-node" role="button" tabindex="0" aria-label="12/18 · 최고 보도 · 소식 1건" aria-pressed="false" data-kw="앤트로픽이 신규 공개" data-meta="12/18 · 최고 보도 · 소식 1건" data-ev="HackerNoon은 앤트로픽이 12월 17일 Rattle 연구용 미리보기를 깃허브에 공개했다고 보도했다." data-event-id="bca24dbdcce63fc44517a1b6" data-url="20261223-anthropic-rattle-language.html#ev=2026-12-18&amp;event=bca24dbdcce63fc44517a1b6"><circle class="vg-halo" cx="64.0" cy="77.3" r="10.5" fill="var(--vg-c-news)"/><circle class="vg-core" cx="64.0" cy="77.3" r="5.0" fill="var(--vg-c-news)" fill-opacity="0.92" stroke="var(--surface)" stroke-width="1.3"/></g><text x="64.0" y="212" text-anchor="middle" font-size="17" fill="var(--muted)">12/18</text><g class="vg-node" role="button" tabindex="0" aria-label="12/19 · 최고 보도 · 소식 5건" aria-pressed="false" data-kw="연구팀은 정리" data-meta="12/19 · 최고 보도 · 소식 5건" data-ev="연구팀은 Lean Mathlib 정리 23만 개 이상을 변환해 AnTT로 검사했다고 보고했다." data-event-id="c9500490eba160d535e53d35" data-url="20261223-anthropic-rattle-language.html#ev=2026-12-19&amp;event=c9500490eba160d535e53d35"><circle class="vg-halo" cx="478.0" cy="77.3" r="10.5" fill="var(--vg-c-news)"/><circle class="vg-core" cx="478.0" cy="77.3" r="5.0" fill="var(--vg-c-news)" fill-opacity="0.92" stroke="var(--surface)" stroke-width="1.3"/></g><text x="478.0" y="212" text-anchor="middle" font-size="17" fill="var(--muted)">12/19</text><g class="vg-node" role="button" tabindex="0" aria-label="12/20 · 최고 보도 · 소식 5건" aria-pressed="false" data-kw="파일 개를" data-meta="12/20 · 최고 보도 · 소식 5건" data-ev="12월 18일 bond15가 Rattle의 파일 59,151개를 삭제하자는 27번 PR을 열었다." data-event-id="4d0083a292709f26e2bbc607" data-url="20261223-anthropic-rattle-language.html#ev=2026-12-20&amp;event=4d0083a292709f26e2bbc607"><circle class="vg-halo" cx="892.0" cy="77.3" r="10.5" fill="var(--vg-c-news)"/><circle class="vg-core" cx="892.0" cy="77.3" r="5.0" fill="var(--vg-c-news)" fill-opacity="0.92" stroke="var(--surface)" stroke-width="1.3"/></g><text x="892.0" y="212" text-anchor="middle" font-size="17" fill="var(--muted)">12/20</text></svg><svg class="vg-mob" viewBox="0 0 350 195" role="group" aria-label="날짜별 소식과 근거 단계"><line x1="49" y1="167.0" x2="328" y2="167.0" stroke="var(--vg-grid)" stroke-width="1"/><text x="36" y="171.0" text-anchor="end" font-size="15" font-weight="650" fill="var(--muted)">소문</text><line x1="49" y1="118.0" x2="328" y2="118.0" stroke="var(--vg-grid)" stroke-width="1"/><text x="36" y="122.0" text-anchor="end" font-size="15" font-weight="650" fill="var(--muted)">정황</text><line x1="49" y1="69.0" x2="328" y2="69.0" stroke="var(--vg-grid)" stroke-width="1"/><text x="36" y="73.0" text-anchor="end" font-size="15" font-weight="650" fill="var(--muted)">보도</text><line x1="49" y1="20.0" x2="328" y2="20.0" stroke="var(--vg-grid)" stroke-width="1"/><text x="36" y="24.0" text-anchor="end" font-size="15" font-weight="650" fill="var(--muted)">공식</text><rect x="45.0" y="159.7" width="8" height="7.4" rx="2" fill="var(--vg-bar)" opacity="0.65"/><rect x="184.5" y="130.2" width="8" height="36.8" rx="2" fill="var(--vg-bar)" opacity="0.65"/><rect x="324.0" y="130.2" width="8" height="36.8" rx="2" fill="var(--vg-bar)" opacity="0.65"/><path d="M49.0 167.0 L49.0 69.0 L188.5 69.0 L188.5 69.0 L328.0 69.0 L328.0 69.0 L328.0 167.0 Z" fill="var(--vg-acc-soft)" opacity="0.45"/><path d="M49.0 69.0 L188.5 69.0 L188.5 69.0 L328.0 69.0 L328.0 69.0" fill="none" stroke="var(--vg-acc)" stroke-width="2.2"/><g class="vg-node" role="button" tabindex="0" aria-label="12/18 · 최고 보도 · 소식 1건" aria-pressed="false" data-kw="앤트로픽이 신규 공개" data-meta="12/18 · 최고 보도 · 소식 1건" data-ev="HackerNoon은 앤트로픽이 12월 17일 Rattle 연구용 미리보기를 깃허브에 공개했다고 보도했다." data-event-id="bca24dbdcce63fc44517a1b6" data-url="20261223-anthropic-rattle-language.html#ev=2026-12-18&amp;event=bca24dbdcce63fc44517a1b6"><circle class="vg-halo" cx="49.0" cy="69.0" r="10.5" fill="var(--vg-c-news)"/><circle class="vg-core" cx="49.0" cy="69.0" r="5.0" fill="var(--vg-c-news)" fill-opacity="0.92" stroke="var(--surface)" stroke-width="1.3"/></g><text x="49.0" y="187" text-anchor="middle" font-size="14" fill="var(--muted)">12/18</text><g class="vg-node" role="button" tabindex="0" aria-label="12/19 · 최고 보도 · 소식 5건" aria-pressed="false" data-kw="연구팀은 정리" data-meta="12/19 · 최고 보도 · 소식 5건" data-ev="연구팀은 Lean Mathlib 정리 23만 개 이상을 변환해 AnTT로 검사했다고 보고했다." data-event-id="c9500490eba160d535e53d35" data-url="20261223-anthropic-rattle-language.html#ev=2026-12-19&amp;event=c9500490eba160d535e53d35"><circle class="vg-halo" cx="188.5" cy="69.0" r="10.5" fill="var(--vg-c-news)"/><circle class="vg-core" cx="188.5" cy="69.0" r="5.0" fill="var(--vg-c-news)" fill-opacity="0.92" stroke="var(--surface)" stroke-width="1.3"/></g><text x="188.5" y="187" text-anchor="middle" font-size="14" fill="var(--muted)">12/19</text><g class="vg-node" role="button" tabindex="0" aria-label="12/20 · 최고 보도 · 소식 5건" aria-pressed="false" data-kw="파일 개를" data-meta="12/20 · 최고 보도 · 소식 5건" data-ev="12월 18일 bond15가 Rattle의 파일 59,151개를 삭제하자는 27번 PR을 열었다." data-event-id="4d0083a292709f26e2bbc607" data-url="20261223-anthropic-rattle-language.html#ev=2026-12-20&amp;event=4d0083a292709f26e2bbc607"><circle class="vg-halo" cx="328.0" cy="69.0" r="10.5" fill="var(--vg-c-news)"/><circle class="vg-core" cx="328.0" cy="69.0" r="5.0" fill="var(--vg-c-news)" fill-opacity="0.92" stroke="var(--surface)" stroke-width="1.3"/></g><text x="328.0" y="187" text-anchor="middle" font-size="14" fill="var(--muted)">12/20</text></svg><div class="sr" role="status"></div><div class="vg-readout"><span class="vr-meta"></span><span class="vr-text"></span><a class="vr-link">같은 보도 기록 보기</a></div></div></section><section class="related-issues"><h2>함께 볼 관련 이슈</h2><ul><li><a href="20261222-anthropic-rattle-antt-release.html">Anthropic 연구진, Rattle과 AnTT 공개</a><small>AI · 핵심은 사실</small></li><li><a href="20261222-bob-3d-engine-rattle.html">Anthropic Rattle로 만든 Bob 3D 엔진 소개</a><small>AI · 미확인</small></li><li><a href="20261223-anthropic-rattle-language-repository.html">Anthropic 검증형 언어 Rattle 저장소 공개</a><small>AI · 핵심은 사실</small></li><li><a href="20261221-rattle-deletion-pr.html">Anthropic Rattle 무단 연구 활용 반발과 삭제 PR 확산설</a><small>AI · 미확인</small></li></ul></section><p class="h2note">이슈 업데이트 2026-12-23 11:01 KST 한국시간</p><section><h2>이야기가 쌓인 과정</h2><p class="h2note">시각은 한국시간입니다.</p><div data-event-history><ol class="tl"><li id="ev=2026-12-18" data-event-id="bca24dbdcce63fc44517a1b6" data-event-day="2026-12-18" data-report-day="2026-12-18"><div class="timeline-dates" id="ev=2026-12-18&amp;event=bca24dbdcce63fc44517a1b6"><span>발생일 미상</span><span>보도·발표 2026-12-18 01:00</span><span>기록 2026-12-23 04:03</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><div>HackerNoon은 앤트로픽이 12월 17일 Rattle 연구용 미리보기를 깃허브에 공개했다고 보도했다.<details class="event-sources"><summary>출처 3건</summary><ul><li><a href="https://hackernoon.com/rattle-vs-rust-anthropics-new-programming-language-proves-code-correct-down-to-the-x86-bytes">hackernoon.com 보도</a><time>2026-12-18</time></li><li><a href="https://thetechhacker.com/news/anthropic-rattle-programming-language-verify-ai-code/">thetechhacker.com 보도</a><time>2026-12-20</time></li><li><a href="https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/">www.helpnetsecurity.com 보도</a><time>2026-12-21</time></li></ul></details></div></li><li id="ev=2026-12-19" data-event-id="2bb74540c521bcd69d10c7bf" data-event-day="2026-12-19" data-report-day="2026-12-19"><div class="timeline-dates" id="ev=2026-12-19&amp;event=2bb74540c521bcd69d10c7bf"><span>발생일 미상</span><span>보도·발표 2026-12-19 00:57</span><span>기록 2026-12-23 04:03</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><div>Rattle은 AI 코드와 증명을 함께 다루는 연구용 언어다.<details class="event-sources"><summary>출처 1건</summary><ul><li><a href="https://x.com/Harshit_io777/status/2133954912841351470">@Harshit_io777 게시물</a><time>2026-12-19</time></li></ul></details></div></li><li data-event-id="495277e0a4b0da503b8cd572" data-event-day="2026-12-19" data-report-day="2026-12-19"><div class="timeline-dates" id="ev=2026-12-19&amp;event=495277e0a4b0da503b8cd572"><span>발생일 미상</span><span>보도·발표 2026-12-19 11:10</span><span>기록 2026-12-23 04:58</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><div>연구팀은 예비 실험에서 전체 파일 압축 해제 속도가 libdeflate의 약 1.5배라고 보고했다.<details class="event-sources"><summary>출처 2건</summary><ul><li><a href="https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/">www.helpnetsecurity.com 보도</a><time>2026-12-21</time></li><li><a href="https://ko.martincid.com/technology-ko/anthropic-rattle-ai%ea%b0%80-%ec%a7%a0-%ec%bd%94%eb%93%9c%eb%a5%bc-%ea%b8%b0%ea%b3%84%ec%96%b4%ea%b9%8c%ec%a7%80-%ec%88%98%ed%95%99%ec%9c%bc%eb%a1%9c-%ec%a6%9d%eb%aa%85/">ko.martincid.com 보도</a><time>2026-12-19</time></li></ul></details></div></li><li data-event-id="c9500490eba160d535e53d35" data-event-day="2026-12-19" data-report-day="2026-12-19"><div class="timeline-dates" id="ev=2026-12-19&amp;event=c9500490eba160d535e53d35"><span>발생일 미상</span><span>보도·발표 2026-12-19 11:10</span><span>기록 2026-12-23 04:58</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><div>연구팀은 Lean Mathlib 정리 23만 개 이상을 변환해 AnTT로 검사했다고 보고했다.<details class="event-sources"><summary>출처 2건</summary><ul><li><a href="https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/">www.helpnetsecurity.com 보도</a><time>2026-12-21</time></li><li><a href="https://ko.martincid.com/technology-ko/anthropic-rattle-ai%ea%b0%80-%ec%a7%a0-%ec%bd%94%eb%93%9c%eb%a5%bc-%ea%b8%b0%ea%b3%84%ec%96%b4%ea%b9%8c%ec%a7%80-%ec%88%98%ed%95%99%ec%9c%bc%eb%a1%9c-%ec%a6%9d%eb%aa%85/">ko.martincid.com 보도</a><time>2026-12-19</time></li></ul></details></div></li><li data-event-id="4196a00b804f1f9cbc8cad52" data-event-day="2026-12-19" data-report-day="2026-12-19"><div class="timeline-dates" id="ev=2026-12-19&amp;event=4196a00b804f1f9cbc8cad52"><span>발생일 미상</span><span>보도·발표 2026-12-19 22:53</span><span>기록 2026-12-23 04:48</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><div>게시물 작성자는 Rattle 코드가 Rust에서도 실행됐고 성능 비교에서 더 빨랐다고 보고했다.<details class="event-sources"><summary>출처 1건</summary><ul><li><a href="https://x.com/bebuu_ai/status/2134286077263544618">@bebuu_ai 게시물</a><time>2026-12-19</time></li></ul></details></div></li><li data-event-id="6bb56297fd5a7645e3e5418b" data-event-day="2026-12-19" data-report-day="2026-12-19"><div class="timeline-dates" id="ev=2026-12-19&amp;event=6bb56297fd5a7645e3e5418b"><span>발생일 미상</span><span>보도·발표 2026-12-19 22:53</span><span>기록 2026-12-23 04:48</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><div>X 작성자는 미로 탐색 25만 회에 Rattle은 241밀리초, Rust는 465밀리초가 걸렸다고 밝혔다.<details class="event-sources"><summary>출처 1건</summary><ul><li><a href="https://x.com/bebuu_ai/status/2134286077263544618">@bebuu_ai 게시물</a><time>2026-12-19</time></li></ul></details></div></li><li id="ev=2026-12-20" data-event-id="a8ba20d5d7e1c249d7439a52" data-event-day="2026-12-20" data-report-day="2026-12-20"><div class="timeline-dates" id="ev=2026-12-20&amp;event=a8ba20d5d7e1c249d7439a52"><span>발생일 미상</span><span>보도·발표 2026-12-20 05:08</span><span>기록 2026-12-23 04:58</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><div>Anthropic 연구진이 Rust용 검증 도구 Rattle과 AnTT를 공개하고 커뮤니티 피드백을 요청했다.<details class="event-sources"><summary>출처 1건</summary><ul><li><a href="https://x.com/harsh_ps2003/status/2134380303196037177">@harsh_ps2003 게시물</a><time>2026-12-20</time></li></ul></details></div></li><li data-event-id="5a709913531fc12d7ebdde28" data-event-day="2026-12-20" data-report-day="2026-12-20"><div class="timeline-dates" id="ev=2026-12-20&amp;event=5a709913531fc12d7ebdde28"><span>발생일 미상</span><span>보도·발표 2026-12-20 05:08</span><span>기록 2026-12-23 04:58</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><div>Rattle 공동 개발진은 공개 목적을 연구 아이디어 공유와 이용자 의견 수렴이라고 밝혔다.<details class="event-sources"><summary>출처 2건</summary><ul><li><a href="https://x.com/harsh_ps2003/status/2134380303196037177">@harsh_ps2003 게시물</a><time>2026-12-20</time></li><li><a href="https://eu.36kr.com/en/p/4118320614428935">eu.36kr.com 보도</a><time>2026-12-18</time></li></ul></details></div></li></ol><details class="more"><summary>이전 기록 3건 더 보기</summary><ol class="tl"><li data-event-id="4d0083a292709f26e2bbc607" data-event-day="2026-12-20" data-report-day="2026-12-20"><div class="timeline-dates" id="ev=2026-12-20&amp;event=4d0083a292709f26e2bbc607"><span>발생일 미상</span><span>보도·발표 2026-12-20 15:56</span><span>기록 2026-12-23 04:14</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><div>12월 18일 bond15가 Rattle의 파일 59,151개를 삭제하자는 27번 PR을 열었다.<details class="event-sources"><summary>출처 2건</summary><ul><li><a href="https://officechai.com/ai/no-thanks-a-pr-deleting-every-line-of-anthropics-rattle-becomes-the-internets-way-of-venting-at-anthropic/">officechai.com 보도</a><time>2026-12-20</time></li><li><a href="https://hi-tech.mail.ru/news/164229-na-github-v-shutku-predlozhili-udalit-novyi-yazyk/">hi-tech.mail.ru 보도</a><time>2026-12-22</time></li></ul></details></div></li><li data-event-id="3928561b12f2553c4916e4d7" data-event-day="2026-12-20" data-report-day="2026-12-20"><div class="timeline-dates" id="ev=2026-12-20&amp;event=3928561b12f2553c4916e4d7"><span>발생일 미상</span><span>보도·발표 2026-12-20 15:56</span><span>기록 2026-12-23 04:14</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><div>27번 PR의 자동 검토는 변경 파일 2,000개 한도로 막혔다.<details class="event-sources"><summary>출처 2건</summary><ul><li><a href="https://officechai.com/ai/no-thanks-a-pr-deleting-every-line-of-anthropics-rattle-becomes-the-internets-way-of-venting-at-anthropic/">officechai.com 보도</a><time>2026-12-20</time></li><li><a href="https://hi-tech.mail.ru/news/164229-na-github-v-shutku-predlozhili-udalit-novyi-yazyk/">hi-tech.mail.ru 보도</a><time>2026-12-22</time></li></ul></details></div></li><li data-event-id="75ef88938cb353dabffa15b3" data-event-day="2026-12-20" data-report-day="2026-12-20"><div class="timeline-dates" id="ev=2026-12-20&amp;event=75ef88938cb353dabffa15b3"><span>발생일 미상</span><span>보도·발표 2026-12-20 23:16</span><span>기록 2026-12-23 04:14</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><div>원문은 앤트로픽의 Rattle 저장소를 겨냥한 삭제 PR이 GitHub 역사상 최다 추천을 받았다고 전한다.<details class="event-sources"><summary>출처 1건</summary><ul><li><a href="https://x.com/dummerspast39/status/2134654183387136052">@dummerspast39 게시물</a><time>2026-12-20</time></li></ul></details></div></li></ol></details><ol hidden></ol></div></section><section><h2>출처</h2><details class="more"><summary>모든 출처 19건</summary><ol class="src"><li><a href="https://x.com/Harshit_io777/status/2133954912841351470" rel="noopener">@Harshit_io777 원문(X)</a> <small>2차 출처</small></li><li><a href="https://hackernoon.com/rattle-vs-rust-anthropics-new-programming-language-proves-code-correct-down-to-the-x86-bytes" rel="noopener">Rattle vs. Rust: Anthropic&#x27;s New Programming Language Proves Code Correct Down to the x86 Bytes</a> <small>2차 출처</small></li><li><a href="https://thetechhacker.com/news/anthropic-rattle-programming-language-verify-ai-code/" rel="noopener">Anthropic Launches Rattle, a Programming Language That Proves AI-Written Code Is Correct</a> <small>2차 출처</small></li><li><a href="https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/" rel="noopener">Anthropic releases Rattle, a Rust-like language, for when AI writes most code</a> <small>2차 출처</small></li><li><a href="https://indianexpress.com/article/technology/artificial-intelligence/what-is-rattle-anthropic-new-language-ai-coding-11013653/" rel="noopener">What is Rattle, Anthropic’s new programming language to verify AI-written code?</a> <small>2차 출처</small></li><li><a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=724376" rel="noopener">앤트로픽, 러스트 닮은 새 언어 &#x27;래틀&#x27; 공개…AI 코드 검증 겨냥</a> <small>2차 출처</small></li><li><a href="https://www.digitalfocus.news/news/articleView.html?idxno=26598" rel="noopener">앤트로픽, 기계어 단계까지 검증하는 언어 &#x27;Rattle&#x27; 공개</a> <small>2차 출처</small></li><li><a href="https://x.com/dummerspast39/status/2134654183387136052" rel="noopener">@dummerspast39 원문(X)</a> <small>2차 출처</small></li><li><a href="https://www.flickonclick.com/anthropic-rattle-makes-code-prove-itself/" rel="noopener">What Is Anthropic Rattle? The Language That Refuses to Run Code It Can’t Prove</a> <small>2차 출처</small></li><li><a href="https://hi-tech.mail.ru/news/164229-na-github-v-shutku-predlozhili-udalit-novyi-yazyk/" rel="noopener">На GitHub в шутку предложили удалить новый язык программирования Anthropic</a> <small>2차 출처</small></li><li><a href="https://officechai.com/ai/no-thanks-a-pr-deleting-every-line-of-anthropics-rattle-becomes-the-internets-way-of-venting-at-anthropic/" rel="noopener">“No Thanks”: A PR Deleting Every Line of Anthropic’s Rattle Becomes the Internet’s Way of Venting at Anthropic</a> <small>2차 출처</small></li><li><a href="https://x.com/bebuu_ai/status/2134286077263544618" rel="noopener">@bebuu_ai 원문(X)</a> <small>2차 출처</small></li><li><a href="https://shiftdelete.net/en/anthropic-rattle-rust-like-language-formally-verified-code" rel="noopener">Anthropic Releases Rattle, a Rust-Like Language for Verified Code</a> <small>2차 출처</small></li><li><a href="https://x.com/RattleClient/status/2134353543389925866" rel="noopener">@RattleClient 원문(X)</a> <small>2차 출처</small></li><li><a href="https://x.com/harsh_ps2003/status/2134380303196037177" rel="noopener">@harsh_ps2003 원문(X)</a> <small>2차 출처</small></li><li><a href="https://officechai.com/ai/anthropic-releases-rattle-a-rust-like-language-built-to-prove-ai-written-code-is-correct/" rel="noopener">Anthropic Releases Rattle, A Rust-Like Language Built To Prove AI-Written Code Is Correct</a> <small>2차 출처</small></li><li><a href="https://ko.martincid.com/technology-ko/anthropic-rattle-ai%ea%b0%80-%ec%a7%a0-%ec%bd%94%eb%93%9c%eb%a5%bc-%ea%b8%b0%ea%b3%84%ec%96%b4%ea%b9%8c%ec%a7%80-%ec%88%98%ed%95%99%ec%9c%bc%eb%a1%9c-%ec%a6%9d%eb%aa%85/" rel="noopener">Anthropic Rattle, AI가 짠 코드를 기계어까지 수학으로 증명</a> <small>2차 출처</small></li><li><a href="https://eu.36kr.com/en/p/4118320614428935" rel="noopener">Just now, Anthropic open-sourced the programming language Rattle! Is Rust at risk?</a> <small>2차 출처</small></li><li><a href="https://x.com/jay_lee_it/status/2134367305618657612" rel="noopener">https://x.com/jay_lee_it/status/2134367305618657612</a> <small>2차 출처</small></li></ol></details></section></article></main><footer><div class="wrap">이슈는 확인 전 주장을 함께 다룹니다. 판정과 근거 단계는 마지막 확인 시각 기준이며 바뀔 수 있습니다. 투자 판단의 근거로 쓰지 마십시오. <a href="../feed.xml">RSS</a></div></footer><script src="../issue_cards.js?v=0d221107"></script><script>
+(function(){
+  var NS = 'http://www.w3.org/2000/svg';
+  function ensureTip(c){
+    var t = c.querySelector('.vg-tip');
+    if(!t){ t = document.createElement('div'); t.className = 'vg-tip'; t.setAttribute('aria-hidden','true'); c.appendChild(t); }
+    return t;
+  }
+  function showTip(c, target, text){
+    var t = ensureTip(c), cr = c.getBoundingClientRect(), tr = target.getBoundingClientRect();
+    t.textContent = text;
+    t.style.left = Math.max(70, Math.min(cr.width - 70, tr.left - cr.left + tr.width/2)) + 'px';
+    t.style.top = Math.max(20, tr.top - cr.top) + 'px';
+    t.classList.add('on');
+  }
+  function hideTip(c){ var t = c.querySelector('.vg-tip'); if(t) t.classList.remove('on'); }
+
+  // 1. 관심 분야 칩 필터
+  document.querySelectorAll('.vg-chips').forEach(function(bar){
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('button[data-topic]');
+      if(!btn) return;
+      var topic = btn.getAttribute('data-topic');
+      bar.querySelectorAll('button').forEach(function(b){ b.classList.toggle('on', b === btn); });
+      document.querySelectorAll('.vg-pt').forEach(function(pt){
+        pt.classList.toggle('is-dim', !(topic === 'all' || pt.getAttribute('data-topic') === topic));
+      });
+      document.querySelectorAll('.cards .card[data-topic]').forEach(function(card){
+        card.classList.toggle('is-hidden', !(topic === 'all' || card.getAttribute('data-topic') === topic));
+      });
+    });
+  });
+
+  // 2. 2컬럼 스플릿 플로팅 지도 ↔ 우측 인스펙터 카드 실시간 연동
+  document.querySelectorAll('[data-scatter]').forEach(function(box){
+    var insp = box.querySelector('.vg-insp');
+    var deskSvg = box.querySelector('svg.vg-desk');
+    var cxL = deskSvg ? deskSvg.querySelector('.vg-cx') : null;
+    var cyL = deskSvg ? deskSvg.querySelector('.vg-cy') : null;
+    var cGrp = deskSvg ? deskSvg.querySelector('.vg-constellation') : null;
+    var pinned = null;
+
+    function drawLinks(pt){
+      if(!cGrp || !deskSvg) return;
+      cGrp.innerHTML = '';
+      var th = pt ? pt.getAttribute('data-thread') : '';
+      if(!th) return;
+      var x1 = parseFloat(pt.getAttribute('data-x')||'0'), y1 = parseFloat(pt.getAttribute('data-y')||'0');
+      deskSvg.querySelectorAll('.vg-pt[data-thread="' + th + '"]').forEach(function(o){
+        if(o === pt) return;
+        var x2 = parseFloat(o.getAttribute('data-x')||'0'), y2 = parseFloat(o.getAttribute('data-y')||'0');
+        var p = document.createElementNS(NS, 'path');
+        p.setAttribute('d', 'M'+x1+' '+y1+' Q'+((x1+x2)/2)+' '+((y1+y2)/2-14)+' '+x2+' '+y2);
+        cGrp.appendChild(p);
+      });
+    }
+    function setCross(pt){
+      if(!cxL || !cyL) return;
+      if(!pt){ cxL.classList.remove('on'); cyL.classList.remove('on'); return; }
+      var x = pt.getAttribute('data-x'), y = pt.getAttribute('data-y');
+      if(!x || !y) return;
+      cxL.setAttribute('x1',x); cxL.setAttribute('x2',x); cxL.classList.add('on');
+      cyL.setAttribute('y1',y); cyL.setAttribute('y2',y); cyL.classList.add('on');
+    }
+    function renderInsp(pt){
+      if(!insp || !pt) return;
+      var st = pt.getAttribute('data-st') || 'R';
+      var stName = pt.getAttribute('data-stname') || '';
+      var impW = pt.getAttribute('data-impw') || '보통', impP = pt.getAttribute('data-impp') || '60';
+      var plW = pt.getAttribute('data-plw') || '보통', plP = pt.getAttribute('data-plp') || '60';
+      var verdict = pt.getAttribute('data-verdict') || '';
+      insp.innerHTML =
+        '<div><div class="vg-insp-top"><span class="vg-pill ' + st + '">' + stName + '</span><span>' + verdict + '</span></div>' +
+        '<h3>' + (pt.getAttribute('data-title')||'') + '</h3>' +
+        '<p>' + (pt.getAttribute('data-line')||'') + '</p></div>' +
+        '<div><div class="vg-insp-bars">' +
+        '<div class="vg-ib"><label><span>파급력</span><b>' + impW + '</b></label><div class="bar"><i style="width:' + impP + '%"></i></div></div>' +
+        '<div class="vg-ib"><label><span>개연성</span><b>' + plW + '</b></label><div class="bar"><i style="width:' + plP + '%"></i></div></div>' +
+        '</div><div class="vg-insp-foot"><small>' + (pt.getAttribute('data-thname')||'독립 이슈') + '</small>' +
+        '<a class="vg-btn" href="' + (pt.getAttribute('data-url')||'#') + '">이슈 열기</a></div></div>';
+    }
+
+    box.addEventListener('mouseover', function(ev){
+      var pt = ev.target.closest('.vg-pt');
+      if(pt){
+        setCross(pt); drawLinks(pt);
+        if(!pinned) renderInsp(pt);
+        showTip(box.querySelector('.vg-canvas-wrap') || box, pt, pt.getAttribute('data-short') || '');
+      }
+    });
+    box.addEventListener('mouseout', function(ev){
+      if(ev.target.closest('.vg-pt')){
+        hideTip(box.querySelector('.vg-canvas-wrap') || box);
+        setCross(pinned); drawLinks(pinned);
+      }
+    });
+    box.addEventListener('click', function(ev){
+      var pt = ev.target.closest('.vg-pt');
+      if(pt){
+        pinned = pt;
+        var th = pt.getAttribute('data-thread') || '';
+        box.querySelectorAll('.vg-pt').forEach(function(p){
+          var same = (p === pt) || (th && p.getAttribute('data-thread') === th);
+          p.classList.toggle('is-sel', p === pt);
+          p.classList.toggle('is-dim', !same);
+        });
+        setCross(pt); drawLinks(pt); renderInsp(pt);
+        return;
+      }
+      if(ev.target.closest('svg')){
+        pinned = null;
+        box.querySelectorAll('.vg-pt').forEach(function(p){ p.classList.remove('is-sel','is-dim'); });
+        setCross(null); drawLinks(null);
+      }
+    });
+  });
+
+  // 3. 줄기 지도: 점 클릭 시에만 하단 1줄 요약 바 열림 / 줄기 클릭 시 연결 강조
+  document.querySelectorAll('[data-thread-viz]').forEach(function(box){
+    IssueCards.threadHover(box);
+    var readout = box.querySelector('.vg-readout');
+    var cards = JSON.parse(document.getElementById("thread-cards")?.textContent || "{}");
+    var activeLane = null;
+    function focusLane(lid, toggle = true){
+      activeLane = toggle && activeLane === lid ? null : lid;
+      var linked = new Set(activeLane ? [activeLane] : []);
+      if(activeLane){
+        box.querySelectorAll('[data-link-a]').forEach(function(lk){
+          var a = lk.getAttribute('data-link-a'), b = lk.getAttribute('data-link-b');
+          if(a === activeLane) linked.add(b);
+          if(b === activeLane) linked.add(a);
+        });
+      }
+      box.querySelectorAll('.vg-lane').forEach(function(el){
+        const id = el.getAttribute("data-lane-id");
+        el.classList.toggle("is-focused", activeLane === id);
+        el.classList.toggle("is-dim", Boolean(activeLane && !linked.has(id)));
+      });
+    }
+    box.addEventListener('mouseover', function(ev){
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n) return;
+      var h = ev.target.closest('[data-lane-hit]');
+      if(h){ showTip(box, h, (h.textContent||'') + ' · 연결 강조'); }
+    });
+    box.addEventListener('mouseout', function(ev){
+      if(ev.target.closest('.vg-node[data-ev]') || ev.target.closest('[data-lane-hit]')) hideTip(box);
+    });
+    function showNode(n){
+      box.querySelectorAll(".vg-node.is-sel").forEach(x => x.classList.remove("is-sel"));
+      n.classList.add("is-sel");
+      const id = n.closest(".vg-lane")?.dataset.laneId;
+      const url = n.dataset.url;
+      const card = cards[id];
+      if (card) {
+        IssueCards.threadCard(readout, card, url, n.dataset.ev, n.dataset.meta, n.dataset.sources);
+        const home = document.querySelector(".u-svc [aria-current=page]");
+        if (home) home.href = "../index.html#focus=" + encodeURIComponent(id);
+      } else {
+        readout.textContent = n.dataset.meta + " " + n.dataset.ev;
+      }
+      readout.classList.add("on");
+    }
+    box.addEventListener("click", function(ev){
+      const point = ev.target.closest(".vg-node[data-ev]");
+      if (point && readout) {
+        showNode(point);
+        if (cards[point.closest(".vg-lane")?.dataset.laneId]) readout.scrollIntoView({block: "nearest"});
+        return;
+      }
+      const label = ev.target.closest("[data-lane-hit]");
+      if (label) focusLane(label.dataset.laneHit);
+    });
+    box.addEventListener("keydown", function(ev){
+      const point = ev.target.closest(".vg-node[data-ev]");
+      if (!point || (ev.key !== "Enter" && ev.key !== " ")) return;
+      ev.preventDefault();
+      showNode(point);
+      readout.querySelector("summary")?.focus();
+    });
+    function applyFocus(){
+      const rawId = IssueCards.hashValue("focus");
+      const aliasData = document.getElementById("thread-aliases");
+      const aliases = aliasData ? JSON.parse(aliasData.textContent) : {};
+      const id = Object.prototype.hasOwnProperty.call(aliases, rawId) ? aliases[rawId] : rawId;
+      const lane = Array.from(box.querySelectorAll(".vg-lane")).find(
+        el => el.dataset.laneId === id && el.closest("svg").getClientRects().length
+      );
+      if (!lane) {
+        if (activeLane) focusLane(activeLane);
+        const entry = document.getElementById("focus=" + id);
+        if (entry) entry.scrollIntoView({block: "nearest"});
+        return;
+      }
+      focusLane(id, false);
+      const points = lane.querySelectorAll(".vg-node[data-ev]");
+      if (points.length) showNode(points[points.length - 1]);
+      lane.scrollIntoView({block: "nearest", inline: "nearest"});
+    }
+    if (document.getElementById("thread-cards")) {
+      applyFocus();
+      window.addEventListener("hashchange", applyFocus);
+    }
+  });
+  IssueCards.detailHash();
+
+  // 4. 이슈 상세 궤적 노드 클릭
+  document.querySelectorAll('[data-traj-viz]').forEach(function(box){
+    var readout = box.querySelector('.vg-readout');
+    var meta = readout.querySelector('.vr-meta');
+    var text = readout.querySelector('.vr-text');
+    var status = box.querySelector('[role=status]');
+    var link = readout.querySelector('.vr-link');
+    function select(node){
+      box.querySelectorAll('.vg-node.is-sel').forEach(function(previous){
+        previous.classList.remove('is-sel');
+        previous.setAttribute('aria-pressed', 'false');
+      });
+      node.classList.add('is-sel');
+      node.setAttribute('aria-pressed', 'true');
+      meta.textContent = node.dataset.meta;
+      text.textContent = node.dataset.ev;
+      link.href = node.dataset.url;
+      readout.classList.add('on');
+      status.textContent = node.dataset.meta + '. ' + node.dataset.ev;
+    }
+    box.addEventListener('mouseover', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(node) showTip(box, node, node.dataset.kw || '');
+    });
+    box.addEventListener('mouseout', function(ev){
+      if(ev.target.closest('.vg-node[data-ev]')) hideTip(box);
+    });
+    box.addEventListener('click', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(node) select(node);
+    });
+    box.addEventListener('keydown', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(!node || (ev.key !== 'Enter' && ev.key !== ' ')) return;
+      ev.preventDefault();
+      select(node);
+    });
+  });
+
+  // 5. 카드 미니 타임라인 점 클릭 → 인라인 요약
+  document.querySelectorAll('.card .strip').forEach(function(st){
+    var card = st.closest('.card');
+    if(!card) return;
+    st.addEventListener('click', function(ev){
+      var dot = ev.target.closest('i[data-ev]');
+      if(!dot) return;
+      st.querySelectorAll('i.is-sel').forEach(function(d){ d.classList.remove('is-sel'); });
+      dot.classList.add('is-sel');
+      var out = card.querySelector('.strip-readout');
+      if(!out){ out = document.createElement('div'); out.className = 'strip-readout'; out.setAttribute('aria-live','polite'); card.appendChild(out); }
+      out.innerHTML = '<b>' + (dot.getAttribute('data-meta')||'') + '</b>' + (dot.getAttribute('data-ev')||'');
+      out.classList.add('on');
+    });
+  });
+})();
+</script><script>(function(){var b=document.getElementById("ai-theme-btn");if(!b)return;function s(){b.textContent=(document.documentElement.getAttribute("data-theme")==="dark")?"라이트":"다크";}s();b.addEventListener("click",function(){var n=(document.documentElement.getAttribute("data-theme")==="dark")?"light":"dark";document.documentElement.setAttribute("data-theme",n);try{localStorage.setItem("ai-news-theme",n);localStorage.setItem("ai-issue-theme",n);}catch(e){}s();});})();</script></body></html>
