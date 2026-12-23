@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T09:37:23Z",
- "rev": "696aa995397a",
+ "updated_at": "2026-12-23T09:49:04Z",
+ "rev": "0bc112d7be82",
  "count": 284,
  "latest": [
+  {
+   "id": "20261223-silicon-valley-tech-spiritual-advisors",
+   "title": "실리콘밸리 기술업계의 점술가·점성술사 상담 보도",
+   "summary": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다.",
+   "updated_at": "2026-12-23T18:46+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:41+09:00",
+    "label": "미확인",
+    "line": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261223-the-loop-robot-rl-facility",
    "title": "The Loop 실세계 로봇 강화학습 시설 공개",
@@ -366,20 +380,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-silicon-valley-tech-spiritual-advisors",
-   "title": "실리콘밸리 기술업계의 점술가·점성술사 상담 보도",
-   "summary": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다.",
-   "updated_at": "2026-12-23T15:41+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:41+09:00",
-    "label": "미확인",
-    "line": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
    "events_count": 0
   },
   {
