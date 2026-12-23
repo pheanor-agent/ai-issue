@@ -1,9 +1,135 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T06:46:31Z",
- "rev": "f7d33609a26c",
- "count": 274,
+ "updated_at": "2026-12-23T07:05:29Z",
+ "rev": "231fa812f559",
+ "count": 279,
  "latest": [
+  {
+   "id": "20261223-ai-subscription-skill-concentration",
+   "title": "저가 AI 구독의 숙련 저하와 지능 집중 우려",
+   "summary": "X 작성자가 제시한 1,200유로 환산액과 장기 숙련 저하는 미확인이다.",
+   "updated_at": "2026-12-23T16:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:02+09:00",
+    "label": "미확인",
+    "line": "X 작성자가 제시한 1,200유로 환산액과 장기 숙련 저하는 미확인이다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-qwen-neuron-pruning",
+   "title": "Qwen 모델 뉴런 97% 제거 실험 소개",
+   "summary": "X 게시물에 재학습 없이 약 97%를 제거했다는 주장이 있으나 실험 결과는 미확인이다.",
+   "updated_at": "2026-12-23T16:00+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:00+09:00",
+    "label": "미확인",
+    "line": "X 게시물에 재학습 없이 약 97%를 제거했다는 주장이 있으나 실험 결과는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-xerox-cyberattack-printing-stock-surge",
+   "title": "사이버 대비 인쇄 수요 보도 뒤 제록스 주가 급등",
+   "summary": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다.",
+   "updated_at": "2026-12-23T15:57+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:56+09:00",
+    "label": "미확인",
+    "line": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-weekly-cybersecurity-incidents",
+   "title": "여러 AI 도구·기업 보안 침해 잇따랐다는 보도",
+   "summary": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다.",
+   "updated_at": "2026-12-23T15:57+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:51+09:00",
+    "label": "핵심 미확인",
+    "line": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-skydive-desktop-agent-security-concerns",
+   "title": "스카이다이브 데스크톱 에이전트 보안 우려 보도",
+   "summary": "IT타임스·e4ds news는 실시간 화면 처리를 보도했고, 맥 전체의 클라우드 전송은 확인되지 않았다.",
+   "updated_at": "2026-12-23T15:57+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:12+09:00",
+    "label": "미확인",
+    "line": "IT타임스·e4ds news는 실시간 화면 처리를 보도했고, 맥 전체의 클라우드 전송은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-grok-model-release-training-plans-2",
+   "title": "Grok 4.8·4.9 출시 및 Grok 3.6T 훈련 계획",
+   "summary": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다.",
+   "updated_at": "2026-12-23T15:57+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:25+09:00",
+    "label": "핵심은 사실",
+    "line": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-asic-portal-holiday-shutdown",
+   "title": "연말 인력 공백에 ASIC 포털 중단 보도",
+   "summary": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다.",
+   "updated_at": "2026-12-23T15:56+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:56+09:00",
+    "label": "핵심은 사실",
+    "line": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-kodak-microfilm-production-2027",
+   "title": "코닥의 2027년 마이크로필름 생산 재개",
+   "summary": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다.",
+   "updated_at": "2026-12-23T15:53+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:53+09:00",
+    "label": "부풀려짐",
+    "line": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-openai-im2-run-pauses-agent-freeze",
+   "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
+   "summary": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다.",
+   "updated_at": "2026-12-23T15:45+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:45+09:00",
+    "label": "미확인",
+    "line": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-anthropic-internal-agent-oversight-test",
    "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
@@ -30,20 +156,6 @@
    },
    "status": "monitoring",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-weekly-cybersecurity-incidents",
-   "title": "여러 AI 도구·기업 보안 침해 잇따랐다는 보도",
-   "summary": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다.",
-   "updated_at": "2026-12-23T15:39+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:51+09:00",
-    "label": "핵심 미확인",
-    "line": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
@@ -131,20 +243,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-grok-model-release-training-plans-2",
-   "title": "Grok 4.8·4.9 출시 및 Grok 3.6T 훈련 계획",
-   "summary": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다.",
-   "updated_at": "2026-12-23T15:25+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:25+09:00",
-    "label": "핵심은 사실",
-    "line": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261223-anthropic-rattle-language-repository",
    "title": "Anthropic 검증형 언어 Rattle 저장소 공개",
    "summary": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다.",
@@ -229,20 +327,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-skydive-desktop-agent-security-concerns",
-   "title": "스카이다이브 데스크톱 에이전트 보안 우려 보도",
-   "summary": "IT타임스·e4ds news는 실시간 화면 처리를 보도했고, 맥 전체의 클라우드 전송은 확인되지 않았다.",
-   "updated_at": "2026-12-23T15:12+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:12+09:00",
-    "label": "미확인",
-    "line": "IT타임스·e4ds news는 실시간 화면 처리를 보도했고, 맥 전체의 클라우드 전송은 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
    "id": "20261223-the-loop-robot-rl-facility",
    "title": "The Loop 실세계 로봇 강화학습 시설 공개",
    "summary": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다.",
@@ -254,20 +338,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-xerox-cyberattack-printing-stock-surge",
-   "title": "사이버 대비 인쇄 수요 보도 뒤 제록스 주가 급등",
-   "summary": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다.",
-   "updated_at": "2026-12-23T14:56+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:56+09:00",
-    "label": "미확인",
-    "line": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
    "events_count": 0
   },
   {
@@ -352,76 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-claude-rd-leadership-metrics",
-   "title": "Anthropic, Claude의 연구개발 주도 수치 공개",
-   "summary": "사람 감독하의 51%는 복수 매체가 보도했고, 모델 개발 58%는 미확인이다.",
-   "updated_at": "2026-12-23T12:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T03:42+09:00",
-    "label": "사실",
-    "line": "사람 감독하의 51%는 복수 매체가 보도했고, 모델 개발 58%는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-claude-local-ai-risk-flag",
-   "title": "Claude의 로컬 AI 관련 질문 위험 표시 사례",
-   "summary": "X에 위험 표시 제보가 올라왔으며 같은 응답의 재현과 정책 변경은 확인되지 않았다.",
-   "updated_at": "2026-12-23T11:32+09:00",
-   "verdict": {
-    "at": "2026-12-23T05:18+09:00",
-    "label": "미확인",
-    "line": "X에 위험 표시 제보가 올라왔으며 같은 응답의 재현과 정책 변경은 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-math-solved-timeline-update",
-   "title": "수학 문제 해결 일정 전망 변경",
-   "summary": "X 인용 글은 새 데이터를 근거로 70일을 제시했다.",
-   "updated_at": "2026-12-23T11:17+09:00",
-   "verdict": {
-    "at": "2026-12-23T05:13+09:00",
-    "label": "미확인",
-    "line": "X 인용 글은 새 데이터를 근거로 70일을 제시했다."
-   },
-   "status": "paused",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-xerox-stock-jumps-after-wsj-report",
-   "title": "WSJ 보도 뒤 제록스 주가 42% 급등",
-   "summary": "AInvest는 제록스 주가가 42.67% 올랐다고 보도했으며, 상승 원인은 미확인이다.",
-   "updated_at": "2026-12-23T10:46+09:00",
-   "verdict": {
-    "at": "2026-12-23T04:36+09:00",
-    "label": "핵심은 사실",
-    "line": "AInvest는 제록스 주가가 42.67% 올랐다고 보도했으며, 상승 원인은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-openai-bsd-proof-announcement",
-   "title": "OpenAI의 BSD 추측 증명 발표",
-   "summary": "기키 가젯은 오픈AI 주장을 보도했고 두 회사의 동시 반증은 미확인이다.",
-   "updated_at": "2026-12-23T10:46+09:00",
-   "verdict": {
-    "at": "2026-12-23T04:39+09:00",
-    "label": "핵심은 사실",
-    "line": "기키 가젯은 오픈AI 주장을 보도했고 두 회사의 동시 반증은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   }
  ]
