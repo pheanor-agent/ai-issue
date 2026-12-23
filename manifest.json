@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T15:12:21Z",
- "rev": "916bf7bd41e8",
+ "updated_at": "2026-12-23T15:17:19Z",
+ "rev": "15cc184a15bc",
  "count": 286,
  "latest": [
   {
@@ -173,6 +173,20 @@
    "events_count": 0
   },
   {
+   "id": "20261223-brin-google-management-intervention",
+   "title": "파이낸셜타임스, 브린의 구글 경영 개입 보도",
+   "summary": "이데일리는 브린이 제미나이 개발에 연산 자원을 집중하려 했다고 보도했다.",
+   "updated_at": "2026-12-23T21:32+09:00",
+   "verdict": {
+    "at": "2026-12-23T18:32+09:00",
+    "label": "미확인",
+    "line": "이데일리는 브린이 제미나이 개발에 연산 자원을 집중하려 했다고 보도했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
    "id": "20261223-anthropic-rsi-alignment-automation",
    "title": "Anthropic RSI 전망과 정렬 자동화 구상 보도",
    "summary": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다.",
@@ -313,34 +327,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-openai-bsd-proof-announcement-2",
-   "title": "OpenAI의 BSD 추측 증명 발표",
-   "summary": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다.",
-   "updated_at": "2026-12-23T18:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:58+09:00",
-    "label": "핵심은 사실",
-    "line": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-brin-google-management-intervention",
-   "title": "파이낸셜타임스, 브린의 구글 경영 개입 보도",
-   "summary": "이데일리는 자원 재배치를 보도했으나 퇴사와 실적 개선을 모두 브린의 결정으로 돌릴 근거는 부족하다.",
-   "updated_at": "2026-12-23T17:31+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:06+09:00",
-    "label": "미확인",
-    "line": "이데일리는 자원 재배치를 보도했으나 퇴사와 실적 개선을 모두 브린의 결정으로 돌릴 근거는 부족하다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261223-anthropic-safety-policy-backlash",
    "title": "Anthropic 안전 정책에 대한 학계·오픈소스 반발",
    "summary": "OfficeChai는 구독 취소 운동을 보도했으나 게시물에 열거된 인사들의 참여 범위는 미확인이다.",
@@ -419,6 +405,20 @@
     "at": "2026-12-23T14:55+09:00",
     "label": "핵심은 사실",
     "line": "아레나가 1245점과 작업당 0.33달러를 발표했으며, 순위표 반영 시점은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-metr-anthropic-agent-audit",
+   "title": "METR 감사의 Anthropic 자율 에이전트 운영 보도",
+   "summary": "METR은 모의 공격 탐지 공백을 보고했고, 회사 장악과 운영 수치는 미확인이다.",
+   "updated_at": "2026-12-23T15:16+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:16+09:00",
+    "label": "미확인",
+    "line": "METR은 모의 공격 탐지 공백을 보고했고, 회사 장악과 운영 수치는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
