@@ -1,14 +1,28 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T08:19:53Z",
- "rev": "c44e3b77b0e7",
+ "updated_at": "2026-12-23T08:38:06Z",
+ "rev": "767ffba52529",
  "count": 284,
  "latest": [
+  {
+   "id": "20261223-the-loop-robot-rl-facility",
+   "title": "The Loop 실세계 로봇 강화학습 시설 공개",
+   "summary": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다.",
+   "updated_at": "2026-12-23T17:31+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:59+09:00",
+    "label": "사실",
+    "line": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-sergey-brin-remaking-google",
    "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
    "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
-   "updated_at": "2026-12-23T17:16+09:00",
+   "updated_at": "2026-12-23T17:31+09:00",
    "verdict": {
     "at": "2026-12-23T14:10+09:00",
     "label": "사실",
@@ -16,6 +30,34 @@
    },
    "status": "monitoring",
    "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-credit-mutuel-arkea-cyber-heist",
+   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
+   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
+   "updated_at": "2026-12-23T17:31+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:17+09:00",
+    "label": "부풀려짐",
+    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-brin-google-management-intervention",
+   "title": "파이낸셜타임스, 브린의 구글 경영 개입 보도",
+   "summary": "이데일리는 자원 재배치를 보도했으나 퇴사와 실적 개선을 모두 브린의 결정으로 돌릴 근거는 부족하다.",
+   "updated_at": "2026-12-23T17:31+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:06+09:00",
+    "label": "미확인",
+    "line": "이데일리는 자원 재배치를 보도했으나 퇴사와 실적 개선을 모두 브린의 결정으로 돌릴 근거는 부족하다."
+   },
+   "status": "monitoring",
+   "category": "ai",
    "events_count": 0
   },
   {
@@ -257,34 +299,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-the-loop-robot-rl-facility",
-   "title": "The Loop 실세계 로봇 강화학습 시설 공개",
-   "summary": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다.",
-   "updated_at": "2026-12-23T16:22+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:59+09:00",
-    "label": "사실",
-    "line": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-brin-google-management-intervention",
-   "title": "파이낸셜타임스, 브린의 구글 경영 개입 보도",
-   "summary": "이데일리는 자원 재배치를 보도했으나 퇴사와 실적 개선을 모두 브린의 결정으로 돌릴 근거는 부족하다.",
-   "updated_at": "2026-12-23T16:22+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:06+09:00",
-    "label": "미확인",
-    "line": "이데일리는 자원 재배치를 보도했으나 퇴사와 실적 개선을 모두 브린의 결정으로 돌릴 근거는 부족하다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261223-meta-muse-interests-ads",
    "title": "Meta, Muse 관심사 공유와 광고 활용 계획 발표",
    "summary": "ITmedia는 광고 활용 계획을 보도했으며, 실제 시작일과 연결 해제 후 보존 기간은 미정이다.",
@@ -296,20 +310,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-credit-mutuel-arkea-cyber-heist",
-   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
-   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
-   "updated_at": "2026-12-23T16:17+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:17+09:00",
-    "label": "부풀려짐",
-    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   },
   {
