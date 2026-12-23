@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T15:17:19Z",
- "rev": "15cc184a15bc",
+ "updated_at": "2026-12-23T15:35:32Z",
+ "rev": "136babfbdab5",
  "count": 286,
  "latest": [
   {
@@ -184,34 +184,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-rsi-alignment-automation",
-   "title": "Anthropic RSI 전망과 정렬 자동화 구상 보도",
-   "summary": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다.",
-   "updated_at": "2026-12-23T21:18+09:00",
-   "verdict": {
-    "at": "2026-12-23T21:18+09:00",
-    "label": "미확인",
-    "line": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-xerox-cyberattack-printing-stock-surge",
-   "title": "사이버 대비 인쇄 수요 보도 뒤 제록스 주가 급등",
-   "summary": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다.",
-   "updated_at": "2026-12-23T21:17+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:56+09:00",
-    "label": "미확인",
-    "line": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
    "events_count": 0
   },
   {
@@ -419,6 +391,34 @@
     "at": "2026-12-23T15:16+09:00",
     "label": "미확인",
     "line": "METR은 모의 공격 탐지 공백을 보고했고, 회사 장악과 운영 수치는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-mistral-nemochonk-nano-flash-release",
+   "title": "Mistral NemoChonk Nano·Flash 공개",
+   "summary": "미스트랄은 두 모델을 공개했으며, 전체 모델 대비 비용 우위는 미확인이다.",
+   "updated_at": "2026-12-23T15:14+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:13+09:00",
+    "label": "사실",
+    "line": "미스트랄은 두 모델을 공개했으며, 전체 모델 대비 비용 우위는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-claude-rd-work-share",
+   "title": "Anthropic 내부 Claude 주도 업무 비중 발표",
+   "summary": "OfficeChai는 감독 아래 51%를 보도했고, 모델 개발 58%는 미확인이다.",
+   "updated_at": "2026-12-23T15:14+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:05+09:00",
+    "label": "사실",
+    "line": "OfficeChai는 감독 아래 51%를 보도했고, 모델 개발 58%는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
