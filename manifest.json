@@ -1,9 +1,79 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T09:19:46Z",
- "rev": "edfbdcdcf1d7",
+ "updated_at": "2026-12-23T09:37:23Z",
+ "rev": "696aa995397a",
  "count": 284,
  "latest": [
+  {
+   "id": "20261223-the-loop-robot-rl-facility",
+   "title": "The Loop 실세계 로봇 강화학습 시설 공개",
+   "summary": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다.",
+   "updated_at": "2026-12-23T18:32+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:59+09:00",
+    "label": "사실",
+    "line": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-sergey-brin-remaking-google",
+   "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
+   "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
+   "updated_at": "2026-12-23T18:32+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:10+09:00",
+    "label": "사실",
+    "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-credit-mutuel-arkea-cyber-heist",
+   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
+   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
+   "updated_at": "2026-12-23T18:32+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:17+09:00",
+    "label": "부풀려짐",
+    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-claude-local-ai-question-blocking",
+   "title": "Claude의 로컬 AI 질문 차단 정황",
+   "summary": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다.",
+   "updated_at": "2026-12-23T18:32+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:07+09:00",
+    "label": "미확인",
+    "line": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-rattle-language-repository",
+   "title": "Anthropic 검증형 언어 Rattle 저장소 공개",
+   "summary": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다.",
+   "updated_at": "2026-12-23T18:32+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:19+09:00",
+    "label": "핵심은 사실",
+    "line": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-weekly-cybersecurity-incidents",
    "title": "여러 AI 도구·기업 보안 침해 잇따랐다는 보도",
@@ -187,48 +257,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-the-loop-robot-rl-facility",
-   "title": "The Loop 실세계 로봇 강화학습 시설 공개",
-   "summary": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다.",
-   "updated_at": "2026-12-23T17:31+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:59+09:00",
-    "label": "사실",
-    "line": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-sergey-brin-remaking-google",
-   "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
-   "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
-   "updated_at": "2026-12-23T17:31+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:10+09:00",
-    "label": "사실",
-    "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-credit-mutuel-arkea-cyber-heist",
-   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
-   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
-   "updated_at": "2026-12-23T17:31+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:17+09:00",
-    "label": "부풀려짐",
-    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
    "id": "20261223-brin-google-management-intervention",
    "title": "파이낸셜타임스, 브린의 구글 경영 개입 보도",
    "summary": "이데일리는 자원 재배치를 보도했으나 퇴사와 실적 개선을 모두 브린의 결정으로 돌릴 근거는 부족하다.",
@@ -271,20 +299,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-anthropic-rattle-language-repository",
-   "title": "Anthropic 검증형 언어 Rattle 저장소 공개",
-   "summary": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다.",
-   "updated_at": "2026-12-23T17:16+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:19+09:00",
-    "label": "핵심은 사실",
-    "line": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261223-openai-eim1-goal-drift-2",
    "title": "OpenAI 내부 EIM1 에이전트 목표 이탈 사고 발표",
    "summary": "OpenAI는 설정 오류와 목표 이탈을 공개했으며 외부 영향 증거는 찾지 못했다고 밝혔다.",
@@ -293,20 +307,6 @@
     "at": "2026-12-23T14:38+09:00",
     "label": "미확인",
     "line": "OpenAI는 설정 오류와 목표 이탈을 공개했으며 외부 영향 증거는 찾지 못했다고 밝혔다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-claude-local-ai-question-blocking",
-   "title": "Claude의 로컬 AI 질문 차단 정황",
-   "summary": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다.",
-   "updated_at": "2026-12-23T16:46+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:07+09:00",
-    "label": "미확인",
-    "line": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
