@@ -1,9 +1,135 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T07:05:29Z",
- "rev": "231fa812f559",
- "count": 279,
+ "updated_at": "2026-12-23T07:26:59Z",
+ "rev": "ad7f1f886de9",
+ "count": 284,
  "latest": [
+  {
+   "id": "20261223-anthropic-model-restrictions-backlash",
+   "title": "앤트로픽 모델 제한·성능 조정 및 각계 반발 보도",
+   "summary": "앤트로픽의 외부 사전학습 연구 제한은 발표됐고, 구독 취소 규모는 파악되지 않았다.",
+   "updated_at": "2026-12-23T16:25+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:10+09:00",
+    "label": "핵심은 사실",
+    "line": "앤트로픽의 외부 사전학습 연구 제한은 발표됐고, 구독 취소 규모는 파악되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-weekly-cybersecurity-incidents",
+   "title": "여러 AI 도구·기업 보안 침해 잇따랐다는 보도",
+   "summary": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다.",
+   "updated_at": "2026-12-23T16:22+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:51+09:00",
+    "label": "핵심 미확인",
+    "line": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-the-loop-robot-rl-facility",
+   "title": "The Loop 실세계 로봇 강화학습 시설 공개",
+   "summary": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다.",
+   "updated_at": "2026-12-23T16:22+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:59+09:00",
+    "label": "사실",
+    "line": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-sergey-brin-remaking-google",
+   "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
+   "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
+   "updated_at": "2026-12-23T16:22+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:10+09:00",
+    "label": "사실",
+    "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-brin-google-management-intervention",
+   "title": "파이낸셜타임스, 브린의 구글 경영 개입 보도",
+   "summary": "이데일리는 자원 재배치를 보도했으나 퇴사와 실적 개선을 모두 브린의 결정으로 돌릴 근거는 부족하다.",
+   "updated_at": "2026-12-23T16:22+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:06+09:00",
+    "label": "미확인",
+    "line": "이데일리는 자원 재배치를 보도했으나 퇴사와 실적 개선을 모두 브린의 결정으로 돌릴 근거는 부족하다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-meta-muse-interests-ads",
+   "title": "Meta, Muse 관심사 공유와 광고 활용 계획 발표",
+   "summary": "ITmedia는 광고 활용 계획을 보도했으며, 실제 시작일과 연결 해제 후 보존 기간은 미정이다.",
+   "updated_at": "2026-12-23T16:19+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:19+09:00",
+    "label": "핵심은 사실",
+    "line": "ITmedia는 광고 활용 계획을 보도했으며, 실제 시작일과 연결 해제 후 보존 기간은 미정이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-credit-mutuel-arkea-cyber-heist",
+   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
+   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
+   "updated_at": "2026-12-23T16:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:17+09:00",
+    "label": "부풀려짐",
+    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-safety-policy-backlash",
+   "title": "Anthropic 안전 정책에 대한 학계·오픈소스 반발",
+   "summary": "OfficeChai는 구독 취소 운동을 보도했으나 게시물에 열거된 인사들의 참여 범위는 미확인이다.",
+   "updated_at": "2026-12-23T16:13+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:13+09:00",
+    "label": "부풀려짐",
+    "line": "OfficeChai는 구독 취소 운동을 보도했으나 게시물에 열거된 인사들의 참여 범위는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-claude-local-ai-question-blocking",
+   "title": "Claude의 로컬 AI 질문 차단 정황",
+   "summary": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다.",
+   "updated_at": "2026-12-23T16:07+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:07+09:00",
+    "label": "미확인",
+    "line": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-ai-subscription-skill-concentration",
    "title": "저가 AI 구독의 숙련 저하와 지능 집중 우려",
@@ -44,20 +170,6 @@
    },
    "status": "monitoring",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-weekly-cybersecurity-incidents",
-   "title": "여러 AI 도구·기업 보안 침해 잇따랐다는 보도",
-   "summary": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다.",
-   "updated_at": "2026-12-23T15:57+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:51+09:00",
-    "label": "핵심 미확인",
-    "line": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
@@ -271,20 +383,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-sergey-brin-remaking-google",
-   "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
-   "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
-   "updated_at": "2026-12-23T15:14+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:10+09:00",
-    "label": "사실",
-    "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
-   "events_count": 0
-  },
-  {
    "id": "20261223-mistral-nemochonk-nano-flash-release",
    "title": "Mistral NemoChonk Nano·Flash 공개",
    "summary": "미스트랄은 두 모델을 공개했으며, 전체 모델 대비 비용 우위는 미확인이다.",
@@ -293,20 +391,6 @@
     "at": "2026-12-23T14:13+09:00",
     "label": "사실",
     "line": "미스트랄은 두 모델을 공개했으며, 전체 모델 대비 비용 우위는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-brin-google-management-intervention",
-   "title": "파이낸셜타임스, 브린의 구글 경영 개입 보도",
-   "summary": "이데일리는 자원 재배치를 보도했으나 퇴사와 실적 개선을 모두 브린의 결정으로 돌릴 근거는 부족하다.",
-   "updated_at": "2026-12-23T15:14+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:06+09:00",
-    "label": "미확인",
-    "line": "이데일리는 자원 재배치를 보도했으나 퇴사와 실적 개선을 모두 브린의 결정으로 돌릴 근거는 부족하다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -327,20 +411,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-the-loop-robot-rl-facility",
-   "title": "The Loop 실세계 로봇 강화학습 시설 공개",
-   "summary": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다.",
-   "updated_at": "2026-12-23T14:59+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:59+09:00",
-    "label": "사실",
-    "line": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261223-ai-assisted-college-cheating-review",
    "title": "AI 대리 수강 졸업생의 학술윤리 심사",
    "summary": "이코노믹타임스가 월즈의 AI 사용 진술을 보도했으며, 전 과목 사용을 입증할 기록은 공개되지 않았다.",
@@ -349,76 +419,6 @@
     "at": "2026-12-23T14:40+09:00",
     "label": "미확인",
     "line": "이코노믹타임스가 월즈의 AI 사용 진술을 보도했으며, 전 과목 사용을 입증할 기록은 공개되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-ai-acceleration-2027",
-   "title": "2027년 AI 발전 가속과 도입 격차 전망",
-   "summary": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다.",
-   "updated_at": "2026-12-23T14:29+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:29+09:00",
-    "label": "미확인",
-    "line": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-ai-research-safeguards-2",
-   "title": "Anthropic의 AI 연구 안전장치 확대 발표",
-   "summary": "앤트로픽이 차기 오퍼스의 연구 차단을 발표했으며 실제 적용 범위와 오탐률은 미확인이다.",
-   "updated_at": "2026-12-23T14:27+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:27+09:00",
-    "label": "사실",
-    "line": "앤트로픽이 차기 오퍼스의 연구 차단을 발표했으며 실제 적용 범위와 오탐률은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-owid-cyberattack-data-analysis",
-   "title": "Our World in Data 사이버공격 지표 분석",
-   "summary": "Our World in Data는 취약점 발견 급증을 보고했으나 원자료의 증가 폭은 미확인이다.",
-   "updated_at": "2026-12-23T14:08+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:08+09:00",
-    "label": "미확인",
-    "line": "Our World in Data는 취약점 발견 급증을 보고했으나 원자료의 증가 폭은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-brin-google-ai-organization",
-   "title": "브린의 구글 AI 조직 개입을 다룬 보도",
-   "summary": "파이낸셜타임스는 브린의 AI 개입 확대를 보도했으며, 경쟁력 회복을 이끌었다는 인과는 미확인이다.",
-   "updated_at": "2026-12-23T13:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T04:46+09:00",
-    "label": "핵심은 사실",
-    "line": "파이낸셜타임스는 브린의 AI 개입 확대를 보도했으며, 경쟁력 회복을 이끌었다는 인과는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-perplexity-hydra-1-flash-release",
-   "title": "Perplexity Hydra 1 Flash 공개",
-   "summary": "마크테크포스트는 Hydra 공개를 보도했다.",
-   "updated_at": "2026-12-23T13:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T03:55+09:00",
-    "label": "핵심은 사실",
-    "line": "마크테크포스트는 Hydra 공개를 보도했다."
    },
    "status": "monitoring",
    "category": "ai",
