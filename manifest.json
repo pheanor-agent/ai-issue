@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T14:34:13Z",
- "rev": "2f6547aa81d5",
+ "updated_at": "2026-12-23T14:49:12Z",
+ "rev": "b16f1a550f9d",
  "count": 286,
  "latest": [
+  {
+   "id": "20261223-ai-assisted-college-cheating-review",
+   "title": "AI 대리 수강 졸업생의 학술윤리 심사",
+   "summary": "이코노믹타임스가 월즈의 AI 사용 진술을 보도했으며, 전 과목 사용을 입증할 기록은 공개되지 않았다.",
+   "updated_at": "2026-12-23T23:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:40+09:00",
+    "label": "미확인",
+    "line": "이코노믹타임스가 월즈의 AI 사용 진술을 보도했으며, 전 과목 사용을 입증할 기록은 공개되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-sergey-brin-remaking-google",
    "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
@@ -310,20 +324,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-ai-assisted-college-cheating-review",
-   "title": "AI 대리 수강 졸업생의 학술윤리 심사",
-   "summary": "이코노믹타임스가 월즈의 AI 사용 진술을 보도했으며, 전 과목 사용을 입증할 기록은 공개되지 않았다.",
-   "updated_at": "2026-12-23T17:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:40+09:00",
-    "label": "미확인",
-    "line": "이코노믹타임스가 월즈의 AI 사용 진술을 보도했으며, 전 과목 사용을 입증할 기록은 공개되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
