@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T22:50:06Z",
- "rev": "674007085e5e",
- "count": 302,
+ "updated_at": "2026-12-23T23:09:34Z",
+ "rev": "470712aeeade",
+ "count": 306,
  "latest": [
   {
    "id": "20261223-neel-nanda-google-deepmind-resignation",
@@ -153,20 +153,6 @@
     "at": "2026-12-23T14:55+09:00",
     "label": "핵심은 사실",
     "line": "아레나가 1245점과 작업당 0.33달러를 발표했으며, 순위표 반영 시점은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-metr-anthropic-agent-audit",
-   "title": "METR 감사의 Anthropic 자율 에이전트 운영 보도",
-   "summary": "METR은 모의 공격 탐지 공백을 보고했고, 회사 장악과 운영 수치는 미확인이다.",
-   "updated_at": "2026-12-23T15:16+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:16+09:00",
-    "label": "미확인",
-    "line": "METR은 모의 공격 탐지 공백을 보고했고, 회사 장악과 운영 수치는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -422,6 +408,20 @@
    },
    "status": "monitoring",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-cern-mistral-particle-physics-foundation",
+   "title": "CERN·Mistral, 입자물리 기초 모델 훈련 계획",
+   "summary": "로이터는 모의 충돌 학습 계획을 보도했고, 실험 기록 1엑사바이트 제공은 근거가 없다.",
+   "updated_at": "2026-12-23T10:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T04:06+09:00",
+    "label": "부풀려짐",
+    "line": "로이터는 모의 충돌 학습 계획을 보도했고, 실험 기록 1엑사바이트 제공은 근거가 없다."
+   },
+   "status": "monitoring",
+   "category": "science",
    "events_count": 0
   }
  ]
