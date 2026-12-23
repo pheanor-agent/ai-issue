@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T13:20:25Z",
- "rev": "312ebf1ab204",
+ "updated_at": "2026-12-23T13:49:08Z",
+ "rev": "85ff7789fcf3",
  "count": 285,
  "latest": [
+  {
+   "id": "20261223-credit-mutuel-arkea-cyber-heist",
+   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
+   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
+   "updated_at": "2026-12-23T22:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:17+09:00",
+    "label": "부풀려짐",
+    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-claude-local-ai-question-blocking",
+   "title": "Claude의 로컬 AI 질문 차단 정황",
+   "summary": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다.",
+   "updated_at": "2026-12-23T22:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:07+09:00",
+    "label": "미확인",
+    "line": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-openai-im2-run-pauses-agent-freeze",
    "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
@@ -159,20 +187,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-credit-mutuel-arkea-cyber-heist",
-   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
-   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
-   "updated_at": "2026-12-23T19:32+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:17+09:00",
-    "label": "부풀려짐",
-    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
    "id": "20261223-all-math-solved-joke",
    "title": "수학 문제 완전 해결 시점 농담",
    "summary": "X의 41일은 농담이며 네 번째로 풀렸다는 문제의 정체는 확인되지 않았다.",
@@ -184,20 +198,6 @@
    },
    "status": "closed",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-claude-local-ai-question-blocking",
-   "title": "Claude의 로컬 AI 질문 차단 정황",
-   "summary": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다.",
-   "updated_at": "2026-12-23T19:16+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:07+09:00",
-    "label": "미확인",
-    "line": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
