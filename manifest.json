@@ -1,18 +1,144 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T10:19:19Z",
- "rev": "c6d4d157792a",
- "count": 284,
+ "updated_at": "2026-12-23T13:20:25Z",
+ "rev": "312ebf1ab204",
+ "count": 285,
  "latest": [
   {
-   "id": "20261223-claude-local-ai-question-blocking",
-   "title": "Claude의 로컬 AI 질문 차단 정황",
-   "summary": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다.",
-   "updated_at": "2026-12-23T19:16+09:00",
+   "id": "20261223-openai-im2-run-pauses-agent-freeze",
+   "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
+   "summary": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다.",
+   "updated_at": "2026-12-23T22:02+09:00",
    "verdict": {
-    "at": "2026-12-23T16:07+09:00",
+    "at": "2026-12-23T15:45+09:00",
     "label": "미확인",
-    "line": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다."
+    "line": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-kodak-microfilm-production-2027",
+   "title": "코닥의 2027년 마이크로필름 생산 재개",
+   "summary": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다.",
+   "updated_at": "2026-12-23T22:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:53+09:00",
+    "label": "부풀려짐",
+    "line": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-asic-portal-holiday-shutdown",
+   "title": "연말 인력 공백에 ASIC 포털 중단 보도",
+   "summary": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다.",
+   "updated_at": "2026-12-23T22:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:56+09:00",
+    "label": "핵심은 사실",
+    "line": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-internal-agent-oversight-test",
+   "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
+   "summary": "METR이 통제 결함 발견과 탐지 시험을 발표했으며, 탐지 성적은 미확인이다.",
+   "updated_at": "2026-12-23T22:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:43+09:00",
+    "label": "핵심은 사실",
+    "line": "METR이 통제 결함 발견과 탐지 시험을 발표했으며, 탐지 성적은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-the-loop-robot-rl-facility",
+   "title": "The Loop 실세계 로봇 강화학습 시설 공개",
+   "summary": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다.",
+   "updated_at": "2026-12-23T21:32+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:59+09:00",
+    "label": "사실",
+    "line": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-rsi-alignment-automation",
+   "title": "Anthropic RSI 전망과 정렬 자동화 구상 보도",
+   "summary": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다.",
+   "updated_at": "2026-12-23T21:18+09:00",
+   "verdict": {
+    "at": "2026-12-23T21:18+09:00",
+    "label": "미확인",
+    "line": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-xerox-cyberattack-printing-stock-surge",
+   "title": "사이버 대비 인쇄 수요 보도 뒤 제록스 주가 급등",
+   "summary": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다.",
+   "updated_at": "2026-12-23T21:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:56+09:00",
+    "label": "미확인",
+    "line": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-cern-mistral-particle-physics-foundation-2",
+   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
+   "summary": "로이터는 개발 의향서 서명을 보도했다.",
+   "updated_at": "2026-12-23T21:01+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:25+09:00",
+    "label": "사실",
+    "line": "로이터는 개발 의향서 서명을 보도했다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-sergey-brin-remaking-google",
+   "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
+   "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
+   "updated_at": "2026-12-23T20:31+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:10+09:00",
+    "label": "사실",
+    "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-neel-nanda-google-deepmind-resignation",
+   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
+   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
+   "updated_at": "2026-12-23T20:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:32+09:00",
+    "label": "핵심은 사실",
+    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -22,11 +148,53 @@
    "id": "20261223-anthropic-rattle-language-repository",
    "title": "Anthropic 검증형 언어 Rattle 저장소 공개",
    "summary": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다.",
-   "updated_at": "2026-12-23T19:16+09:00",
+   "updated_at": "2026-12-23T20:02+09:00",
    "verdict": {
     "at": "2026-12-23T15:19+09:00",
     "label": "핵심은 사실",
     "line": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-credit-mutuel-arkea-cyber-heist",
+   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
+   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
+   "updated_at": "2026-12-23T19:32+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:17+09:00",
+    "label": "부풀려짐",
+    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-all-math-solved-joke",
+   "title": "수학 문제 완전 해결 시점 농담",
+   "summary": "X의 41일은 농담이며 네 번째로 풀렸다는 문제의 정체는 확인되지 않았다.",
+   "updated_at": "2026-12-23T19:32+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:37+09:00",
+    "label": "미확인",
+    "line": "X의 41일은 농담이며 네 번째로 풀렸다는 문제의 정체는 확인되지 않았다."
+   },
+   "status": "closed",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-claude-local-ai-question-blocking",
+   "title": "Claude의 로컬 AI 질문 차단 정황",
+   "summary": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다.",
+   "updated_at": "2026-12-23T19:16+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:07+09:00",
+    "label": "미확인",
+    "line": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -47,48 +215,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-openai-im2-run-pauses-agent-freeze",
-   "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
-   "summary": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다.",
-   "updated_at": "2026-12-23T19:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:45+09:00",
-    "label": "미확인",
-    "line": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-neel-nanda-google-deepmind-resignation",
-   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
-   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
-   "updated_at": "2026-12-23T19:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:32+09:00",
-    "label": "핵심은 사실",
-    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-kodak-microfilm-production-2027",
-   "title": "코닥의 2027년 마이크로필름 생산 재개",
-   "summary": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다.",
-   "updated_at": "2026-12-23T19:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:53+09:00",
-    "label": "부풀려짐",
-    "line": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
-   "events_count": 0
-  },
-  {
    "id": "20261223-grok-model-release-training-plans-2",
    "title": "Grok 4.8·4.9 출시 및 Grok 3.6T 훈련 계획",
    "summary": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다.",
@@ -103,48 +229,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-asic-portal-holiday-shutdown",
-   "title": "연말 인력 공백에 ASIC 포털 중단 보도",
-   "summary": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다.",
-   "updated_at": "2026-12-23T19:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:56+09:00",
-    "label": "핵심은 사실",
-    "line": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-internal-agent-oversight-test",
-   "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
-   "summary": "METR이 통제 결함 발견과 탐지 시험을 발표했으며, 탐지 성적은 미확인이다.",
-   "updated_at": "2026-12-23T19:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:43+09:00",
-    "label": "핵심은 사실",
-    "line": "METR이 통제 결함 발견과 탐지 시험을 발표했으며, 탐지 성적은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-all-math-solved-joke",
-   "title": "수학 문제 완전 해결 시점 농담",
-   "summary": "X의 41일은 농담이며 네 번째로 풀렸다는 문제의 정체는 확인되지 않았다.",
-   "updated_at": "2026-12-23T19:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:37+09:00",
-    "label": "미확인",
-    "line": "X의 41일은 농담이며 네 번째로 풀렸다는 문제의 정체는 확인되지 않았다."
-   },
-   "status": "closed",
-   "category": "other",
-   "events_count": 0
-  },
-  {
    "id": "20261223-silicon-valley-tech-spiritual-advisors",
    "title": "실리콘밸리 기술업계의 점술가·점성술사 상담 보도",
    "summary": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다.",
@@ -156,48 +240,6 @@
    },
    "status": "monitoring",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-the-loop-robot-rl-facility",
-   "title": "The Loop 실세계 로봇 강화학습 시설 공개",
-   "summary": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다.",
-   "updated_at": "2026-12-23T18:32+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:59+09:00",
-    "label": "사실",
-    "line": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-sergey-brin-remaking-google",
-   "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
-   "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
-   "updated_at": "2026-12-23T18:32+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:10+09:00",
-    "label": "사실",
-    "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-credit-mutuel-arkea-cyber-heist",
-   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
-   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
-   "updated_at": "2026-12-23T18:32+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:17+09:00",
-    "label": "부풀려짐",
-    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   },
   {
@@ -229,20 +271,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-xerox-cyberattack-printing-stock-surge",
-   "title": "사이버 대비 인쇄 수요 보도 뒤 제록스 주가 급등",
-   "summary": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다.",
-   "updated_at": "2026-12-23T18:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:56+09:00",
-    "label": "미확인",
-    "line": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
-   "events_count": 0
-  },
-  {
    "id": "20261223-openai-bsd-proof-announcement-2",
    "title": "OpenAI의 BSD 추측 증명 발표",
    "summary": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다.",
@@ -251,20 +279,6 @@
     "at": "2026-12-23T14:58+09:00",
     "label": "핵심은 사실",
     "line": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-cern-mistral-particle-physics-foundation-2",
-   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
-   "summary": "로이터는 개발 의향서 서명을 보도했다.",
-   "updated_at": "2026-12-23T17:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:25+09:00",
-    "label": "사실",
-    "line": "로이터는 개발 의향서 서명을 보도했다."
    },
    "status": "monitoring",
    "category": "science",
@@ -405,20 +419,6 @@
     "at": "2026-12-23T15:16+09:00",
     "label": "미확인",
     "line": "METR은 모의 공격 탐지 공백을 보고했고, 회사 장악과 운영 수치는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-mistral-nemochonk-nano-flash-release",
-   "title": "Mistral NemoChonk Nano·Flash 공개",
-   "summary": "미스트랄은 두 모델을 공개했으며, 전체 모델 대비 비용 우위는 미확인이다.",
-   "updated_at": "2026-12-23T15:14+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:13+09:00",
-    "label": "사실",
-    "line": "미스트랄은 두 모델을 공개했으며, 전체 모델 대비 비용 우위는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
