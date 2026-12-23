@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T13:55:22Z",
- "rev": "fcdab0adab7a",
+ "updated_at": "2026-12-23T14:04:03Z",
+ "rev": "587032d36ba8",
  "count": 286,
  "latest": [
+  {
+   "id": "20261223-neel-nanda-google-deepmind-resignation",
+   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
+   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
+   "updated_at": "2026-12-23T23:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:32+09:00",
+    "label": "핵심은 사실",
+    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-credit-mutuel-arkea-cyber-heist",
    "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
@@ -170,20 +184,6 @@
    },
    "status": "monitoring",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-neel-nanda-google-deepmind-resignation",
-   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
-   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
-   "updated_at": "2026-12-23T20:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:32+09:00",
-    "label": "핵심은 사실",
-    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
