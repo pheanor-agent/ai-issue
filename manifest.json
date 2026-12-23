@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T20:09:45Z",
- "rev": "92c974851ac2",
+ "updated_at": "2026-12-23T20:19:22Z",
+ "rev": "d213a08cd4ac",
  "count": 286,
  "latest": [
   {
@@ -16,20 +16,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-owid-cyberattack-data-analysis",
-   "title": "Our World in Data 사이버공격 지표 분석",
-   "summary": "Our World in Data는 취약점 발견 급증을 보고했으나 원자료의 증가 폭은 미확인이다.",
-   "updated_at": "2026-12-23T23:16+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:08+09:00",
-    "label": "미확인",
-    "line": "Our World in Data는 취약점 발견 급증을 보고했으나 원자료의 증가 폭은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
@@ -419,6 +405,20 @@
     "at": "2026-12-23T05:15+09:00",
     "label": "미확인",
     "line": "X 글은 장기 위험을 제기했고, 저가 구독이 신입 역량을 떨어뜨린다는 인과관계는 미확인이다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-ai-acceleration-2027-forecast",
+   "title": "AI 역량과 도입 가속에 대한 2027년 전망",
+   "summary": "엘라드 길의 X 글은 2027년 변곡점을 전망했으며, 열 배의 비교 기준은 제시하지 않았다.",
+   "updated_at": "2026-12-23T03:53+09:00",
+   "verdict": {
+    "at": "2026-12-23T03:53+09:00",
+    "label": "미확인",
+    "line": "엘라드 길의 X 글은 2027년 변곡점을 전망했으며, 열 배의 비교 기준은 제시하지 않았다."
    },
    "status": "closed",
    "category": "ai",
