@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T17:34:01Z",
- "rev": "4b73c2729f51",
+ "updated_at": "2026-12-23T18:04:09Z",
+ "rev": "989318854f6c",
  "count": 286,
  "latest": [
   {
@@ -72,20 +72,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-cern-mistral-particle-physics-foundation-2",
-   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
-   "summary": "로이터는 개발 의향서 서명을 보도했다.",
-   "updated_at": "2026-12-23T21:01+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:25+09:00",
-    "label": "사실",
-    "line": "로이터는 개발 의향서 서명을 보도했다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   },
   {
@@ -422,6 +408,20 @@
    },
    "status": "monitoring",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-cern-mistral-particle-physics-foundation",
+   "title": "CERN·Mistral, 입자물리 기초 모델 훈련 계획",
+   "summary": "로이터는 모의 충돌 학습 계획을 보도했고, 실험 기록 1엑사바이트 제공은 근거가 없다.",
+   "updated_at": "2026-12-23T10:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T04:06+09:00",
+    "label": "부풀려짐",
+    "line": "로이터는 모의 충돌 학습 계획을 보도했고, 실험 기록 1엑사바이트 제공은 근거가 없다."
+   },
+   "status": "monitoring",
+   "category": "science",
    "events_count": 0
   }
  ]
