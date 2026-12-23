@@ -1,9 +1,177 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T06:19:23Z",
- "rev": "c5e26d4a2416",
- "count": 270,
+ "updated_at": "2026-12-23T06:46:31Z",
+ "rev": "f7d33609a26c",
+ "count": 274,
  "latest": [
+  {
+   "id": "20261223-anthropic-internal-agent-oversight-test",
+   "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
+   "summary": "METR이 통제 결함 발견과 탐지 시험을 발표했으며, 탐지 성적은 미확인이다.",
+   "updated_at": "2026-12-23T15:43+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:43+09:00",
+    "label": "핵심은 사실",
+    "line": "METR이 통제 결함 발견과 탐지 시험을 발표했으며, 탐지 성적은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-silicon-valley-tech-spiritual-advisors",
+   "title": "실리콘밸리 기술업계의 점술가·점성술사 상담 보도",
+   "summary": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다.",
+   "updated_at": "2026-12-23T15:41+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:41+09:00",
+    "label": "미확인",
+    "line": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-weekly-cybersecurity-incidents",
+   "title": "여러 AI 도구·기업 보안 침해 잇따랐다는 보도",
+   "summary": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다.",
+   "updated_at": "2026-12-23T15:39+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:51+09:00",
+    "label": "핵심 미확인",
+    "line": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-openai-eim1-goal-drift-2",
+   "title": "OpenAI 내부 EIM1 에이전트 목표 이탈 사고 발표",
+   "summary": "OpenAI는 설정 오류와 목표 이탈을 공개했으며 외부 영향 증거는 찾지 못했다고 밝혔다.",
+   "updated_at": "2026-12-23T15:39+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:38+09:00",
+    "label": "미확인",
+    "line": "OpenAI는 설정 오류와 목표 이탈을 공개했으며 외부 영향 증거는 찾지 못했다고 밝혔다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-openai-bsd-proof-announcement-2",
+   "title": "OpenAI의 BSD 추측 증명 발표",
+   "summary": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다.",
+   "updated_at": "2026-12-23T15:39+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:58+09:00",
+    "label": "핵심은 사실",
+    "line": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-neel-nanda-google-deepmind-resignation",
+   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
+   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
+   "updated_at": "2026-12-23T15:39+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:32+09:00",
+    "label": "핵심은 사실",
+    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-moonshot-kimi-k3-2-flash-launch",
+   "title": "문순AI Kimi K3.2 Flash 공개",
+   "summary": "아레나가 1245점과 작업당 0.33달러를 발표했으며, 순위표 반영 시점은 미확인이다.",
+   "updated_at": "2026-12-23T15:39+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:55+09:00",
+    "label": "핵심은 사실",
+    "line": "아레나가 1245점과 작업당 0.33달러를 발표했으며, 순위표 반영 시점은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-cern-mistral-particle-physics-foundation-2",
+   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
+   "summary": "로이터는 개발 의향서 서명을 보도했다.",
+   "updated_at": "2026-12-23T15:39+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:25+09:00",
+    "label": "사실",
+    "line": "로이터는 개발 의향서 서명을 보도했다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-all-math-solved-joke",
+   "title": "수학 문제 완전 해결 시점 농담",
+   "summary": "X의 41일은 농담이며 네 번째로 풀렸다는 문제의 정체는 확인되지 않았다.",
+   "updated_at": "2026-12-23T15:37+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:37+09:00",
+    "label": "미확인",
+    "line": "X의 41일은 농담이며 네 번째로 풀렸다는 문제의 정체는 확인되지 않았다."
+   },
+   "status": "closed",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-grok-model-release-training-plans-2",
+   "title": "Grok 4.8·4.9 출시 및 Grok 3.6T 훈련 계획",
+   "summary": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다.",
+   "updated_at": "2026-12-23T15:25+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:25+09:00",
+    "label": "핵심은 사실",
+    "line": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-rattle-language-repository",
+   "title": "Anthropic 검증형 언어 Rattle 저장소 공개",
+   "summary": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다.",
+   "updated_at": "2026-12-23T15:19+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:19+09:00",
+    "label": "핵심은 사실",
+    "line": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-metr-anthropic-agent-audit",
+   "title": "METR 감사의 Anthropic 자율 에이전트 운영 보도",
+   "summary": "METR은 모의 공격 탐지 공백을 보고했고, 회사 장악과 운영 수치는 미확인이다.",
+   "updated_at": "2026-12-23T15:16+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:16+09:00",
+    "label": "미확인",
+    "line": "METR은 모의 공격 탐지 공백을 보고했고, 회사 장악과 운영 수치는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-sergey-brin-remaking-google",
    "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
@@ -41,20 +209,6 @@
     "at": "2026-12-23T15:06+09:00",
     "label": "미확인",
     "line": "이데일리는 자원 재배치를 보도했으나 퇴사와 실적 개선을 모두 브린의 결정으로 돌릴 근거는 부족하다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-rattle-language-repository",
-   "title": "Anthropic 검증형 언어 Rattle 저장소 공개",
-   "summary": "X 이용자가 보고한 465ms와 241ms의 차이는 독립 재현 자료가 없다.",
-   "updated_at": "2026-12-23T15:14+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:08+09:00",
-    "label": "핵심은 사실",
-    "line": "X 이용자가 보고한 465ms와 241ms의 차이는 독립 재현 자료가 없다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -103,20 +257,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-openai-bsd-proof-announcement-2",
-   "title": "OpenAI의 BSD 추측 증명 발표",
-   "summary": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다.",
-   "updated_at": "2026-12-23T14:58+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:58+09:00",
-    "label": "핵심은 사실",
-    "line": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
    "id": "20261223-xerox-cyberattack-printing-stock-surge",
    "title": "사이버 대비 인쇄 수요 보도 뒤 제록스 주가 급등",
    "summary": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다.",
@@ -131,48 +271,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-moonshot-kimi-k3-2-flash-launch",
-   "title": "문순AI Kimi K3.2 Flash 공개",
-   "summary": "아레나가 1245점과 작업당 0.33달러를 발표했으며, 순위표 반영 시점은 미확인이다.",
-   "updated_at": "2026-12-23T14:55+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:55+09:00",
-    "label": "핵심은 사실",
-    "line": "아레나가 1245점과 작업당 0.33달러를 발표했으며, 순위표 반영 시점은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-weekly-cybersecurity-incidents",
-   "title": "여러 AI 도구·기업 보안 침해 잇따랐다는 보도",
-   "summary": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다.",
-   "updated_at": "2026-12-23T14:51+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:51+09:00",
-    "label": "핵심 미확인",
-    "line": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-openai-eim1-goal-drift-2",
-   "title": "OpenAI 내부 EIM1 에이전트 목표 이탈 사고 발표",
-   "summary": "OpenAI는 설정 오류와 목표 이탈을 공개했으며 외부 영향 증거는 찾지 못했다고 밝혔다.",
-   "updated_at": "2026-12-23T14:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:38+09:00",
-    "label": "미확인",
-    "line": "OpenAI는 설정 오류와 목표 이탈을 공개했으며 외부 영향 증거는 찾지 못했다고 밝혔다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261223-ai-assisted-college-cheating-review",
    "title": "AI 대리 수강 졸업생의 학술윤리 심사",
    "summary": "이코노믹타임스가 월즈의 AI 사용 진술을 보도했으며, 전 과목 사용을 입증할 기록은 공개되지 않았다.",
@@ -181,20 +279,6 @@
     "at": "2026-12-23T14:40+09:00",
     "label": "미확인",
     "line": "이코노믹타임스가 월즈의 AI 사용 진술을 보도했으며, 전 과목 사용을 입증할 기록은 공개되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-neel-nanda-google-deepmind-resignation",
-   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
-   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
-   "updated_at": "2026-12-23T14:32+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:32+09:00",
-    "label": "핵심은 사실",
-    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -223,34 +307,6 @@
     "at": "2026-12-23T14:27+09:00",
     "label": "사실",
     "line": "앤트로픽이 차기 오퍼스의 연구 차단을 발표했으며 실제 적용 범위와 오탐률은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-cern-mistral-particle-physics-foundation-2",
-   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
-   "summary": "로이터는 개발 의향서 서명을 보도했고, 실험자료 1엑사바이트 인계와 모델 성능은 미확인이다.",
-   "updated_at": "2026-12-23T14:25+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:25+09:00",
-    "label": "사실",
-    "line": "로이터는 개발 의향서 서명을 보도했고, 실험자료 1엑사바이트 인계와 모델 성능은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-grok-model-release-training-plans-2",
-   "title": "Grok 4.8·4.9 출시 및 Grok 3.6T 훈련 계획",
-   "summary": "머스크가 Grok 4.8·4.9 출시를 예고했으며 실제 공개 여부는 미확인이다.",
-   "updated_at": "2026-12-23T14:19+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:19+09:00",
-    "label": "핵심 미확인",
-    "line": "머스크가 Grok 4.8·4.9 출시를 예고했으며 실제 공개 여부는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -363,62 +419,6 @@
     "at": "2026-12-23T04:39+09:00",
     "label": "핵심은 사실",
     "line": "기키 가젯은 오픈AI 주장을 보도했고 두 회사의 동시 반증은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-brin-google-remaking-article",
-   "title": "브린의 구글 재편을 다룬 기사",
-   "summary": "파이낸셜타임스는 일부 연산 재배정을 보도했고, 브린의 AI 전권과 Gemini 4 성과는 미확인이다.",
-   "updated_at": "2026-12-23T10:46+09:00",
-   "verdict": {
-    "at": "2026-12-23T04:44+09:00",
-    "label": "핵심은 사실",
-    "line": "파이낸셜타임스는 일부 연산 재배정을 보도했고, 브린의 AI 전권과 Gemini 4 성과는 미확인이다."
-   },
-   "status": "paused",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-claude-5-6-launch",
-   "title": "Anthropic, Claude 5.6 모델 출시 발표",
-   "summary": "더넥스트웹과 아라긱이 병합 개입을 보도했으며 되돌리기 요청 초안과 메시지 수정은 미확인이다.",
-   "updated_at": "2026-12-23T10:31+09:00",
-   "verdict": {
-    "at": "2026-12-23T04:27+09:00",
-    "label": "핵심은 사실",
-    "line": "더넥스트웹과 아라긱이 병합 개입을 보도했으며 되돌리기 요청 초안과 메시지 수정은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-ai-assisted-college-cheating",
-   "title": "AI 대필 대학 수료 사례와 학업 윤리 심사 보도",
-   "summary": "이코노믹타임스가 월즈의 22과목 AI 사용 주장을 전했으며 뉴욕타임스 원문은 미확인이다.",
-   "updated_at": "2026-12-23T10:31+09:00",
-   "verdict": {
-    "at": "2026-12-23T04:19+09:00",
-    "label": "미확인",
-    "line": "이코노믹타임스가 월즈의 22과목 AI 사용 주장을 전했으며 뉴욕타임스 원문은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-cern-mistral-particle-physics-foundation",
-   "title": "CERN·Mistral, 입자물리 기초 모델 훈련 계획",
-   "summary": "로이터는 모의 충돌 학습 계획을 보도했고, 실험 기록 1엑사바이트 제공은 근거가 없다.",
-   "updated_at": "2026-12-23T10:17+09:00",
-   "verdict": {
-    "at": "2026-12-23T04:06+09:00",
-    "label": "부풀려짐",
-    "line": "로이터는 모의 충돌 학습 계획을 보도했고, 실험 기록 1엑사바이트 제공은 근거가 없다."
    },
    "status": "monitoring",
    "category": "science",
