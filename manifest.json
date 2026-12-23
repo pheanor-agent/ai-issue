@@ -1,9 +1,93 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T08:52:00Z",
- "rev": "424836b929ca",
+ "updated_at": "2026-12-23T09:06:39Z",
+ "rev": "6f74a027e275",
  "count": 284,
  "latest": [
+  {
+   "id": "20261223-xerox-cyberattack-printing-stock-surge",
+   "title": "사이버 대비 인쇄 수요 보도 뒤 제록스 주가 급등",
+   "summary": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다.",
+   "updated_at": "2026-12-23T18:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:56+09:00",
+    "label": "미확인",
+    "line": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-weekly-cybersecurity-incidents",
+   "title": "여러 AI 도구·기업 보안 침해 잇따랐다는 보도",
+   "summary": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다.",
+   "updated_at": "2026-12-23T18:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:51+09:00",
+    "label": "핵심 미확인",
+    "line": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-openai-bsd-proof-announcement-2",
+   "title": "OpenAI의 BSD 추측 증명 발표",
+   "summary": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다.",
+   "updated_at": "2026-12-23T18:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:58+09:00",
+    "label": "핵심은 사실",
+    "line": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-kodak-microfilm-production-2027",
+   "title": "코닥의 2027년 마이크로필름 생산 재개",
+   "summary": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다.",
+   "updated_at": "2026-12-23T18:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:53+09:00",
+    "label": "부풀려짐",
+    "line": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-grok-model-release-training-plans-2",
+   "title": "Grok 4.8·4.9 출시 및 Grok 3.6T 훈련 계획",
+   "summary": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다.",
+   "updated_at": "2026-12-23T18:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:25+09:00",
+    "label": "핵심은 사실",
+    "line": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-asic-portal-holiday-shutdown",
+   "title": "연말 인력 공백에 ASIC 포털 중단 보도",
+   "summary": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다.",
+   "updated_at": "2026-12-23T18:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:56+09:00",
+    "label": "핵심은 사실",
+    "line": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20261223-openai-im2-run-pauses-agent-freeze",
    "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
@@ -19,20 +103,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-openai-bsd-proof-announcement-2",
-   "title": "OpenAI의 BSD 추측 증명 발표",
-   "summary": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다.",
-   "updated_at": "2026-12-23T17:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:58+09:00",
-    "label": "핵심은 사실",
-    "line": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
    "id": "20261223-neel-nanda-google-deepmind-resignation",
    "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
    "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
@@ -41,20 +111,6 @@
     "at": "2026-12-23T14:32+09:00",
     "label": "핵심은 사실",
     "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-grok-model-release-training-plans-2",
-   "title": "Grok 4.8·4.9 출시 및 Grok 3.6T 훈련 계획",
-   "summary": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다.",
-   "updated_at": "2026-12-23T17:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:25+09:00",
-    "label": "핵심은 사실",
-    "line": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -198,62 +254,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-xerox-cyberattack-printing-stock-surge",
-   "title": "사이버 대비 인쇄 수요 보도 뒤 제록스 주가 급등",
-   "summary": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다.",
-   "updated_at": "2026-12-23T17:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:56+09:00",
-    "label": "미확인",
-    "line": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-weekly-cybersecurity-incidents",
-   "title": "여러 AI 도구·기업 보안 침해 잇따랐다는 보도",
-   "summary": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다.",
-   "updated_at": "2026-12-23T17:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:51+09:00",
-    "label": "핵심 미확인",
-    "line": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-kodak-microfilm-production-2027",
-   "title": "코닥의 2027년 마이크로필름 생산 재개",
-   "summary": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다.",
-   "updated_at": "2026-12-23T17:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:53+09:00",
-    "label": "부풀려짐",
-    "line": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-asic-portal-holiday-shutdown",
-   "title": "연말 인력 공백에 ASIC 포털 중단 보도",
-   "summary": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다.",
-   "updated_at": "2026-12-23T17:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:56+09:00",
-    "label": "핵심은 사실",
-    "line": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   },
   {
