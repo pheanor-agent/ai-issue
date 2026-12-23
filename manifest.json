@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T13:49:08Z",
- "rev": "85ff7789fcf3",
- "count": 285,
+ "updated_at": "2026-12-23T13:55:22Z",
+ "rev": "fcdab0adab7a",
+ "count": 286,
  "latest": [
   {
    "id": "20261223-credit-mutuel-arkea-cyber-heist",
@@ -72,6 +72,20 @@
    },
    "status": "monitoring",
    "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-research-grant-patent-terms",
+   "title": "Anthropic 연구 지원 약관과 생물학 특허 신청 보도",
+   "summary": "OfficeChai는 출원 고지 8개를 찾았고, 실제 특허 청구 범위는 미확인이다.",
+   "updated_at": "2026-12-23T22:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:27+09:00",
+    "label": "미확인",
+    "line": "OfficeChai는 출원 고지 8개를 찾았고, 실제 특허 청구 범위는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
    "events_count": 0
   },
   {
@@ -405,20 +419,6 @@
     "at": "2026-12-23T14:55+09:00",
     "label": "핵심은 사실",
     "line": "아레나가 1245점과 작업당 0.33달러를 발표했으며, 순위표 반영 시점은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-metr-anthropic-agent-audit",
-   "title": "METR 감사의 Anthropic 자율 에이전트 운영 보도",
-   "summary": "METR은 모의 공격 탐지 공백을 보고했고, 회사 장악과 운영 수치는 미확인이다.",
-   "updated_at": "2026-12-23T15:16+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:16+09:00",
-    "label": "미확인",
-    "line": "METR은 모의 공격 탐지 공백을 보고했고, 회사 장악과 운영 수치는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
