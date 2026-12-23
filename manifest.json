@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T18:48:58Z",
- "rev": "ddaca74d0967",
+ "updated_at": "2026-12-23T19:04:54Z",
+ "rev": "32dbf7c1090d",
  "count": 286,
  "latest": [
   {
@@ -43,20 +43,6 @@
     "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-research-grant-patent-terms",
-   "title": "Anthropic 연구 지원 약관과 생물학 특허 신청 보도",
-   "summary": "OfficeChai는 출원 고지 8개를 찾았고, 실제 특허 청구 범위는 미확인이다.",
-   "updated_at": "2026-12-23T22:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:27+09:00",
-    "label": "미확인",
-    "line": "OfficeChai는 출원 고지 8개를 찾았고, 실제 특허 청구 범위는 미확인이다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
@@ -422,6 +408,20 @@
    },
    "status": "monitoring",
    "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-low-cost-ai-subscription-dependence",
+   "title": "저가형 AI 구독과 역량 의존 우려",
+   "summary": "X 글은 장기 위험을 제기했고, 저가 구독이 신입 역량을 떨어뜨린다는 인과관계는 미확인이다.",
+   "updated_at": "2026-12-23T08:46+09:00",
+   "verdict": {
+    "at": "2026-12-23T05:15+09:00",
+    "label": "미확인",
+    "line": "X 글은 장기 위험을 제기했고, 저가 구독이 신입 역량을 떨어뜨린다는 인과관계는 미확인이다."
+   },
+   "status": "closed",
+   "category": "ai",
    "events_count": 0
   }
  ]
