@@ -1,9 +1,65 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T09:09:40Z",
- "rev": "97461dea24c2",
+ "updated_at": "2026-12-23T09:19:46Z",
+ "rev": "edfbdcdcf1d7",
  "count": 284,
  "latest": [
+  {
+   "id": "20261223-weekly-cybersecurity-incidents",
+   "title": "여러 AI 도구·기업 보안 침해 잇따랐다는 보도",
+   "summary": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다.",
+   "updated_at": "2026-12-23T18:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:51+09:00",
+    "label": "핵심 미확인",
+    "line": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-grok-model-release-training-plans-2",
+   "title": "Grok 4.8·4.9 출시 및 Grok 3.6T 훈련 계획",
+   "summary": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다.",
+   "updated_at": "2026-12-23T18:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:25+09:00",
+    "label": "핵심은 사실",
+    "line": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-all-math-solved-joke",
+   "title": "수학 문제 완전 해결 시점 농담",
+   "summary": "X의 41일은 농담이며 네 번째로 풀렸다는 문제의 정체는 확인되지 않았다.",
+   "updated_at": "2026-12-23T18:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:37+09:00",
+    "label": "미확인",
+    "line": "X의 41일은 농담이며 네 번째로 풀렸다는 문제의 정체는 확인되지 않았다."
+   },
+   "status": "closed",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-ai-subscription-skill-concentration",
+   "title": "저가 AI 구독의 숙련 저하와 지능 집중 우려",
+   "summary": "X 작성자가 제시한 1,200유로 환산액과 장기 숙련 저하는 미확인이다.",
+   "updated_at": "2026-12-23T18:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:02+09:00",
+    "label": "미확인",
+    "line": "X 작성자가 제시한 1,200유로 환산액과 장기 숙련 저하는 미확인이다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-xerox-cyberattack-printing-stock-surge",
    "title": "사이버 대비 인쇄 수요 보도 뒤 제록스 주가 급등",
@@ -16,20 +72,6 @@
    },
    "status": "monitoring",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-weekly-cybersecurity-incidents",
-   "title": "여러 AI 도구·기업 보안 침해 잇따랐다는 보도",
-   "summary": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다.",
-   "updated_at": "2026-12-23T18:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:51+09:00",
-    "label": "핵심 미확인",
-    "line": "디지털포커스는 약 9,100개 삭제를 보도했고 JFrog의 최초 집계는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
@@ -58,20 +100,6 @@
    },
    "status": "monitoring",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-grok-model-release-training-plans-2",
-   "title": "Grok 4.8·4.9 출시 및 Grok 3.6T 훈련 계획",
-   "summary": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다.",
-   "updated_at": "2026-12-23T18:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:25+09:00",
-    "label": "핵심은 사실",
-    "line": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -285,20 +313,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-all-math-solved-joke",
-   "title": "수학 문제 완전 해결 시점 농담",
-   "summary": "X의 41일은 농담이며 네 번째로 풀렸다는 문제의 정체는 확인되지 않았다.",
-   "updated_at": "2026-12-23T16:46+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:37+09:00",
-    "label": "미확인",
-    "line": "X의 41일은 농담이며 네 번째로 풀렸다는 문제의 정체는 확인되지 않았다."
-   },
-   "status": "closed",
-   "category": "other",
-   "events_count": 0
-  },
-  {
    "id": "20261223-anthropic-model-restrictions-backlash",
    "title": "앤트로픽 모델 제한·성능 조정 및 각계 반발 보도",
    "summary": "앤트로픽의 외부 사전학습 연구 제한은 발표됐고, 구독 취소 규모는 파악되지 않았다.",
@@ -309,20 +323,6 @@
     "line": "앤트로픽의 외부 사전학습 연구 제한은 발표됐고, 구독 취소 규모는 파악되지 않았다."
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-ai-subscription-skill-concentration",
-   "title": "저가 AI 구독의 숙련 저하와 지능 집중 우려",
-   "summary": "X 작성자가 제시한 1,200유로 환산액과 장기 숙련 저하는 미확인이다.",
-   "updated_at": "2026-12-23T16:32+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:02+09:00",
-    "label": "미확인",
-    "line": "X 작성자가 제시한 1,200유로 환산액과 장기 숙련 저하는 미확인이다."
-   },
-   "status": "closed",
    "category": "ai",
    "events_count": 0
   },
