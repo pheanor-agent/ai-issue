@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T16:20:17Z",
- "rev": "3157a6eae559",
+ "updated_at": "2026-12-23T16:49:17Z",
+ "rev": "b08c7cef92fb",
  "count": 286,
  "latest": [
   {
@@ -58,20 +58,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-credit-mutuel-arkea-cyber-heist",
-   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
-   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
-   "updated_at": "2026-12-23T22:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:17+09:00",
-    "label": "부풀려짐",
-    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   },
   {
@@ -422,6 +408,20 @@
    },
    "status": "paused",
    "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-claude-5-6-launch",
+   "title": "Anthropic, Claude 5.6 모델 출시 발표",
+   "summary": "더넥스트웹과 아라긱이 병합 개입을 보도했으며 되돌리기 요청 초안과 메시지 수정은 미확인이다.",
+   "updated_at": "2026-12-23T10:31+09:00",
+   "verdict": {
+    "at": "2026-12-23T04:27+09:00",
+    "label": "핵심은 사실",
+    "line": "더넥스트웹과 아라긱이 병합 개입을 보도했으며 되돌리기 요청 초안과 메시지 수정은 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
    "events_count": 0
   }
  ]
