@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T10:09:37Z",
- "rev": "ebc8bdf3be41",
+ "updated_at": "2026-12-23T10:19:19Z",
+ "rev": "c6d4d157792a",
  "count": 284,
  "latest": [
+  {
+   "id": "20261223-claude-local-ai-question-blocking",
+   "title": "Claude의 로컬 AI 질문 차단 정황",
+   "summary": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다.",
+   "updated_at": "2026-12-23T19:16+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:07+09:00",
+    "label": "미확인",
+    "line": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-rattle-language-repository",
+   "title": "Anthropic 검증형 언어 Rattle 저장소 공개",
+   "summary": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다.",
+   "updated_at": "2026-12-23T19:16+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:19+09:00",
+    "label": "핵심은 사실",
+    "line": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-qwen-neuron-pruning",
    "title": "Qwen 모델 뉴런 97% 제거 실험 소개",
@@ -170,34 +198,6 @@
    },
    "status": "monitoring",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-claude-local-ai-question-blocking",
-   "title": "Claude의 로컬 AI 질문 차단 정황",
-   "summary": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다.",
-   "updated_at": "2026-12-23T18:32+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:07+09:00",
-    "label": "미확인",
-    "line": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-rattle-language-repository",
-   "title": "Anthropic 검증형 언어 Rattle 저장소 공개",
-   "summary": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다.",
-   "updated_at": "2026-12-23T18:32+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:19+09:00",
-    "label": "핵심은 사실",
-    "line": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
