@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T17:21:50Z",
- "rev": "f939def0dd5f",
+ "updated_at": "2026-12-23T17:34:01Z",
+ "rev": "4b73c2729f51",
  "count": 286,
  "latest": [
   {
@@ -16,20 +16,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-sergey-brin-remaking-google",
-   "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
-   "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
-   "updated_at": "2026-12-23T23:32+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:10+09:00",
-    "label": "사실",
-    "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
    "events_count": 0
   },
   {
@@ -421,6 +407,20 @@
     "line": "더넥스트웹과 아라긱이 병합 개입을 보도했으며 되돌리기 요청 초안과 메시지 수정은 미확인이다."
    },
    "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-ai-assisted-college-cheating",
+   "title": "AI 대필 대학 수료 사례와 학업 윤리 심사 보도",
+   "summary": "이코노믹타임스가 월즈의 22과목 AI 사용 주장을 전했으며 뉴욕타임스 원문은 미확인이다.",
+   "updated_at": "2026-12-23T10:31+09:00",
+   "verdict": {
+    "at": "2026-12-23T04:19+09:00",
+    "label": "미확인",
+    "line": "이코노믹타임스가 월즈의 22과목 AI 사용 주장을 전했으며 뉴욕타임스 원문은 미확인이다."
+   },
+   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }
