@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T15:35:32Z",
- "rev": "136babfbdab5",
+ "updated_at": "2026-12-23T15:49:45Z",
+ "rev": "b181dfec1126",
  "count": 286,
  "latest": [
   {
@@ -75,20 +75,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-claude-local-ai-question-blocking",
-   "title": "Claude의 로컬 AI 질문 차단 정황",
-   "summary": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다.",
-   "updated_at": "2026-12-23T22:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:07+09:00",
-    "label": "미확인",
-    "line": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261223-openai-im2-run-pauses-agent-freeze",
    "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
    "summary": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다.",
@@ -159,20 +145,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-the-loop-robot-rl-facility",
-   "title": "The Loop 실세계 로봇 강화학습 시설 공개",
-   "summary": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다.",
-   "updated_at": "2026-12-23T21:32+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:59+09:00",
-    "label": "사실",
-    "line": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261223-brin-google-management-intervention",
    "title": "파이낸셜타임스, 브린의 구글 경영 개입 보도",
    "summary": "이데일리는 브린이 제미나이 개발에 연산 자원을 집중하려 했다고 보도했다.",
@@ -198,20 +170,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-rattle-language-repository",
-   "title": "Anthropic 검증형 언어 Rattle 저장소 공개",
-   "summary": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다.",
-   "updated_at": "2026-12-23T20:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:19+09:00",
-    "label": "핵심은 사실",
-    "line": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -254,20 +212,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-silicon-valley-tech-spiritual-advisors",
-   "title": "실리콘밸리 기술업계의 점술가·점성술사 상담 보도",
-   "summary": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다.",
-   "updated_at": "2026-12-23T18:46+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:41+09:00",
-    "label": "미확인",
-    "line": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
    "events_count": 0
   },
   {
@@ -419,6 +363,62 @@
     "at": "2026-12-23T14:05+09:00",
     "label": "사실",
     "line": "OfficeChai는 감독 아래 51%를 보도했고, 모델 개발 58%는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-ai-acceleration-2027",
+   "title": "2027년 AI 발전 가속과 도입 격차 전망",
+   "summary": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다.",
+   "updated_at": "2026-12-23T14:29+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:29+09:00",
+    "label": "미확인",
+    "line": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-ai-research-safeguards-2",
+   "title": "Anthropic의 AI 연구 안전장치 확대 발표",
+   "summary": "앤트로픽이 차기 오퍼스의 연구 차단을 발표했으며 실제 적용 범위와 오탐률은 미확인이다.",
+   "updated_at": "2026-12-23T14:27+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:27+09:00",
+    "label": "사실",
+    "line": "앤트로픽이 차기 오퍼스의 연구 차단을 발표했으며 실제 적용 범위와 오탐률은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-brin-google-ai-organization",
+   "title": "브린의 구글 AI 조직 개입을 다룬 보도",
+   "summary": "파이낸셜타임스는 브린의 AI 개입 확대를 보도했으며, 경쟁력 회복을 이끌었다는 인과는 미확인이다.",
+   "updated_at": "2026-12-23T13:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T04:46+09:00",
+    "label": "핵심은 사실",
+    "line": "파이낸셜타임스는 브린의 AI 개입 확대를 보도했으며, 경쟁력 회복을 이끌었다는 인과는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-perplexity-hydra-1-flash-release",
+   "title": "Perplexity Hydra 1 Flash 공개",
+   "summary": "마크테크포스트는 Hydra 공개를 보도했다.",
+   "updated_at": "2026-12-23T13:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T03:55+09:00",
+    "label": "핵심은 사실",
+    "line": "마크테크포스트는 Hydra 공개를 보도했다."
    },
    "status": "monitoring",
    "category": "ai",
