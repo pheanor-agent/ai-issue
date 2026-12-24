@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T05:09:23Z",
- "rev": "a5b1e39f3bd8",
+ "updated_at": "2026-12-24T05:18:56Z",
+ "rev": "e33d554da341",
  "count": 308,
  "latest": [
+  {
+   "id": "20261224-ai-hulud-github-repository-infection",
+   "title": "AI Hulud의 GitHub 토큰 탈취와 저장소 감염 보고",
+   "summary": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다.",
+   "updated_at": "2026-12-24T14:17+09:00",
+   "verdict": {
+    "at": "2026-12-24T07:56+09:00",
+    "label": "핵심은 사실",
+    "line": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261223-muse-glimmer-1-5-release-2",
    "title": "Muse Glimmer 1.5 공개 발표",
@@ -201,20 +215,6 @@
    "events_count": 0
   },
   {
-   "id": "20261224-ai-hulud-github-repository-infection",
-   "title": "AI Hulud의 GitHub 토큰 탈취와 저장소 감염 보고",
-   "summary": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다.",
-   "updated_at": "2026-12-24T11:17+09:00",
-   "verdict": {
-    "at": "2026-12-24T07:56+09:00",
-    "label": "핵심은 사실",
-    "line": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
    "id": "20261223-metr-anthropic-agent-audit",
    "title": "METR 감사의 Anthropic 자율 에이전트 운영 보도",
    "summary": "METR의 모의 시험에서 감독 공백이 드러났고 실제 방해와 일부 인용 수치는 미확인이다.",
@@ -336,7 +336,7 @@
     "label": "사실",
     "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "other",
    "events_count": 0
   },
