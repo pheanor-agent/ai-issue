@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T11:19:08Z",
- "rev": "2fb76e4cd6f6",
+ "updated_at": "2026-12-24T11:34:53Z",
+ "rev": "fa8ea4d4798c",
  "count": 310,
  "latest": [
+  {
+   "id": "20261224-palantir-karp-closed-model-token",
+   "title": "Palantir CEO 카프의 폐쇄형 모델 데이터 수집 고발 발언",
+   "summary": "카프의 과금 비판과 소송 전망은 보도됐으나 저가 토큰의 데이터 수집 목적은 미확인이다.",
+   "updated_at": "2026-12-24T20:32+09:00",
+   "verdict": {
+    "at": "2026-12-24T17:20+09:00",
+    "label": "미확인",
+    "line": "카프의 과금 비판과 소송 전망은 보도됐으나 저가 토큰의 데이터 수집 목적은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-anthropic-rsi-alignment-automation",
    "title": "Anthropic RSI 전망과 정렬 자동화 구상 보도",
@@ -181,20 +195,6 @@
     "at": "2026-12-24T05:32+09:00",
     "label": "부풀려짐",
     "line": "arXiv 논문의 miniF2F는 약 1.79배였고 일반 수학 성능의 두 배 향상은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-palantir-karp-closed-model-token",
-   "title": "Palantir CEO 카프의 폐쇄형 모델 데이터 수집 고발 발언",
-   "summary": "카프의 과금 비판과 소송 전망은 보도됐으나 저가 토큰의 데이터 수집 목적은 미확인이다.",
-   "updated_at": "2026-12-24T17:20+09:00",
-   "verdict": {
-    "at": "2026-12-24T17:20+09:00",
-    "label": "미확인",
-    "line": "카프의 과금 비판과 소송 전망은 보도됐으나 저가 토큰의 데이터 수집 목적은 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
