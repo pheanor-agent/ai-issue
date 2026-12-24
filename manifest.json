@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T01:06:10Z",
- "rev": "044f46729e37",
- "count": 306,
+ "updated_at": "2026-12-24T01:09:35Z",
+ "rev": "dcf949f98b92",
+ "count": 307,
  "latest": [
+  {
+   "id": "20261224-levine-dwarkesh-robot-ai-limits",
+   "title": "Sergey Levine, 로봇 AI 발전이 더디다고 진단",
+   "summary": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다.",
+   "updated_at": "2026-12-24T10:05+09:00",
+   "verdict": {
+    "at": "2026-12-24T10:05+09:00",
+    "label": "미확인",
+    "line": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261224-ai-hulud-github-repository-infection",
    "title": "AI Hulud의 GitHub 토큰 탈취와 저장소 감염 보고",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-muse-glimmer-1-5-release-2",
-   "title": "Muse Glimmer 1.5 공개 발표",
-   "summary": "Epoch AI가 약 11개월을 추정했고 2027년 중반 도달 여부는 미확인이다.",
-   "updated_at": "2026-12-24T01:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T22:37+09:00",
-    "label": "핵심은 사실",
-    "line": "Epoch AI가 약 11개월을 추정했고 2027년 중반 도달 여부는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
