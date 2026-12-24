@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T07:33:37Z",
- "rev": "417591883f3d",
+ "updated_at": "2026-12-24T07:48:49Z",
+ "rev": "673c308b0d3c",
  "count": 308,
  "latest": [
+  {
+   "id": "20261224-claude-goldreich-public-key-proof",
+   "title": "Claude의 Goldreich 함수 기반 공개키 암호 증명 발표",
+   "summary": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다.",
+   "updated_at": "2026-12-24T16:47+09:00",
+   "verdict": {
+    "at": "2026-12-24T07:47+09:00",
+    "label": "미확인",
+    "line": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261224-mistral-discovery-launch",
    "title": "미스트랄 디스커버리 연구팀 출범 발표",
@@ -265,20 +279,6 @@
     "at": "2026-12-24T08:00+09:00",
     "label": "핵심은 사실",
     "line": "이코노미블록과 코인데스크는 연구 공개를 보도했고, 증명 200여 개는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-claude-goldreich-public-key-proof",
-   "title": "Claude의 Goldreich 함수 기반 공개키 암호 증명 발표",
-   "summary": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다.",
-   "updated_at": "2026-12-24T10:47+09:00",
-   "verdict": {
-    "at": "2026-12-24T07:47+09:00",
-    "label": "미확인",
-    "line": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
