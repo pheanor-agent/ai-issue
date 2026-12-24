@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T12:09:27Z",
- "rev": "c974d3eb742d",
- "count": 310,
+ "updated_at": "2026-12-24T13:09:29Z",
+ "rev": "3b9d8195484c",
+ "count": 311,
  "latest": [
+  {
+   "id": "20261224-hyundai-card-merchant-data-leak",
+   "title": "현대카드 가맹점주 정보 84만 건 유출 보도",
+   "summary": "뉴스1은 조회 오류로 약 84만 건이 유출됐다고 보도했으며 최종 피해 인원은 미확인이다.",
+   "updated_at": "2026-12-24T21:36+09:00",
+   "verdict": {
+    "at": "2026-12-24T21:36+09:00",
+    "label": "사실",
+    "line": "뉴스1은 조회 오류로 약 84만 건이 유출됐다고 보도했으며 최종 피해 인원은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20261224-palantir-karp-closed-model-token",
    "title": "Palantir CEO 카프의 폐쇄형 모델 데이터 수집 고발 발언",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-silicon-valley-tech-spiritual-advisors",
-   "title": "실리콘밸리 기술업계의 점술가·점성술사 상담 보도",
-   "summary": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다.",
-   "updated_at": "2026-12-24T06:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:41+09:00",
-    "label": "미확인",
-    "line": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다."
-   },
-   "status": "paused",
-   "category": "other",
    "events_count": 0
   }
  ]
