@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T20:09:18Z",
- "rev": "6e4d42069b1a",
+ "updated_at": "2026-12-24T20:19:01Z",
+ "rev": "3d1c3480af1e",
  "count": 312,
  "latest": [
   {
@@ -16,20 +16,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-hlavinka-shende-priority-dispute",
-   "title": "흐라빈카와 셴데 연구진의 논문 우선권 갈등 해결",
-   "summary": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다.",
-   "updated_at": "2026-12-24T23:17+09:00",
-   "verdict": {
-    "at": "2026-12-24T20:03+09:00",
-    "label": "미확인",
-    "line": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   },
   {
@@ -422,6 +408,20 @@
    },
    "status": "paused",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-owid-cyberattack-data-analysis",
+   "title": "Our World in Data 사이버공격 지표 분석",
+   "summary": "Our World in Data는 취약점 발견 급증을 보고했다.",
+   "updated_at": "2026-12-24T05:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:08+09:00",
+    "label": "미확인",
+    "line": "Our World in Data는 취약점 발견 급증을 보고했다."
+   },
+   "status": "paused",
+   "category": "security",
    "events_count": 0
   }
  ]
