@@ -1,9 +1,79 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T03:37:36Z",
- "rev": "d8356ae783fe",
+ "updated_at": "2026-12-24T04:05:08Z",
+ "rev": "bcb5e7de40af",
  "count": 308,
  "latest": [
+  {
+   "id": "20261223-qwen-neuron-pruning",
+   "title": "Qwen 모델 뉴런 97% 제거 실험 소개",
+   "summary": "X 게시물에 재학습 없이 약 97%를 제거했다는 주장이 있으나 실험 결과는 미확인이다.",
+   "updated_at": "2026-12-24T13:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:00+09:00",
+    "label": "미확인",
+    "line": "X 게시물에 재학습 없이 약 97%를 제거했다는 주장이 있으나 실험 결과는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-openai-im2-run-pauses-agent-freeze",
+   "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
+   "summary": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다.",
+   "updated_at": "2026-12-24T13:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:45+09:00",
+    "label": "미확인",
+    "line": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-kodak-microfilm-production-2027",
+   "title": "코닥의 2027년 마이크로필름 생산 재개",
+   "summary": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다.",
+   "updated_at": "2026-12-24T13:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:53+09:00",
+    "label": "부풀려짐",
+    "line": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-asic-portal-holiday-shutdown",
+   "title": "연말 인력 공백에 ASIC 포털 중단 보도",
+   "summary": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다.",
+   "updated_at": "2026-12-24T13:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:56+09:00",
+    "label": "핵심은 사실",
+    "line": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-internal-agent-oversight-test",
+   "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
+   "summary": "METR이 통제 결함 발견과 탐지 시험을 발표했으며, 탐지 성적은 미확인이다.",
+   "updated_at": "2026-12-24T13:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:43+09:00",
+    "label": "핵심은 사실",
+    "line": "METR이 통제 결함 발견과 탐지 시험을 발표했으며, 탐지 성적은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261224-stanford-llm-dopamine-neurons",
    "title": "스탠퍼드 연구진, LLM 내부 도파민 유사 뉴런 발견 발표",
@@ -257,62 +327,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-openai-im2-run-pauses-agent-freeze",
-   "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
-   "summary": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다.",
-   "updated_at": "2026-12-24T07:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:45+09:00",
-    "label": "미확인",
-    "line": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-kodak-microfilm-production-2027",
-   "title": "코닥의 2027년 마이크로필름 생산 재개",
-   "summary": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다.",
-   "updated_at": "2026-12-24T07:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:53+09:00",
-    "label": "부풀려짐",
-    "line": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-asic-portal-holiday-shutdown",
-   "title": "연말 인력 공백에 ASIC 포털 중단 보도",
-   "summary": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다.",
-   "updated_at": "2026-12-24T07:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:56+09:00",
-    "label": "핵심은 사실",
-    "line": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-internal-agent-oversight-test",
-   "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
-   "summary": "METR이 통제 결함 발견과 탐지 시험을 발표했으며, 탐지 성적은 미확인이다.",
-   "updated_at": "2026-12-24T07:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:43+09:00",
-    "label": "핵심은 사실",
-    "line": "METR이 통제 결함 발견과 탐지 시험을 발표했으며, 탐지 성적은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261223-silicon-valley-tech-spiritual-advisors",
    "title": "실리콘밸리 기술업계의 점술가·점성술사 상담 보도",
    "summary": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다.",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-claude-opus-sonnet-56-launch",
-   "title": "Claude Opus·Sonnet 5.6 출시 발표",
-   "summary": "더넥스트웹과 아라긱은 병합 개입 사례 공개를 보도했으며, 최종 차단 주체는 미확인이다.",
-   "updated_at": "2026-12-24T03:17+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:47+09:00",
-    "label": "핵심은 사실",
-    "line": "더넥스트웹과 아라긱은 병합 개입 사례 공개를 보도했으며, 최종 차단 주체는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
