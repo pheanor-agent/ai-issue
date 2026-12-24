@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T21:18:42Z",
- "rev": "7f0b5a4ba279",
+ "updated_at": "2026-12-24T21:35:00Z",
+ "rev": "9556a3fd6036",
  "count": 312,
  "latest": [
   {
@@ -126,7 +126,7 @@
     "label": "미확인",
     "line": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
@@ -140,7 +140,7 @@
     "label": "핵심은 사실",
     "line": "AI 위클리와 파이낸스피즈는 메모 공개를 보도했고, 지캐시 시세 급등의 원인과 연구 동기는 미확인이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
