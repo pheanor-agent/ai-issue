@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T00:48:59Z",
- "rev": "eb0459a02246",
+ "updated_at": "2026-12-24T01:06:10Z",
+ "rev": "044f46729e37",
  "count": 306,
  "latest": [
+  {
+   "id": "20261224-ai-hulud-github-repository-infection",
+   "title": "AI Hulud의 GitHub 토큰 탈취와 저장소 감염 보고",
+   "summary": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다.",
+   "updated_at": "2026-12-24T10:02+09:00",
+   "verdict": {
+    "at": "2026-12-24T07:56+09:00",
+    "label": "핵심은 사실",
+    "line": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261223-the-loop-robot-rl-facility",
    "title": "The Loop 실세계 로봇 강화학습 시설 공개",
@@ -44,20 +58,6 @@
    },
    "status": "monitoring",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-ai-hulud-github-repository-infection",
-   "title": "AI Hulud의 GitHub 토큰 탈취와 저장소 감염 보고",
-   "summary": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다.",
-   "updated_at": "2026-12-24T09:02+09:00",
-   "verdict": {
-    "at": "2026-12-24T07:56+09:00",
-    "label": "핵심은 사실",
-    "line": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
