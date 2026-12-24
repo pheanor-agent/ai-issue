@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T10:09:26Z",
- "rev": "9da7300803ab",
+ "updated_at": "2026-12-24T10:19:26Z",
+ "rev": "958c0bcc614e",
  "count": 309,
  "latest": [
+  {
+   "id": "20261224-levine-dwarkesh-robot-ai-limits",
+   "title": "Sergey Levine, 로봇 AI 발전이 더디다고 진단",
+   "summary": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다.",
+   "updated_at": "2026-12-24T19:17+09:00",
+   "verdict": {
+    "at": "2026-12-24T10:05+09:00",
+    "label": "미확인",
+    "line": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-openai-im2-run-pauses-agent-freeze",
    "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
@@ -226,20 +240,6 @@
    },
    "status": "monitoring",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-levine-dwarkesh-robot-ai-limits",
-   "title": "Sergey Levine, 로봇 AI 발전이 더디다고 진단",
-   "summary": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다.",
-   "updated_at": "2026-12-24T13:17+09:00",
-   "verdict": {
-    "at": "2026-12-24T10:05+09:00",
-    "label": "미확인",
-    "line": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
