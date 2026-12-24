@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T08:09:23Z",
- "rev": "8b90c4504593",
+ "updated_at": "2026-12-24T08:18:58Z",
+ "rev": "a2a42605dff5",
  "count": 308,
  "latest": [
+  {
+   "id": "20261224-ai-hulud-github-repository-infection",
+   "title": "AI Hulud의 GitHub 토큰 탈취와 저장소 감염 보고",
+   "summary": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다.",
+   "updated_at": "2026-12-24T17:17+09:00",
+   "verdict": {
+    "at": "2026-12-24T07:56+09:00",
+    "label": "핵심은 사실",
+    "line": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261224-anthropic-crypto-math-proofs-repository",
    "title": "Anthropic 암호·수학 증명 저장소 공개",
@@ -72,20 +86,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-ai-hulud-github-repository-infection",
-   "title": "AI Hulud의 GitHub 토큰 탈취와 저장소 감염 보고",
-   "summary": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다.",
-   "updated_at": "2026-12-24T14:17+09:00",
-   "verdict": {
-    "at": "2026-12-24T07:56+09:00",
-    "label": "핵심은 사실",
-    "line": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
