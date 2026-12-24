@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T07:08:34Z",
- "rev": "2c355d16c011",
+ "updated_at": "2026-12-24T07:18:57Z",
+ "rev": "944d1e5c28ae",
  "count": 308,
  "latest": [
   {
@@ -112,7 +112,7 @@
     "label": "미확인",
     "line": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
