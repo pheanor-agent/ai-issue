@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T11:09:32Z",
- "rev": "132862d1fd22",
+ "updated_at": "2026-12-24T11:19:08Z",
+ "rev": "2fb76e4cd6f6",
  "count": 310,
  "latest": [
+  {
+   "id": "20261223-anthropic-rsi-alignment-automation",
+   "title": "Anthropic RSI 전망과 정렬 자동화 구상 보도",
+   "summary": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다.",
+   "updated_at": "2026-12-24T20:18+09:00",
+   "verdict": {
+    "at": "2026-12-23T21:18+09:00",
+    "label": "미확인",
+    "line": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-ai-hulud-github-repository-infection",
+   "title": "AI Hulud의 GitHub 토큰 탈취와 저장소 감염 보고",
+   "summary": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다.",
+   "updated_at": "2026-12-24T20:17+09:00",
+   "verdict": {
+    "at": "2026-12-24T07:56+09:00",
+    "label": "핵심은 사실",
+    "line": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261224-hlavinka-shende-priority-dispute",
    "title": "흐라빈카와 셴데 연구진의 논문 우선권 갈등 해결",
@@ -131,20 +159,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-anthropic-rsi-alignment-automation",
-   "title": "Anthropic RSI 전망과 정렬 자동화 구상 보도",
-   "summary": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다.",
-   "updated_at": "2026-12-24T18:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T21:18+09:00",
-    "label": "미확인",
-    "line": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261223-anthropic-research-grant-patent-terms",
    "title": "Anthropic 연구 지원 약관과 생물학 특허 신청 보도",
    "summary": "OfficeChai는 가설 8개의 출원 고지를 보도했고, 전체 출원 건수와 권리 범위는 미확인이다.",
@@ -184,20 +198,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-ai-hulud-github-repository-infection",
-   "title": "AI Hulud의 GitHub 토큰 탈취와 저장소 감염 보고",
-   "summary": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다.",
-   "updated_at": "2026-12-24T17:17+09:00",
-   "verdict": {
-    "at": "2026-12-24T07:56+09:00",
-    "label": "핵심은 사실",
-    "line": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
