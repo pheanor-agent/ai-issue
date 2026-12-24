@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T17:09:37Z",
- "rev": "583f750350d9",
+ "updated_at": "2026-12-24T17:19:03Z",
+ "rev": "b578379b2db7",
  "count": 311,
  "latest": [
   {
@@ -86,20 +86,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-ai-hulud-github-repository-infection",
-   "title": "AI Hulud의 GitHub 토큰 탈취와 저장소 감염 보고",
-   "summary": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다.",
-   "updated_at": "2026-12-24T20:17+09:00",
-   "verdict": {
-    "at": "2026-12-24T07:56+09:00",
-    "label": "핵심은 사실",
-    "line": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
@@ -422,6 +408,20 @@
    },
    "status": "paused",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-openai-bsd-proof-announcement-2",
+   "title": "OpenAI의 BSD 추측 증명 발표",
+   "summary": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다.",
+   "updated_at": "2026-12-24T06:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:58+09:00",
+    "label": "핵심은 사실",
+    "line": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다."
+   },
+   "status": "paused",
+   "category": "science",
    "events_count": 0
   }
  ]
