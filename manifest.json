@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T13:19:40Z",
- "rev": "a9a780afd9c0",
+ "updated_at": "2026-12-24T13:49:35Z",
+ "rev": "267d96c5e880",
  "count": 311,
  "latest": [
   {
    "id": "20261224-hyundai-card-merchant-data-leak",
    "title": "현대카드 가맹점주 정보 84만 건 유출 보도",
    "summary": "뉴스1은 조회 오류로 약 84만 건이 유출됐다고 보도했으며 최종 피해 인원은 미확인이다.",
-   "updated_at": "2026-12-24T21:36+09:00",
+   "updated_at": "2026-12-24T22:47+09:00",
    "verdict": {
     "at": "2026-12-24T21:36+09:00",
     "label": "사실",
@@ -16,6 +16,20 @@
    },
    "status": "monitoring",
    "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-claude-goldreich-public-key-proof",
+   "title": "Claude의 Goldreich 함수 기반 공개키 암호 증명 발표",
+   "summary": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다.",
+   "updated_at": "2026-12-24T22:47+09:00",
+   "verdict": {
+    "at": "2026-12-24T07:47+09:00",
+    "label": "미확인",
+    "line": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
    "events_count": 0
   },
   {
@@ -225,20 +239,6 @@
     "line": "이코노미블록과 코인데스크는 연구 공개를 보도했고, 증명 200여 개는 미확인이다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-claude-goldreich-public-key-proof",
-   "title": "Claude의 Goldreich 함수 기반 공개키 암호 증명 발표",
-   "summary": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다.",
-   "updated_at": "2026-12-24T16:47+09:00",
-   "verdict": {
-    "at": "2026-12-24T07:47+09:00",
-    "label": "미확인",
-    "line": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
