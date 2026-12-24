@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T22:09:12Z",
- "rev": "ed0433533438",
+ "updated_at": "2026-12-24T23:04:45Z",
+ "rev": "1ca3dd737fa0",
  "count": 312,
  "latest": [
   {
@@ -42,22 +42,8 @@
     "label": "미확인",
     "line": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-credit-mutuel-arkea-cyber-heist",
-   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
-   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
-   "updated_at": "2026-12-24T19:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:17+09:00",
-    "label": "부풀려짐",
-    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   },
   {
@@ -419,6 +405,20 @@
     "at": "2026-12-23T14:32+09:00",
     "label": "핵심은 사실",
     "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-brin-google-management-intervention",
+   "title": "파이낸셜타임스, 브린의 구글 경영 개입 보도",
+   "summary": "이데일리는 브린이 제미나이 개발에 연산 자원을 집중하려 했다고 보도했다.",
+   "updated_at": "2026-12-23T21:32+09:00",
+   "verdict": {
+    "at": "2026-12-23T18:32+09:00",
+    "label": "미확인",
+    "line": "이데일리는 브린이 제미나이 개발에 연산 자원을 집중하려 했다고 보도했다."
    },
    "status": "paused",
    "category": "ai",
