@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T05:48:33Z",
- "rev": "87c71e9ee46f",
+ "updated_at": "2026-12-24T06:03:55Z",
+ "rev": "db62b8d6b3f9",
  "count": 308,
  "latest": [
+  {
+   "id": "20261223-cern-mistral-particle-physics-foundation-2",
+   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
+   "summary": "로이터는 개발 의향서 서명을 보도했다.",
+   "updated_at": "2026-12-24T15:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:25+09:00",
+    "label": "사실",
+    "line": "로이터는 개발 의향서 서명을 보도했다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261224-riemann-8k-training-data",
    "title": "리만 가설 형식화 기반 수학 학습 데이터셋 공개",
@@ -294,7 +308,7 @@
     "label": "사실",
     "line": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
@@ -308,7 +322,7 @@
     "label": "미확인",
     "line": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "other",
    "events_count": 0
   },
@@ -406,22 +420,8 @@
     "label": "핵심은 사실",
     "line": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다."
    },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-ai-assisted-college-cheating-review",
-   "title": "AI 대리 수강 졸업생의 학술윤리 심사",
-   "summary": "이코노믹타임스가 월즈의 AI 사용 진술을 보도했으며, 전 과목 사용을 입증할 기록은 공개되지 않았다.",
-   "updated_at": "2026-12-24T06:05+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:40+09:00",
-    "label": "미확인",
-    "line": "이코노믹타임스가 월즈의 AI 사용 진술을 보도했으며, 전 과목 사용을 입증할 기록은 공개되지 않았다."
-   },
    "status": "paused",
-   "category": "ai",
+   "category": "science",
    "events_count": 0
   }
  ]
