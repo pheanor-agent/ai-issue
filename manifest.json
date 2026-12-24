@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T06:33:45Z",
- "rev": "3c24e4350422",
+ "updated_at": "2026-12-24T06:49:08Z",
+ "rev": "2816b4040a74",
  "count": 308,
  "latest": [
+  {
+   "id": "20261224-mistral-discovery-launch",
+   "title": "미스트랄 디스커버리 연구팀 출범 발표",
+   "summary": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다.",
+   "updated_at": "2026-12-24T15:47+09:00",
+   "verdict": {
+    "at": "2026-12-24T06:25+09:00",
+    "label": "사실",
+    "line": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-cern-mistral-particle-physics-foundation-2",
    "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
@@ -187,20 +201,6 @@
    "events_count": 0
   },
   {
-   "id": "20261224-mistral-discovery-launch",
-   "title": "미스트랄 디스커버리 연구팀 출범 발표",
-   "summary": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다.",
-   "updated_at": "2026-12-24T12:35+09:00",
-   "verdict": {
-    "at": "2026-12-24T06:25+09:00",
-    "label": "사실",
-    "line": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261224-anthropic-cryptography-notes-zcash-surge",
    "title": "앤트로픽 암호학 메모 공개와 지캐시 급등 보도",
    "summary": "AI 위클리와 파이낸스피즈는 메모 공개를 보도했고, 지캐시 시세 급등의 원인과 연구 동기는 미확인이다.",
@@ -378,7 +378,7 @@
     "label": "미확인",
     "line": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "other",
    "events_count": 0
   },
