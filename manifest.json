@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T16:09:31Z",
- "rev": "8b4ca193e02e",
+ "updated_at": "2026-12-24T16:20:11Z",
+ "rev": "ee3a11d6b40e",
  "count": 311,
  "latest": [
   {
@@ -114,20 +114,6 @@
    },
    "status": "monitoring",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-levine-dwarkesh-robot-ai-limits",
-   "title": "Sergey Levine, 로봇 AI 발전이 더디다고 진단",
-   "summary": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다.",
-   "updated_at": "2026-12-24T19:17+09:00",
-   "verdict": {
-    "at": "2026-12-24T10:05+09:00",
-    "label": "미확인",
-    "line": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -422,6 +408,20 @@
    },
    "status": "paused",
    "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-rattle-language-repository",
+   "title": "Anthropic 검증형 언어 Rattle 저장소 공개",
+   "summary": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다.",
+   "updated_at": "2026-12-24T06:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:19+09:00",
+    "label": "핵심은 사실",
+    "line": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
    "events_count": 0
   }
  ]
