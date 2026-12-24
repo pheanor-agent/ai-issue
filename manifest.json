@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T01:49:10Z",
- "rev": "20bc9f6205a7",
+ "updated_at": "2026-12-24T02:04:06Z",
+ "rev": "739fc0842c74",
  "count": 308,
  "latest": [
+  {
+   "id": "20261224-canada-cyberattack-cash-run",
+   "title": "캐나다 사이버공격 대비 현금 인출 러시 의혹",
+   "summary": "로이터가 전한 두 지점은 고액권을 보유했고, 캐나다 은행권 전체의 현금 고갈은 미확인이다.",
+   "updated_at": "2026-12-24T11:01+09:00",
+   "verdict": {
+    "at": "2026-12-24T07:54+09:00",
+    "label": "부풀려짐",
+    "line": "로이터가 전한 두 지점은 고액권을 보유했고, 캐나다 은행권 전체의 현금 고갈은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-anthropic-crypto-math-proofs-repository",
+   "title": "Anthropic 암호·수학 증명 저장소 공개",
+   "summary": "이코노미블록과 코인데스크는 연구 공개를 보도했고, 증명 200여 개는 미확인이다.",
+   "updated_at": "2026-12-24T11:01+09:00",
+   "verdict": {
+    "at": "2026-12-24T08:00+09:00",
+    "label": "핵심은 사실",
+    "line": "이코노미블록과 코인데스크는 연구 공개를 보도했고, 증명 200여 개는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261224-claude-goldreich-public-key-proof",
    "title": "Claude의 Goldreich 함수 기반 공개키 암호 증명 발표",
@@ -156,34 +184,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-anthropic-crypto-math-proofs-repository",
-   "title": "Anthropic 암호·수학 증명 저장소 공개",
-   "summary": "이코노미블록과 코인데스크는 연구 공개를 보도했고, 증명 200여 개는 미확인이다.",
-   "updated_at": "2026-12-24T08:00+09:00",
-   "verdict": {
-    "at": "2026-12-24T08:00+09:00",
-    "label": "핵심은 사실",
-    "line": "이코노미블록과 코인데스크는 연구 공개를 보도했고, 증명 200여 개는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-canada-cyberattack-cash-run",
-   "title": "캐나다 사이버공격 대비 현금 인출 러시 의혹",
-   "summary": "로이터가 전한 두 지점은 고액권을 보유했고, 캐나다 은행권 전체의 현금 고갈은 미확인이다.",
-   "updated_at": "2026-12-24T07:54+09:00",
-   "verdict": {
-    "at": "2026-12-24T07:54+09:00",
-    "label": "부풀려짐",
-    "line": "로이터가 전한 두 지점은 고액권을 보유했고, 캐나다 은행권 전체의 현금 고갈은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
