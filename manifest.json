@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T21:35:00Z",
- "rev": "9556a3fd6036",
+ "updated_at": "2026-12-24T21:49:37Z",
+ "rev": "64f6479176c6",
  "count": 312,
  "latest": [
   {
@@ -41,20 +41,6 @@
     "at": "2026-12-24T07:47+09:00",
     "label": "미확인",
     "line": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-rsi-alignment-automation",
-   "title": "Anthropic RSI 전망과 정렬 자동화 구상 보도",
-   "summary": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다.",
-   "updated_at": "2026-12-24T20:18+09:00",
-   "verdict": {
-    "at": "2026-12-23T21:18+09:00",
-    "label": "미확인",
-    "line": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -422,6 +408,20 @@
    },
    "status": "paused",
    "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-claude-opus-sonnet-56-launch",
+   "title": "Claude Opus·Sonnet 5.6 출시 발표",
+   "summary": "더넥스트웹과 아라긱은 병합 개입 사례 공개를 보도했으며, 최종 차단 주체는 미확인이다.",
+   "updated_at": "2026-12-24T03:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:47+09:00",
+    "label": "핵심은 사실",
+    "line": "더넥스트웹과 아라긱은 병합 개입 사례 공개를 보도했으며, 최종 차단 주체는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
    "events_count": 0
   }
  ]
