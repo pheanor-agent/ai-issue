@@ -1,9 +1,79 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T09:19:08Z",
- "rev": "ecbff9c66295",
+ "updated_at": "2026-12-24T09:49:20Z",
+ "rev": "8949604a3ed2",
  "count": 309,
  "latest": [
+  {
+   "id": "20261224-stanford-llm-dopamine-neurons",
+   "title": "스탠퍼드 연구진, LLM 내부 도파민 유사 뉴런 발견 발표",
+   "summary": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다.",
+   "updated_at": "2026-12-24T18:47+09:00",
+   "verdict": {
+    "at": "2026-12-24T06:33+09:00",
+    "label": "미확인",
+    "line": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-mistral-discovery-launch",
+   "title": "미스트랄 디스커버리 연구팀 출범 발표",
+   "summary": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다.",
+   "updated_at": "2026-12-24T18:47+09:00",
+   "verdict": {
+    "at": "2026-12-24T06:25+09:00",
+    "label": "사실",
+    "line": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-anthropic-cryptography-notes-zcash-surge",
+   "title": "앤트로픽 암호학 메모 공개와 지캐시 급등 보도",
+   "summary": "AI 위클리와 파이낸스피즈는 메모 공개를 보도했고, 지캐시 시세 급등의 원인과 연구 동기는 미확인이다.",
+   "updated_at": "2026-12-24T18:47+09:00",
+   "verdict": {
+    "at": "2026-12-24T06:30+09:00",
+    "label": "핵심은 사실",
+    "line": "AI 위클리와 파이낸스피즈는 메모 공개를 보도했고, 지캐시 시세 급등의 원인과 연구 동기는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-rsi-alignment-automation",
+   "title": "Anthropic RSI 전망과 정렬 자동화 구상 보도",
+   "summary": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다.",
+   "updated_at": "2026-12-24T18:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T21:18+09:00",
+    "label": "미확인",
+    "line": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-research-grant-patent-terms",
+   "title": "Anthropic 연구 지원 약관과 생물학 특허 신청 보도",
+   "summary": "OfficeChai는 가설 8개의 출원 고지를 보도했고, 전체 출원 건수와 권리 범위는 미확인이다.",
+   "updated_at": "2026-12-24T18:47+09:00",
+   "verdict": {
+    "at": "2026-12-24T06:27+09:00",
+    "label": "핵심 미확인",
+    "line": "OfficeChai는 가설 8개의 출원 고지를 보도했고, 전체 출원 건수와 권리 범위는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261224-riemann-8k-training-data",
    "title": "리만 가설 형식화 기반 수학 학습 데이터셋 공개",
@@ -69,20 +139,6 @@
     "at": "2026-12-24T07:47+09:00",
     "label": "미확인",
     "line": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-mistral-discovery-launch",
-   "title": "미스트랄 디스커버리 연구팀 출범 발표",
-   "summary": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다.",
-   "updated_at": "2026-12-24T15:47+09:00",
-   "verdict": {
-    "at": "2026-12-24T06:25+09:00",
-    "label": "사실",
-    "line": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -229,48 +285,6 @@
    "events_count": 0
   },
   {
-   "id": "20261224-stanford-llm-dopamine-neurons",
-   "title": "스탠퍼드 연구진, LLM 내부 도파민 유사 뉴런 발견 발표",
-   "summary": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다.",
-   "updated_at": "2026-12-24T12:35+09:00",
-   "verdict": {
-    "at": "2026-12-24T06:33+09:00",
-    "label": "미확인",
-    "line": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-anthropic-cryptography-notes-zcash-surge",
-   "title": "앤트로픽 암호학 메모 공개와 지캐시 급등 보도",
-   "summary": "AI 위클리와 파이낸스피즈는 메모 공개를 보도했고, 지캐시 시세 급등의 원인과 연구 동기는 미확인이다.",
-   "updated_at": "2026-12-24T12:35+09:00",
-   "verdict": {
-    "at": "2026-12-24T06:30+09:00",
-    "label": "핵심은 사실",
-    "line": "AI 위클리와 파이낸스피즈는 메모 공개를 보도했고, 지캐시 시세 급등의 원인과 연구 동기는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-research-grant-patent-terms",
-   "title": "Anthropic 연구 지원 약관과 생물학 특허 신청 보도",
-   "summary": "OfficeChai는 가설 8개의 출원 고지를 보도했고, 전체 출원 건수와 권리 범위는 미확인이다.",
-   "updated_at": "2026-12-24T12:35+09:00",
-   "verdict": {
-    "at": "2026-12-24T06:27+09:00",
-    "label": "핵심 미확인",
-    "line": "OfficeChai는 가설 8개의 출원 고지를 보도했고, 전체 출원 건수와 권리 범위는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261223-metr-anthropic-agent-audit",
    "title": "METR 감사의 Anthropic 자율 에이전트 운영 보도",
    "summary": "METR의 모의 시험에서 감독 공백이 드러났고 실제 방해와 일부 인용 수치는 미확인이다.",
@@ -407,20 +421,6 @@
     "line": "RattleClient는 논쟁 종결을 바랐으며 실제 합의는 미확인이다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-rsi-alignment-automation",
-   "title": "Anthropic RSI 전망과 정렬 자동화 구상 보도",
-   "summary": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다.",
-   "updated_at": "2026-12-24T06:36+09:00",
-   "verdict": {
-    "at": "2026-12-23T21:18+09:00",
-    "label": "미확인",
-    "line": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }
