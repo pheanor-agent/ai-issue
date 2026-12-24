@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T14:09:30Z",
- "rev": "d638382c7fdd",
+ "updated_at": "2026-12-24T14:19:41Z",
+ "rev": "cd4621e41778",
  "count": 311,
  "latest": [
+  {
+   "id": "20261224-hlavinka-shende-priority-dispute",
+   "title": "흐라빈카와 셴데 연구진의 논문 우선권 갈등 해결",
+   "summary": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다.",
+   "updated_at": "2026-12-24T23:17+09:00",
+   "verdict": {
+    "at": "2026-12-24T20:03+09:00",
+    "label": "미확인",
+    "line": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261224-hyundai-card-merchant-data-leak",
    "title": "현대카드 가맹점주 정보 84만 건 유출 보도",
@@ -72,20 +86,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-hlavinka-shende-priority-dispute",
-   "title": "흐라빈카와 셴데 연구진의 논문 우선권 갈등 해결",
-   "summary": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다.",
-   "updated_at": "2026-12-24T20:03+09:00",
-   "verdict": {
-    "at": "2026-12-24T20:03+09:00",
-    "label": "미확인",
-    "line": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   },
   {
