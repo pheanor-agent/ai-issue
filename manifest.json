@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T10:19:26Z",
- "rev": "958c0bcc614e",
+ "updated_at": "2026-12-24T10:48:49Z",
+ "rev": "e0cdbaa359b8",
  "count": 309,
  "latest": [
+  {
+   "id": "20261223-credit-mutuel-arkea-cyber-heist",
+   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
+   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
+   "updated_at": "2026-12-24T19:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:17+09:00",
+    "label": "부풀려짐",
+    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20261224-levine-dwarkesh-robot-ai-limits",
    "title": "Sergey Levine, 로봇 AI 발전이 더디다고 진단",
@@ -226,20 +240,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-credit-mutuel-arkea-cyber-heist",
-   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
-   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
-   "updated_at": "2026-12-24T13:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:17+09:00",
-    "label": "부풀려짐",
-    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   },
   {
