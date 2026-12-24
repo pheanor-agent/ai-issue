@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T21:49:37Z",
- "rev": "64f6479176c6",
+ "updated_at": "2026-12-24T22:05:12Z",
+ "rev": "a7b996590431",
  "count": 312,
  "latest": [
   {
@@ -61,20 +61,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-openai-im2-run-pauses-agent-freeze",
-   "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
-   "summary": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다.",
-   "updated_at": "2026-12-24T19:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:45+09:00",
-    "label": "미확인",
-    "line": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261223-kodak-microfilm-production-2027",
    "title": "코닥의 2027년 마이크로필름 생산 재개",
    "summary": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다.",
@@ -86,20 +72,6 @@
    },
    "status": "monitoring",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-internal-agent-oversight-test",
-   "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
-   "summary": "METR이 통제 결함 발견과 탐지 시험을 발표했으며, 탐지 성적은 미확인이다.",
-   "updated_at": "2026-12-24T19:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:43+09:00",
-    "label": "핵심은 사실",
-    "line": "METR이 통제 결함 발견과 탐지 시험을 발표했으며, 탐지 성적은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -419,6 +391,34 @@
     "at": "2026-12-23T14:47+09:00",
     "label": "핵심은 사실",
     "line": "더넥스트웹과 아라긱은 병합 개입 사례 공개를 보도했으며, 최종 차단 주체는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-grok-model-release-training-plans-2",
+   "title": "Grok 4.8·4.9 출시 및 Grok 3.6T 훈련 계획",
+   "summary": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다.",
+   "updated_at": "2026-12-24T01:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:25+09:00",
+    "label": "핵심은 사실",
+    "line": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-neel-nanda-google-deepmind-resignation",
+   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
+   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
+   "updated_at": "2026-12-23T23:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:32+09:00",
+    "label": "핵심은 사실",
+    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
    },
    "status": "paused",
    "category": "ai",
