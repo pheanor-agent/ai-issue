@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T01:34:34Z",
- "rev": "e376a7eb1ffb",
- "count": 307,
+ "updated_at": "2026-12-24T01:49:10Z",
+ "rev": "20bc9f6205a7",
+ "count": 308,
  "latest": [
+  {
+   "id": "20261224-claude-goldreich-public-key-proof",
+   "title": "Claude의 Goldreich 함수 기반 공개키 암호 증명 발표",
+   "summary": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다.",
+   "updated_at": "2026-12-24T10:47+09:00",
+   "verdict": {
+    "at": "2026-12-24T07:47+09:00",
+    "label": "미확인",
+    "line": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-1995-paper-agi-blueprint",
+   "title": "1995년 논문을 AGI 청사진으로 평가",
+   "summary": "X 게시자의 해석은 확인되며 1995년 논문의 설명 범위와 AGI 구현 근거는 미확인이다.",
+   "updated_at": "2026-12-24T10:43+09:00",
+   "verdict": {
+    "at": "2026-12-24T10:43+09:00",
+    "label": "미확인",
+    "line": "X 게시자의 해석은 확인되며 1995년 논문의 설명 범위와 AGI 구현 근거는 미확인이다."
+   },
+   "status": "closed",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261224-levine-dwarkesh-robot-ai-limits",
    "title": "Sergey Levine, 로봇 AI 발전이 더디다고 진단",
@@ -156,20 +184,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-claude-goldreich-public-key-proof",
-   "title": "Claude의 Goldreich 함수 기반 공개키 암호 증명 발표",
-   "summary": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다.",
-   "updated_at": "2026-12-24T07:47+09:00",
-   "verdict": {
-    "at": "2026-12-24T07:47+09:00",
-    "label": "미확인",
-    "line": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-cern-mistral-particle-physics-foundation-2",
-   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
-   "summary": "로이터는 개발 의향서 서명을 보도했다.",
-   "updated_at": "2026-12-24T03:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:25+09:00",
-    "label": "사실",
-    "line": "로이터는 개발 의향서 서명을 보도했다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   }
  ]
