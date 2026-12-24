@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-24T05:18:56Z",
- "rev": "e33d554da341",
+ "updated_at": "2026-12-24T05:48:33Z",
+ "rev": "87c71e9ee46f",
  "count": 308,
  "latest": [
+  {
+   "id": "20261224-riemann-8k-training-data",
+   "title": "리만 가설 형식화 기반 수학 학습 데이터셋 공개",
+   "summary": "arXiv 논문의 miniF2F는 약 1.79배였고 일반 수학 성능의 두 배 향상은 미확인이다.",
+   "updated_at": "2026-12-24T14:32+09:00",
+   "verdict": {
+    "at": "2026-12-24T05:32+09:00",
+    "label": "부풀려짐",
+    "line": "arXiv 논문의 miniF2F는 약 1.79배였고 일반 수학 성능의 두 배 향상은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261224-ai-hulud-github-repository-infection",
    "title": "AI Hulud의 GitHub 토큰 탈취와 저장소 감염 보고",
@@ -195,20 +209,6 @@
     "at": "2026-12-24T06:27+09:00",
     "label": "핵심 미확인",
     "line": "OfficeChai는 가설 8개의 출원 고지를 보도했고, 전체 출원 건수와 권리 범위는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-riemann-8k-training-data",
-   "title": "리만 가설 형식화 기반 수학 학습 데이터셋 공개",
-   "summary": "arXiv 논문의 miniF2F는 약 1.79배였고 일반 수학 성능의 두 배 향상은 미확인이다.",
-   "updated_at": "2026-12-24T11:32+09:00",
-   "verdict": {
-    "at": "2026-12-24T05:32+09:00",
-    "label": "부풀려짐",
-    "line": "arXiv 논문의 miniF2F는 약 1.79배였고 일반 수학 성능의 두 배 향상은 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -420,7 +420,7 @@
     "label": "미확인",
     "line": "이코노믹타임스가 월즈의 AI 사용 진술을 보도했으며, 전 과목 사용을 입증할 기록은 공개되지 않았다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
