@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T08:18:10Z",
- "rev": "f453326b3b62",
+ "updated_at": "2026-12-25T08:34:29Z",
+ "rev": "f053df23499c",
  "count": 315,
  "latest": [
+  {
+   "id": "20261225-openai-ai-daughter-small-model-rumor",
+   "title": "오픈AI의 AI 에이전트가 만든 ‘딸’ 모델 소문",
+   "summary": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다.",
+   "updated_at": "2026-12-25T17:32+09:00",
+   "verdict": {
+    "at": "2026-12-25T08:19+09:00",
+    "label": "부풀려짐",
+    "line": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261225-frontier-ai-rumors-and-safety",
+   "title": "세 회사 차세대 AI와 안전성 관련 소문",
+   "summary": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다.",
+   "updated_at": "2026-12-25T17:32+09:00",
+   "verdict": {
+    "at": "2026-12-25T08:28+09:00",
+    "label": "미확인",
+    "line": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-hlavinka-shende-priority-dispute",
+   "title": "흐라빈카와 셴데 연구진의 논문 우선권 갈등 해결",
+   "summary": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다.",
+   "updated_at": "2026-12-25T17:32+09:00",
+   "verdict": {
+    "at": "2026-12-24T20:03+09:00",
+    "label": "미확인",
+    "line": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261225-sinclair-ai-aging-screening",
    "title": "Sinclair, AI로 노화 역전 후보물질 가상 선별 완료 발표",
@@ -42,7 +84,7 @@
     "label": "미확인",
     "line": "카프의 과금 비판과 소송 전망은 보도됐으나 저가 토큰의 데이터 수집 목적은 미확인이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
@@ -55,34 +97,6 @@
     "at": "2026-12-25T08:23+09:00",
     "label": "핵심은 사실",
     "line": "그린블랫은 장시간 작업 성공을 보고했으나 모델 7의 전체 성공률과 비교 기준은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-openai-ai-daughter-small-model-rumor",
-   "title": "오픈AI의 AI 에이전트가 만든 ‘딸’ 모델 소문",
-   "summary": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다.",
-   "updated_at": "2026-12-25T11:32+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:19+09:00",
-    "label": "부풀려짐",
-    "line": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-frontier-ai-rumors-and-safety",
-   "title": "세 회사 차세대 AI와 안전성 관련 소문",
-   "summary": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다.",
-   "updated_at": "2026-12-25T11:32+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:28+09:00",
-    "label": "미확인",
-    "line": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -142,20 +156,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-hlavinka-shende-priority-dispute",
-   "title": "흐라빈카와 셴데 연구진의 논문 우선권 갈등 해결",
-   "summary": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다.",
-   "updated_at": "2026-12-25T05:17+09:00",
-   "verdict": {
-    "at": "2026-12-24T20:03+09:00",
-    "label": "미확인",
-    "line": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   },
   {
