@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T11:08:46Z",
- "rev": "bacb6eaaeb5b",
+ "updated_at": "2026-12-25T11:18:27Z",
+ "rev": "eaeb4c016832",
  "count": 315,
  "latest": [
+  {
+   "id": "20261223-credit-mutuel-arkea-cyber-heist",
+   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
+   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
+   "updated_at": "2026-12-25T20:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:17+09:00",
+    "label": "부풀려짐",
+    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20261223-openai-im2-run-pauses-agent-freeze",
    "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
@@ -84,7 +98,7 @@
     "label": "미확인",
     "line": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "science",
    "events_count": 0
   },
@@ -128,20 +142,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-credit-mutuel-arkea-cyber-heist",
-   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
-   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
-   "updated_at": "2026-12-25T08:03+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:17+09:00",
-    "label": "부풀려짐",
-    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   },
   {
