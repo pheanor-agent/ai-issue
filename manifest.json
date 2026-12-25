@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T23:18:53Z",
- "rev": "f5a0e5678187",
+ "updated_at": "2026-12-25T23:33:59Z",
+ "rev": "b4335f4d496d",
  "count": 317,
  "latest": [
   {
@@ -28,7 +28,7 @@
     "label": "미확인",
     "line": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
