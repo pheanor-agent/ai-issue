@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T17:08:51Z",
- "rev": "a52f6e0bd9f3",
+ "updated_at": "2026-12-25T17:33:43Z",
+ "rev": "219948342b7d",
  "count": 317,
  "latest": [
   {
@@ -70,7 +70,7 @@
     "label": "핵심 미확인",
     "line": "기준 하향은 보도됐으나 이코노미블록과 민심뉴스 본문의 기준액이 달라 10억 달러는 미확인이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
