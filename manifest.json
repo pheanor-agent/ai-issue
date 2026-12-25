@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T01:09:02Z",
- "rev": "622d6d44186e",
+ "updated_at": "2026-12-25T01:18:20Z",
+ "rev": "1a8e9999baf2",
  "count": 315,
  "latest": [
   {
@@ -182,7 +182,7 @@
     "label": "미확인",
     "line": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
