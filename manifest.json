@@ -1,32 +1,32 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T02:18:18Z",
- "rev": "080a45829306",
+ "updated_at": "2026-12-25T02:34:38Z",
+ "rev": "25177a6156a1",
  "count": 315,
  "latest": [
   {
-   "id": "20261225-sinclair-ai-aging-screening",
-   "title": "Sinclair, AI로 노화 역전 후보물질 가상 선별 완료 발표",
-   "summary": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다.",
-   "updated_at": "2026-12-25T11:16+09:00",
+   "id": "20261225-openai-ai-daughter-small-model-rumor",
+   "title": "오픈AI가 AI가 만든 소형 모델을 딸로 공개했다는 소문",
+   "summary": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다.",
+   "updated_at": "2026-12-25T11:32+09:00",
    "verdict": {
-    "at": "2026-12-25T08:11+09:00",
-    "label": "미확인",
-    "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
+    "at": "2026-12-25T08:19+09:00",
+    "label": "부풀려짐",
+    "line": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
   {
-   "id": "20261223-anthropic-internal-agent-oversight-test",
-   "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
-   "summary": "그린블랫은 장시간 작업 성공을 보고했으나 모델 7의 전체 성공률과 비교 기준은 미확인이다.",
-   "updated_at": "2026-12-25T10:32+09:00",
+   "id": "20261225-glm-5-4-license-cap-change",
+   "title": "Zhipu GLM-5.4 라이선스 상업 상한 공개 뒤 축소 의혹",
+   "summary": "기준 하향은 보도됐으나 이코노미블록과 민심뉴스 본문의 기준액이 달라 10억 달러는 미확인이다.",
+   "updated_at": "2026-12-25T11:32+09:00",
    "verdict": {
-    "at": "2026-12-25T08:23+09:00",
-    "label": "핵심은 사실",
-    "line": "그린블랫은 장시간 작업 성공을 보고했으나 모델 7의 전체 성공률과 비교 기준은 미확인이다."
+    "at": "2026-12-25T02:20+09:00",
+    "label": "핵심 미확인",
+    "line": "기준 하향은 보도됐으나 이코노미블록과 민심뉴스 본문의 기준액이 달라 10억 달러는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -36,7 +36,7 @@
    "id": "20261225-frontier-ai-rumors-and-safety",
    "title": "세 회사 차세대 AI와 안전성 관련 소문",
    "summary": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다.",
-   "updated_at": "2026-12-25T08:28+09:00",
+   "updated_at": "2026-12-25T11:32+09:00",
    "verdict": {
     "at": "2026-12-25T08:28+09:00",
     "label": "미확인",
@@ -47,14 +47,28 @@
    "events_count": 0
   },
   {
-   "id": "20261225-openai-ai-daughter-small-model-rumor",
-   "title": "오픈AI가 AI가 만든 소형 모델을 딸로 공개했다는 소문",
-   "summary": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다.",
-   "updated_at": "2026-12-25T08:19+09:00",
+   "id": "20261223-anthropic-internal-agent-oversight-test",
+   "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
+   "summary": "그린블랫은 장시간 작업 성공을 보고했으나 모델 7의 전체 성공률과 비교 기준은 미확인이다.",
+   "updated_at": "2026-12-25T11:32+09:00",
    "verdict": {
-    "at": "2026-12-25T08:19+09:00",
-    "label": "부풀려짐",
-    "line": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다."
+    "at": "2026-12-25T08:23+09:00",
+    "label": "핵심은 사실",
+    "line": "그린블랫은 장시간 작업 성공을 보고했으나 모델 7의 전체 성공률과 비교 기준은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261225-sinclair-ai-aging-screening",
+   "title": "Sinclair, AI로 노화 역전 후보물질 가상 선별 완료 발표",
+   "summary": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다.",
+   "updated_at": "2026-12-25T11:16+09:00",
+   "verdict": {
+    "at": "2026-12-25T08:11+09:00",
+    "label": "미확인",
+    "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -113,20 +127,6 @@
     "line": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-glm-5-4-license-cap-change",
-   "title": "Zhipu GLM-5.4 라이선스 상업 상한 공개 뒤 축소 의혹",
-   "summary": "기준 하향은 보도됐으나 이코노미블록과 민심뉴스 본문의 기준액이 달라 10억 달러는 미확인이다.",
-   "updated_at": "2026-12-25T05:32+09:00",
-   "verdict": {
-    "at": "2026-12-25T02:20+09:00",
-    "label": "핵심 미확인",
-    "line": "기준 하향은 보도됐으나 이코노미블록과 민심뉴스 본문의 기준액이 달라 10억 달러는 미확인이다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
