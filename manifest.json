@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T09:48:36Z",
- "rev": "4f6174546d43",
+ "updated_at": "2026-12-25T10:03:42Z",
+ "rev": "2a33dcf10eb8",
  "count": 315,
  "latest": [
+  {
+   "id": "20261224-mistral-discovery-launch",
+   "title": "미스트랄 디스커버리 연구팀 출범 발표",
+   "summary": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다.",
+   "updated_at": "2026-12-25T19:02+09:00",
+   "verdict": {
+    "at": "2026-12-24T06:25+09:00",
+    "label": "사실",
+    "line": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-anthropic-internal-agent-oversight-test",
    "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
@@ -125,20 +139,6 @@
     "at": "2026-12-23T15:45+09:00",
     "label": "미확인",
     "line": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-mistral-discovery-launch",
-   "title": "미스트랄 디스커버리 연구팀 출범 발표",
-   "summary": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다.",
-   "updated_at": "2026-12-25T06:47+09:00",
-   "verdict": {
-    "at": "2026-12-24T06:25+09:00",
-    "label": "사실",
-    "line": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다."
    },
    "status": "monitoring",
    "category": "ai",
