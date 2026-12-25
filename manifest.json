@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T10:08:40Z",
- "rev": "f870956f977f",
+ "updated_at": "2026-12-25T10:19:05Z",
+ "rev": "c0e5d9d5a902",
  "count": 315,
  "latest": [
+  {
+   "id": "20261223-openai-im2-run-pauses-agent-freeze",
+   "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
+   "summary": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다.",
+   "updated_at": "2026-12-25T19:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:45+09:00",
+    "label": "미확인",
+    "line": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261224-mistral-discovery-launch",
    "title": "미스트랄 디스커버리 연구팀 출범 발표",
@@ -128,20 +142,6 @@
    },
    "status": "monitoring",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-openai-im2-run-pauses-agent-freeze",
-   "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
-   "summary": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다.",
-   "updated_at": "2026-12-25T07:03+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:45+09:00",
-    "label": "미확인",
-    "line": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
