@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T00:09:24Z",
- "rev": "b120f274a66e",
+ "updated_at": "2026-12-25T00:34:28Z",
+ "rev": "bf04306c3ad5",
  "count": 315,
  "latest": [
+  {
+   "id": "20261223-anthropic-internal-agent-oversight-test",
+   "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
+   "summary": "그린블랫은 장시간 작업 성공을 보고했으나 모델 7의 전체 성공률과 비교 기준은 미확인이다.",
+   "updated_at": "2026-12-25T09:32+09:00",
+   "verdict": {
+    "at": "2026-12-25T08:23+09:00",
+    "label": "핵심은 사실",
+    "line": "그린블랫은 장시간 작업 성공을 보고했으나 모델 7의 전체 성공률과 비교 기준은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261225-frontier-ai-rumors-and-safety",
    "title": "세 회사 차세대 AI와 안전성 관련 소문",
@@ -13,20 +27,6 @@
     "at": "2026-12-25T08:28+09:00",
     "label": "미확인",
     "line": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-internal-agent-oversight-test",
-   "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
-   "summary": "그린블랫은 장시간 작업 성공을 보고했으나 모델 7의 전체 성공률과 비교 기준은 미확인이다.",
-   "updated_at": "2026-12-25T08:23+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:23+09:00",
-    "label": "핵심은 사실",
-    "line": "그린블랫은 장시간 작업 성공을 보고했으나 모델 7의 전체 성공률과 비교 기준은 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
