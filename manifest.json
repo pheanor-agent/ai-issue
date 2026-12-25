@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T23:09:14Z",
- "rev": "fe6a3e003858",
+ "updated_at": "2026-12-25T23:18:53Z",
+ "rev": "f5a0e5678187",
  "count": 317,
  "latest": [
   {
@@ -42,7 +42,7 @@
     "label": "미확인",
     "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
@@ -72,20 +72,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-credit-mutuel-arkea-cyber-heist",
-   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
-   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
-   "updated_at": "2026-12-25T20:17+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:17+09:00",
-    "label": "부풀려짐",
-    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   },
   {
@@ -422,6 +408,20 @@
    },
    "status": "monitoring",
    "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-sergey-brin-remaking-google",
+   "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
+   "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
+   "updated_at": "2026-12-24T08:32+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:10+09:00",
+    "label": "사실",
+    "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
+   },
+   "status": "paused",
+   "category": "other",
    "events_count": 0
   }
  ]
