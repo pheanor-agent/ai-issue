@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T02:10:05Z",
- "rev": "1752a96efaf0",
+ "updated_at": "2026-12-25T02:18:18Z",
+ "rev": "080a45829306",
  "count": 315,
  "latest": [
+  {
+   "id": "20261225-sinclair-ai-aging-screening",
+   "title": "Sinclair, AI로 노화 역전 후보물질 가상 선별 완료 발표",
+   "summary": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다.",
+   "updated_at": "2026-12-25T11:16+09:00",
+   "verdict": {
+    "at": "2026-12-25T08:11+09:00",
+    "label": "미확인",
+    "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-anthropic-internal-agent-oversight-test",
    "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
@@ -41,20 +55,6 @@
     "at": "2026-12-25T08:19+09:00",
     "label": "부풀려짐",
     "line": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-sinclair-ai-aging-screening",
-   "title": "Sinclair, AI로 노화 역전 후보물질 가상 선별 완료 발표",
-   "summary": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다.",
-   "updated_at": "2026-12-25T08:11+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:11+09:00",
-    "label": "미확인",
-    "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
