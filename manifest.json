@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T14:09:22Z",
- "rev": "5a136166bcf4",
+ "updated_at": "2026-12-25T14:18:55Z",
+ "rev": "fff2170a076f",
  "count": 317,
  "latest": [
+  {
+   "id": "20261225-sinclair-ai-aging-screening",
+   "title": "Sinclair, AI로 노화 역전 후보물질 가상 선별 완료 발표",
+   "summary": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다.",
+   "updated_at": "2026-12-25T23:17+09:00",
+   "verdict": {
+    "at": "2026-12-25T08:11+09:00",
+    "label": "미확인",
+    "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-the-loop-robot-rl-facility",
    "title": "The Loop 실세계 로봇 강화학습 시설 공개",
@@ -156,20 +170,6 @@
    },
    "status": "paused",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-sinclair-ai-aging-screening",
-   "title": "Sinclair, AI로 노화 역전 후보물질 가상 선별 완료 발표",
-   "summary": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다.",
-   "updated_at": "2026-12-25T17:16+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:11+09:00",
-    "label": "미확인",
-    "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
