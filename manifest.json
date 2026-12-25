@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T16:08:50Z",
- "rev": "b9dfa8c9fd51",
+ "updated_at": "2026-12-25T16:19:21Z",
+ "rev": "11dcf5c9be8d",
  "count": 317,
  "latest": [
   {
@@ -57,34 +57,6 @@
     "line": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-chatgpt-voice-identity-confusion",
-   "title": "ChatGPT 음성 대화에서 정체성 혼동 사례 보도",
-   "summary": "Hammill의 영상 공개는 뉴욕포스트 등이 보도, 원인은 미확인",
-   "updated_at": "2026-12-25T22:17+09:00",
-   "verdict": {
-    "at": "2026-12-25T22:17+09:00",
-    "label": "핵심은 사실",
-    "line": "Hammill의 영상 공개는 뉴욕포스트 등이 보도, 원인은 미확인"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-ai-task-timing-mathematical-analysis",
-   "title": "AI 발전을 고려한 작업 착수 시점 수학 분석",
-   "summary": "X 게시물의 연구 소개만 있고 원 논문과 수치 근거는 확인되지 않았다.",
-   "updated_at": "2026-12-25T22:14+09:00",
-   "verdict": {
-    "at": "2026-12-25T22:14+09:00",
-    "label": "미확인",
-    "line": "X 게시물의 연구 소개만 있고 원 논문과 수치 근거는 확인되지 않았다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
@@ -422,6 +394,34 @@
    },
    "status": "paused",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-canada-cyberattack-cash-run",
+   "title": "캐나다 사이버공격 대비 현금 인출 러시 의혹",
+   "summary": "로이터가 전한 두 지점은 고액권을 보유했고, 캐나다 은행권 전체의 현금 고갈은 미확인이다.",
+   "updated_at": "2026-12-24T11:01+09:00",
+   "verdict": {
+    "at": "2026-12-24T07:54+09:00",
+    "label": "부풀려짐",
+    "line": "로이터가 전한 두 지점은 고액권을 보유했고, 캐나다 은행권 전체의 현금 고갈은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-1995-paper-agi-blueprint",
+   "title": "1995년 논문을 AGI 청사진으로 평가",
+   "summary": "X 게시자의 해석은 확인되며 1995년 논문의 설명 범위와 AGI 구현 근거는 미확인이다.",
+   "updated_at": "2026-12-24T10:43+09:00",
+   "verdict": {
+    "at": "2026-12-24T10:43+09:00",
+    "label": "미확인",
+    "line": "X 게시자의 해석은 확인되며 1995년 논문의 설명 범위와 AGI 구현 근거는 미확인이다."
+   },
+   "status": "closed",
+   "category": "science",
    "events_count": 0
   }
  ]
