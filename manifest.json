@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T08:08:59Z",
- "rev": "e19e13a0041d",
+ "updated_at": "2026-12-25T08:18:10Z",
+ "rev": "f453326b3b62",
  "count": 315,
  "latest": [
+  {
+   "id": "20261225-sinclair-ai-aging-screening",
+   "title": "Sinclair, AI로 노화 역전 후보물질 가상 선별 완료 발표",
+   "summary": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다.",
+   "updated_at": "2026-12-25T17:16+09:00",
+   "verdict": {
+    "at": "2026-12-25T08:11+09:00",
+    "label": "미확인",
+    "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261225-glm-5-4-license-cap-change",
    "title": "Zhipu GLM-5.4 라이선스 상업 상한 공개 뒤 축소 의혹",
@@ -69,20 +83,6 @@
     "at": "2026-12-25T08:28+09:00",
     "label": "미확인",
     "line": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-sinclair-ai-aging-screening",
-   "title": "Sinclair, AI로 노화 역전 후보물질 가상 선별 완료 발표",
-   "summary": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다.",
-   "updated_at": "2026-12-25T11:16+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:11+09:00",
-    "label": "미확인",
-    "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
