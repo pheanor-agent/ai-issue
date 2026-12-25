@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T22:09:06Z",
- "rev": "49d34bb0e94a",
+ "updated_at": "2026-12-25T22:19:08Z",
+ "rev": "a003bd2ec021",
  "count": 317,
  "latest": [
   {
@@ -86,20 +86,6 @@
    },
    "status": "monitoring",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-openai-im2-run-pauses-agent-freeze",
-   "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
-   "summary": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다.",
-   "updated_at": "2026-12-25T19:17+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:45+09:00",
-    "label": "미확인",
-    "line": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -422,6 +408,20 @@
    },
    "status": "paused",
    "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-ai-cyberattack-security-industry-strain",
+   "title": "AI 해킹 공격으로 보안 업계 대응 한계 보도",
+   "summary": "MSN은 주 80시간 근무 발언을 전했으며, 하루 50건 처리와 고객 거절은 미확인이다.",
+   "updated_at": "2026-12-24T09:02+09:00",
+   "verdict": {
+    "at": "2026-12-24T07:52+09:00",
+    "label": "미확인",
+    "line": "MSN은 주 80시간 근무 발언을 전했으며, 하루 50건 처리와 고객 거절은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
    "events_count": 0
   }
  ]
