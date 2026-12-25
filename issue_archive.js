@@ -8,7 +8,7 @@
   var status = form.elements.status;
   var sort = form.elements.sort;
   var list = document.getElementById("ia-list");
-  var rows = Array.from(list.children);
+  var rows = [];
   var count = document.getElementById("ia-count");
   var empty = document.getElementById("ia-empty");
   var urlResult = document.getElementById("ia-url-result");
@@ -56,10 +56,17 @@
     });
     return s.replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   }
-  rows.forEach(function (row) {
-    row.searchText = normalize(row.dataset.terms);
-    row.originalIndex = rows.indexOf(row);
-  });
+  function refreshRows() {
+    rows = Array.from(list.querySelectorAll(":scope > .ia-row"));
+    rows.forEach(function (row, index) {
+      row.searchText = normalize(row.dataset.terms);
+      row.originalIndex = index;
+    });
+    apply(false);
+  }
+  window.refreshIssueArchive = refreshRows;
+  document.addEventListener("issue-live-archive-updated", refreshRows);
+  refreshRows();
   function readUrl() {
     var p = new URLSearchParams(location.search);
     query.value = p.get("q") || "";

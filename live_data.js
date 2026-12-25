@@ -114,7 +114,8 @@
       li.setAttribute("data-id", it.id);
       li.setAttribute("data-date", day);
       li.setAttribute("data-first-seen", kstDay(it.first_seen_at));
-      li.setAttribute("data-topic", it.category || "etc");
+      var topicByCategory = { ai: "agents", incident: "security", security: "security", business: "business", policy: "policy", science: "science" };
+      li.setAttribute("data-topic", topicByCategory[it.category] || "agents");
       li.setAttribute("data-status", st);
       li.setAttribute("data-terms", [title, summary, it.id, stLabel].join(" "));
       li.setAttribute("data-live", "1");
@@ -125,8 +126,7 @@
         (summary ? '<p>' + esc(summary) + '</p>' : '');
       list.insertBefore(li, list.firstChild);
     });
-    var cnt = document.getElementById("ia-count");
-    if (cnt) cnt.textContent = "전체 " + list.querySelectorAll(".ia-row").length + "건";
+    document.dispatchEvent(new CustomEvent("issue-live-archive-updated"));
   }
 
   function init() {
