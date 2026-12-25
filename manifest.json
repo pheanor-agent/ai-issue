@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T01:18:20Z",
- "rev": "1a8e9999baf2",
+ "updated_at": "2026-12-25T01:34:11Z",
+ "rev": "a09f7cff9af0",
  "count": 315,
  "latest": [
   {
    "id": "20261223-anthropic-internal-agent-oversight-test",
    "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
    "summary": "그린블랫은 장시간 작업 성공을 보고했으나 모델 7의 전체 성공률과 비교 기준은 미확인이다.",
-   "updated_at": "2026-12-25T09:32+09:00",
+   "updated_at": "2026-12-25T10:32+09:00",
    "verdict": {
     "at": "2026-12-25T08:23+09:00",
     "label": "핵심은 사실",
