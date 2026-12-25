@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T11:18:27Z",
- "rev": "eaeb4c016832",
+ "updated_at": "2026-12-25T11:49:00Z",
+ "rev": "c7b10f35363a",
  "count": 315,
  "latest": [
+  {
+   "id": "20261225-glm-5-4-license-cap-change",
+   "title": "Zhipu GLM-5.4 라이선스 상업 상한 공개 뒤 축소 의혹",
+   "summary": "기준 하향은 보도됐으나 이코노미블록과 민심뉴스 본문의 기준액이 달라 10억 달러는 미확인이다.",
+   "updated_at": "2026-12-25T20:47+09:00",
+   "verdict": {
+    "at": "2026-12-25T02:20+09:00",
+    "label": "핵심 미확인",
+    "line": "기준 하향은 보도됐으나 이코노미블록과 민심뉴스 본문의 기준액이 달라 10억 달러는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-credit-mutuel-arkea-cyber-heist",
    "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
@@ -111,20 +125,6 @@
     "at": "2026-12-25T08:11+09:00",
     "label": "미확인",
     "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-glm-5-4-license-cap-change",
-   "title": "Zhipu GLM-5.4 라이선스 상업 상한 공개 뒤 축소 의혹",
-   "summary": "기준 하향은 보도됐으나 이코노미블록과 민심뉴스 본문의 기준액이 달라 10억 달러는 미확인이다.",
-   "updated_at": "2026-12-25T14:46+09:00",
-   "verdict": {
-    "at": "2026-12-25T02:20+09:00",
-    "label": "핵심 미확인",
-    "line": "기준 하향은 보도됐으나 이코노미블록과 민심뉴스 본문의 기준액이 달라 10억 달러는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
