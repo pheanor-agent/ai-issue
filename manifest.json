@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T07:33:38Z",
- "rev": "33da57b5888f",
+ "updated_at": "2026-12-26T08:03:52Z",
+ "rev": "49c51ce318c6",
  "count": 319,
  "latest": [
+  {
+   "id": "20261226-looped-weight-space-programming",
+   "title": "LLM 작성 Transformer의 장거리 미로 추론 성능 보고",
+   "summary": "MBZUAI는 시험 미로 해결률 100%를 보고했고 독립 재현은 미확인이다.",
+   "updated_at": "2026-12-26T17:02+09:00",
+   "verdict": {
+    "at": "2026-12-26T13:57+09:00",
+    "label": "미확인",
+    "line": "MBZUAI는 시험 미로 해결률 100%를 보고했고 독립 재현은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261226-ai-agents-us-government-cyberattacks",
    "title": "AI 에이전트를 이용한 미국 기관 대상 사이버 공격 보도",
@@ -16,20 +30,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261226-looped-weight-space-programming",
-   "title": "LLM 작성 Transformer의 장거리 미로 추론 성능 보고",
-   "summary": "MBZUAI는 시험 미로 해결률 100%를 보고했고 독립 재현은 미확인이다.",
-   "updated_at": "2026-12-26T13:57+09:00",
-   "verdict": {
-    "at": "2026-12-26T13:57+09:00",
-    "label": "미확인",
-    "line": "MBZUAI는 시험 미로 해결률 100%를 보고했고 독립 재현은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
