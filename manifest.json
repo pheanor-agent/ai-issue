@@ -1,9 +1,93 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-25T23:33:59Z",
- "rev": "b4335f4d496d",
+ "updated_at": "2026-12-26T00:09:04Z",
+ "rev": "8d0558a24f0a",
  "count": 317,
  "latest": [
+  {
+   "id": "20261223-credit-mutuel-arkea-cyber-heist",
+   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
+   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
+   "updated_at": "2026-12-26T08:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:17+09:00",
+    "label": "부풀려짐",
+    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-openai-im2-run-pauses-agent-freeze",
+   "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
+   "summary": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다.",
+   "updated_at": "2026-12-26T07:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:45+09:00",
+    "label": "미확인",
+    "line": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-mistral-discovery-launch",
+   "title": "미스트랄 디스커버리 연구팀 출범 발표",
+   "summary": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다.",
+   "updated_at": "2026-12-26T07:03+09:00",
+   "verdict": {
+    "at": "2026-12-24T06:25+09:00",
+    "label": "사실",
+    "line": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261203-anthropic-integer-factoring-discrete",
+   "title": "Anthropic, 정수 인수분해·이산로그 질의 차단 논란",
+   "summary": "한 개발자의 X 주장으로 공식 확인·독립 재현·실제 암호 무력화 증거는 없다. NSA 연관 의혹은 추정에 불과하다.",
+   "updated_at": "2026-12-26T06:35+09:00",
+   "verdict": {
+    "at": "2026-12-17T04:01+09:00",
+    "label": "핵심은 사실",
+    "line": "한 개발자의 X 주장으로 공식 확인·독립 재현·실제 암호 무력화 증거는 없다. NSA 연관 의혹은 추정에 불과하다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261225-chatgpt-voice-identity-confusion",
+   "title": "ChatGPT 음성 대화에서 정체성 혼동 사례 보도",
+   "summary": "Hammill의 영상 공개는 뉴욕포스트 등이 보도, 원인은 미확인",
+   "updated_at": "2026-12-26T01:17+09:00",
+   "verdict": {
+    "at": "2026-12-25T22:17+09:00",
+    "label": "핵심은 사실",
+    "line": "Hammill의 영상 공개는 뉴욕포스트 등이 보도, 원인은 미확인"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261225-ai-task-timing-mathematical-analysis",
+   "title": "AI 발전을 고려한 작업 착수 시점 수학 분석",
+   "summary": "X 게시물의 연구 소개만 있고 원 논문과 수치 근거는 확인되지 않았다.",
+   "updated_at": "2026-12-26T01:17+09:00",
+   "verdict": {
+    "at": "2026-12-25T22:14+09:00",
+    "label": "미확인",
+    "line": "X 게시물의 연구 소개만 있고 원 논문과 수치 근거는 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261225-openai-ai-daughter-small-model-rumor",
    "title": "오픈AI의 AI 에이전트가 만든 ‘딸’ 모델 소문",
@@ -338,90 +422,6 @@
    },
    "status": "paused",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-metr-anthropic-agent-audit",
-   "title": "METR 감사의 Anthropic 자율 에이전트 운영 보도",
-   "summary": "METR의 모의 시험에서 감독 공백이 드러났고 실제 방해와 일부 인용 수치는 미확인이다.",
-   "updated_at": "2026-12-24T11:17+09:00",
-   "verdict": {
-    "at": "2026-12-24T08:03+09:00",
-    "label": "핵심은 사실",
-    "line": "METR의 모의 시험에서 감독 공백이 드러났고 실제 방해와 일부 인용 수치는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-canada-cyberattack-cash-run",
-   "title": "캐나다 사이버공격 대비 현금 인출 러시 의혹",
-   "summary": "로이터가 전한 두 지점은 고액권을 보유했고, 캐나다 은행권 전체의 현금 고갈은 미확인이다.",
-   "updated_at": "2026-12-24T11:01+09:00",
-   "verdict": {
-    "at": "2026-12-24T07:54+09:00",
-    "label": "부풀려짐",
-    "line": "로이터가 전한 두 지점은 고액권을 보유했고, 캐나다 은행권 전체의 현금 고갈은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-1995-paper-agi-blueprint",
-   "title": "1995년 논문을 AGI 청사진으로 평가",
-   "summary": "X 게시자의 해석은 확인되며 1995년 논문의 설명 범위와 AGI 구현 근거는 미확인이다.",
-   "updated_at": "2026-12-24T10:43+09:00",
-   "verdict": {
-    "at": "2026-12-24T10:43+09:00",
-    "label": "미확인",
-    "line": "X 게시자의 해석은 확인되며 1995년 논문의 설명 범위와 AGI 구현 근거는 미확인이다."
-   },
-   "status": "closed",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-xerox-cyberattack-printing-stock-surge",
-   "title": "사이버 대비 인쇄 수요 보도 뒤 제록스 주가 급등",
-   "summary": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다.",
-   "updated_at": "2026-12-24T09:32+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:56+09:00",
-    "label": "미확인",
-    "line": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다."
-   },
-   "status": "paused",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-ai-cyberattack-security-industry-strain",
-   "title": "AI 해킹 공격으로 보안 업계 대응 한계 보도",
-   "summary": "MSN은 주 80시간 근무 발언을 전했으며, 하루 50건 처리와 고객 거절은 미확인이다.",
-   "updated_at": "2026-12-24T09:02+09:00",
-   "verdict": {
-    "at": "2026-12-24T07:52+09:00",
-    "label": "미확인",
-    "line": "MSN은 주 80시간 근무 발언을 전했으며, 하루 50건 처리와 고객 거절은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-sergey-brin-remaking-google",
-   "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
-   "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
-   "updated_at": "2026-12-24T08:32+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:10+09:00",
-    "label": "사실",
-    "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
-   },
-   "status": "paused",
-   "category": "other",
    "events_count": 0
   }
  ]
