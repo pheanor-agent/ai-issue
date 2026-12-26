@@ -134,6 +134,7 @@
 .insp-head .insp-title {font-size: clamp(20px, 1.55vw, 23px); font-weight: 750; line-height: 1.32; margin: 6px 0 0;}
 .insp .insp-badges {justify-content: space-between; min-height: 24px;}
 .insp .issue-stage {display: inline-flex; align-items: center; color: var(--muted); font-size: 13px; font-weight: 600;}
+.insp .issue-verdict-chip {display:inline-flex;align-items:center;border-left:1px solid var(--line);padding-left:.55rem;color:var(--ink);font-size:13px;font-weight:650;}
 .insp :is(.badge.pin, .sheet-x) {
   border: 1px solid var(--line-strong);
   border-radius: 6px;
@@ -332,7 +333,7 @@ body:has(.studio:is([data-view="news"], [data-view="threads"])) .reader-home {di
 .reader-picks > li:first-child .reader-feature-stakes {color: var(--muted); margin-bottom: 1rem;}
 .reader-picks > li:not(:first-child) .reader-change {display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;}
 .reader-picks > li:first-child .reader-change {border-top: 1px solid var(--line); padding-top: .85rem; margin-top: 1rem;}
-.daily-summary{margin:24px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:16px 0 12px}
+.daily-summary{grid-column:1/-1;grid-row:auto;margin:24px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:16px 0 12px}
 .daily-summary h2{margin:0;font-size:1.125rem}.daily-summary>div>p{margin:3px 0 0;color:var(--muted);font-size:.875rem}
 .daily-summary ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;margin:14px 0 10px;padding:0}
 .daily-summary li{border-left:2px solid var(--line-strong);padding-left:10px}.daily-summary li a{display:flex;align-items:baseline;gap:8px;text-decoration:none}
