@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T00:09:04Z",
- "rev": "8d0558a24f0a",
- "count": 317,
+ "updated_at": "2026-12-26T00:21:02Z",
+ "rev": "173276ab7365",
+ "count": 318,
  "latest": [
+  {
+   "id": "20261226-ai-agents-us-government-cyberattacks",
+   "title": "AI 에이전트를 이용한 미국 기관 대상 사이버 공격 보도",
+   "summary": "CASRAI와 더넥스트웹은 51곳 표적을 보도했고, 12GB 탈취는 미확인이다.",
+   "updated_at": "2026-12-26T09:15+09:00",
+   "verdict": {
+    "at": "2026-12-26T09:15+09:00",
+    "label": "핵심은 사실",
+    "line": "CASRAI와 더넥스트웹은 51곳 표적을 보도했고, 12GB 탈취는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261223-credit-mutuel-arkea-cyber-heist",
    "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-asic-portal-holiday-shutdown",
-   "title": "연말 인력 공백에 ASIC 포털 중단 보도",
-   "summary": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다.",
-   "updated_at": "2026-12-24T13:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:56+09:00",
-    "label": "핵심은 사실",
-    "line": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다."
-   },
-   "status": "paused",
-   "category": "incident",
    "events_count": 0
   }
  ]
