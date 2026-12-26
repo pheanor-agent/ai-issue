@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T04:49:09Z",
- "rev": "a17f2a5ed5a3",
- "count": 318,
+ "updated_at": "2026-12-26T05:09:06Z",
+ "rev": "f20c22a86b97",
+ "count": 319,
  "latest": [
+  {
+   "id": "20261226-looped-weight-space-programming",
+   "title": "LLM 작성 Transformer의 장거리 미로 추론 성능 보고",
+   "summary": "MBZUAI는 시험 미로 해결률 100%를 보고했고 독립 재현은 미확인이다.",
+   "updated_at": "2026-12-26T13:57+09:00",
+   "verdict": {
+    "at": "2026-12-26T13:57+09:00",
+    "label": "미확인",
+    "line": "MBZUAI는 시험 미로 해결률 100%를 보고했고 독립 재현은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261225-chatgpt-voice-identity-confusion",
    "title": "ChatGPT 음성 대화에서 정체성 혼동 사례 보도",
@@ -405,20 +419,6 @@
     "at": "2026-12-23T16:07+09:00",
     "label": "미확인",
     "line": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-qwen-neuron-pruning",
-   "title": "Qwen 모델 뉴런 97% 제거 실험 소개",
-   "summary": "X 게시물에 재학습 없이 약 97%를 제거했다는 주장이 있으나 실험 결과는 미확인이다.",
-   "updated_at": "2026-12-24T13:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:00+09:00",
-    "label": "미확인",
-    "line": "X 게시물에 재학습 없이 약 97%를 제거했다는 주장이 있으나 실험 결과는 미확인이다."
    },
    "status": "paused",
    "category": "ai",
