@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T02:19:02Z",
- "rev": "3e11a598d1fb",
+ "updated_at": "2026-12-26T02:33:44Z",
+ "rev": "543cfbd4dd80",
  "count": 318,
  "latest": [
+  {
+   "id": "20261225-openai-ai-daughter-small-model-rumor",
+   "title": "오픈AI의 AI 에이전트가 만든 ‘딸’ 모델 소문",
+   "summary": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다.",
+   "updated_at": "2026-12-26T11:32+09:00",
+   "verdict": {
+    "at": "2026-12-25T08:19+09:00",
+    "label": "부풀려짐",
+    "line": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261226-ai-agents-us-government-cyberattacks",
    "title": "AI 에이전트를 이용한 미국 기관 대상 사이버 공격 보도",
@@ -97,20 +111,6 @@
     "at": "2026-12-25T22:14+09:00",
     "label": "미확인",
     "line": "X 게시물의 연구 소개만 있고 원 논문과 수치 근거는 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-openai-ai-daughter-small-model-rumor",
-   "title": "오픈AI의 AI 에이전트가 만든 ‘딸’ 모델 소문",
-   "summary": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다.",
-   "updated_at": "2026-12-25T23:32+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:19+09:00",
-    "label": "부풀려짐",
-    "line": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
