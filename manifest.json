@@ -1,23 +1,9 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T19:48:58Z",
- "rev": "60191c278848",
+ "updated_at": "2026-12-26T20:04:21Z",
+ "rev": "2db817f2fda7",
  "count": 319,
  "latest": [
-  {
-   "id": "20261226-looped-weight-space-programming",
-   "title": "LLM 작성 Transformer의 장거리 미로 추론 성능 보고",
-   "summary": "MBZUAI는 시험 미로 해결률 100%를 보고했고 독립 재현은 미확인이다.",
-   "updated_at": "2026-12-26T23:02+09:00",
-   "verdict": {
-    "at": "2026-12-26T13:57+09:00",
-    "label": "미확인",
-    "line": "MBZUAI는 시험 미로 해결률 100%를 보고했고 독립 재현은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
   {
    "id": "20261224-mistral-discovery-launch",
    "title": "미스트랄 디스커버리 연구팀 출범 발표",
@@ -422,6 +408,20 @@
    },
    "status": "paused",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-asic-portal-holiday-shutdown",
+   "title": "연말 인력 공백에 ASIC 포털 중단 보도",
+   "summary": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다.",
+   "updated_at": "2026-12-24T13:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:56+09:00",
+    "label": "핵심은 사실",
+    "line": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다."
+   },
+   "status": "paused",
+   "category": "incident",
    "events_count": 0
   }
  ]
