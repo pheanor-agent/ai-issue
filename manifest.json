@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T07:08:43Z",
- "rev": "7366f6af43b2",
+ "updated_at": "2026-12-26T07:18:33Z",
+ "rev": "b28fdbae2df8",
  "count": 319,
  "latest": [
   {
@@ -84,7 +84,7 @@
     "label": "부풀려짐",
     "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "incident",
    "events_count": 0
   },
