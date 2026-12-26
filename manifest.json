@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T06:34:46Z",
- "rev": "35528f243258",
+ "updated_at": "2026-12-26T07:08:43Z",
+ "rev": "7366f6af43b2",
  "count": 319,
  "latest": [
   {
@@ -98,7 +98,7 @@
     "label": "미확인",
     "line": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
