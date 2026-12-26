@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T10:08:47Z",
- "rev": "e80fb3f7e054",
+ "updated_at": "2026-12-26T10:19:06Z",
+ "rev": "a679786ac290",
  "count": 319,
  "latest": [
+  {
+   "id": "20261224-mistral-discovery-launch",
+   "title": "미스트랄 디스커버리 연구팀 출범 발표",
+   "summary": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다.",
+   "updated_at": "2026-12-26T19:17+09:00",
+   "verdict": {
+    "at": "2026-12-24T06:25+09:00",
+    "label": "사실",
+    "line": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261226-ai-agents-us-government-cyberattacks",
    "title": "AI 에이전트를 이용한 미국 기관 대상 사이버 공격 보도",
@@ -99,20 +113,6 @@
     "line": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-mistral-discovery-launch",
-   "title": "미스트랄 디스커버리 연구팀 출범 발표",
-   "summary": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다.",
-   "updated_at": "2026-12-26T07:03+09:00",
-   "verdict": {
-    "at": "2026-12-24T06:25+09:00",
-    "label": "사실",
-    "line": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
