@@ -15,6 +15,8 @@
   var advanced = document.getElementById("ia-advanced");
   var active = document.getElementById("ia-active");
   var qBtns = Array.from(document.querySelectorAll(".ia-qbtn"));
+  var exactDate = "";
+  var exactKind = "";
   function syncQuickPeriod() {
     qBtns.forEach(function (btn) {
       btn.classList.toggle("is-active", btn.dataset.period === period.value);
@@ -69,6 +71,8 @@
   refreshRows();
   function readUrl() {
     var p = new URLSearchParams(location.search);
+    exactDate = /^\d{4}-\d{2}-\d{2}$/.test(p.get("date") || "") ? p.get("date") : "";
+    exactKind = ["new", "updated", "event"].includes(p.get("kind")) ? p.get("kind") : "";
     query.value = p.get("q") || "";
     [topic, period, status, sort].forEach(function (field) {
       var value = p.get(field.name) || (field === sort ? "recent" : "");
@@ -78,11 +82,13 @@
   }
   function writeUrl() {
     var url = new URL(location.href);
-    ["q", "topic", "period", "status", "sort"].forEach(function (key) { url.searchParams.delete(key); });
+    ["q", "topic", "period", "status", "sort", "date", "kind"].forEach(function (key) { url.searchParams.delete(key); });
     [query, topic, period, status, sort].forEach(function (field) {
       if (field.value && !(field === sort && field.value === "recent"))
         url.searchParams.set(field.name, field.value);
     });
+    if (exactDate) url.searchParams.set("date", exactDate);
+    if (exactKind) url.searchParams.set("kind", exactKind);
     history.replaceState(Object.assign({}, history.state, {archive: null}), "", url);
   }
   var request = 0;
@@ -120,7 +126,7 @@
     var value = query.value.trim();
     var isUrl = /^https?:\/\//i.test(value);
     if (resolveUrl) findUrl(isUrl ? value : "");
-    var nActive = Number(!!period.value) + Number(!!status.value) + Number(sort.value !== "recent");
+    var nActive = Number(!!period.value) + Number(!!status.value) + Number(sort.value !== "recent") + Number(!!exactDate);
     active.textContent = nActive ? "· " + nActive + "개 적용" : "";
     var words = normalize(value).split(" ").filter(Boolean);
     var cutoff = new Date();
@@ -138,7 +144,10 @@
     });
     var n = 0;
     ordered.forEach(function (row) {
-      var visible = (isUrl ? row.dataset.id === urlId : words.every(function (word) { return row.searchText.includes(word); })) &&
+      var dateMatch = !exactDate || (exactKind === "new" ? row.dataset.firstSeen === exactDate :
+        exactKind === "updated" ? row.dataset.updateDay === exactDate && row.dataset.firstSeen < exactDate :
+        exactKind === "event" ? ("," + (row.dataset.eventDays || "") + ",").includes("," + exactDate + ",") : true);
+      var visible = dateMatch && (isUrl ? row.dataset.id === urlId : words.every(function (word) { return row.searchText.includes(word); })) &&
         (!topic.value || row.dataset.topic === topic.value) &&
         (!status.value || row.dataset.status === status.value) &&
         (!period.value || (row.dataset.date && row.dataset.date.slice(0, 10) >= cutoffDay));
@@ -163,6 +172,7 @@
     event.preventDefault(); clearTimeout(timer); apply(); writeUrl();
   });
   form.addEventListener("reset", function () {
+    exactDate = ""; exactKind = "";
     clearTimeout(timer);
     setTimeout(function () { apply(); writeUrl(); }, 0);
   });
