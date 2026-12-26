@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T04:08:58Z",
- "rev": "b69cfe9e0a55",
+ "updated_at": "2026-12-26T04:18:30Z",
+ "rev": "5bf00f0cf5a3",
  "count": 318,
  "latest": [
+  {
+   "id": "20261225-chatgpt-voice-identity-confusion",
+   "title": "ChatGPT 음성 대화에서 정체성 혼동 사례 보도",
+   "summary": "Hammill의 영상 공개는 뉴욕포스트 등이 보도, 원인은 미확인",
+   "updated_at": "2026-12-26T13:17+09:00",
+   "verdict": {
+    "at": "2026-12-25T22:17+09:00",
+    "label": "핵심은 사실",
+    "line": "Hammill의 영상 공개는 뉴욕포스트 등이 보도, 원인은 미확인"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261225-ai-task-timing-mathematical-analysis",
+   "title": "AI 발전을 고려한 작업 착수 시점 수학 분석",
+   "summary": "X 게시물의 연구 소개만 있고 원 논문과 수치 근거는 확인되지 않았다.",
+   "updated_at": "2026-12-26T13:17+09:00",
+   "verdict": {
+    "at": "2026-12-25T22:14+09:00",
+    "label": "미확인",
+    "line": "X 게시물의 연구 소개만 있고 원 논문과 수치 근거는 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261226-ai-agents-us-government-cyberattacks",
    "title": "AI 에이전트를 이용한 미국 기관 대상 사이버 공격 보도",
@@ -85,34 +113,6 @@
     "line": "한 개발자의 X 주장으로 공식 확인·독립 재현·실제 암호 무력화 증거는 없다. NSA 연관 의혹은 추정에 불과하다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-chatgpt-voice-identity-confusion",
-   "title": "ChatGPT 음성 대화에서 정체성 혼동 사례 보도",
-   "summary": "Hammill의 영상 공개는 뉴욕포스트 등이 보도, 원인은 미확인",
-   "updated_at": "2026-12-26T01:17+09:00",
-   "verdict": {
-    "at": "2026-12-25T22:17+09:00",
-    "label": "핵심은 사실",
-    "line": "Hammill의 영상 공개는 뉴욕포스트 등이 보도, 원인은 미확인"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-ai-task-timing-mathematical-analysis",
-   "title": "AI 발전을 고려한 작업 착수 시점 수학 분석",
-   "summary": "X 게시물의 연구 소개만 있고 원 논문과 수치 근거는 확인되지 않았다.",
-   "updated_at": "2026-12-26T01:17+09:00",
-   "verdict": {
-    "at": "2026-12-25T22:14+09:00",
-    "label": "미확인",
-    "line": "X 게시물의 연구 소개만 있고 원 논문과 수치 근거는 확인되지 않았다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
