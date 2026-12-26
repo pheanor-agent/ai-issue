@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T18:08:45Z",
- "rev": "20c388951fa0",
+ "updated_at": "2026-12-26T18:18:56Z",
+ "rev": "e2faa71baee5",
  "count": 319,
  "latest": [
   {
@@ -16,20 +16,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261226-ai-agents-us-government-cyberattacks",
-   "title": "AI 에이전트를 이용한 미국 기관 대상 사이버 공격 보도",
-   "summary": "CASRAI와 더넥스트웹은 51곳 표적을 보도했고, 12GB 탈취는 미확인이다.",
-   "updated_at": "2026-12-26T21:17+09:00",
-   "verdict": {
-    "at": "2026-12-26T09:15+09:00",
-    "label": "핵심은 사실",
-    "line": "CASRAI와 더넥스트웹은 51곳 표적을 보도했고, 12GB 탈취는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
@@ -419,6 +405,20 @@
     "at": "2026-12-23T16:07+09:00",
     "label": "미확인",
     "line": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-qwen-neuron-pruning",
+   "title": "Qwen 모델 뉴런 97% 제거 실험 소개",
+   "summary": "X 게시물에 재학습 없이 약 97%를 제거했다는 주장이 있으나 실험 결과는 미확인이다.",
+   "updated_at": "2026-12-24T13:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:00+09:00",
+    "label": "미확인",
+    "line": "X 게시물에 재학습 없이 약 97%를 제거했다는 주장이 있으나 실험 결과는 미확인이다."
    },
    "status": "paused",
    "category": "ai",
