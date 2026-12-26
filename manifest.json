@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T21:10:19Z",
- "rev": "06570aebc271",
+ "updated_at": "2026-12-26T21:36:24Z",
+ "rev": "19f94f961a5a",
  "count": 319,
  "latest": [
   {
@@ -14,7 +14,7 @@
     "label": "사실",
     "line": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
