@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T01:09:05Z",
- "rev": "5370d8136409",
+ "updated_at": "2026-12-26T01:19:13Z",
+ "rev": "24422f66520b",
  "count": 318,
  "latest": [
   {
    "id": "20261226-ai-agents-us-government-cyberattacks",
    "title": "AI 에이전트를 이용한 미국 기관 대상 사이버 공격 보도",
    "summary": "CASRAI와 더넥스트웹은 51곳 표적을 보도했고, 12GB 탈취는 미확인이다.",
-   "updated_at": "2026-12-26T09:15+09:00",
+   "updated_at": "2026-12-26T10:17+09:00",
    "verdict": {
     "at": "2026-12-26T09:15+09:00",
     "label": "핵심은 사실",
