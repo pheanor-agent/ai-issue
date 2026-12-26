@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T12:09:03Z",
- "rev": "954ee8f016c5",
+ "updated_at": "2026-12-26T12:19:24Z",
+ "rev": "5105f03b1f80",
  "count": 319,
  "latest": [
+  {
+   "id": "20261226-ai-agents-us-government-cyberattacks",
+   "title": "AI 에이전트를 이용한 미국 기관 대상 사이버 공격 보도",
+   "summary": "CASRAI와 더넥스트웹은 51곳 표적을 보도했고, 12GB 탈취는 미확인이다.",
+   "updated_at": "2026-12-26T21:17+09:00",
+   "verdict": {
+    "at": "2026-12-26T09:15+09:00",
+    "label": "핵심은 사실",
+    "line": "CASRAI와 더넥스트웹은 51곳 표적을 보도했고, 12GB 탈취는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261224-mistral-discovery-launch",
    "title": "미스트랄 디스커버리 연구팀 출범 발표",
@@ -16,20 +30,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261226-ai-agents-us-government-cyberattacks",
-   "title": "AI 에이전트를 이용한 미국 기관 대상 사이버 공격 보도",
-   "summary": "CASRAI와 더넥스트웹은 51곳 표적을 보도했고, 12GB 탈취는 미확인이다.",
-   "updated_at": "2026-12-26T18:17+09:00",
-   "verdict": {
-    "at": "2026-12-26T09:15+09:00",
-    "label": "핵심은 사실",
-    "line": "CASRAI와 더넥스트웹은 51곳 표적을 보도했고, 12GB 탈취는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
