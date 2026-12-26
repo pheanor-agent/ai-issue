@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T13:09:15Z",
- "rev": "4e0da3d847fa",
+ "updated_at": "2026-12-26T13:19:00Z",
+ "rev": "de65489c3e94",
  "count": 319,
  "latest": [
   {
@@ -56,7 +56,7 @@
     "label": "핵심은 사실",
     "line": "Hammill의 영상 공개는 뉴욕포스트 등이 보도, 원인은 미확인"
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
@@ -70,7 +70,7 @@
     "label": "미확인",
     "line": "X 게시물의 연구 소개만 있고 원 논문과 수치 근거는 확인되지 않았다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
