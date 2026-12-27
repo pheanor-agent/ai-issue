@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T06:09:10Z",
- "rev": "2cc1a9977eca",
+ "updated_at": "2026-12-27T06:19:54Z",
+ "rev": "a3cd9fb7b8cb",
  "count": 330,
  "latest": [
+  {
+   "id": "20261227-florida-military-aircraft-cuba-warning",
+   "title": "플로리다 군용기 이동과 쿠바 인근 공역 경고 보도",
+   "summary": "플로리다 급유기 집결은 보도됐으나 구조기·공역 경고·작전은 미확인",
+   "updated_at": "2026-12-27T15:18+09:00",
+   "verdict": {
+    "at": "2026-12-27T14:12+09:00",
+    "label": "핵심은 사실",
+    "line": "플로리다 급유기 집결은 보도됐으나 구조기·공역 경고·작전은 미확인"
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20261227-nature-ai-science-transparency-editorial",
    "title": "Nature AI 과학 투명성 사설 언급",
@@ -16,20 +30,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-florida-military-aircraft-cuba-warning",
-   "title": "플로리다 군용기 이동과 쿠바 인근 공역 경고 보도",
-   "summary": "플로리다 급유기 집결은 보도됐으나 구조기·공역 경고·작전은 미확인",
-   "updated_at": "2026-12-27T14:12+09:00",
-   "verdict": {
-    "at": "2026-12-27T14:12+09:00",
-    "label": "핵심은 사실",
-    "line": "플로리다 급유기 집결은 보도됐으나 구조기·공역 경고·작전은 미확인"
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   },
   {
