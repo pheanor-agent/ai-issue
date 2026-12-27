@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T00:08:48Z",
- "rev": "990c26a3be7a",
+ "updated_at": "2026-12-27T00:18:48Z",
+ "rev": "a89c0ec95c49",
  "count": 319,
  "latest": [
   {
@@ -28,7 +28,7 @@
     "label": "핵심은 사실",
     "line": "CASRAI와 더넥스트웹은 51곳 표적을 보도했고, 12GB 탈취는 미확인이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "security",
    "events_count": 0
   },
