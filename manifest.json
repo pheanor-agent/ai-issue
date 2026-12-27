@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T04:10:55Z",
- "rev": "e4131b757a84",
- "count": 319,
+ "updated_at": "2026-12-27T04:27:56Z",
+ "rev": "0858d2bd4714",
+ "count": 321,
  "latest": [
+  {
+   "id": "20261227-claude-apollo8-china-h-bomb-flash",
+   "title": "클로드가 NASA 아폴로 8호 사진서 수소폭탄 섬광 발견 보도",
+   "summary": "클로드의 아폴로 8호 섬광 포착과 전문가 일치는 보도됐으나 NASA 공식 확인은 미확인 상태다.",
+   "updated_at": "2026-12-27T13:20+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:20+09:00",
+    "label": "핵심은 사실",
+    "line": "클로드의 아폴로 8호 섬광 포착과 전문가 일치는 보도됐으나 NASA 공식 확인은 미확인 상태다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-xai-cpp-training-stack",
+   "title": "머스크, C/C++ 스택으로 GB300 22만장 20일 학습 발표",
+   "summary": "머스크가 제시한 약 20일은 예상 기간이며 실제 학습 완료일은 미확인이다.",
+   "updated_at": "2026-12-27T13:13+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:13+09:00",
+    "label": "부풀려짐",
+    "line": "머스크가 제시한 약 20일은 예상 기간이며 실제 학습 완료일은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261226-looped-weight-space-programming",
    "title": "LLM 작성 Transformer의 장거리 미로 추론 성능 보고",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-muse-glimmer-1-5-release-2",
-   "title": "Muse Glimmer 1.5 공개 발표",
-   "summary": "Epoch AI가 약 11개월을 추정했고 2027년 중반 도달 여부는 미확인이다.",
-   "updated_at": "2026-12-24T13:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T22:37+09:00",
-    "label": "핵심은 사실",
-    "line": "Epoch AI가 약 11개월을 추정했고 2027년 중반 도달 여부는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-claude-local-ai-question-blocking",
-   "title": "Claude의 로컬 AI 질문 차단 정황",
-   "summary": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다.",
-   "updated_at": "2026-12-24T13:17+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:07+09:00",
-    "label": "미확인",
-    "line": "X 이용자는 위험 표시를 보고했으나 개인의 로컬 AI 이용 제한 방침은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
