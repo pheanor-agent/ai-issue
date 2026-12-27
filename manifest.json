@@ -1,9 +1,93 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T04:32:11Z",
- "rev": "5c181a395d7d",
- "count": 322,
+ "updated_at": "2026-12-27T05:06:21Z",
+ "rev": "bccf44a002c1",
+ "count": 328,
  "latest": [
+  {
+   "id": "20261227-harvard-dataverse-outage",
+   "title": "Harvard Dataverse 서비스 중단 보도",
+   "summary": "엑스에 접속 중단 주장이 올라왔으며 사이트 삭제와 복구 일정은 미확인이다.",
+   "updated_at": "2026-12-27T14:04+09:00",
+   "verdict": {
+    "at": "2026-12-27T14:04+09:00",
+    "label": "미확인",
+    "line": "엑스에 접속 중단 주장이 올라왔으며 사이트 삭제와 복구 일정은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-reverse-api-engineer-release",
+   "title": "리버스 엔지니어링 도구 공개와 기능 소개",
+   "summary": "X 게시물은 자동 생성 기능을 소개했으며 실제 지원 범위와 GitHub 스타 이력은 미확인이다.",
+   "updated_at": "2026-12-27T13:47+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:47+09:00",
+    "label": "미확인",
+    "line": "X 게시물은 자동 생성 기능을 소개했으며 실제 지원 범위와 GitHub 스타 이력은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-deepseek-training-infrastructure",
+   "title": "DeepSeek 내부 모델의 학습 인프라 개선",
+   "summary": "ChifaKing이 익명 소식통을 인용했으며, 사전학습 재검토와 처리량 2.8배는 미확인이다.",
+   "updated_at": "2026-12-27T13:46+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:46+09:00",
+    "label": "미확인",
+    "line": "ChifaKing이 익명 소식통을 인용했으며, 사전학습 재검토와 처리량 2.8배는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-plus-reset-holiday-event",
+   "title": "Plus 재설정 완료와 휴일 행사 예고",
+   "summary": "X 게시자는 Plus 재설정 완료를 전했으나 실제 완료와 행사 개시는 미확인이다.",
+   "updated_at": "2026-12-27T13:39+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:39+09:00",
+    "label": "미확인",
+    "line": "X 게시자는 Plus 재설정 완료를 전했으나 실제 완료와 행사 개시는 미확인이다."
+   },
+   "status": "closed",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-gpt-63-astra-jfk-analysis-claim",
+   "title": "GPT-6.3 Astra가 JFK 암살을 3분 56초에 풀었다는 설",
+   "summary": "단일 X 게시물 주장뿐이며 분석 자료와 제3자 재현은 미확인이다.",
+   "updated_at": "2026-12-27T13:35+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:35+09:00",
+    "label": "미확인",
+    "line": "단일 X 게시물 주장뿐이며 분석 자료와 제3자 재현은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-ai-science-fraud-detection",
+   "title": "AI 활용 학계 연구 부정행위 적발 사례 확산",
+   "summary": "X 단일 게시물 주장만 있으며 AI 적발 사례와 분야별 통계는 미확인 상태다.",
+   "updated_at": "2026-12-27T13:33+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:33+09:00",
+    "label": "미확인",
+    "line": "X 단일 게시물 주장만 있으며 AI 적발 사례와 분야별 통계는 미확인 상태다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261227-harari-ai-financial-system",
    "title": "하라리, AI 금융 시스템의 인간 통제력 약화 전망",
@@ -338,90 +422,6 @@
    },
    "status": "monitoring",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-claude-goldreich-public-key-proof",
-   "title": "Claude의 Goldreich 함수 기반 공개키 암호 증명 발표",
-   "summary": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다.",
-   "updated_at": "2026-12-24T22:47+09:00",
-   "verdict": {
-    "at": "2026-12-24T07:47+09:00",
-    "label": "미확인",
-    "line": "X에 증명 주장이 게시됐으나, 증명 원문과 Lean 형식화는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-kodak-microfilm-production-2027",
-   "title": "코닥의 2027년 마이크로필름 생산 재개",
-   "summary": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다.",
-   "updated_at": "2026-12-24T19:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:53+09:00",
-    "label": "부풀려짐",
-    "line": "코닥이 밝힌 2027년 일정은 판매 시작이며, AI 공격 우려에 따른 수요 증가는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-stanford-llm-dopamine-neurons",
-   "title": "스탠퍼드 연구진, LLM 내부 도파민 유사 뉴런 발견 발표",
-   "summary": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다.",
-   "updated_at": "2026-12-24T18:47+09:00",
-   "verdict": {
-    "at": "2026-12-24T06:33+09:00",
-    "label": "미확인",
-    "line": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-anthropic-cryptography-notes-zcash-surge",
-   "title": "앤트로픽 암호학 메모 공개와 지캐시 급등 보도",
-   "summary": "AI 위클리와 파이낸스피즈는 메모 공개를 보도했고, 지캐시 시세 급등의 원인과 연구 동기는 미확인이다.",
-   "updated_at": "2026-12-24T18:47+09:00",
-   "verdict": {
-    "at": "2026-12-24T06:30+09:00",
-    "label": "핵심은 사실",
-    "line": "AI 위클리와 파이낸스피즈는 메모 공개를 보도했고, 지캐시 시세 급등의 원인과 연구 동기는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-research-grant-patent-terms",
-   "title": "Anthropic 연구 지원 약관과 생물학 특허 신청 보도",
-   "summary": "OfficeChai는 가설 8개의 출원 고지를 보도했고, 전체 출원 건수와 권리 범위는 미확인이다.",
-   "updated_at": "2026-12-24T18:47+09:00",
-   "verdict": {
-    "at": "2026-12-24T06:27+09:00",
-    "label": "핵심 미확인",
-    "line": "OfficeChai는 가설 8개의 출원 고지를 보도했고, 전체 출원 건수와 권리 범위는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-anthropic-crypto-math-proofs-repository",
-   "title": "Anthropic 암호·수학 증명 저장소 공개",
-   "summary": "이코노미블록과 코인데스크는 연구 공개를 보도했고, 증명 200여 개는 미확인이다.",
-   "updated_at": "2026-12-24T17:02+09:00",
-   "verdict": {
-    "at": "2026-12-24T08:00+09:00",
-    "label": "핵심은 사실",
-    "line": "이코노미블록과 코인데스크는 연구 공개를 보도했고, 증명 200여 개는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
