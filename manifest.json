@@ -1,14 +1,28 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T04:27:56Z",
- "rev": "0858d2bd4714",
- "count": 321,
+ "updated_at": "2026-12-27T04:32:11Z",
+ "rev": "5c181a395d7d",
+ "count": 322,
  "latest": [
+  {
+   "id": "20261227-harari-ai-financial-system",
+   "title": "하라리, AI 금융 시스템의 인간 통제력 약화 전망",
+   "summary": "미래 금융 이해 불가 경고는 위키트리 보도로 전해졌으나 원영상과 은행원 대체 발언은 미확인이다.",
+   "updated_at": "2026-12-27T13:28+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:28+09:00",
+    "label": "미확인",
+    "line": "미래 금융 이해 불가 경고는 위키트리 보도로 전해졌으나 원영상과 은행원 대체 발언은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261227-claude-apollo8-china-h-bomb-flash",
    "title": "클로드가 NASA 아폴로 8호 사진서 수소폭탄 섬광 발견 보도",
    "summary": "클로드의 아폴로 8호 섬광 포착과 전문가 일치는 보도됐으나 NASA 공식 확인은 미확인 상태다.",
-   "updated_at": "2026-12-27T13:20+09:00",
+   "updated_at": "2026-12-27T13:28+09:00",
    "verdict": {
     "at": "2026-12-27T13:20+09:00",
     "label": "핵심은 사실",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-cern-mistral-particle-physics-foundation-2",
-   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
-   "summary": "로이터는 개발 의향서 서명을 보도했다.",
-   "updated_at": "2026-12-24T15:02+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:25+09:00",
-    "label": "사실",
-    "line": "로이터는 개발 의향서 서명을 보도했다."
-   },
-   "status": "paused",
-   "category": "science",
    "events_count": 0
   }
  ]
