@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T05:54:06Z",
- "rev": "69e1c05fe2d2",
+ "updated_at": "2026-12-27T06:06:13Z",
+ "rev": "58d83c2b6a67",
  "count": 330,
  "latest": [
   {
@@ -155,6 +155,20 @@
     "line": "머스크가 제시한 약 20일은 예상 기간이며 실제 학습 완료일은 미확인이다."
    },
    "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261204-flux-3-1-image-release",
+   "title": "FLUX 3.1 Image 공개, 3초 생성·편집과 가중치 라이선스 발표",
+   "summary": "공식 블로그가 3초 생성·편집과 기업용 가중치 라이선스를 발표했으나 품질 우위는 벤치마크 평가가 엇갈린다.",
+   "updated_at": "2026-12-27T12:33+09:00",
+   "verdict": {
+    "at": "2026-12-15T02:46+09:00",
+    "label": "핵심은 사실",
+    "line": "공식 블로그가 3초 생성·편집과 기업용 가중치 라이선스를 발표했으나 품질 우위는 벤치마크 평가가 엇갈린다."
+   },
+   "status": "closed",
    "category": "ai",
    "events_count": 0
   },
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-levine-dwarkesh-robot-ai-limits",
-   "title": "Sergey Levine, 로봇 AI 발전이 더디다고 진단",
-   "summary": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다.",
-   "updated_at": "2026-12-25T01:17+09:00",
-   "verdict": {
-    "at": "2026-12-24T10:05+09:00",
-    "label": "미확인",
-    "line": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
