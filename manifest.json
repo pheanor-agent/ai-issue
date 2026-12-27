@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T05:49:42Z",
- "rev": "33a77e101c88",
+ "updated_at": "2026-12-27T05:54:06Z",
+ "rev": "69e1c05fe2d2",
  "count": 330,
  "latest": [
   {
@@ -146,7 +146,7 @@
   },
   {
    "id": "20261227-xai-cpp-training-stack",
-   "title": "머스크, C/C++ 스택으로 GB300 22만장 20일 학습 발표",
+   "title": "머스크, GB300 22만 개로 AI 모델 학습에 약 20일 예상",
    "summary": "머스크가 제시한 약 20일은 예상 기간이며 실제 학습 완료일은 미확인이다.",
    "updated_at": "2026-12-27T13:13+09:00",
    "verdict": {
