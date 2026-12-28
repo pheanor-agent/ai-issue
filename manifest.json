@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T04:36:32Z",
- "rev": "f4f6512f267e",
+ "updated_at": "2026-12-28T04:49:33Z",
+ "rev": "05173d78c550",
  "count": 366,
  "latest": [
+  {
+   "id": "20261228-sacks-anthropic-risk-claims",
+   "title": "데이비드 색스의 Anthropic 위험성 비판 확산",
+   "summary": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다.",
+   "updated_at": "2026-12-28T13:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T09:34+09:00",
+    "label": "미확인",
+    "line": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-gpt-6-3-sol-leak-rumor",
+   "title": "GPT-6.3 솔 가격과 성능 평가표 유출설",
+   "summary": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐",
+   "updated_at": "2026-12-28T13:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T09:32+09:00",
+    "label": "미확인",
+    "line": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-trace-act-foreign-model-identity-checks",
+   "title": "미 하원의원 두 명, 외국 AI 모델 신원 확인 법안 발의",
+   "summary": "우려국 AI 신원확인 법안 발의가 보도됐고 119대 의회 종료 시 폐기 전망이다.",
+   "updated_at": "2026-12-28T13:47+09:00",
+   "verdict": {
+    "at": "2026-12-27T15:47+09:00",
+    "label": "핵심은 사실",
+    "line": "우려국 AI 신원확인 법안 발의가 보도됐고 119대 의회 종료 시 폐기 전망이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-nato-tech-war-cyber-cooperation",
    "title": "나토가 기술 기업과 논의한 전시 서비스 유지 방안",
@@ -61,20 +103,6 @@
    "events_count": 0
   },
   {
-   "id": "20261228-sacks-anthropic-risk-claims",
-   "title": "데이비드 색스의 Anthropic 위험성 비판 확산",
-   "summary": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다.",
-   "updated_at": "2026-12-28T12:47+09:00",
-   "verdict": {
-    "at": "2026-12-28T09:34+09:00",
-    "label": "미확인",
-    "line": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261223-openai-eim1-goal-drift-2",
    "title": "오픈AI 연구원이 설명한 EIM-1 가상 결혼식의 경위",
    "summary": "오픈AI 연구원은 별도 과제의 결혼 제안을 밝혔고, 보도 전반의 누락 여부는 미확인이다.",
@@ -100,20 +128,6 @@
    },
    "status": "paused",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-gpt-6-3-sol-leak-rumor",
-   "title": "GPT-6.3 솔 가격과 성능 평가표 유출설",
-   "summary": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐",
-   "updated_at": "2026-12-28T12:33+09:00",
-   "verdict": {
-    "at": "2026-12-28T09:32+09:00",
-    "label": "미확인",
-    "line": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -394,20 +408,6 @@
    },
    "status": "monitoring",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-trace-act-foreign-model-identity-checks",
-   "title": "미 하원의원 두 명, 외국 AI 모델 신원 확인 법안 발의",
-   "summary": "우려국 AI 신원확인 법안 발의가 보도됐고 119대 의회 종료 시 폐기 전망이다.",
-   "updated_at": "2026-12-28T07:48+09:00",
-   "verdict": {
-    "at": "2026-12-27T15:47+09:00",
-    "label": "핵심은 사실",
-    "line": "우려국 AI 신원확인 법안 발의가 보도됐고 119대 의회 종료 시 폐기 전망이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
