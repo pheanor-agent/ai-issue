@@ -1,9 +1,79 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T09:04:55Z",
- "rev": "85cffe6ee5de",
- "count": 366,
+ "updated_at": "2026-12-28T09:36:32Z",
+ "rev": "0d68cacfbf79",
+ "count": 367,
  "latest": [
+  {
+   "id": "20261227-reverse-api-engineer-release",
+   "title": "리버스 엔지니어링 도구 공개와 기능 소개",
+   "summary": "오피스차이는 모듈 발견을 보도했으며 실제 전송 항목과 적용 계정 수는 미확인이다.",
+   "updated_at": "2026-12-28T18:33+09:00",
+   "verdict": {
+    "at": "2026-12-28T18:33+09:00",
+    "label": "미확인",
+    "line": "오피스차이는 모듈 발견을 보도했으며 실제 전송 항목과 적용 계정 수는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-nato-tech-war-cyber-cooperation",
+   "title": "나토가 기술 기업과 논의한 전시 서비스 유지 방안",
+   "summary": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다.",
+   "updated_at": "2026-12-28T18:32+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:14+09:00",
+    "label": "미확인",
+    "line": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-nagoya-nnt-architecture",
+   "title": "나고야대 연구진 NNT 아키텍처 성능 발표",
+   "summary": "X 게시물에 덧셈 점수가 실렸고, 나고야대 연구진의 논문과 실험 결과표는 확인되지 않았다.",
+   "updated_at": "2026-12-28T18:26+09:00",
+   "verdict": {
+    "at": "2026-12-28T18:26+09:00",
+    "label": "미확인",
+    "line": "X 게시물에 덧셈 점수가 실렸고, 나고야대 연구진의 논문과 실험 결과표는 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-windows-31-source-code-leak",
+   "title": "IBM OS/2용 윈도우 3.1 소스 코드 유출 보도",
+   "summary": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다.",
+   "updated_at": "2026-12-28T18:17+09:00",
+   "verdict": {
+    "at": "2026-12-28T12:06+09:00",
+    "label": "핵심은 사실",
+    "line": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-bsd-proof-claim",
+   "title": "BSD 추측 전면 증명 발표설",
+   "summary": "OpenAI가 12월 25일자 원고 8편으로 BSD 전체 증명을 주장했다.",
+   "updated_at": "2026-12-28T18:17+09:00",
+   "verdict": {
+    "at": "2026-12-28T01:47+09:00",
+    "label": "핵심은 사실",
+    "line": "OpenAI가 12월 25일자 원고 8편으로 BSD 전체 증명을 주장했다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261228-china-universities-ai-majors-restructure",
    "title": "중국 대학의 전공 개편과 인문·예술 계열 축소 보도",
@@ -285,20 +355,6 @@
    "events_count": 0
   },
   {
-   "id": "20261228-nato-tech-war-cyber-cooperation",
-   "title": "나토가 기술 기업과 논의한 전시 서비스 유지 방안",
-   "summary": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다.",
-   "updated_at": "2026-12-28T14:21+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:14+09:00",
-    "label": "미확인",
-    "line": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
    "id": "20261228-gemini-cryptanalysis-safeguards",
    "title": "구글 딥마인드, 제미나이 두 모델에 암호 보안 안전장치 배포 시작",
    "summary": "구글 딥마인드가 적용 시작을 발표했다.",
@@ -365,62 +421,6 @@
     "line": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐"
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-trace-act-foreign-model-identity-checks",
-   "title": "미 하원의원 두 명, 외국 AI 모델 신원 확인 법안 발의",
-   "summary": "우려국 AI 신원확인 법안 발의가 보도됐고 119대 의회 종료 시 폐기 전망이다.",
-   "updated_at": "2026-12-28T13:47+09:00",
-   "verdict": {
-    "at": "2026-12-27T15:47+09:00",
-    "label": "핵심은 사실",
-    "line": "우려국 AI 신원확인 법안 발의가 보도됐고 119대 의회 종료 시 폐기 전망이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-opencode-bloodshot-release",
-   "title": "애노멀리코, 영화 제작 도구 블러드샷의 소스 코드 공개",
-   "summary": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다.",
-   "updated_at": "2026-12-28T13:17+09:00",
-   "verdict": {
-    "at": "2026-12-27T22:12+09:00",
-    "label": "미확인",
-    "line": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-bsd-proof-claim",
-   "title": "BSD 추측 전면 증명 발표설",
-   "summary": "OpenAI가 12월 25일자 원고 8편으로 BSD 전체 증명을 주장했다.",
-   "updated_at": "2026-12-28T13:17+09:00",
-   "verdict": {
-    "at": "2026-12-28T01:47+09:00",
-    "label": "핵심은 사실",
-    "line": "OpenAI가 12월 25일자 원고 8편으로 BSD 전체 증명을 주장했다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-neel-nanda-google-deepmind-resignation",
-   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
-   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
-   "updated_at": "2026-12-28T13:03+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:32+09:00",
-    "label": "핵심은 사실",
-    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
