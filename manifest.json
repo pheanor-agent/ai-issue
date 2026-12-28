@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T07:09:00Z",
- "rev": "d69892a87377",
+ "updated_at": "2026-12-28T07:21:00Z",
+ "rev": "9552f6e2470f",
  "count": 366,
  "latest": [
+  {
+   "id": "20261223-brin-gemini-intervention",
+   "title": "브린의 Gemini 개입과 Google AI 전략 변화 보도",
+   "summary": "애널리틱스 인사이트는 제한 철회 경위를 전했다.",
+   "updated_at": "2026-12-28T16:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:33+09:00",
+    "label": "미확인",
+    "line": "애널리틱스 인사이트는 제한 철회 경위를 전했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261225-frontier-ai-rumors-and-safety",
    "title": "세 회사 차세대 AI와 안전성 관련 소문",
@@ -405,20 +419,6 @@
     "at": "2026-12-28T07:26+09:00",
     "label": "미확인",
     "line": "HowToPrompt가 전한 도요타 중앙연구소의 실험과 창의성 80% 향상은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-sjtu-qwen-math-finetuning",
-   "title": "큐웬 수학 학습에 증명 자료를 썼다는 게시물",
-   "summary": "X에서 Qwen 미세조정과 성능 향상을 주장했으나 연구팀 결과는 미확인이다.",
-   "updated_at": "2026-12-28T10:33+09:00",
-   "verdict": {
-    "at": "2026-12-28T07:25+09:00",
-    "label": "미확인",
-    "line": "X에서 Qwen 미세조정과 성능 향상을 주장했으나 연구팀 결과는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
