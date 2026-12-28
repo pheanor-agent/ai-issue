@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T16:21:49Z",
- "rev": "a0ba2ac35795",
+ "updated_at": "2026-12-28T16:35:11Z",
+ "rev": "baecc3a805c2",
  "count": 367,
  "latest": [
   {
@@ -313,20 +313,6 @@
    "events_count": 0
   },
   {
-   "id": "20261226-inclusionai-ling-3-3-flash-pricing",
-   "title": "앤트그룹 Ling-3.3-flash 공식 가격 공개",
-   "summary": "모델 공개와 560B 사양은 보도됐으나 플래그십 모델 능가 주장은 미확인이다.",
-   "updated_at": "2026-12-28T17:02+09:00",
-   "verdict": {
-    "at": "2026-12-27T13:23+09:00",
-    "label": "핵심은 사실",
-    "line": "모델 공개와 560B 사양은 보도됐으나 플래그십 모델 능가 주장은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261227-blue-brain-11d-brain",
    "title": "소셜미디어에서 다시 소개된 블루브레인의 신피질 구조 연구",
    "summary": "X 게시물은 최대 11차원을 주장했으나 해당 네트워크와 측정 결과는 미확인이다.",
@@ -419,6 +405,20 @@
     "at": "2026-12-28T09:34+09:00",
     "label": "미확인",
     "line": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-gpt-6-3-sol-leak-rumor",
+   "title": "GPT-6.3 솔 가격과 성능 평가표 유출설",
+   "summary": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐",
+   "updated_at": "2026-12-28T13:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T09:32+09:00",
+    "label": "미확인",
+    "line": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐"
    },
    "status": "monitoring",
    "category": "ai",
