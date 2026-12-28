@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T03:14:25Z",
- "rev": "aa6f684cf19a",
+ "updated_at": "2026-12-28T03:16:32Z",
+ "rev": "ccf4366ab5eb",
  "count": 366,
  "latest": [
   {
@@ -16,6 +16,20 @@
    },
    "status": "monitoring",
    "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-windows-31-source-code-leak",
+   "title": "IBM OS/2용 윈도우 3.1 소스 코드 유출 보도",
+   "summary": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다.",
+   "updated_at": "2026-12-28T12:06+09:00",
+   "verdict": {
+    "at": "2026-12-28T12:06+09:00",
+    "label": "핵심은 사실",
+    "line": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다."
+   },
+   "status": "monitoring",
+   "category": "other",
    "events_count": 0
   },
   {
@@ -380,20 +394,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-windows-31-source-code-leak",
-   "title": "Windows 3.1 (OS/2 2.x 포함 버전) 소스 코드 유출",
-   "summary": "OSnews와 여러 매체가 OS/2 2.x 포함 Windows 3.1 덤프 유출을 전했다.",
-   "updated_at": "2026-12-28T06:05+09:00",
-   "verdict": {
-    "at": "2026-12-28T06:05+09:00",
-    "label": "핵심은 사실",
-    "line": "OSnews와 여러 매체가 OS/2 2.x 포함 Windows 3.1 덤프 유출을 전했다."
-   },
-   "status": "monitoring",
-   "category": "other",
    "events_count": 0
   },
   {
