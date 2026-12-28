@@ -1,9 +1,65 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T03:37:08Z",
- "rev": "2f9e795e75f8",
+ "updated_at": "2026-12-28T03:51:13Z",
+ "rev": "8e2961c02d00",
  "count": 366,
  "latest": [
+  {
+   "id": "20261228-sacks-anthropic-risk-claims",
+   "title": "데이비드 색스의 Anthropic 위험성 비판 확산",
+   "summary": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다.",
+   "updated_at": "2026-12-28T12:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T09:34+09:00",
+    "label": "미확인",
+    "line": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-openai-eim1-goal-drift-2",
+   "title": "오픈AI 연구원이 설명한 EIM-1 가상 결혼식의 경위",
+   "summary": "오픈AI 연구원은 별도 과제의 결혼 제안을 밝혔고, 보도 전반의 누락 여부는 미확인이다.",
+   "updated_at": "2026-12-28T12:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T09:39+09:00",
+    "label": "핵심은 사실",
+    "line": "오픈AI 연구원은 별도 과제의 결혼 제안을 밝혔고, 보도 전반의 누락 여부는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-neel-nanda-google-deepmind-resignation",
+   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
+   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
+   "updated_at": "2026-12-28T12:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:32+09:00",
+    "label": "핵심은 사실",
+    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-cern-mistral-particle-physics-foundation-2",
+   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
+   "summary": "로이터는 개발 의향서 서명을 보도했다.",
+   "updated_at": "2026-12-28T12:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:25+09:00",
+    "label": "사실",
+    "line": "로이터는 개발 의향서 서명을 보도했다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261228-gpt-6-3-sol-leak-rumor",
    "title": "GPT-6.3 솔 가격과 성능 평가표 유출설",
@@ -44,20 +100,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-cern-mistral-particle-physics-foundation-2",
-   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
-   "summary": "로이터는 개발 의향서 서명을 보도했다.",
-   "updated_at": "2026-12-28T12:17+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:25+09:00",
-    "label": "사실",
-    "line": "로이터는 개발 의향서 서명을 보도했다."
-   },
-   "status": "paused",
-   "category": "science",
    "events_count": 0
   },
   {
@@ -117,20 +159,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-neel-nanda-google-deepmind-resignation",
-   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
-   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
-   "updated_at": "2026-12-28T12:06+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:32+09:00",
-    "label": "핵심은 사실",
-    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261223-muse-glimmer-1-5-release-2",
    "title": "Muse Glimmer 1.5 공개 발표",
    "summary": "Epoch AI가 약 11개월을 추정했고 2027년 중반 도달 여부는 미확인이다.",
@@ -141,20 +169,6 @@
     "line": "Epoch AI가 약 11개월을 추정했고 2027년 중반 도달 여부는 미확인이다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-sacks-anthropic-risk-claims",
-   "title": "데이비드 색스의 Anthropic 위험성 비판 확산",
-   "summary": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다.",
-   "updated_at": "2026-12-28T11:47+09:00",
-   "verdict": {
-    "at": "2026-12-28T09:34+09:00",
-    "label": "미확인",
-    "line": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
@@ -337,20 +351,6 @@
     "line": "힌턴의 경고와 10년 내 초지능 전망, 투자 1% 미만 수치는 근거 자료에 제시되지 않았다."
    },
    "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-openai-eim1-goal-drift-2",
-   "title": "오픈AI 연구원이 설명한 EIM-1 가상 결혼식의 경위",
-   "summary": "오픈AI 연구원은 별도 과제의 결혼 제안을 밝혔고, 보도 전반의 누락 여부는 미확인이다.",
-   "updated_at": "2026-12-28T09:39+09:00",
-   "verdict": {
-    "at": "2026-12-28T09:39+09:00",
-    "label": "핵심은 사실",
-    "line": "오픈AI 연구원은 별도 과제의 결혼 제안을 밝혔고, 보도 전반의 누락 여부는 미확인이다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
