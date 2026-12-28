@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T02:45:58Z",
- "rev": "9e85f45a1c69",
+ "updated_at": "2026-12-28T02:50:06Z",
+ "rev": "496c859e6e7f",
  "count": 365,
  "latest": [
+  {
+   "id": "20261228-sacks-anthropic-risk-claims",
+   "title": "데이비드 색스의 Anthropic 위험성 비판 확산",
+   "summary": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다.",
+   "updated_at": "2026-12-28T11:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T09:34+09:00",
+    "label": "미확인",
+    "line": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-perplexity-hydra-1-flash-release-2",
+   "title": "Perplexity Hydra 1 Flash 공개와 벤치마크 성능 발표",
+   "summary": "MarkTechPost와 Unite.AI가 Hydra 공개를 보도했고, 도구 라이선스는 미확인이다.",
+   "updated_at": "2026-12-28T11:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:16+09:00",
+    "label": "핵심은 사실",
+    "line": "MarkTechPost와 Unite.AI가 Hydra 공개를 보도했고, 도구 라이선스는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-neel-nanda-google-deepmind-resignation",
+   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
+   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
+   "updated_at": "2026-12-28T11:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:32+09:00",
+    "label": "핵심은 사실",
+    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-metr-anthropic-agent-audit",
    "title": "METR의 앤트로픽 내부 AI 감독 체계 모의 평가",
@@ -90,7 +132,7 @@
   },
   {
    "id": "20261228-officials-revolving-door-openai",
-   "title": "전직 관료 50여 명의 OpenAI·Anthropic 합류 보도",
+   "title": "오픈AI와 앤트로픽이 영입한 미국 정부 출신 인사들",
    "summary": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다.",
    "updated_at": "2026-12-28T11:17+09:00",
    "verdict": {
@@ -132,7 +174,7 @@
   },
   {
    "id": "20261228-asia-bank-account-hacks-deposit",
-   "title": "인도 마하라슈트라은행 무단 이체 사건과 예금자 보호",
+   "title": "인도 마하라슈트라은행 무단 이체 사건과 경찰 수사",
    "summary": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다.",
    "updated_at": "2026-12-28T11:17+09:00",
    "verdict": {
@@ -156,20 +198,6 @@
    },
    "status": "monitoring",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-sacks-anthropic-risk-claims",
-   "title": "데이비드 색스의 Anthropic 위험성 비판 확산",
-   "summary": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다.",
-   "updated_at": "2026-12-28T10:47+09:00",
-   "verdict": {
-    "at": "2026-12-28T09:34+09:00",
-    "label": "미확인",
-    "line": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -394,34 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-claude-apollo8-china-h-bomb-flash",
-   "title": "클로드로 아폴로 8호 사진서 수소폭탄 실험 추정 섬광 발견 보도",
-   "summary": "클로드의 아폴로 8호 섬광 포착과 전문가 일치는 보도됐으나 NASA 공식 확인은 미확인 상태다.",
-   "updated_at": "2026-12-28T04:48+09:00",
-   "verdict": {
-    "at": "2026-12-27T13:20+09:00",
-    "label": "핵심은 사실",
-    "line": "클로드의 아폴로 8호 섬광 포착과 전문가 일치는 보도됐으나 NASA 공식 확인은 미확인 상태다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-ai-science-fraud-detection",
-   "title": "AI 활용 학계 연구 부정행위 적발 사례 확산",
-   "summary": "X 단일 게시물 주장만 있으며 AI 적발 사례와 분야별 통계는 미확인 상태다.",
-   "updated_at": "2026-12-28T04:48+09:00",
-   "verdict": {
-    "at": "2026-12-27T13:33+09:00",
-    "label": "미확인",
-    "line": "X 단일 게시물 주장만 있으며 AI 적발 사례와 분야별 통계는 미확인 상태다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   }
  ]
