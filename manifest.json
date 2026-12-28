@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T11:19:40Z",
- "rev": "9471d1e362ed",
+ "updated_at": "2026-12-28T11:36:00Z",
+ "rev": "d6882ee33a5c",
  "count": 367,
  "latest": [
+  {
+   "id": "20261228-officials-revolving-door-openai",
+   "title": "오픈AI와 앤트로픽이 영입한 미국 정부 출신 인사들",
+   "summary": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다.",
+   "updated_at": "2026-12-28T20:32+09:00",
+   "verdict": {
+    "at": "2026-12-28T07:56+09:00",
+    "label": "미확인",
+    "line": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-google-workspace-agent-access-pricing",
+   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
+   "summary": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다.",
+   "updated_at": "2026-12-28T20:32+09:00",
+   "verdict": {
+    "at": "2026-12-28T11:34+09:00",
+    "label": "핵심은 사실",
+    "line": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-asia-bank-account-hacks-deposit",
    "title": "인도 마하라슈트라은행 무단 이체 사건과 경찰 수사",
@@ -155,20 +183,6 @@
     "line": "X 게시물의 연구 소개만 있고 원 논문과 수치 근거는 확인되지 않았다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-officials-revolving-door-openai",
-   "title": "오픈AI와 앤트로픽이 영입한 미국 정부 출신 인사들",
-   "summary": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다.",
-   "updated_at": "2026-12-28T17:32+09:00",
-   "verdict": {
-    "at": "2026-12-28T07:56+09:00",
-    "label": "미확인",
-    "line": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
@@ -351,20 +365,6 @@
     "line": "오픈AI는 영상 분석 도구를 안내했으며, 봉지 진동에서 음악을 복원했다는 결과는 미확인이다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-google-workspace-agent-access-pricing",
-   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
-   "summary": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다.",
-   "updated_at": "2026-12-28T15:17+09:00",
-   "verdict": {
-    "at": "2026-12-28T11:34+09:00",
-    "label": "핵심은 사실",
-    "line": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
