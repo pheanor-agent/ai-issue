@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T11:36:00Z",
- "rev": "d6882ee33a5c",
+ "updated_at": "2026-12-28T11:50:04Z",
+ "rev": "8bd7b77faeb8",
  "count": 367,
  "latest": [
+  {
+   "id": "20261228-china-universities-ai-majors-restructure",
+   "title": "중국 대학의 전공 개편과 인문·예술 계열 축소 보도",
+   "summary": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다.",
+   "updated_at": "2026-12-28T20:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:06+09:00",
+    "label": "미확인",
+    "line": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261226-ai-privacy-data-inference",
+   "title": "AI 기반 사생활 데이터 추론 위험 연구 소개",
+   "summary": "오픈AI는 영상 분석 도구를 안내했으며, 봉지 진동에서 음악을 복원했다는 결과는 미확인이다.",
+   "updated_at": "2026-12-28T20:47+09:00",
+   "verdict": {
+    "at": "2026-12-26T19:35+09:00",
+    "label": "미확인",
+    "line": "오픈AI는 영상 분석 도구를 안내했으며, 봉지 진동에서 음악을 복원했다는 결과는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-officials-revolving-door-openai",
    "title": "오픈AI와 앤트로픽이 영입한 미국 정부 출신 인사들",
@@ -142,20 +170,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-china-universities-ai-majors-restructure",
-   "title": "중국 대학의 전공 개편과 인문·예술 계열 축소 보도",
-   "summary": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다.",
-   "updated_at": "2026-12-28T17:47+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:06+09:00",
-    "label": "미확인",
-    "line": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -349,20 +363,6 @@
     "at": "2026-12-25T08:28+09:00",
     "label": "미확인",
     "line": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261226-ai-privacy-data-inference",
-   "title": "AI 기반 사생활 데이터 추론 위험 연구 소개",
-   "summary": "오픈AI는 영상 분석 도구를 안내했으며, 봉지 진동에서 음악을 복원했다는 결과는 미확인이다.",
-   "updated_at": "2026-12-28T15:32+09:00",
-   "verdict": {
-    "at": "2026-12-26T19:35+09:00",
-    "label": "미확인",
-    "line": "오픈AI는 영상 분석 도구를 안내했으며, 봉지 진동에서 음악을 복원했다는 결과는 미확인이다."
    },
    "status": "paused",
    "category": "ai",
