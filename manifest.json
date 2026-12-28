@@ -1,9 +1,65 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T08:09:00Z",
- "rev": "b937c369f07e",
+ "updated_at": "2026-12-28T08:19:34Z",
+ "rev": "70c03d917c1b",
  "count": 366,
  "latest": [
+  {
+   "id": "20261228-mo-gawdat-ai-jobs-education",
+   "title": "모 가댓의 AI 일자리 전망과 교육 조언",
+   "summary": "엑스 글은 2027년부터 12~15년이라는 전망을 전했으나 인터뷰 원문은 확인되지 않았다.",
+   "updated_at": "2026-12-28T17:17+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:16+09:00",
+    "label": "미확인",
+    "line": "엑스 글은 2027년부터 12~15년이라는 전망을 전했으나 인터뷰 원문은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-economist-2027-predictions-list",
+   "title": "이코노미스트 명의 2027년 재앙 예측 목록 유포",
+   "summary": "실제 특별호는 10대 전망과 기회를 함께 다뤘으며 24개 종말 목록은 공식 원문에서 미확인이다.",
+   "updated_at": "2026-12-28T17:17+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:02+09:00",
+    "label": "부풀려짐",
+    "line": "실제 특별호는 10대 전망과 기회를 함께 다뤘으며 24개 종말 목록은 공식 원문에서 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-asia-bank-account-hacks-deposit",
+   "title": "인도 마하라슈트라은행 무단 이체 사건과 경찰 수사",
+   "summary": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다.",
+   "updated_at": "2026-12-28T17:17+09:00",
+   "verdict": {
+    "at": "2026-12-28T09:04+09:00",
+    "label": "핵심은 사실",
+    "line": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-asic-portal-holiday-shutdown",
+   "title": "연말 연휴 인력 공백에 따른 ASIC 포털 중단 보도",
+   "summary": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다.",
+   "updated_at": "2026-12-28T17:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:56+09:00",
+    "label": "핵심은 사실",
+    "line": "가디언과 호주 ABC는 ASIC의 연말 중단을 보도했으며 정확한 운영 일정은 미확인이다."
+   },
+   "status": "paused",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20261226-inclusionai-ling-3-3-flash-pricing",
    "title": "앤트그룹 Ling-3.3-flash 공식 가격 공개",
@@ -156,20 +212,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-asia-bank-account-hacks-deposit",
-   "title": "인도 마하라슈트라은행 무단 이체 사건과 경찰 수사",
-   "summary": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다.",
-   "updated_at": "2026-12-28T15:17+09:00",
-   "verdict": {
-    "at": "2026-12-28T09:04+09:00",
-    "label": "핵심은 사실",
-    "line": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
@@ -380,48 +422,6 @@
    },
    "status": "paused",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-grok-model-release-training-plans-2",
-   "title": "Grok 4.8·4.9 출시 및 Grok 3.6T 훈련 계획",
-   "summary": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다.",
-   "updated_at": "2026-12-28T12:17+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:25+09:00",
-    "label": "핵심은 사실",
-    "line": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-ai-acceleration-2027",
-   "title": "2027년 AI 발전 가속과 도입 격차 전망",
-   "summary": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다.",
-   "updated_at": "2026-12-28T12:17+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:29+09:00",
-    "label": "미확인",
-    "line": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-springer-nature-outage-dec-2026",
-   "title": "스프링거 네이처, 논문 열람·투고 서비스 단계적 복구 예고",
-   "summary": "ThinkPol과 ShiftDelete.Net이 주요 출판 사이트의 503 오류를 직접 관측했으며, 공격 원인과 전 세계 문헌 중 접근 불가 비중은 밝혀지지 않았다.",
-   "updated_at": "2026-12-28T12:11:04+09:00",
-   "verdict": {
-    "at": "2026-12-28T12:03+09:00",
-    "label": "핵심은 사실",
-    "line": "ThinkPol과 ShiftDelete.Net이 주요 출판 사이트의 503 오류를 직접 관측했으며, 공격 원인과 전 세계 문헌 중 접근 불가 비중은 밝혀지지 않았다."
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   }
  ]
