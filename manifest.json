@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T12:50:22Z",
- "rev": "8af964bf367d",
+ "updated_at": "2026-12-28T13:05:23Z",
+ "rev": "9f0c39993120",
  "count": 367,
  "latest": [
+  {
+   "id": "20261224-levine-dwarkesh-robot-ai-limits",
+   "title": "Sergey Levine, 로봇 AI 발전이 더디다고 진단",
+   "summary": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다.",
+   "updated_at": "2026-12-28T22:02+09:00",
+   "verdict": {
+    "at": "2026-12-24T10:05+09:00",
+    "label": "미확인",
+    "line": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-brin-gemini-intervention",
    "title": "브린의 Gemini 개입과 Google AI 전략 변화 보도",
@@ -366,20 +380,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-levine-dwarkesh-robot-ai-limits",
-   "title": "Sergey Levine, 로봇 AI 발전이 더디다고 진단",
-   "summary": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다.",
-   "updated_at": "2026-12-28T16:32+09:00",
-   "verdict": {
-    "at": "2026-12-24T10:05+09:00",
-    "label": "미확인",
-    "line": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   },
   {
