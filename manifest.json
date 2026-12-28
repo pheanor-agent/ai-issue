@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T17:09:02Z",
- "rev": "a30dd7a58377",
+ "updated_at": "2026-12-28T17:20:09Z",
+ "rev": "34e8618e74cd",
  "count": 367,
  "latest": [
   {
@@ -153,20 +153,6 @@
     "at": "2026-12-23T15:33+09:00",
     "label": "미확인",
     "line": "애널리틱스 인사이트는 제한 철회 경위를 전했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-ai-assisted-college-cheating-review",
-   "title": "AI 대리 수강 졸업생의 학술윤리 심사",
-   "summary": "이코노믹타임스는 월즈의 AI 사용 진술을 보도했으나 전 과목 사용을 입증할 기록은 미공개다.",
-   "updated_at": "2026-12-28T21:32+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:40+09:00",
-    "label": "미확인",
-    "line": "이코노믹타임스는 월즈의 AI 사용 진술을 보도했으나 전 과목 사용을 입증할 기록은 미공개다."
    },
    "status": "paused",
    "category": "ai",
@@ -419,6 +405,20 @@
     "at": "2026-12-23T14:32+09:00",
     "label": "핵심은 사실",
     "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-openai-eim1-goal-drift-2",
+   "title": "오픈AI 연구원이 설명한 EIM-1 가상 결혼식의 경위",
+   "summary": "오픈AI 연구원은 별도 과제의 결혼 제안을 밝혔고, 보도 전반의 누락 여부는 미확인이다.",
+   "updated_at": "2026-12-28T12:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T09:39+09:00",
+    "label": "핵심은 사실",
+    "line": "오픈AI 연구원은 별도 과제의 결혼 제안을 밝혔고, 보도 전반의 누락 여부는 미확인이다."
    },
    "status": "paused",
    "category": "ai",
