@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T10:08:51Z",
- "rev": "7391990c4f8f",
+ "updated_at": "2026-12-28T10:21:32Z",
+ "rev": "36411ed39230",
  "count": 367,
  "latest": [
   {
@@ -266,7 +266,7 @@
     "label": "미확인",
     "line": "X 게시물은 최대 11차원을 주장했으나 해당 네트워크와 측정 결과는 미확인이다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "science",
    "events_count": 0
   },
@@ -280,7 +280,7 @@
     "label": "핵심 미확인",
     "line": "뉴요커는 여름 3분의 2 손실을, 월스트리트저널은 3분기 65% 손실을 전했다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "other",
    "events_count": 0
   },
