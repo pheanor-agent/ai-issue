@@ -27,6 +27,7 @@ window.IssueCards = (() => {
     for (const event of rows) {
       const item = node("li");
       const body = node("div");
+      const sourceRows = Array.isArray(event.sources) ? event.sources : [];
       item.append(dateLabel(event.reported_on || event.occurred_on), body);
       const dates = [["occurred", "발생"], ["reported", "보도·발표"], ["recorded", "기록"]]
         .filter(([key]) => event[key + "_on"])
@@ -35,16 +36,16 @@ window.IssueCards = (() => {
       body.append(node("p", event.text));
       if (!full && event.d) {
         body.append(link("그날 소식 보기", issueUrl + "#ev=" + event.d));
-        if (event.sources.length) {
-          body.append(link(event.sources[0].label, event.sources[0].url));
+        if (sourceRows.length) {
+          body.append(link(sourceRows[0].label, sourceRows[0].url));
         }
       }
-      if (full && event.sources.length) {
+      if (full && sourceRows.length) {
         const sources = node("details", null, "event-sources");
         const sourceList = node("ul");
-        const label = event.n_src > event.sources.length ? "대표 출처 " : "출처 ";
-        sources.append(node("summary", label + event.sources.length + "건"), sourceList);
-        for (const source of event.sources) {
+        const label = event.n_src > sourceRows.length ? "대표 출처 " : "출처 ";
+        sources.append(node("summary", label + sourceRows.length + "건"), sourceList);
+        for (const source of sourceRows) {
           const row = node("li");
           row.append(link(source.label, source.url));
           if (source.date) row.append(dateLabel(source.date));
