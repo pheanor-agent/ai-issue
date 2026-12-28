@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T08:19:34Z",
- "rev": "70c03d917c1b",
+ "updated_at": "2026-12-28T08:35:23Z",
+ "rev": "ad9a0630aeb9",
  "count": 366,
  "latest": [
+  {
+   "id": "20261228-officials-revolving-door-openai",
+   "title": "오픈AI와 앤트로픽이 영입한 미국 정부 출신 인사들",
+   "summary": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다.",
+   "updated_at": "2026-12-28T17:32+09:00",
+   "verdict": {
+    "at": "2026-12-28T07:56+09:00",
+    "label": "미확인",
+    "line": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-mo-gawdat-ai-jobs-education",
    "title": "모 가댓의 AI 일자리 전망과 교육 조언",
@@ -296,20 +310,6 @@
    },
    "status": "paused",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-officials-revolving-door-openai",
-   "title": "오픈AI와 앤트로픽이 영입한 미국 정부 출신 인사들",
-   "summary": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다.",
-   "updated_at": "2026-12-28T14:19+09:00",
-   "verdict": {
-    "at": "2026-12-28T07:56+09:00",
-    "label": "미확인",
-    "line": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
