@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-27T07:09:20Z",
- "rev": "b13d0cf2ca46",
+ "updated_at": "2026-12-28T01:39:19Z",
+ "rev": "a16c38002c40",
  "count": 330,
  "latest": [
   {
@@ -132,7 +132,7 @@
   },
   {
    "id": "20261227-claude-apollo8-china-h-bomb-flash",
-   "title": "클로드가 NASA 아폴로 8호 사진서 수소폭탄 섬광 발견 보도",
+   "title": "클로드로 아폴로 8호 사진서 수소폭탄 실험 추정 섬광 발견 보도",
    "summary": "클로드의 아폴로 8호 섬광 포착과 전문가 일치는 보도됐으나 NASA 공식 확인은 미확인 상태다.",
    "updated_at": "2026-12-27T13:28+09:00",
    "verdict": {
