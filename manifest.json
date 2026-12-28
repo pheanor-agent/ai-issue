@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T21:07:56Z",
- "rev": "7c69f64ee4c7",
+ "updated_at": "2026-12-28T21:20:41Z",
+ "rev": "4c1654f0f468",
  "count": 367,
  "latest": [
   {
@@ -142,20 +142,6 @@
    },
    "status": "paused",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-bsd-proof-claim",
-   "title": "BSD 추측 전면 증명 발표설",
-   "summary": "OpenAI가 12월 25일자 원고 8편으로 BSD 전체 증명을 주장했다.",
-   "updated_at": "2026-12-28T18:17+09:00",
-   "verdict": {
-    "at": "2026-12-28T01:47+09:00",
-    "label": "핵심은 사실",
-    "line": "OpenAI가 12월 25일자 원고 8편으로 BSD 전체 증명을 주장했다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   },
   {
@@ -421,6 +407,20 @@
     "line": "힌턴의 경고와 10년 내 초지능 전망, 투자 1% 미만 수치는 근거 자료에 제시되지 않았다."
    },
    "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-anthropic-ai-chip-design",
+   "title": "앤트로픽의 AMD 칩 활용과 자체 설계 관련 보도",
+   "summary": "AMD 3일 적응은 DeepTech·EET-China 보도 확인, NVIDIA 재설계설은 미확인",
+   "updated_at": "2026-12-28T07:48+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:15+09:00",
+    "label": "핵심은 사실",
+    "line": "AMD 3일 적응은 DeepTech·EET-China 보도 확인, NVIDIA 재설계설은 미확인"
+   },
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
