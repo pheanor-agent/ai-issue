@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T03:51:13Z",
- "rev": "8e2961c02d00",
+ "updated_at": "2026-12-28T04:06:40Z",
+ "rev": "96eba7b88142",
  "count": 366,
  "latest": [
+  {
+   "id": "20261223-neel-nanda-google-deepmind-resignation",
+   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
+   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
+   "updated_at": "2026-12-28T13:03+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:32+09:00",
+    "label": "핵심은 사실",
+    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-sacks-anthropic-risk-claims",
    "title": "데이비드 색스의 Anthropic 위험성 비판 확산",
@@ -27,20 +41,6 @@
     "at": "2026-12-28T09:39+09:00",
     "label": "핵심은 사실",
     "line": "오픈AI 연구원은 별도 과제의 결혼 제안을 밝혔고, 보도 전반의 누락 여부는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-neel-nanda-google-deepmind-resignation",
-   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
-   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
-   "updated_at": "2026-12-28T12:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:32+09:00",
-    "label": "핵심은 사실",
-    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
    },
    "status": "paused",
    "category": "ai",
