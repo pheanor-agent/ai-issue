@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T10:35:20Z",
- "rev": "30b885e3e30d",
+ "updated_at": "2026-12-28T10:51:51Z",
+ "rev": "9ee72496c86c",
  "count": 367,
  "latest": [
+  {
+   "id": "20261227-reverse-api-engineer-release",
+   "title": "리버스 엔지니어링 도구 공개와 기능 소개",
+   "summary": "오피스차이는 모듈 발견을 보도했으며 실제 전송 항목과 적용 계정 수는 미확인이다.",
+   "updated_at": "2026-12-28T19:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T18:33+09:00",
+    "label": "미확인",
+    "line": "오피스차이는 모듈 발견을 보도했으며 실제 전송 항목과 적용 계정 수는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-nagoya-nnt-architecture",
    "title": "나고야대 연구진 NNT 아키텍처 성능 발표",
@@ -44,20 +58,6 @@
    },
    "status": "paused",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-reverse-api-engineer-release",
-   "title": "리버스 엔지니어링 도구 공개와 기능 소개",
-   "summary": "오피스차이는 모듈 발견을 보도했으며 실제 전송 항목과 적용 계정 수는 미확인이다.",
-   "updated_at": "2026-12-28T18:33+09:00",
-   "verdict": {
-    "at": "2026-12-28T18:33+09:00",
-    "label": "미확인",
-    "line": "오피스차이는 모듈 발견을 보도했으며 실제 전송 항목과 적용 계정 수는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
