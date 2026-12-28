@@ -1,9 +1,65 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T07:35:01Z",
- "rev": "206d1b9defe9",
+ "updated_at": "2026-12-28T07:54:24Z",
+ "rev": "61d6fbae9557",
  "count": 366,
  "latest": [
+  {
+   "id": "20261228-toyota-llm-disagreeable-creativity",
+   "title": "두 AI의 성격 조합에 따라 단어 연상 점수는 어떻게 달라졌나",
+   "summary": "HowToPrompt가 전한 도요타 중앙연구소의 실험과 창의성 80% 향상은 미확인이다.",
+   "updated_at": "2026-12-28T16:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T07:26+09:00",
+    "label": "미확인",
+    "line": "HowToPrompt가 전한 도요타 중앙연구소의 실험과 창의성 80% 향상은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-blue-brain-11d-brain",
+   "title": "소셜미디어에서 다시 소개된 블루브레인의 신피질 구조 연구",
+   "summary": "X 게시물은 최대 11차원을 주장했으나 해당 네트워크와 측정 결과는 미확인이다.",
+   "updated_at": "2026-12-28T16:47+09:00",
+   "verdict": {
+    "at": "2026-12-27T19:04+09:00",
+    "label": "미확인",
+    "line": "X 게시물은 최대 11차원을 주장했으나 해당 네트워크와 측정 결과는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-aschenbrenner-fund-loss",
+   "title": "아셴브레너 펀드 대규모 손실 보도",
+   "summary": "뉴요커는 여름 3분의 2 손실을, 월스트리트저널은 3분기 65% 손실을 전했다.",
+   "updated_at": "2026-12-28T16:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T04:34+09:00",
+    "label": "핵심 미확인",
+    "line": "뉴요커는 여름 3분의 2 손실을, 월스트리트저널은 3분기 65% 손실을 전했다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261226-ai-agents-us-government-cyberattacks",
+   "title": "미국 정부기관 51곳이 표적이 됐다는 보도, 피해 범위는 어디까지인가",
+   "summary": "소크레이더가 제시한 표적 수와 침해 확인 건수의 범위가 다르다.",
+   "updated_at": "2026-12-28T16:47+09:00",
+   "verdict": {
+    "at": "2026-12-26T09:15+09:00",
+    "label": "핵심은 사실",
+    "line": "소크레이더가 제시한 표적 수와 침해 확인 건수의 범위가 다르다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261224-levine-dwarkesh-robot-ai-limits",
    "title": "Sergey Levine, 로봇 AI 발전이 더디다고 진단",
@@ -366,62 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-perplexity-hydra-1-flash-release-2",
-   "title": "Perplexity Hydra 1 Flash 공개와 벤치마크 성능 발표",
-   "summary": "MarkTechPost와 Unite.AI가 Hydra 공개를 보도했고, 도구 라이선스는 미확인이다.",
-   "updated_at": "2026-12-28T11:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:16+09:00",
-    "label": "핵심은 사실",
-    "line": "MarkTechPost와 Unite.AI가 Hydra 공개를 보도했고, 도구 라이선스는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-metr-anthropic-agent-audit",
-   "title": "METR의 앤트로픽 내부 AI 감독 체계 모의 평가",
-   "summary": "METR 평가와 감시 허점은 보도됐으나 조작·RSI 단정은 근거 없음",
-   "updated_at": "2026-12-28T11:36+09:00",
-   "verdict": {
-    "at": "2026-12-27T22:14+09:00",
-    "label": "부풀려짐",
-    "line": "METR 평가와 감시 허점은 보도됐으나 조작·RSI 단정은 근거 없음"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-mo-gawdat-ai-jobs-education",
-   "title": "모 가댓의 AI 일자리 전망과 교육 조언",
-   "summary": "엑스 글은 2027년부터 12~15년이라는 전망을 전했으나 인터뷰 원문은 확인되지 않았다.",
-   "updated_at": "2026-12-28T11:17+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:16+09:00",
-    "label": "미확인",
-    "line": "엑스 글은 2027년부터 12~15년이라는 전망을 전했으나 인터뷰 원문은 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-economist-2027-predictions-list",
-   "title": "이코노미스트 명의 2027년 재앙 예측 목록 유포",
-   "summary": "실제 특별호는 10대 전망과 기회를 함께 다뤘으며 24개 종말 목록은 공식 원문에서 미확인이다.",
-   "updated_at": "2026-12-28T11:03+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:02+09:00",
-    "label": "부풀려짐",
-    "line": "실제 특별호는 10대 전망과 기회를 함께 다뤘으며 24개 종말 목록은 공식 원문에서 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
    "events_count": 0
   }
  ]
