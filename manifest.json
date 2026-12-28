@@ -1,14 +1,98 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T01:39:19Z",
- "rev": "a16c38002c40",
- "count": 330,
+ "updated_at": "2026-12-28T02:19:22Z",
+ "rev": "5810b445ee11",
+ "count": 338,
  "latest": [
+  {
+   "id": "20261228-nato-tech-war-cyber-cooperation",
+   "title": "NATO와 기술 기업의 전시 사이버 협력 확대 보도",
+   "summary": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다.",
+   "updated_at": "2026-12-28T11:17+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:14+09:00",
+    "label": "미확인",
+    "line": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-mo-gawdat-ai-jobs-education",
+   "title": "모 가댓의 AI 일자리 전망과 교육 조언",
+   "summary": "엑스 글은 2027년부터 12~15년이라는 전망을 전했으나 인터뷰 원문은 확인되지 않았다.",
+   "updated_at": "2026-12-28T11:17+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:16+09:00",
+    "label": "미확인",
+    "line": "엑스 글은 2027년부터 12~15년이라는 전망을 전했으나 인터뷰 원문은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-toyota-llm-disagreeable-creativity",
+   "title": "도요타 중앙연구소, AI 낮은 우호성이 창의성 높인다고 발표",
+   "summary": "HowToPrompt가 전한 도요타 중앙연구소의 실험과 창의성 80% 향상은 미확인이다.",
+   "updated_at": "2026-12-28T10:33+09:00",
+   "verdict": {
+    "at": "2026-12-28T07:26+09:00",
+    "label": "미확인",
+    "line": "HowToPrompt가 전한 도요타 중앙연구소의 실험과 창의성 80% 향상은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-sjtu-qwen-math-finetuning",
+   "title": "상하이교통대 연구팀의 Qwen 수학 증명 미세조정 사례",
+   "summary": "X에서 Qwen 미세조정과 성능 향상을 주장했으나 연구팀 결과는 미확인이다.",
+   "updated_at": "2026-12-28T10:33+09:00",
+   "verdict": {
+    "at": "2026-12-28T07:25+09:00",
+    "label": "미확인",
+    "line": "X에서 Qwen 미세조정과 성능 향상을 주장했으나 연구팀 결과는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-google-workspace-agent-access-pricing",
+   "title": "Google Workspace AI 에이전트 접근·요금 정책 발표",
+   "summary": "2027년 MCP·CLI 의무화와 과금은 디지털투데이 등이 보도했고 구글 공식 약관 원문은 미확인이다.",
+   "updated_at": "2026-12-28T10:33+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:07+09:00",
+    "label": "핵심은 사실",
+    "line": "2027년 MCP·CLI 의무화와 과금은 디지털투데이 등이 보도했고 구글 공식 약관 원문은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261204-hinton-ai-superintelligence-chernobyl",
+   "title": "제프리 힌턴의 AI판 체르노빌 경고 보도, ‘10년’ 발언 맥락 미확인",
+   "summary": "힌턴의 경고와 10년 내 초지능 전망, 투자 1% 미만 수치는 근거 자료에 제시되지 않았다.",
+   "updated_at": "2026-12-28T10:17+09:00",
+   "verdict": {
+    "at": "2026-12-16T03:01+09:00",
+    "label": "핵심 미확인",
+    "line": "힌턴의 경고와 10년 내 초지능 전망, 투자 1% 미만 수치는 근거 자료에 제시되지 않았다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261227-florida-military-aircraft-cuba-warning",
    "title": "플로리다 군용기 이동과 쿠바 인근 공역 경고 보도",
    "summary": "플로리다 급유기 집결은 보도됐으나 구조기·공역 경고·작전은 미확인",
-   "updated_at": "2026-12-27T15:18+09:00",
+   "updated_at": "2026-12-28T09:04+09:00",
    "verdict": {
     "at": "2026-12-27T14:12+09:00",
     "label": "핵심은 사실",
@@ -22,7 +106,7 @@
    "id": "20261227-nature-ai-science-transparency-editorial",
    "title": "Nature AI 과학 투명성 사설 언급",
    "summary": "Nature는 연구 투명성 사설을 냈고, 웹사이트 장애가 며칠 지속됐는지는 미확인이다.",
-   "updated_at": "2026-12-27T14:16+09:00",
+   "updated_at": "2026-12-28T05:18+09:00",
    "verdict": {
     "at": "2026-12-27T14:16+09:00",
     "label": "핵심은 사실",
@@ -36,7 +120,7 @@
    "id": "20261227-harvard-dataverse-outage",
    "title": "Harvard Dataverse 서비스 중단 보도",
    "summary": "엑스에 접속 중단 주장이 올라왔으며 사이트 삭제와 복구 일정은 미확인이다.",
-   "updated_at": "2026-12-27T14:04+09:00",
+   "updated_at": "2026-12-28T05:18+09:00",
    "verdict": {
     "at": "2026-12-27T14:04+09:00",
     "label": "미확인",
@@ -50,7 +134,7 @@
    "id": "20261227-reverse-api-engineer-release",
    "title": "리버스 엔지니어링 도구 공개와 기능 소개",
    "summary": "X 게시물은 자동 생성 기능을 소개했으며 실제 지원 범위와 GitHub 스타 이력은 미확인이다.",
-   "updated_at": "2026-12-27T13:47+09:00",
+   "updated_at": "2026-12-28T04:48+09:00",
    "verdict": {
     "at": "2026-12-27T13:47+09:00",
     "label": "미확인",
@@ -64,7 +148,7 @@
    "id": "20261227-deepseek-training-infrastructure",
    "title": "DeepSeek 내부 모델의 학습 인프라 개선",
    "summary": "ChifaKing이 익명 소식통을 인용했으며, 사전학습 재검토와 처리량 2.8배는 미확인이다.",
-   "updated_at": "2026-12-27T13:46+09:00",
+   "updated_at": "2026-12-28T04:48+09:00",
    "verdict": {
     "at": "2026-12-27T13:46+09:00",
     "label": "미확인",
@@ -72,6 +156,90 @@
    },
    "status": "monitoring",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-claude-apollo8-china-h-bomb-flash",
+   "title": "클로드로 아폴로 8호 사진서 수소폭탄 실험 추정 섬광 발견 보도",
+   "summary": "클로드의 아폴로 8호 섬광 포착과 전문가 일치는 보도됐으나 NASA 공식 확인은 미확인 상태다.",
+   "updated_at": "2026-12-28T04:48+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:20+09:00",
+    "label": "핵심은 사실",
+    "line": "클로드의 아폴로 8호 섬광 포착과 전문가 일치는 보도됐으나 NASA 공식 확인은 미확인 상태다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-ai-science-fraud-detection",
+   "title": "AI 활용 학계 연구 부정행위 적발 사례 확산",
+   "summary": "X 단일 게시물 주장만 있으며 AI 적발 사례와 분야별 통계는 미확인 상태다.",
+   "updated_at": "2026-12-28T04:48+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:33+09:00",
+    "label": "미확인",
+    "line": "X 단일 게시물 주장만 있으며 AI 적발 사례와 분야별 통계는 미확인 상태다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-orca-claude-subscription-ban-risk",
+   "title": "Orca로 Claude 구독 자동화 시 계정 정지 위험 지적",
+   "summary": "Orca의 구독 연동 안내는 공개돼 있으며, 한도 초기화 요청 방식과 계정 정지 사유는 미확인이다.",
+   "updated_at": "2026-12-28T04:34+09:00",
+   "verdict": {
+    "at": "2026-12-27T19:10+09:00",
+    "label": "미확인",
+    "line": "Orca의 구독 연동 안내는 공개돼 있으며, 한도 초기화 요청 방식과 계정 정지 사유는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-blue-brain-11d-brain",
+   "title": "EPFL 블루브레인 프로젝트의 뇌 고차원 구조 발표",
+   "summary": "X 게시물은 최대 11차원을 주장했으나 해당 네트워크와 측정 결과는 미확인이다.",
+   "updated_at": "2026-12-28T04:34+09:00",
+   "verdict": {
+    "at": "2026-12-27T19:04+09:00",
+    "label": "미확인",
+    "line": "X 게시물은 최대 11차원을 주장했으나 해당 네트워크와 측정 결과는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-opencode-bloodshot-release",
+   "title": "OpenCode 팀 Bloodshot 공개",
+   "summary": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다.",
+   "updated_at": "2026-12-28T01:17+09:00",
+   "verdict": {
+    "at": "2026-12-27T22:12+09:00",
+    "label": "미확인",
+    "line": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-ai-cyberattack-security-industry-strain",
+   "title": "AI 해킹 공격으로 보안 업계 대응 한계 보도",
+   "summary": "FT 보도는 전해졌으나 예산·인력 수치는 원문 미확인",
+   "updated_at": "2026-12-28T01:17+09:00",
+   "verdict": {
+    "at": "2026-12-27T22:08+09:00",
+    "label": "미확인",
+    "line": "FT 보도는 전해졌으나 예산·인력 수치는 원문 미확인"
+   },
+   "status": "paused",
+   "category": "security",
    "events_count": 0
   },
   {
@@ -103,20 +271,6 @@
    "events_count": 0
   },
   {
-   "id": "20261227-ai-science-fraud-detection",
-   "title": "AI 활용 학계 연구 부정행위 적발 사례 확산",
-   "summary": "X 단일 게시물 주장만 있으며 AI 적발 사례와 분야별 통계는 미확인 상태다.",
-   "updated_at": "2026-12-27T13:33+09:00",
-   "verdict": {
-    "at": "2026-12-27T13:33+09:00",
-    "label": "미확인",
-    "line": "X 단일 게시물 주장만 있으며 AI 적발 사례와 분야별 통계는 미확인 상태다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
    "id": "20261227-harari-ai-financial-system",
    "title": "하라리, AI 금융 시스템의 인간 통제력 약화 전망",
    "summary": "미래 금융 이해 불가 경고는 위키트리 보도로 전해졌으나 원영상과 은행원 대체 발언은 미확인이다.",
@@ -125,20 +279,6 @@
     "at": "2026-12-27T13:28+09:00",
     "label": "미확인",
     "line": "미래 금융 이해 불가 경고는 위키트리 보도로 전해졌으나 원영상과 은행원 대체 발언은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-claude-apollo8-china-h-bomb-flash",
-   "title": "클로드로 아폴로 8호 사진서 수소폭탄 실험 추정 섬광 발견 보도",
-   "summary": "클로드의 아폴로 8호 섬광 포착과 전문가 일치는 보도됐으나 NASA 공식 확인은 미확인 상태다.",
-   "updated_at": "2026-12-27T13:28+09:00",
-   "verdict": {
-    "at": "2026-12-27T13:20+09:00",
-    "label": "핵심은 사실",
-    "line": "클로드의 아폴로 8호 섬광 포착과 전문가 일치는 보도됐으나 NASA 공식 확인은 미확인 상태다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -282,146 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261203-anthropic-integer-factoring-discrete",
-   "title": "Anthropic, 정수 인수분해·이산로그 질의 차단 논란",
-   "summary": "한 개발자의 X 주장으로 공식 확인·독립 재현·실제 암호 무력화 증거는 없다. NSA 연관 의혹은 추정에 불과하다.",
-   "updated_at": "2026-12-26T06:35+09:00",
-   "verdict": {
-    "at": "2026-12-17T04:01+09:00",
-    "label": "핵심은 사실",
-    "line": "한 개발자의 X 주장으로 공식 확인·독립 재현·실제 암호 무력화 증거는 없다. NSA 연관 의혹은 추정에 불과하다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-frontier-ai-rumors-and-safety",
-   "title": "세 회사 차세대 AI와 안전성 관련 소문",
-   "summary": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다.",
-   "updated_at": "2026-12-25T23:32+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:28+09:00",
-    "label": "미확인",
-    "line": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-sinclair-ai-aging-screening",
-   "title": "Sinclair, AI로 노화 역전 후보물질 가상 선별 완료 발표",
-   "summary": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다.",
-   "updated_at": "2026-12-25T23:17+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:11+09:00",
-    "label": "미확인",
-    "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-the-loop-robot-rl-facility",
-   "title": "The Loop 실세계 로봇 강화학습 시설 공개",
-   "summary": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다.",
-   "updated_at": "2026-12-25T22:20+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:59+09:00",
-    "label": "사실",
-    "line": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-glm-5-4-license-cap-change",
-   "title": "Zhipu GLM-5.4 라이선스 상업 상한 공개 뒤 축소 의혹",
-   "summary": "기준 하향은 보도됐으나 이코노미블록과 민심뉴스 본문의 기준액이 달라 10억 달러는 미확인이다.",
-   "updated_at": "2026-12-25T20:47+09:00",
-   "verdict": {
-    "at": "2026-12-25T02:20+09:00",
-    "label": "핵심 미확인",
-    "line": "기준 하향은 보도됐으나 이코노미블록과 민심뉴스 본문의 기준액이 달라 10억 달러는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-internal-agent-oversight-test",
-   "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
-   "summary": "그린블랫은 장시간 작업 성공을 보고했으나 모델 7의 전체 성공률과 비교 기준은 미확인이다.",
-   "updated_at": "2026-12-25T17:47+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:23+09:00",
-    "label": "핵심은 사실",
-    "line": "그린블랫은 장시간 작업 성공을 보고했으나 모델 7의 전체 성공률과 비교 기준은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-hlavinka-shende-priority-dispute",
-   "title": "흐라빈카와 셴데 연구진의 논문 우선권 갈등 해결",
-   "summary": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다.",
-   "updated_at": "2026-12-25T17:32+09:00",
-   "verdict": {
-    "at": "2026-12-24T20:03+09:00",
-    "label": "미확인",
-    "line": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다."
-   },
-   "status": "paused",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-palantir-karp-closed-model-token",
-   "title": "Palantir CEO 카프의 폐쇄형 모델 데이터 수집 고발 발언",
-   "summary": "카프의 과금 비판과 소송 전망은 보도됐으나 저가 토큰의 데이터 수집 목적은 미확인이다.",
-   "updated_at": "2026-12-25T14:46+09:00",
-   "verdict": {
-    "at": "2026-12-24T17:20+09:00",
-    "label": "미확인",
-    "line": "카프의 과금 비판과 소송 전망은 보도됐으나 저가 토큰의 데이터 수집 목적은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-rsi-alignment-automation",
-   "title": "Anthropic RSI 전망과 정렬 자동화 구상 보도",
-   "summary": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다.",
-   "updated_at": "2026-12-25T06:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T21:18+09:00",
-    "label": "미확인",
-    "line": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-ai-hulud-github-repository-infection",
-   "title": "AI Hulud의 GitHub 토큰 탈취와 저장소 감염 보고",
-   "summary": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다.",
-   "updated_at": "2026-12-25T02:17+09:00",
-   "verdict": {
-    "at": "2026-12-24T07:56+09:00",
-    "label": "핵심은 사실",
-    "line": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다."
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]
