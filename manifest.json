@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T17:20:09Z",
- "rev": "34e8618e74cd",
+ "updated_at": "2026-12-28T17:36:47Z",
+ "rev": "89774b4fcede",
  "count": 367,
  "latest": [
   {
@@ -85,20 +85,6 @@
     "line": "HowToPrompt가 전한 도요타 중앙연구소의 실험과 창의성 80% 향상은 미확인이다."
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-reverse-api-engineer-release",
-   "title": "리버스 엔지니어링 도구 공개와 기능 소개",
-   "summary": "오피스차이는 모듈 발견을 보도했으며 실제 전송 항목과 적용 계정 수는 미확인이다.",
-   "updated_at": "2026-12-28T22:48+09:00",
-   "verdict": {
-    "at": "2026-12-28T18:33+09:00",
-    "label": "미확인",
-    "line": "오피스차이는 모듈 발견을 보도했으며 실제 전송 항목과 적용 계정 수는 미확인이다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
@@ -211,20 +197,6 @@
     "line": "오픈AI는 영상 분석 도구를 안내했으며, 봉지 진동에서 음악을 복원했다는 결과는 미확인이다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-officials-revolving-door-openai",
-   "title": "오픈AI와 앤트로픽이 영입한 미국 정부 출신 인사들",
-   "summary": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다.",
-   "updated_at": "2026-12-28T20:32+09:00",
-   "verdict": {
-    "at": "2026-12-28T07:56+09:00",
-    "label": "미확인",
-    "line": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
@@ -421,6 +393,34 @@
     "line": "오픈AI 연구원은 별도 과제의 결혼 제안을 밝혔고, 보도 전반의 누락 여부는 미확인이다."
    },
    "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-grok-model-release-training-plans-2",
+   "title": "Grok 4.8·4.9 출시 및 Grok 3.6T 훈련 계획",
+   "summary": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다.",
+   "updated_at": "2026-12-28T12:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:25+09:00",
+    "label": "핵심은 사실",
+    "line": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-ai-acceleration-2027",
+   "title": "2027년 AI 발전 가속과 도입 격차 전망",
+   "summary": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다.",
+   "updated_at": "2026-12-28T12:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:29+09:00",
+    "label": "미확인",
+    "line": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다."
+   },
+   "status": "closed",
    "category": "ai",
    "events_count": 0
   }
