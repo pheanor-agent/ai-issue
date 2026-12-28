@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T11:50:04Z",
- "rev": "8bd7b77faeb8",
+ "updated_at": "2026-12-28T12:06:10Z",
+ "rev": "1e4a52922971",
  "count": 367,
  "latest": [
+  {
+   "id": "20261225-frontier-ai-rumors-and-safety",
+   "title": "세 회사 차세대 AI와 안전성 관련 소문",
+   "summary": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다.",
+   "updated_at": "2026-12-28T21:03+09:00",
+   "verdict": {
+    "at": "2026-12-25T08:28+09:00",
+    "label": "미확인",
+    "line": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-china-universities-ai-majors-restructure",
    "title": "중국 대학의 전공 개편과 인문·예술 계열 축소 보도",
@@ -349,20 +363,6 @@
     "at": "2026-12-23T15:33+09:00",
     "label": "미확인",
     "line": "애널리틱스 인사이트는 제한 철회 경위를 전했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-frontier-ai-rumors-and-safety",
-   "title": "세 회사 차세대 AI와 안전성 관련 소문",
-   "summary": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다.",
-   "updated_at": "2026-12-28T15:51+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:28+09:00",
-    "label": "미확인",
-    "line": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다."
    },
    "status": "paused",
    "category": "ai",
