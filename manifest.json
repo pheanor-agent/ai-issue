@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T16:50:33Z",
- "rev": "8ea135e5d0ed",
+ "updated_at": "2026-12-28T17:05:18Z",
+ "rev": "e3051a145e54",
  "count": 367,
  "latest": [
   {
@@ -383,20 +383,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-openai-bsd-proof-announcement-2",
-   "title": "OpenAI의 BSD 추측 증명 발표",
-   "summary": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다.",
-   "updated_at": "2026-12-28T14:21+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:58+09:00",
-    "label": "핵심은 사실",
-    "line": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다."
-   },
-   "status": "paused",
-   "category": "science",
-   "events_count": 0
-  },
-  {
    "id": "20261228-sacks-anthropic-risk-claims",
    "title": "데이비드 색스의 Anthropic 위험성 비판 확산",
    "summary": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다.",
@@ -421,6 +407,20 @@
     "line": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐"
    },
    "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-neel-nanda-google-deepmind-resignation",
+   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
+   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
+   "updated_at": "2026-12-28T13:03+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:32+09:00",
+    "label": "핵심은 사실",
+    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
+   },
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
