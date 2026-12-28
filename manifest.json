@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T19:35:01Z",
- "rev": "c789e54edd61",
+ "updated_at": "2026-12-28T19:49:45Z",
+ "rev": "8c0a8fcc729e",
  "count": 367,
  "latest": [
   {
@@ -30,20 +30,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-economist-2027-predictions-list",
-   "title": "이코노미스트 명의 2027년 재앙 예측 목록 유포",
-   "summary": "실제 특별호는 10대 전망과 기회를 함께 다뤘으며 24개 종말 목록은 공식 원문에서 미확인이다.",
-   "updated_at": "2026-12-28T23:18+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:02+09:00",
-    "label": "부풀려짐",
-    "line": "실제 특별호는 10대 전망과 기회를 함께 다뤘으며 24개 종말 목록은 공식 원문에서 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "other",
    "events_count": 0
   },
   {
@@ -421,6 +407,20 @@
     "line": "METR 평가와 감시 허점은 보도됐으나 조작·RSI 단정은 근거 없음"
    },
    "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-sjtu-qwen-math-finetuning",
+   "title": "큐웬 수학 학습에 증명 자료를 썼다는 게시물",
+   "summary": "X에서 Qwen 미세조정과 성능 향상을 주장했으나 연구팀 결과는 미확인이다.",
+   "updated_at": "2026-12-28T10:33+09:00",
+   "verdict": {
+    "at": "2026-12-28T07:25+09:00",
+    "label": "미확인",
+    "line": "X에서 Qwen 미세조정과 성능 향상을 주장했으나 연구팀 결과는 미확인이다."
+   },
+   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }
