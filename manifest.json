@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T02:37:27Z",
- "rev": "f3bfaece79fc",
+ "updated_at": "2026-12-28T02:40:13Z",
+ "rev": "22f0d677c4f1",
  "count": 365,
  "latest": [
   {
@@ -15,6 +15,20 @@
     "line": "METR 평가와 감시 허점은 보도됐으나 조작·RSI 단정은 근거 없음"
    },
    "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-google-workspace-agent-access-pricing",
+   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
+   "summary": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다.",
+   "updated_at": "2026-12-28T11:34+09:00",
+   "verdict": {
+    "at": "2026-12-28T11:34+09:00",
+    "label": "핵심은 사실",
+    "line": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다."
+   },
+   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
@@ -198,20 +212,6 @@
    },
    "status": "monitoring",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-google-workspace-agent-access-pricing",
-   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
-   "summary": "2027년 MCP·CLI 의무화와 과금은 디지털투데이 등이 보도했고 구글 공식 약관 원문은 미확인이다.",
-   "updated_at": "2026-12-28T10:33+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:07+09:00",
-    "label": "핵심은 사실",
-    "line": "2027년 MCP·CLI 의무화와 과금은 디지털투데이 등이 보도했고 구글 공식 약관 원문은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
