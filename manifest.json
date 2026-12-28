@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T22:08:59Z",
- "rev": "aae444921930",
+ "updated_at": "2026-12-28T22:19:56Z",
+ "rev": "554ef7cdff2c",
  "count": 367,
  "latest": [
   {
@@ -128,20 +128,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-windows-31-source-code-leak",
-   "title": "IBM OS/2용 윈도우 3.1 소스 코드 유출 보도",
-   "summary": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다.",
-   "updated_at": "2026-12-28T18:17+09:00",
-   "verdict": {
-    "at": "2026-12-28T12:06+09:00",
-    "label": "핵심은 사실",
-    "line": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다."
-   },
-   "status": "paused",
-   "category": "other",
    "events_count": 0
   },
   {
@@ -422,6 +408,20 @@
    },
    "status": "paused",
    "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-deepseek-training-infrastructure",
+   "title": "DeepSeek 내부 모델의 학습 인프라 개선",
+   "summary": "ChifaKing이 익명 소식통을 인용했으며, 사전학습 재검토와 처리량 2.8배는 미확인이다.",
+   "updated_at": "2026-12-28T04:48+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:46+09:00",
+    "label": "미확인",
+    "line": "ChifaKing이 익명 소식통을 인용했으며, 사전학습 재검토와 처리량 2.8배는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
    "events_count": 0
   }
  ]
