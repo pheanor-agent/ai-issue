@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T07:21:00Z",
- "rev": "9552f6e2470f",
+ "updated_at": "2026-12-28T07:35:01Z",
+ "rev": "206d1b9defe9",
  "count": 366,
  "latest": [
+  {
+   "id": "20261224-levine-dwarkesh-robot-ai-limits",
+   "title": "Sergey Levine, 로봇 AI 발전이 더디다고 진단",
+   "summary": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다.",
+   "updated_at": "2026-12-28T16:32+09:00",
+   "verdict": {
+    "at": "2026-12-24T10:05+09:00",
+    "label": "미확인",
+    "line": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-brin-gemini-intervention",
    "title": "브린의 Gemini 개입과 Google AI 전략 변화 보도",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-toyota-llm-disagreeable-creativity",
-   "title": "두 AI의 성격 조합에 따라 단어 연상 점수는 어떻게 달라졌나",
-   "summary": "HowToPrompt가 전한 도요타 중앙연구소의 실험과 창의성 80% 향상은 미확인이다.",
-   "updated_at": "2026-12-28T10:33+09:00",
-   "verdict": {
-    "at": "2026-12-28T07:26+09:00",
-    "label": "미확인",
-    "line": "HowToPrompt가 전한 도요타 중앙연구소의 실험과 창의성 80% 향상은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
