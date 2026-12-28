@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T05:36:10Z",
- "rev": "1ecda039b1d9",
+ "updated_at": "2026-12-28T05:50:17Z",
+ "rev": "5a320c374a5e",
  "count": 366,
  "latest": [
+  {
+   "id": "20261228-google-workspace-agent-access-pricing",
+   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
+   "summary": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다.",
+   "updated_at": "2026-12-28T14:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T11:34+09:00",
+    "label": "핵심은 사실",
+    "line": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-china-universities-ai-majors-restructure",
+   "title": "중국 대학의 전공 개편과 인문·예술 계열 축소 보도",
+   "summary": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다.",
+   "updated_at": "2026-12-28T14:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:06+09:00",
+    "label": "미확인",
+    "line": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-claude-copyright-prompt-game-refusal",
    "title": "클로드의 저작권 지침이 바뀌었다는 게시물과 게임 복제 제한",
@@ -309,34 +337,6 @@
     "line": "METR 평가와 감시 허점은 보도됐으나 조작·RSI 단정은 근거 없음"
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-google-workspace-agent-access-pricing",
-   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
-   "summary": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다.",
-   "updated_at": "2026-12-28T11:34+09:00",
-   "verdict": {
-    "at": "2026-12-28T11:34+09:00",
-    "label": "핵심은 사실",
-    "line": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-china-universities-ai-majors-restructure",
-   "title": "중국 대학의 전공 개편과 인문·예술 계열 축소 보도",
-   "summary": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다.",
-   "updated_at": "2026-12-28T11:34+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:06+09:00",
-    "label": "미확인",
-    "line": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
