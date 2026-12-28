@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T06:50:17Z",
- "rev": "37fc604b5d42",
+ "updated_at": "2026-12-28T06:53:38Z",
+ "rev": "db5278a6cb45",
  "count": 366,
  "latest": [
+  {
+   "id": "20261225-frontier-ai-rumors-and-safety",
+   "title": "세 회사 차세대 AI와 안전성 관련 소문",
+   "summary": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다.",
+   "updated_at": "2026-12-28T15:51+09:00",
+   "verdict": {
+    "at": "2026-12-25T08:28+09:00",
+    "label": "미확인",
+    "line": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261226-ai-privacy-data-inference",
    "title": "AI 기반 사생활 데이터 추론 위험 연구 소개",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-naver-cloud-public-nks-breach",
-   "title": "네이버클라우드 공공기관용 NKS 침해 및 관리자 정보 유출",
-   "summary": "회사가 밝힌 유출 관리 계정은 공공기관용 NKS 고객사 200여 곳이다.",
-   "updated_at": "2026-12-28T10:33+09:00",
-   "verdict": {
-    "at": "2026-12-28T07:18+09:00",
-    "label": "사실",
-    "line": "회사가 밝힌 유출 관리 계정은 공공기관용 NKS 고객사 200여 곳이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   }
  ]
