@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T18:08:59Z",
- "rev": "67d2576ba86c",
+ "updated_at": "2026-12-28T18:20:03Z",
+ "rev": "75455e836221",
  "count": 367,
  "latest": [
   {
@@ -141,20 +141,6 @@
     "line": "애널리틱스 인사이트는 제한 철회 경위를 전했다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-google-workspace-agent-access-pricing",
-   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
-   "summary": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다.",
-   "updated_at": "2026-12-28T21:17+09:00",
-   "verdict": {
-    "at": "2026-12-28T11:34+09:00",
-    "label": "핵심은 사실",
-    "line": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
@@ -422,6 +408,20 @@
    },
    "status": "monitoring",
    "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-muse-glimmer-1-5-release-2",
+   "title": "Muse Glimmer 1.5 공개 발표",
+   "summary": "Epoch AI가 약 11개월을 추정했고 2027년 중반 도달 여부는 미확인이다.",
+   "updated_at": "2026-12-28T12:06+09:00",
+   "verdict": {
+    "at": "2026-12-23T22:37+09:00",
+    "label": "핵심은 사실",
+    "line": "Epoch AI가 약 11개월을 추정했고 2027년 중반 도달 여부는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
    "events_count": 0
   }
  ]
