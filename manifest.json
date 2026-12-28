@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T18:35:27Z",
- "rev": "17ae88ba0b32",
+ "updated_at": "2026-12-28T18:50:02Z",
+ "rev": "e7ebfa2d450a",
  "count": 367,
  "latest": [
   {
@@ -71,20 +71,6 @@
     "line": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-toyota-llm-disagreeable-creativity",
-   "title": "두 AI의 성격 조합에 따라 단어 연상 점수는 어떻게 달라졌나",
-   "summary": "HowToPrompt가 전한 도요타 중앙연구소의 실험과 창의성 80% 향상은 미확인이다.",
-   "updated_at": "2026-12-28T22:48+09:00",
-   "verdict": {
-    "at": "2026-12-28T07:26+09:00",
-    "label": "미확인",
-    "line": "HowToPrompt가 전한 도요타 중앙연구소의 실험과 창의성 80% 향상은 미확인이다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
@@ -419,6 +405,20 @@
     "at": "2026-12-23T22:37+09:00",
     "label": "핵심은 사실",
     "line": "Epoch AI가 약 11개월을 추정했고 2027년 중반 도달 여부는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-perplexity-hydra-1-flash-release-2",
+   "title": "Perplexity Hydra 1 Flash 공개와 벤치마크 성능 발표",
+   "summary": "MarkTechPost와 Unite.AI가 Hydra 공개를 보도했고, 도구 라이선스는 미확인이다.",
+   "updated_at": "2026-12-28T11:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:16+09:00",
+    "label": "핵심은 사실",
+    "line": "MarkTechPost와 Unite.AI가 Hydra 공개를 보도했고, 도구 라이선스는 미확인이다."
    },
    "status": "paused",
    "category": "ai",
