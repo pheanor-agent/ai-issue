@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T03:19:10Z",
- "rev": "ba085205c865",
+ "updated_at": "2026-12-28T03:37:08Z",
+ "rev": "2f9e795e75f8",
  "count": 366,
  "latest": [
+  {
+   "id": "20261228-gpt-6-3-sol-leak-rumor",
+   "title": "GPT-6.3 솔 가격과 성능 평가표 유출설",
+   "summary": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐",
+   "updated_at": "2026-12-28T12:33+09:00",
+   "verdict": {
+    "at": "2026-12-28T09:32+09:00",
+    "label": "미확인",
+    "line": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-asia-bank-account-hacks-deposit",
    "title": "인도 마하라슈트라은행 무단 이체 사건과 경찰 수사",
@@ -335,20 +349,6 @@
     "at": "2026-12-28T09:39+09:00",
     "label": "핵심은 사실",
     "line": "오픈AI 연구원은 별도 과제의 결혼 제안을 밝혔고, 보도 전반의 누락 여부는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-gpt-6-3-sol-leak-rumor",
-   "title": "GPT-6.3 솔 가격과 성능 평가표 유출설",
-   "summary": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐",
-   "updated_at": "2026-12-28T09:32+09:00",
-   "verdict": {
-    "at": "2026-12-28T09:32+09:00",
-    "label": "미확인",
-    "line": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐"
    },
    "status": "monitoring",
    "category": "ai",
