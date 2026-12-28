@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T12:20:58Z",
- "rev": "8368a1ad190c",
+ "updated_at": "2026-12-28T12:34:48Z",
+ "rev": "410e977a40e4",
  "count": 367,
  "latest": [
+  {
+   "id": "20261227-reverse-api-engineer-release",
+   "title": "리버스 엔지니어링 도구 공개와 기능 소개",
+   "summary": "오피스차이는 모듈 발견을 보도했으며 실제 전송 항목과 적용 계정 수는 미확인이다.",
+   "updated_at": "2026-12-28T21:32+09:00",
+   "verdict": {
+    "at": "2026-12-28T18:33+09:00",
+    "label": "미확인",
+    "line": "오피스차이는 모듈 발견을 보도했으며 실제 전송 항목과 적용 계정 수는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-ai-assisted-college-cheating-review",
+   "title": "AI 대리 수강 졸업생의 학술윤리 심사",
+   "summary": "이코노믹타임스는 월즈의 AI 사용 진술을 보도했으나 전 과목 사용을 입증할 기록은 미공개다.",
+   "updated_at": "2026-12-28T21:32+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:40+09:00",
+    "label": "미확인",
+    "line": "이코노믹타임스는 월즈의 AI 사용 진술을 보도했으나 전 과목 사용을 입증할 기록은 미공개다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-google-workspace-agent-access-pricing",
    "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
@@ -86,20 +114,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-reverse-api-engineer-release",
-   "title": "리버스 엔지니어링 도구 공개와 기능 소개",
-   "summary": "오피스차이는 모듈 발견을 보도했으며 실제 전송 항목과 적용 계정 수는 미확인이다.",
-   "updated_at": "2026-12-28T19:47+09:00",
-   "verdict": {
-    "at": "2026-12-28T18:33+09:00",
-    "label": "미확인",
-    "line": "오피스차이는 모듈 발견을 보도했으며 실제 전송 항목과 적용 계정 수는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-openai-bsd-proof-announcement-2",
-   "title": "OpenAI의 BSD 추측 증명 발표",
-   "summary": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다.",
-   "updated_at": "2026-12-28T14:21+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:58+09:00",
-    "label": "핵심은 사실",
-    "line": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다."
-   },
-   "status": "paused",
-   "category": "science",
    "events_count": 0
   }
  ]
