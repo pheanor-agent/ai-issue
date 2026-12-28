@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T17:36:47Z",
- "rev": "89774b4fcede",
+ "updated_at": "2026-12-28T17:49:51Z",
+ "rev": "2e5c3fad0a2f",
  "count": 367,
  "latest": [
   {
@@ -169,20 +169,6 @@
     "line": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-china-universities-ai-majors-restructure",
-   "title": "중국 대학의 전공 개편과 인문·예술 계열 축소 보도",
-   "summary": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다.",
-   "updated_at": "2026-12-28T20:47+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:06+09:00",
-    "label": "미확인",
-    "line": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
@@ -422,6 +408,20 @@
    },
    "status": "closed",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-springer-nature-outage-dec-2026",
+   "title": "스프링거 네이처, 논문 열람·투고 서비스 단계적 복구 예고",
+   "summary": "ThinkPol과 ShiftDelete.Net이 주요 출판 사이트의 503 오류를 직접 관측했으며, 공격 원인과 전 세계 문헌 중 접근 불가 비중은 밝혀지지 않았다.",
+   "updated_at": "2026-12-28T12:11:04+09:00",
+   "verdict": {
+    "at": "2026-12-28T12:03+09:00",
+    "label": "핵심은 사실",
+    "line": "ThinkPol과 ShiftDelete.Net이 주요 출판 사이트의 503 오류를 직접 관측했으며, 공격 원인과 전 세계 문헌 중 접근 불가 비중은 밝혀지지 않았다."
+   },
+   "status": "monitoring",
+   "category": "incident",
    "events_count": 0
   }
  ]
