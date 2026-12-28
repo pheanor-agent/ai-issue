@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T09:36:32Z",
- "rev": "0d68cacfbf79",
+ "updated_at": "2026-12-28T09:49:37Z",
+ "rev": "e79c30c0c5b8",
  "count": 367,
  "latest": [
+  {
+   "id": "20261227-trace-act-foreign-model-identity-checks",
+   "title": "미 하원의원 두 명, 외국 AI 모델 신원 확인 법안 발의",
+   "summary": "우려국 AI 신원확인 법안 발의가 보도됐고 119대 의회 종료 시 폐기 전망이다.",
+   "updated_at": "2026-12-28T18:47+09:00",
+   "verdict": {
+    "at": "2026-12-27T15:47+09:00",
+    "label": "핵심은 사실",
+    "line": "우려국 AI 신원확인 법안 발의가 보도됐고 119대 의회 종료 시 폐기 전망이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-cern-mistral-particle-physics-foundation-2",
+   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
+   "summary": "로이터는 개발 의향서 서명을 보도했다.",
+   "updated_at": "2026-12-28T18:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:25+09:00",
+    "label": "사실",
+    "line": "로이터는 개발 의향서 서명을 보도했다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261227-reverse-api-engineer-release",
    "title": "리버스 엔지니어링 도구 공개와 기능 소개",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-sacks-anthropic-risk-claims",
-   "title": "데이비드 색스의 Anthropic 위험성 비판 확산",
-   "summary": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다.",
-   "updated_at": "2026-12-28T13:47+09:00",
-   "verdict": {
-    "at": "2026-12-28T09:34+09:00",
-    "label": "미확인",
-    "line": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-gpt-6-3-sol-leak-rumor",
-   "title": "GPT-6.3 솔 가격과 성능 평가표 유출설",
-   "summary": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐",
-   "updated_at": "2026-12-28T13:47+09:00",
-   "verdict": {
-    "at": "2026-12-28T09:32+09:00",
-    "label": "미확인",
-    "line": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
