@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T06:08:53Z",
- "rev": "9b33cddf9ad4",
+ "updated_at": "2026-12-28T06:20:27Z",
+ "rev": "8ed7ab54099b",
  "count": 366,
  "latest": [
   {
    "id": "20261228-google-workspace-agent-access-pricing",
    "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
    "summary": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다.",
-   "updated_at": "2026-12-28T14:47+09:00",
+   "updated_at": "2026-12-28T15:17+09:00",
    "verdict": {
     "at": "2026-12-28T11:34+09:00",
     "label": "핵심은 사실",
@@ -16,6 +16,20 @@
    },
    "status": "monitoring",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-asia-bank-account-hacks-deposit",
+   "title": "인도 마하라슈트라은행 무단 이체 사건과 경찰 수사",
+   "summary": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다.",
+   "updated_at": "2026-12-28T15:17+09:00",
+   "verdict": {
+    "at": "2026-12-28T09:04+09:00",
+    "label": "핵심은 사실",
+    "line": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다."
+   },
+   "status": "monitoring",
+   "category": "security",
    "events_count": 0
   },
   {
@@ -226,20 +240,6 @@
    },
    "status": "paused",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-asia-bank-account-hacks-deposit",
-   "title": "인도 마하라슈트라은행 무단 이체 사건과 경찰 수사",
-   "summary": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다.",
-   "updated_at": "2026-12-28T12:17+09:00",
-   "verdict": {
-    "at": "2026-12-28T09:04+09:00",
-    "label": "핵심은 사실",
-    "line": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
