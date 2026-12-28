@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T19:20:10Z",
- "rev": "0d0ea80fab73",
+ "updated_at": "2026-12-28T19:35:01Z",
+ "rev": "c789e54edd61",
  "count": 367,
  "latest": [
   {
@@ -69,20 +69,6 @@
     "at": "2026-12-25T08:19+09:00",
     "label": "부풀려짐",
     "line": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-chatgpt-voice-identity-confusion",
-   "title": "ChatGPT 음성 대화에서 정체성 혼동 사례 보도",
-   "summary": "Hammill의 영상 공개는 뉴욕포스트 등이 보도, 원인은 미확인",
-   "updated_at": "2026-12-28T22:48+09:00",
-   "verdict": {
-    "at": "2026-12-25T22:17+09:00",
-    "label": "핵심은 사실",
-    "line": "Hammill의 영상 공개는 뉴욕포스트 등이 보도, 원인은 미확인"
    },
    "status": "paused",
    "category": "ai",
@@ -419,6 +405,20 @@
     "at": "2026-12-23T14:16+09:00",
     "label": "핵심은 사실",
     "line": "MarkTechPost와 Unite.AI가 Hydra 공개를 보도했고, 도구 라이선스는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-metr-anthropic-agent-audit",
+   "title": "METR의 앤트로픽 내부 AI 감독 체계 모의 평가",
+   "summary": "METR 평가와 감시 허점은 보도됐으나 조작·RSI 단정은 근거 없음",
+   "updated_at": "2026-12-28T11:36+09:00",
+   "verdict": {
+    "at": "2026-12-27T22:14+09:00",
+    "label": "부풀려짐",
+    "line": "METR 평가와 감시 허점은 보도됐으나 조작·RSI 단정은 근거 없음"
    },
    "status": "paused",
    "category": "ai",
