@@ -1,9 +1,65 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T03:16:32Z",
- "rev": "ccf4366ab5eb",
+ "updated_at": "2026-12-28T03:19:10Z",
+ "rev": "ba085205c865",
  "count": 366,
  "latest": [
+  {
+   "id": "20261228-asia-bank-account-hacks-deposit",
+   "title": "인도 마하라슈트라은행 무단 이체 사건과 경찰 수사",
+   "summary": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다.",
+   "updated_at": "2026-12-28T12:17+09:00",
+   "verdict": {
+    "at": "2026-12-28T09:04+09:00",
+    "label": "핵심은 사실",
+    "line": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-grok-model-release-training-plans-2",
+   "title": "Grok 4.8·4.9 출시 및 Grok 3.6T 훈련 계획",
+   "summary": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다.",
+   "updated_at": "2026-12-28T12:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:25+09:00",
+    "label": "핵심은 사실",
+    "line": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-cern-mistral-particle-physics-foundation-2",
+   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
+   "summary": "로이터는 개발 의향서 서명을 보도했다.",
+   "updated_at": "2026-12-28T12:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:25+09:00",
+    "label": "사실",
+    "line": "로이터는 개발 의향서 서명을 보도했다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-ai-acceleration-2027",
+   "title": "2027년 AI 발전 가속과 도입 격차 전망",
+   "summary": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다.",
+   "updated_at": "2026-12-28T12:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:29+09:00",
+    "label": "미확인",
+    "line": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-springer-nature-outage-dec-2026",
    "title": "스프링거 네이처, 논문 열람·투고 서비스 단계적 복구 예고",
@@ -69,20 +125,6 @@
     "at": "2026-12-23T22:37+09:00",
     "label": "핵심은 사실",
     "line": "Epoch AI가 약 11개월을 추정했고 2027년 중반 도달 여부는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-grok-model-release-training-plans-2",
-   "title": "Grok 4.8·4.9 출시 및 Grok 3.6T 훈련 계획",
-   "summary": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다.",
-   "updated_at": "2026-12-28T12:06+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:25+09:00",
-    "label": "핵심은 사실",
-    "line": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다."
    },
    "status": "paused",
    "category": "ai",
@@ -159,34 +201,6 @@
    "events_count": 0
   },
   {
-   "id": "20261223-cern-mistral-particle-physics-foundation-2",
-   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
-   "summary": "로이터는 개발 의향서 서명을 보도했다.",
-   "updated_at": "2026-12-28T11:34+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:25+09:00",
-    "label": "사실",
-    "line": "로이터는 개발 의향서 서명을 보도했다."
-   },
-   "status": "paused",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-ai-acceleration-2027",
-   "title": "2027년 AI 발전 가속과 도입 격차 전망",
-   "summary": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다.",
-   "updated_at": "2026-12-28T11:34+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:29+09:00",
-    "label": "미확인",
-    "line": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261228-claude-copyright-prompt-game-refusal",
    "title": "클로드의 저작권 지침이 바뀌었다는 게시물과 게임 복제 제한",
    "summary": "X에 공룡 게임 요청 거절 사례가 올라왔으며 Anthropic의 지침 개정 여부는 미확인이다.",
@@ -240,20 +254,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-asia-bank-account-hacks-deposit",
-   "title": "인도 마하라슈트라은행 무단 이체 사건과 경찰 수사",
-   "summary": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다.",
-   "updated_at": "2026-12-28T11:17+09:00",
-   "verdict": {
-    "at": "2026-12-28T09:04+09:00",
-    "label": "핵심은 사실",
-    "line": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
