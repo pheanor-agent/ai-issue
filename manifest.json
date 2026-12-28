@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T13:20:28Z",
- "rev": "e572c15de856",
+ "updated_at": "2026-12-28T13:35:00Z",
+ "rev": "0b5adf0da014",
  "count": 367,
  "latest": [
+  {
+   "id": "20261228-nagoya-nnt-architecture",
+   "title": "나고야대 연구진 NNT 아키텍처 성능 발표",
+   "summary": "X 게시물에 덧셈 점수가 실렸고, 나고야대 연구진의 논문과 실험 결과표는 확인되지 않았다.",
+   "updated_at": "2026-12-28T22:33+09:00",
+   "verdict": {
+    "at": "2026-12-28T18:26+09:00",
+    "label": "미확인",
+    "line": "X 게시물에 덧셈 점수가 실렸고, 나고야대 연구진의 논문과 실험 결과표는 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261226-ai-agents-us-government-cyberattacks",
    "title": "AI 에이전트를 이용한 미국 기관 대상 사이버 공격 보도",
@@ -156,20 +170,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-nagoya-nnt-architecture",
-   "title": "나고야대 연구진 NNT 아키텍처 성능 발표",
-   "summary": "X 게시물에 덧셈 점수가 실렸고, 나고야대 연구진의 논문과 실험 결과표는 확인되지 않았다.",
-   "updated_at": "2026-12-28T19:32+09:00",
-   "verdict": {
-    "at": "2026-12-28T18:26+09:00",
-    "label": "미확인",
-    "line": "X 게시물에 덧셈 점수가 실렸고, 나고야대 연구진의 논문과 실험 결과표는 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   },
   {
