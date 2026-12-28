@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T05:22:11Z",
- "rev": "c59e416baa8a",
+ "updated_at": "2026-12-28T05:36:10Z",
+ "rev": "1ecda039b1d9",
  "count": 366,
  "latest": [
+  {
+   "id": "20261228-claude-copyright-prompt-game-refusal",
+   "title": "클로드의 저작권 지침이 바뀌었다는 게시물과 게임 복제 제한",
+   "summary": "X에 공룡 게임 요청 거절 사례가 올라왔으며 Anthropic의 지침 개정 여부는 미확인이다.",
+   "updated_at": "2026-12-28T14:32+09:00",
+   "verdict": {
+    "at": "2026-12-28T11:30+09:00",
+    "label": "미확인",
+    "line": "X에 공룡 게임 요청 거절 사례가 올라왔으며 Anthropic의 지침 개정 여부는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-nato-tech-war-cyber-cooperation",
    "title": "나토가 기술 기업과 논의한 전시 서비스 유지 방안",
@@ -321,20 +335,6 @@
     "at": "2026-12-28T08:06+09:00",
     "label": "미확인",
     "line": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-claude-copyright-prompt-game-refusal",
-   "title": "클로드의 저작권 지침이 바뀌었다는 게시물과 게임 복제 제한",
-   "summary": "X에 공룡 게임 요청 거절 사례가 올라왔으며 Anthropic의 지침 개정 여부는 미확인이다.",
-   "updated_at": "2026-12-28T11:30+09:00",
-   "verdict": {
-    "at": "2026-12-28T11:30+09:00",
-    "label": "미확인",
-    "line": "X에 공룡 게임 요청 거절 사례가 올라왔으며 Anthropic의 지침 개정 여부는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
