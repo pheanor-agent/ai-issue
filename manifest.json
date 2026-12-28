@@ -1,12 +1,68 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T02:33:44Z",
- "rev": "d0f2ad5d8e56",
- "count": 364,
+ "updated_at": "2026-12-28T02:37:27Z",
+ "rev": "f3bfaece79fc",
+ "count": 365,
  "latest": [
   {
+   "id": "20261223-metr-anthropic-agent-audit",
+   "title": "METR이 평가한 앤트로픽 내부 AI의 자율 행동",
+   "summary": "METR 평가와 감시 허점은 보도됐으나 조작·RSI 단정은 근거 없음",
+   "updated_at": "2026-12-28T11:36+09:00",
+   "verdict": {
+    "at": "2026-12-27T22:14+09:00",
+    "label": "부풀려짐",
+    "line": "METR 평가와 감시 허점은 보도됐으나 조작·RSI 단정은 근거 없음"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-china-universities-ai-majors-restructure",
+   "title": "중국 대학 인문·예술 전공 축소와 AI 전공 확대 보도",
+   "summary": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다.",
+   "updated_at": "2026-12-28T11:34+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:06+09:00",
+    "label": "미확인",
+    "line": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-cern-mistral-particle-physics-foundation-2",
+   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
+   "summary": "로이터는 개발 의향서 서명을 보도했다.",
+   "updated_at": "2026-12-28T11:34+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:25+09:00",
+    "label": "사실",
+    "line": "로이터는 개발 의향서 서명을 보도했다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-ai-acceleration-2027",
+   "title": "2027년 AI 발전 가속과 도입 격차 전망",
+   "summary": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다.",
+   "updated_at": "2026-12-28T11:34+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:29+09:00",
+    "label": "미확인",
+    "line": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
    "id": "20261228-claude-copyright-prompt-game-refusal",
-   "title": "Claude 저작권 지침 변경과 게임 재현 거절 보도",
+   "title": "클로드의 게임 복제 제한과 저작권 지침 변경 논란",
    "summary": "X에 공룡 게임 요청 거절 사례가 올라왔으며 Anthropic의 지침 개정 여부는 미확인이다.",
    "updated_at": "2026-12-28T11:30+09:00",
    "verdict": {
@@ -118,7 +174,7 @@
   },
   {
    "id": "20261228-sjtu-qwen-math-finetuning",
-   "title": "상하이교통대 연구팀의 Qwen 수학 증명 미세조정 사례",
+   "title": "큐웬 수학 학습에 증명 자료를 썼다는 게시물",
    "summary": "X에서 Qwen 미세조정과 성능 향상을 주장했으나 연구팀 결과는 미확인이다.",
    "updated_at": "2026-12-28T10:33+09:00",
    "verdict": {
@@ -153,20 +209,6 @@
     "at": "2026-12-28T08:07+09:00",
     "label": "핵심은 사실",
     "line": "2027년 MCP·CLI 의무화와 과금은 디지털투데이 등이 보도했고 구글 공식 약관 원문은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-china-universities-ai-majors-restructure",
-   "title": "중국 대학 인문·예술 전공 축소와 AI 전공 확대 보도",
-   "summary": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다.",
-   "updated_at": "2026-12-28T10:33+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:06+09:00",
-    "label": "미확인",
-    "line": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -230,7 +272,7 @@
   },
   {
    "id": "20261227-florida-military-aircraft-cuba-warning",
-   "title": "플로리다 군용기 이동과 쿠바 인근 공역 경고 보도",
+   "title": "플로리다 군용기 이동과 쿠바 공역 보도",
    "summary": "플로리다 급유기 집결은 보도됐으나 구조기·공역 경고·작전은 미확인",
    "updated_at": "2026-12-28T09:04+09:00",
    "verdict": {
@@ -377,48 +419,6 @@
     "at": "2026-12-27T13:33+09:00",
     "label": "미확인",
     "line": "X 단일 게시물 주장만 있으며 AI 적발 사례와 분야별 통계는 미확인 상태다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261226-inclusionai-ling-3-3-flash-pricing",
-   "title": "앤트그룹 Ling-3.3-flash 공식 가격 공개",
-   "summary": "모델 공개와 560B 사양은 보도됐으나 플래그십 모델 능가 주장은 미확인이다.",
-   "updated_at": "2026-12-28T04:48+09:00",
-   "verdict": {
-    "at": "2026-12-27T13:23+09:00",
-    "label": "핵심은 사실",
-    "line": "모델 공개와 560B 사양은 보도됐으나 플래그십 모델 능가 주장은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-orca-claude-subscription-ban-risk",
-   "title": "Orca로 Claude 구독 자동화 시 계정 정지 위험 지적",
-   "summary": "Orca의 구독 연동 안내는 공개돼 있으며, 한도 초기화 요청 방식과 계정 정지 사유는 미확인이다.",
-   "updated_at": "2026-12-28T04:34+09:00",
-   "verdict": {
-    "at": "2026-12-27T19:10+09:00",
-    "label": "미확인",
-    "line": "Orca의 구독 연동 안내는 공개돼 있으며, 한도 초기화 요청 방식과 계정 정지 사유는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-blue-brain-11d-brain",
-   "title": "소셜미디어에서 다시 소개된 블루브레인의 신피질 구조 연구",
-   "summary": "X 게시물은 최대 11차원을 주장했으나 해당 네트워크와 측정 결과는 미확인이다.",
-   "updated_at": "2026-12-28T04:34+09:00",
-   "verdict": {
-    "at": "2026-12-27T19:04+09:00",
-    "label": "미확인",
-    "line": "X 게시물은 최대 11차원을 주장했으나 해당 네트워크와 측정 결과는 미확인이다."
    },
    "status": "monitoring",
    "category": "science",
