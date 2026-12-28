@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T04:21:24Z",
- "rev": "84d2c93a83b4",
+ "updated_at": "2026-12-28T04:36:32Z",
+ "rev": "f4f6512f267e",
  "count": 366,
  "latest": [
+  {
+   "id": "20261228-nato-tech-war-cyber-cooperation",
+   "title": "나토가 기술 기업과 논의한 전시 서비스 유지 방안",
+   "summary": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다.",
+   "updated_at": "2026-12-28T13:32+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:14+09:00",
+    "label": "미확인",
+    "line": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261227-opencode-bloodshot-release",
    "title": "애노멀리코, 영화 제작 도구 블러드샷의 소스 코드 공개",
@@ -282,20 +296,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-nato-tech-war-cyber-cooperation",
-   "title": "나토가 기술 기업과 논의한 전시 서비스 유지 방안",
-   "summary": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다.",
-   "updated_at": "2026-12-28T11:17+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:14+09:00",
-    "label": "미확인",
-    "line": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
