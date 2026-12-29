@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T09:41:42Z",
- "rev": "0b218f7809f6",
+ "updated_at": "2026-12-29T09:51:19Z",
+ "rev": "8a083a9a871d",
  "count": 369,
  "latest": [
+  {
+   "id": "20261223-credit-mutuel-arkea-cyber-heist",
+   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
+   "summary": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다.",
+   "updated_at": "2026-12-29T18:48+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:17+09:00",
+    "label": "부풀려짐",
+    "line": "로이터가 전한 2억2000만 유로는 잠정 탈취액으로, 은행의 최종 순손실은 미정이다."
+   },
+   "status": "paused",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-model-restrictions-backlash",
+   "title": "앤트로픽 모델 제한·성능 조정 및 각계 반발 보도",
+   "summary": "앤트로픽의 사전학습 연구 제한 발표와 이용자 반발이 각각 확인된다.",
+   "updated_at": "2026-12-29T18:48+09:00",
+   "verdict": {
+    "at": "2026-12-28T19:17+09:00",
+    "label": "핵심은 사실",
+    "line": "앤트로픽의 사전학습 연구 제한 발표와 이용자 반발이 각각 확인된다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-china-universities-ai-majors-restructure",
    "title": "중국 대학의 전공 개편과 인문·예술 계열 축소 보도",
@@ -391,34 +419,6 @@
     "at": "2026-12-28T16:47+09:00",
     "label": "미확인",
     "line": "색스는 앤트로픽의 인공지능 개발 방식에 강한 우려를 나타냈다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-mo-gawdat-ai-jobs-education",
-   "title": "모 가댓의 AI 일자리 전망과 교육 조언",
-   "summary": "엑스 글은 2027년부터 12~15년이라는 전망을 전했으나 인터뷰 원문은 확인되지 않았다.",
-   "updated_at": "2026-12-29T14:47+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:16+09:00",
-    "label": "미확인",
-    "line": "엑스 글은 2027년부터 12~15년이라는 전망을 전했으나 인터뷰 원문은 확인되지 않았다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-research-grant-patent-terms",
-   "title": "앤트로픽이 공개한 가설과 특허 출원 고지 8건",
-   "summary": "X 게시물이 미발표 결과 수록을 주장했으며 연구진의 입장과 공개 경위는 미확인이다.",
-   "updated_at": "2026-12-29T14:47+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:13+09:00",
-    "label": "핵심 미확인",
-    "line": "X 게시물이 미발표 결과 수록을 주장했으며 연구진의 입장과 공개 경위는 미확인이다."
    },
    "status": "paused",
    "category": "ai",
