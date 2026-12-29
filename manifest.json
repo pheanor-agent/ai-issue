@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T08:50:13Z",
- "rev": "94c017e062e4",
+ "updated_at": "2026-12-29T09:04:58Z",
+ "rev": "2576de2e3916",
  "count": 369,
  "latest": [
+  {
+   "id": "20261228-nato-tech-war-cyber-cooperation",
+   "title": "나토가 기술 기업과 논의한 전시 서비스 유지 방안",
+   "summary": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다.",
+   "updated_at": "2026-12-29T18:03+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:14+09:00",
+    "label": "미확인",
+    "line": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-trace-act-foreign-model-identity-checks",
+   "title": "미 하원의원 두 명, 외국 AI 모델 신원 확인 법안 발의",
+   "summary": "우려국 AI 신원확인 법안 발의가 보도됐고 119대 의회 종료 시 폐기 전망이다.",
+   "updated_at": "2026-12-29T18:03+09:00",
+   "verdict": {
+    "at": "2026-12-27T15:47+09:00",
+    "label": "핵심은 사실",
+    "line": "우려국 AI 신원확인 법안 발의가 보도됐고 119대 의회 종료 시 폐기 전망이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261227-bsd-proof-claim",
    "title": "BSD 추측 전면 증명 발표설",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-claude-local-ai-question-blocking",
-   "title": "Claude의 로컬 AI 질문 차단 정황",
-   "summary": "X 이용자는 로컬 AI 장비 질문에 경고가 떴다고 했지만, 일괄 차단 정책은 확인되지 않았다.",
-   "updated_at": "2026-12-29T14:21+09:00",
-   "verdict": {
-    "at": "2026-12-28T21:17+09:00",
-    "label": "미확인",
-    "line": "X 이용자는 로컬 AI 장비 질문에 경고가 떴다고 했지만, 일괄 차단 정책은 확인되지 않았다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261226-neon-opus-coding-workflow-comparison",
-   "title": "네온과 오푸스 코딩 협업 지표 비교",
-   "summary": "딜룸은 데빈 작업 전환을 전했으며, 게시물의 세부 개선율은 미확인이다.",
-   "updated_at": "2026-12-29T14:18+09:00",
-   "verdict": {
-    "at": "2026-12-26T19:38+09:00",
-    "label": "미확인",
-    "line": "딜룸은 데빈 작업 전환을 전했으며, 게시물의 세부 개선율은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
