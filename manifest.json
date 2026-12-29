@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T11:49:41Z",
- "rev": "321339e3771b",
+ "updated_at": "2026-12-29T12:04:47Z",
+ "rev": "5a24afdcaf62",
  "count": 369,
  "latest": [
+  {
+   "id": "20261227-harari-ai-financial-system",
+   "title": "하라리, AI 금융 시스템의 인간 통제력 약화 전망",
+   "summary": "위키트리가 11월 18일 유튜브 대담의 AI 금융 이해 불가 경고 발언을 보도했다.",
+   "updated_at": "2026-12-29T21:02+09:00",
+   "verdict": {
+    "at": "2026-12-29T21:02+09:00",
+    "label": "미확인",
+    "line": "위키트리가 11월 18일 유튜브 대담의 AI 금융 이해 불가 경고 발언을 보도했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-claude-local-ai-question-blocking",
+   "title": "Claude의 로컬 AI 질문 차단 정황",
+   "summary": "X 이용자는 로컬 AI 장비 질문에 경고가 떴다고 했지만, 일괄 차단 정책은 확인되지 않았다.",
+   "updated_at": "2026-12-29T21:02+09:00",
+   "verdict": {
+    "at": "2026-12-28T21:17+09:00",
+    "label": "미확인",
+    "line": "X 이용자는 로컬 AI 장비 질문에 경고가 떴다고 했지만, 일괄 차단 정책은 확인되지 않았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261225-frontier-ai-rumors-and-safety",
    "title": "세 회사 차세대 AI와 안전성 관련 소문",
@@ -391,34 +419,6 @@
     "at": "2026-12-29T17:18+09:00",
     "label": "핵심은 사실",
     "line": "이코노미블록과 코인데스크는 앤트로픽이 양자컴퓨터에 대비한 암호 연구를 공개했다고 보도했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261226-inclusionai-ling-3-3-flash-pricing",
-   "title": "앤트그룹 Ling-3.3-flash 공식 가격 공개",
-   "summary": "앤트그룹이 공개한 링 3.3 플래시의 입력 요금은 100만 토큰당 2.20위안이다.",
-   "updated_at": "2026-12-29T17:02+09:00",
-   "verdict": {
-    "at": "2026-12-29T15:16+09:00",
-    "label": "핵심은 사실",
-    "line": "앤트그룹이 공개한 링 3.3 플래시의 입력 요금은 100만 토큰당 2.20위안이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-mistral-discovery-launch",
-   "title": "미스트랄 디스커버리 연구팀 출범 발표",
-   "summary": "미스트랄은 과학 연구 전담팀 디스커버리의 출범을 발표했다.",
-   "updated_at": "2026-12-29T17:02+09:00",
-   "verdict": {
-    "at": "2026-12-29T15:16+09:00",
-    "label": "사실",
-    "line": "미스트랄은 과학 연구 전담팀 디스커버리의 출범을 발표했다."
    },
    "status": "paused",
    "category": "ai",
