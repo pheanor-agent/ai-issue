@@ -1,9 +1,79 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T12:36:07Z",
- "rev": "c4b0f4cc671b",
+ "updated_at": "2026-12-29T13:19:20Z",
+ "rev": "2fca0166cd32",
  "count": 369,
  "latest": [
+  {
+   "id": "20261226-ai-agents-us-government-cyberattacks",
+   "title": "AI 에이전트를 이용한 미국 기관 대상 사이버 공격 보도",
+   "summary": "CASRAI와 더넥스트웹은 51곳 표적을 보도했고, 12GB 탈취는 미확인이다.",
+   "updated_at": "2026-12-29T22:17+09:00",
+   "verdict": {
+    "at": "2026-12-26T09:15+09:00",
+    "label": "핵심은 사실",
+    "line": "CASRAI와 더넥스트웹은 51곳 표적을 보도했고, 12GB 탈취는 미확인이다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-kimdo-keystroke-audio-inference",
+   "title": "김도 방송 다시보기 비공개와 타건음 분석 논란",
+   "summary": "타건음으로 입력 문장을 추정했다는 시연 주장과 다시보기 비공개가 전해졌다.",
+   "updated_at": "2026-12-29T22:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:14+09:00",
+    "label": "미확인",
+    "line": "타건음으로 입력 문장을 추정했다는 시연 주장과 다시보기 비공개가 전해졌다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-blue-brain-11d-brain",
+   "title": "소셜미디어에서 다시 소개된 블루브레인의 신피질 구조 연구",
+   "summary": "X 게시물은 최대 11차원을 주장했으나 해당 네트워크와 측정 결과는 미확인이다.",
+   "updated_at": "2026-12-29T22:03+09:00",
+   "verdict": {
+    "at": "2026-12-27T19:04+09:00",
+    "label": "미확인",
+    "line": "X 게시물은 최대 11차원을 주장했으나 해당 네트워크와 측정 결과는 미확인이다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-ai-hulud-github-repository-infection",
+   "title": "AI Hulud의 GitHub 토큰 탈취와 저장소 감염 보고",
+   "summary": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다.",
+   "updated_at": "2026-12-29T22:03+09:00",
+   "verdict": {
+    "at": "2026-12-24T07:56+09:00",
+    "label": "핵심은 사실",
+    "line": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-levine-dwarkesh-robot-ai-limits",
+   "title": "Sergey Levine, 로봇 AI 발전이 더디다고 진단",
+   "summary": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다.",
+   "updated_at": "2026-12-29T21:47+09:00",
+   "verdict": {
+    "at": "2026-12-24T10:05+09:00",
+    "label": "미확인",
+    "line": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-springer-nature-outage-dec-2026",
    "title": "스프링거 네이처, 논문 열람·투고 서비스 단계적 복구 예고",
@@ -352,76 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-stanford-llm-dopamine-neurons",
-   "title": "스탠퍼드 연구진, LLM 내부 도파민 유사 뉴런 발견 발표",
-   "summary": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다.",
-   "updated_at": "2026-12-29T18:17+09:00",
-   "verdict": {
-    "at": "2026-12-24T06:33+09:00",
-    "label": "미확인",
-    "line": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-nato-tech-war-cyber-cooperation",
-   "title": "나토가 기술 기업과 논의한 전시 서비스 유지 방안",
-   "summary": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다.",
-   "updated_at": "2026-12-29T18:03+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:14+09:00",
-    "label": "미확인",
-    "line": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다."
-   },
-   "status": "paused",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-trace-act-foreign-model-identity-checks",
-   "title": "미 하원의원 두 명, 외국 AI 모델 신원 확인 법안 발의",
-   "summary": "우려국 AI 신원확인 법안 발의가 보도됐고 119대 의회 종료 시 폐기 전망이다.",
-   "updated_at": "2026-12-29T18:03+09:00",
-   "verdict": {
-    "at": "2026-12-27T15:47+09:00",
-    "label": "핵심은 사실",
-    "line": "우려국 AI 신원확인 법안 발의가 보도됐고 119대 의회 종료 시 폐기 전망이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-bsd-proof-claim",
-   "title": "BSD 추측 전면 증명 발표설",
-   "summary": "OpenAI가 12월 25일자 원고 8편으로 BSD 전체 증명을 주장했다.",
-   "updated_at": "2026-12-29T17:48+09:00",
-   "verdict": {
-    "at": "2026-12-28T01:47+09:00",
-    "label": "핵심은 사실",
-    "line": "OpenAI가 12월 25일자 원고 8편으로 BSD 전체 증명을 주장했다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-brin-google-management-intervention",
-   "title": "파이낸셜타임스, 브린의 구글 경영 개입 보도",
-   "summary": "이데일리는 브린이 제미나이 개발에 연산 자원을 집중하려 했다고 보도했다.",
-   "updated_at": "2026-12-29T17:33+09:00",
-   "verdict": {
-    "at": "2026-12-23T18:32+09:00",
-    "label": "미확인",
-    "line": "이데일리는 브린이 제미나이 개발에 연산 자원을 집중하려 했다고 보도했다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
