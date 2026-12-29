@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T11:35:05Z",
- "rev": "8d1984ddf875",
+ "updated_at": "2026-12-29T11:49:41Z",
+ "rev": "321339e3771b",
  "count": 369,
  "latest": [
+  {
+   "id": "20261225-frontier-ai-rumors-and-safety",
+   "title": "세 회사 차세대 AI와 안전성 관련 소문",
+   "summary": "X 게시물은 1월 훈련을 범용인공지능 달성과 암 치료 전망에 연결했다.",
+   "updated_at": "2026-12-29T20:47+09:00",
+   "verdict": {
+    "at": "2026-12-29T20:47+09:00",
+    "label": "미확인",
+    "line": "X 게시물은 1월 훈련을 범용인공지능 달성과 암 치료 전망에 연결했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-sjtu-qwen-math-finetuning",
    "title": "큐웬 수학 학습에 증명 자료를 썼다는 게시물",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-naver-cloud-public-nks-breach",
-   "title": "네이버클라우드 공공기관용 NKS 침해 및 관리자 정보 유출",
-   "summary": "관리자 연락처 유출은 보도됐고 경로·규모 조사는 진행 중이다.",
-   "updated_at": "2026-12-29T16:47+09:00",
-   "verdict": {
-    "at": "2026-12-29T00:07+09:00",
-    "label": "사실",
-    "line": "관리자 연락처 유출은 보도됐고 경로·규모 조사는 진행 중이다."
-   },
-   "status": "paused",
-   "category": "incident",
    "events_count": 0
   }
  ]
