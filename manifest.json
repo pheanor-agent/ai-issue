@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T02:20:20Z",
- "rev": "13285c2aa13d",
+ "updated_at": "2026-12-29T02:34:27Z",
+ "rev": "ed807ae7f4fb",
  "count": 367,
  "latest": [
+  {
+   "id": "20261228-economist-2027-predictions-list",
+   "title": "이코노미스트 명의 2027년 재앙 예측 목록 유포",
+   "summary": "실제 특별호는 10대 전망과 기회를 함께 다뤘으며 24개 종말 목록은 공식 원문에서 미확인이다.",
+   "updated_at": "2026-12-29T11:32+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:02+09:00",
+    "label": "부풀려짐",
+    "line": "실제 특별호는 10대 전망과 기회를 함께 다뤘으며 24개 종말 목록은 공식 원문에서 미확인이다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261223-brin-google-management-intervention",
    "title": "파이낸셜타임스, 브린의 구글 경영 개입 보도",
@@ -352,20 +366,6 @@
    },
    "status": "paused",
    "category": "kr_controversy",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-economist-2027-predictions-list",
-   "title": "이코노미스트 명의 2027년 재앙 예측 목록 유포",
-   "summary": "실제 특별호는 10대 전망과 기회를 함께 다뤘으며 24개 종말 목록은 공식 원문에서 미확인이다.",
-   "updated_at": "2026-12-29T04:47+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:02+09:00",
-    "label": "부풀려짐",
-    "line": "실제 특별호는 10대 전망과 기회를 함께 다뤘으며 24개 종말 목록은 공식 원문에서 미확인이다."
-   },
-   "status": "paused",
-   "category": "other",
    "events_count": 0
   },
   {
