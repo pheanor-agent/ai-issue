@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T02:49:52Z",
- "rev": "3de073db628f",
+ "updated_at": "2026-12-29T03:08:47Z",
+ "rev": "5cf58d9df658",
  "count": 367,
  "latest": [
+  {
+   "id": "20261227-nature-ai-science-transparency-editorial",
+   "title": "네이처가 AI 연구소에 투명한 연구 공개를 촉구한 이유",
+   "summary": "Nature는 연구 투명성 사설을 냈고, 웹사이트 장애가 며칠 지속됐는지는 미확인이다.",
+   "updated_at": "2026-12-29T12:07+09:00",
+   "verdict": {
+    "at": "2026-12-27T14:16+09:00",
+    "label": "핵심은 사실",
+    "line": "Nature는 연구 투명성 사설을 냈고, 웹사이트 장애가 며칠 지속됐는지는 미확인이다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-openai-im2-run-pauses-agent-freeze",
+   "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
+   "summary": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다.",
+   "updated_at": "2026-12-29T12:07+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:45+09:00",
+    "label": "미확인",
+    "line": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261224-stanford-llm-dopamine-neurons",
    "title": "스탠퍼드 연구진, LLM 내부 도파민 유사 뉴런 발견 발표",
@@ -393,34 +421,6 @@
     "line": "Hammill의 영상 공개는 뉴욕포스트 등이 보도, 원인은 미확인"
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-toyota-llm-disagreeable-creativity",
-   "title": "두 AI의 성격 조합에 따라 단어 연상 점수는 어떻게 달라졌나",
-   "summary": "HowToPrompt가 전한 도요타 중앙연구소의 실험과 창의성 80% 향상은 미확인이다.",
-   "updated_at": "2026-12-29T03:47+09:00",
-   "verdict": {
-    "at": "2026-12-28T07:26+09:00",
-    "label": "미확인",
-    "line": "HowToPrompt가 전한 도요타 중앙연구소의 실험과 창의성 80% 향상은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-google-workspace-agent-access-pricing",
-   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
-   "summary": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다.",
-   "updated_at": "2026-12-29T03:18+09:00",
-   "verdict": {
-    "at": "2026-12-28T11:34+09:00",
-    "label": "핵심은 사실",
-    "line": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }
