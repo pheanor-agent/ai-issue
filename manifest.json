@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T01:50:22Z",
- "rev": "3b6634df46d7",
+ "updated_at": "2026-12-29T02:04:46Z",
+ "rev": "68fc6877cac4",
  "count": 367,
  "latest": [
+  {
+   "id": "20261223-brin-google-management-intervention",
+   "title": "파이낸셜타임스, 브린의 구글 경영 개입 보도",
+   "summary": "이데일리는 브린이 제미나이 개발에 연산 자원을 집중하려 했다고 보도했다.",
+   "updated_at": "2026-12-29T11:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T18:32+09:00",
+    "label": "미확인",
+    "line": "이데일리는 브린이 제미나이 개발에 연산 자원을 집중하려 했다고 보도했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261227-aschenbrenner-fund-loss",
    "title": "아셴브레너 펀드 대규모 손실 보도",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-florida-military-aircraft-cuba-warning",
-   "title": "플로리다 군용기 이동과 쿠바 공역 보도",
-   "summary": "플로리다 급유기 집결은 보도됐으나 구조기·공역 경고·작전은 미확인",
-   "updated_at": "2026-12-29T02:48+09:00",
-   "verdict": {
-    "at": "2026-12-27T14:12+09:00",
-    "label": "핵심은 사실",
-    "line": "플로리다 급유기 집결은 보도됐으나 구조기·공역 경고·작전은 미확인"
-   },
-   "status": "paused",
-   "category": "incident",
    "events_count": 0
   }
  ]
