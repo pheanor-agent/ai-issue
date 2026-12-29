@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T05:20:03Z",
- "rev": "48b78d8ef60b",
+ "updated_at": "2026-12-29T05:23:09Z",
+ "rev": "dc80e77283e9",
  "count": 369,
  "latest": [
+  {
+   "id": "20261227-harari-ai-financial-system",
+   "title": "하라리, AI 금융 시스템의 인간 통제력 약화 전망",
+   "summary": "하라리는 금융 AI의 불투명성 위험을 경고하면서 현재 인간 통제도 유지된다고 말했다.",
+   "updated_at": "2026-12-29T14:21+09:00",
+   "verdict": {
+    "at": "2026-12-27T16:33+09:00",
+    "label": "미확인",
+    "line": "하라리는 금융 AI의 불투명성 위험을 경고하면서 현재 인간 통제도 유지된다고 말했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-florida-military-aircraft-cuba-warning",
+   "title": "플로리다 군용기 이동과 쿠바 공역 보도",
+   "summary": "보도된 플로리다 공중급유기 집결은 확인되나 쿠바 작전·공역 경고와의 연결은 확인되지 않았다.",
+   "updated_at": "2026-12-29T14:21+09:00",
+   "verdict": {
+    "at": "2026-12-29T08:48+09:00",
+    "label": "핵심은 사실",
+    "line": "보도된 플로리다 공중급유기 집결은 확인되나 쿠바 작전·공역 경고와의 연결은 확인되지 않았다."
+   },
+   "status": "paused",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-claude-local-ai-question-blocking",
+   "title": "Claude의 로컬 AI 질문 차단 정황",
+   "summary": "X 이용자는 로컬 AI 장비 질문에 경고가 떴다고 했지만, 일괄 차단 정책은 확인되지 않았다.",
+   "updated_at": "2026-12-29T14:21+09:00",
+   "verdict": {
+    "at": "2026-12-28T21:17+09:00",
+    "label": "미확인",
+    "line": "X 이용자는 로컬 AI 장비 질문에 경고가 떴다고 했지만, 일괄 차단 정책은 확인되지 않았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261226-neon-opus-coding-workflow-comparison",
    "title": "네온과 오푸스 코딩 협업 지표 비교",
@@ -201,20 +243,6 @@
    "events_count": 0
   },
   {
-   "id": "20261227-harari-ai-financial-system",
-   "title": "하라리, AI 금융 시스템의 인간 통제력 약화 전망",
-   "summary": "하라리는 금융 AI의 불투명성 위험을 경고하면서 현재 인간 통제도 유지된다고 말했다.",
-   "updated_at": "2026-12-29T13:03+09:00",
-   "verdict": {
-    "at": "2026-12-27T16:33+09:00",
-    "label": "미확인",
-    "line": "하라리는 금융 AI의 불투명성 위험을 경고하면서 현재 인간 통제도 유지된다고 말했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261227-orca-claude-subscription-ban-risk",
    "title": "엑스 이용자가 제기한 오르카 구독 연동 위험",
    "summary": "Orca는 Claude Code 구독 연동을 안내했고, 계정 정지 우려는 X 이용자의 제보다.",
@@ -391,34 +419,6 @@
     "at": "2026-12-24T08:00+09:00",
     "label": "핵심은 사실",
     "line": "이코노미블록과 코인데스크는 연구 공개를 보도했고, 증명 200여 개는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-rsi-alignment-automation",
-   "title": "Anthropic RSI 전망과 정렬 자동화 구상 보도",
-   "summary": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다.",
-   "updated_at": "2026-12-29T10:32+09:00",
-   "verdict": {
-    "at": "2026-12-23T21:18+09:00",
-    "label": "미확인",
-    "line": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-lastkv-kv-cache-reduction",
-   "title": "연구진이 공개한 라스트KV의 캐시 메모리 절감 효과",
-   "summary": "X에 제시된 36GiB에서 3.75GiB로의 절감과 실험 조건은 미확인이다.",
-   "updated_at": "2026-12-29T10:17+09:00",
-   "verdict": {
-    "at": "2026-12-27T13:31+09:00",
-    "label": "미확인",
-    "line": "X에 제시된 36GiB에서 3.75GiB로의 절감과 실험 조건은 미확인이다."
    },
    "status": "paused",
    "category": "ai",
