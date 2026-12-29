@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T09:19:49Z",
- "rev": "2e53957bb10a",
+ "updated_at": "2026-12-29T09:35:22Z",
+ "rev": "05774e19d488",
  "count": 369,
  "latest": [
+  {
+   "id": "20261228-china-universities-ai-majors-restructure",
+   "title": "중국 대학의 전공 개편과 인문·예술 계열 축소 보도",
+   "summary": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다.",
+   "updated_at": "2026-12-29T18:33+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:06+09:00",
+    "label": "미확인",
+    "line": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261229-anthropic-umber-finch-device-check",
    "title": "클로드 데스크톱 기기 정보 수집 논란과 모바일 앱 후속 조치",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-windows-31-source-code-leak",
-   "title": "IBM OS/2용 윈도우 3.1 소스 코드 유출 보도",
-   "summary": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다.",
-   "updated_at": "2026-12-29T14:32+09:00",
-   "verdict": {
-    "at": "2026-12-28T12:06+09:00",
-    "label": "핵심은 사실",
-    "line": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다."
-   },
-   "status": "paused",
-   "category": "other",
    "events_count": 0
   }
  ]
