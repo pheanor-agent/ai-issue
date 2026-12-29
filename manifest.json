@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T10:49:53Z",
- "rev": "478d6bb2e175",
+ "updated_at": "2026-12-29T11:05:04Z",
+ "rev": "9a4553e6b890",
  "count": 369,
  "latest": [
+  {
+   "id": "20261224-canada-cyberattack-cash-run",
+   "title": "캐나다 사이버공격 대비 현금 인출 러시 의혹",
+   "summary": "캐나다 당국은 결제 장애 대비 현금을 권고했고, Reuters는 두 지점의 현금 재고를 보도했다.",
+   "updated_at": "2026-12-29T20:02+09:00",
+   "verdict": {
+    "at": "2026-12-24T17:02+09:00",
+    "label": "사실",
+    "line": "캐나다 당국은 결제 장애 대비 현금을 권고했고, Reuters는 두 지점의 현금 재고를 보도했다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-cern-mistral-particle-physics-foundation-2",
+   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
+   "summary": "로이터는 개발 의향서 서명을 보도했다.",
+   "updated_at": "2026-12-29T20:02+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:25+09:00",
+    "label": "사실",
+    "line": "로이터는 개발 의향서 서명을 보도했다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261228-google-workspace-agent-access-pricing",
    "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
@@ -391,34 +419,6 @@
     "at": "2026-12-27T13:15+09:00",
     "label": "핵심은 사실",
     "line": "AMD 3일 적응은 DeepTech·EET-China 보도 확인, NVIDIA 재설계설은 미확인"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-sergey-brin-remaking-google",
-   "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
-   "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
-   "updated_at": "2026-12-29T16:03+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:10+09:00",
-    "label": "사실",
-    "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
-   },
-   "status": "paused",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-glm-5-4-license-cap-change",
-   "title": "Zhipu GLM-5.4 라이선스 상업 상한 공개 뒤 축소 의혹",
-   "summary": "기준 하향은 보도됐으나 이코노미블록과 민심뉴스 본문의 기준액이 달라 10억 달러는 미확인이다.",
-   "updated_at": "2026-12-29T15:48+09:00",
-   "verdict": {
-    "at": "2026-12-25T02:20+09:00",
-    "label": "핵심 미확인",
-    "line": "기준 하향은 보도됐으나 이코노미블록과 민심뉴스 본문의 기준액이 달라 10억 달러는 미확인이다."
    },
    "status": "paused",
    "category": "ai",
