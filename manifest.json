@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T05:50:12Z",
- "rev": "2a427317121d",
+ "updated_at": "2026-12-29T06:04:46Z",
+ "rev": "759b2c93a10c",
  "count": 369,
  "latest": [
+  {
+   "id": "20261228-sacks-anthropic-risk-claims",
+   "title": "데이비드 색스의 Anthropic 위험성 비판 확산",
+   "summary": "색스는 앤트로픽의 인공지능 개발 방식에 강한 우려를 나타냈다.",
+   "updated_at": "2026-12-29T15:02+09:00",
+   "verdict": {
+    "at": "2026-12-28T16:47+09:00",
+    "label": "미확인",
+    "line": "색스는 앤트로픽의 인공지능 개발 방식에 강한 우려를 나타냈다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-mo-gawdat-ai-jobs-education",
    "title": "모 가댓의 AI 일자리 전망과 교육 조언",
@@ -405,20 +419,6 @@
     "at": "2026-12-24T06:33+09:00",
     "label": "미확인",
     "line": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-moonshot-kimi-k3-2-flash-launch",
-   "title": "문샷AI Kimi K3.2 Flash 공개",
-   "summary": "Arena는 Kimi K3.2 Flash의 평가 점수와 작업당 비용을 비교해 공개했다.",
-   "updated_at": "2026-12-29T11:48+09:00",
-   "verdict": {
-    "at": "2026-12-29T05:05+09:00",
-    "label": "핵심은 사실",
-    "line": "Arena는 Kimi K3.2 Flash의 평가 점수와 작업당 비용을 비교해 공개했다."
    },
    "status": "paused",
    "category": "ai",
