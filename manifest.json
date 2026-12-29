@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T10:09:08Z",
- "rev": "a1289761854b",
+ "updated_at": "2026-12-29T10:20:25Z",
+ "rev": "5370cee2c0a3",
  "count": 369,
  "latest": [
+  {
+   "id": "20261223-muse-glimmer-1-5-release-2",
+   "title": "Muse Glimmer 1.5 공개 발표",
+   "summary": "메타 AI는 로컬 에이전트 모델로 소개했고 더넥스트웹은 코딩 용도를 전했다.",
+   "updated_at": "2026-12-29T19:17+09:00",
+   "verdict": {
+    "at": "2026-12-29T19:17+09:00",
+    "label": "핵심은 사실",
+    "line": "메타 AI는 로컬 에이전트 모델로 소개했고 더넥스트웹은 코딩 용도를 전했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261204-frontier-ai-classical-crypto-risk",
+   "title": "프론티어 AI 관련 고전 암호 위험 논의와 PQC 전환 촉구",
+   "summary": "RSA-2048 붕괴 증거는 없고 PQC 권고는 별도 사안이다.",
+   "updated_at": "2026-12-29T19:17+09:00",
+   "verdict": {
+    "at": "2026-12-28T20:02+09:00",
+    "label": "핵심은 사실",
+    "line": "RSA-2048 붕괴 증거는 없고 PQC 권고는 별도 사안이다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261227-nature-ai-science-transparency-editorial",
    "title": "네이처가 AI 연구소에 투명한 연구 공개를 촉구한 이유",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-the-loop-robot-rl-facility",
-   "title": "The Loop 실세계 로봇 강화학습 시설 공개",
-   "summary": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다.",
-   "updated_at": "2026-12-29T15:17+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:59+09:00",
-    "label": "사실",
-    "line": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-silicon-valley-tech-spiritual-advisors",
-   "title": "실리콘밸리 기술업계의 점술가·점성술사 상담 보도",
-   "summary": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다.",
-   "updated_at": "2026-12-29T15:17+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:41+09:00",
-    "label": "미확인",
-    "line": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다."
-   },
-   "status": "paused",
-   "category": "other",
    "events_count": 0
   }
  ]
