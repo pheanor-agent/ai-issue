@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T07:36:02Z",
- "rev": "e872a7f24e01",
+ "updated_at": "2026-12-29T07:49:32Z",
+ "rev": "1d505b94b3e6",
  "count": 369,
  "latest": [
+  {
+   "id": "20261228-naver-cloud-public-nks-breach",
+   "title": "네이버클라우드 공공기관용 NKS 침해 및 관리자 정보 유출",
+   "summary": "관리자 연락처 유출은 보도됐고 경로·규모 조사는 진행 중이다.",
+   "updated_at": "2026-12-29T16:47+09:00",
+   "verdict": {
+    "at": "2026-12-29T00:07+09:00",
+    "label": "사실",
+    "line": "관리자 연락처 유출은 보도됐고 경로·규모 조사는 진행 중이다."
+   },
+   "status": "paused",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-qwen-neuron-pruning",
+   "title": "Qwen 모델 뉴런 97% 제거 실험 소개",
+   "summary": "X 게시물에 재학습 없이 약 97%를 제거했다는 주장이 있으나 실험 결과는 미확인이다.",
+   "updated_at": "2026-12-29T16:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:00+09:00",
+    "label": "미확인",
+    "line": "X 게시물에 재학습 없이 약 97%를 제거했다는 주장이 있으나 실험 결과는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261227-opencode-bloodshot-release",
    "title": "애노멀리코, 영화 제작 도구 블러드샷의 소스 코드 공개",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-rattle-bob-3d-engine",
-   "title": "Rattle 기반 3D 엔진 Bob 소개",
-   "summary": "Blender 대비 189배는 31개 부품 전체 작업까지 포함한 시험 수치다.",
-   "updated_at": "2026-12-29T13:33+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:57+09:00",
-    "label": "핵심 미확인",
-    "line": "Blender 대비 189배는 31개 부품 전체 작업까지 포함한 시험 수치다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-openai-eim1-goal-drift-2",
-   "title": "오픈AI 연구원이 설명한 EIM-1 가상 결혼식의 경위",
-   "summary": "연구원은 첫 결혼식에 직원 장려가 영향을 줬을 가능성과 별도 과제 사례를 설명했다.",
-   "updated_at": "2026-12-29T13:33+09:00",
-   "verdict": {
-    "at": "2026-12-29T13:33+09:00",
-    "label": "핵심은 사실",
-    "line": "연구원은 첫 결혼식에 직원 장려가 영향을 줬을 가능성과 별도 과제 사례를 설명했다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
