@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T04:09:00Z",
- "rev": "edb540b0d267",
+ "updated_at": "2026-12-29T04:20:22Z",
+ "rev": "1ac76298033b",
  "count": 367,
  "latest": [
+  {
+   "id": "20261224-meta-book-piracy-lawsuit",
+   "title": "메타 저작권 소송에서 도서 재배포가 쟁점에 오른 이유",
+   "summary": "크립토 브리핑은 기존 소송의 재배포 주장을 보도했으며 법원 판단은 미정이다.",
+   "updated_at": "2026-12-29T13:17+09:00",
+   "verdict": {
+    "at": "2026-12-24T10:09+09:00",
+    "label": "부풀려짐",
+    "line": "크립토 브리핑은 기존 소송의 재배포 주장을 보도했으며 법원 판단은 미정이다."
+   },
+   "status": "paused",
+   "category": "kr_controversy",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-hlavinka-shende-priority-dispute",
+   "title": "흐라빈카와 셴데 연구진의 논문 우선권 갈등 해결",
+   "summary": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다.",
+   "updated_at": "2026-12-29T13:17+09:00",
+   "verdict": {
+    "at": "2026-12-24T20:03+09:00",
+    "label": "미확인",
+    "line": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261223-cern-mistral-particle-physics-foundation-2",
    "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-asia-bank-account-hacks-deposit",
-   "title": "인도 마하라슈트라은행 무단 이체 사건과 경찰 수사",
-   "summary": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다.",
-   "updated_at": "2026-12-29T05:32+09:00",
-   "verdict": {
-    "at": "2026-12-28T09:04+09:00",
-    "label": "핵심은 사실",
-    "line": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다."
-   },
-   "status": "paused",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-meta-book-piracy-lawsuit",
-   "title": "메타 저작권 소송에서 도서 재배포가 쟁점에 오른 이유",
-   "summary": "크립토 브리핑은 기존 소송의 재배포 주장을 보도했으며 법원 판단은 미정이다.",
-   "updated_at": "2026-12-29T05:32+09:00",
-   "verdict": {
-    "at": "2026-12-24T10:09+09:00",
-    "label": "부풀려짐",
-    "line": "크립토 브리핑은 기존 소송의 재배포 주장을 보도했으며 법원 판단은 미정이다."
-   },
-   "status": "paused",
-   "category": "kr_controversy",
    "events_count": 0
   }
  ]
