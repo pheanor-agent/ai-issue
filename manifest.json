@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T02:34:27Z",
- "rev": "ed807ae7f4fb",
+ "updated_at": "2026-12-29T02:49:52Z",
+ "rev": "3de073db628f",
  "count": 367,
  "latest": [
+  {
+   "id": "20261224-stanford-llm-dopamine-neurons",
+   "title": "스탠퍼드 연구진, LLM 내부 도파민 유사 뉴런 발견 발표",
+   "summary": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다.",
+   "updated_at": "2026-12-29T11:48+09:00",
+   "verdict": {
+    "at": "2026-12-24T06:33+09:00",
+    "label": "미확인",
+    "line": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-economist-2027-predictions-list",
    "title": "이코노미스트 명의 2027년 재앙 예측 목록 유포",
@@ -407,20 +421,6 @@
     "line": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다."
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-china-universities-ai-majors-restructure",
-   "title": "중국 대학의 전공 개편과 인문·예술 계열 축소 보도",
-   "summary": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다.",
-   "updated_at": "2026-12-29T02:48+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:06+09:00",
-    "label": "미확인",
-    "line": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
