@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T10:01:24Z",
- "rev": "3239bf29c98c",
+ "updated_at": "2026-12-29T10:05:07Z",
+ "rev": "c0b7d366e5f9",
  "count": 369,
  "latest": [
+  {
+   "id": "20261227-nature-ai-science-transparency-editorial",
+   "title": "네이처가 AI 연구소에 투명한 연구 공개를 촉구한 이유",
+   "summary": "Nature는 연구 투명성 사설을 냈고, 웹사이트 장애가 며칠 지속됐는지는 미확인이다.",
+   "updated_at": "2026-12-29T19:02+09:00",
+   "verdict": {
+    "at": "2026-12-27T14:16+09:00",
+    "label": "핵심은 사실",
+    "line": "Nature는 연구 투명성 사설을 냈고, 웹사이트 장애가 며칠 지속됐는지는 미확인이다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261223-credit-mutuel-arkea-cyber-heist",
    "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-sacks-anthropic-risk-claims",
-   "title": "데이비드 색스의 Anthropic 위험성 비판 확산",
-   "summary": "색스는 앤트로픽의 인공지능 개발 방식에 강한 우려를 나타냈다.",
-   "updated_at": "2026-12-29T15:02+09:00",
-   "verdict": {
-    "at": "2026-12-28T16:47+09:00",
-    "label": "미확인",
-    "line": "색스는 앤트로픽의 인공지능 개발 방식에 강한 우려를 나타냈다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
