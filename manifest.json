@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T07:21:00Z",
- "rev": "23a8602a4b65",
+ "updated_at": "2026-12-29T07:36:02Z",
+ "rev": "e872a7f24e01",
  "count": 369,
  "latest": [
+  {
+   "id": "20261227-opencode-bloodshot-release",
+   "title": "애노멀리코, 영화 제작 도구 블러드샷의 소스 코드 공개",
+   "summary": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다.",
+   "updated_at": "2026-12-29T16:32+09:00",
+   "verdict": {
+    "at": "2026-12-27T22:12+09:00",
+    "label": "미확인",
+    "line": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261224-palantir-karp-closed-model-token",
    "title": "Palantir CEO 카프의 폐쇄형 모델 데이터 수집 고발 발언",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-gemini-cryptanalysis-safeguards",
-   "title": "구글 딥마인드, 제미나이 두 모델에 암호 보안 안전장치 배포 시작",
-   "summary": "Google DeepMind는 Gemini 두 모델에 암호 분석 안전장치를 배포하기 시작했다.",
-   "updated_at": "2026-12-29T13:17+09:00",
-   "verdict": {
-    "at": "2026-12-28T15:17+09:00",
-    "label": "사실",
-    "line": "Google DeepMind는 Gemini 두 모델에 암호 분석 안전장치를 배포하기 시작했다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
