@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T06:24:44Z",
- "rev": "6e7ceef86373",
+ "updated_at": "2026-12-29T06:35:19Z",
+ "rev": "2f2ce584c11a",
  "count": 369,
  "latest": [
+  {
+   "id": "20261228-google-workspace-agent-access-pricing",
+   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
+   "summary": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다.",
+   "updated_at": "2026-12-29T15:32+09:00",
+   "verdict": {
+    "at": "2026-12-28T11:34+09:00",
+    "label": "핵심은 사실",
+    "line": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261225-sinclair-ai-aging-screening",
+   "title": "Sinclair, AI로 노화 역전 후보물질 가상 선별 완료 발표",
+   "summary": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다.",
+   "updated_at": "2026-12-29T15:32+09:00",
+   "verdict": {
+    "at": "2026-12-25T08:11+09:00",
+    "label": "미확인",
+    "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-safety-policy-backlash",
+   "title": "Anthropic 안전 정책에 대한 학계·오픈소스 반발",
+   "summary": "OfficeChai와 Free Press Journal은 디클로드 구독 취소 운동을 보도했다.",
+   "updated_at": "2026-12-29T15:32+09:00",
+   "verdict": {
+    "at": "2026-12-29T15:32+09:00",
+    "label": "핵심은 사실",
+    "line": "OfficeChai와 Free Press Journal은 디클로드 구독 취소 운동을 보도했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-the-loop-robot-rl-facility",
    "title": "The Loop 실세계 로봇 강화학습 시설 공개",
@@ -380,48 +422,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-cern-mistral-particle-physics-foundation-2",
-   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
-   "summary": "로이터는 개발 의향서 서명을 보도했다.",
-   "updated_at": "2026-12-29T12:18+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:25+09:00",
-    "label": "사실",
-    "line": "로이터는 개발 의향서 서명을 보도했다."
-   },
-   "status": "paused",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-gpt-6-3-sol-leak-rumor",
-   "title": "GPT-6.3 솔 가격과 성능 평가표 유출설",
-   "summary": "6.3 Sol 가격표는 유출 주장이고 공식 가격은 없다.",
-   "updated_at": "2026-12-29T12:07+09:00",
-   "verdict": {
-    "at": "2026-12-29T06:02+09:00",
-    "label": "미확인",
-    "line": "6.3 Sol 가격표는 유출 주장이고 공식 가격은 없다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-nature-ai-science-transparency-editorial",
-   "title": "네이처가 AI 연구소에 투명한 연구 공개를 촉구한 이유",
-   "summary": "Nature는 연구 투명성 사설을 냈고, 웹사이트 장애가 며칠 지속됐는지는 미확인이다.",
-   "updated_at": "2026-12-29T12:07+09:00",
-   "verdict": {
-    "at": "2026-12-27T14:16+09:00",
-    "label": "핵심은 사실",
-    "line": "Nature는 연구 투명성 사설을 냈고, 웹사이트 장애가 며칠 지속됐는지는 미확인이다."
-   },
-   "status": "paused",
-   "category": "science",
    "events_count": 0
   }
  ]
