@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T04:20:22Z",
- "rev": "1ac76298033b",
+ "updated_at": "2026-12-29T04:37:06Z",
+ "rev": "339fa3f2f733",
  "count": 367,
  "latest": [
+  {
+   "id": "20261223-rattle-bob-3d-engine",
+   "title": "Rattle 기반 3D 엔진 Bob 소개",
+   "summary": "Blender 대비 189배는 31개 부품 전체 작업까지 포함한 시험 수치다.",
+   "updated_at": "2026-12-29T13:33+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:57+09:00",
+    "label": "핵심 미확인",
+    "line": "Blender 대비 189배는 31개 부품 전체 작업까지 포함한 시험 수치다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261224-meta-book-piracy-lawsuit",
    "title": "메타 저작권 소송에서 도서 재배포가 쟁점에 오른 이유",
@@ -394,20 +408,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-rattle-bob-3d-engine",
-   "title": "Rattle 기반 3D 엔진 Bob 소개",
-   "summary": "Blender 대비 189배는 31개 부품 전체 작업까지 포함한 시험 수치다.",
-   "updated_at": "2026-12-29T06:18+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:57+09:00",
-    "label": "핵심 미확인",
-    "line": "Blender 대비 189배는 31개 부품 전체 작업까지 포함한 시험 수치다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   },
   {
