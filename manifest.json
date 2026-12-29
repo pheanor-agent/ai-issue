@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T04:50:15Z",
- "rev": "9ed7d5f3c89a",
- "count": 367,
+ "updated_at": "2026-12-29T05:05:37Z",
+ "rev": "73c70bb3f028",
+ "count": 368,
  "latest": [
+  {
+   "id": "20261224-ai-hulud-github-repository-infection",
+   "title": "AI Hulud의 GitHub 토큰 탈취와 저장소 감염 보고",
+   "summary": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다.",
+   "updated_at": "2026-12-29T14:03+09:00",
+   "verdict": {
+    "at": "2026-12-24T07:56+09:00",
+    "label": "핵심은 사실",
+    "line": "사이버뉴스는 설정 변조를 보도했으며, 저장소 총수와 서버 중단은 미확인이다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-kimdo-keystroke-audio-inference",
+   "title": "김도 방송 다시보기 비공개와 타건음 분석 논란",
+   "summary": "타건음으로 입력 문장을 추정했다는 시연 주장과 다시보기 비공개가 전해졌다.",
+   "updated_at": "2026-12-29T14:03+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:14+09:00",
+    "label": "미확인",
+    "line": "타건음으로 입력 문장을 추정했다는 시연 주장과 다시보기 비공개가 전해졌다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261229-claude-mobile-device-inspection-code",
+   "title": "Claude 모바일 앱 기기 점검 코드 확인",
+   "summary": "Neowin·El Ecosistema Startup 보도는 확인, Anthropic 원문은 미확인",
+   "updated_at": "2026-12-29T13:50+09:00",
+   "verdict": {
+    "at": "2026-12-29T13:50+09:00",
+    "label": "미확인",
+    "line": "Neowin·El Ecosistema Startup 보도는 확인, Anthropic 원문은 미확인"
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261227-blue-brain-11d-brain",
    "title": "소셜미디어에서 다시 소개된 블루브레인의 신피질 구조 연구",
@@ -380,48 +422,6 @@
    },
    "status": "paused",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261226-inclusionai-ling-3-3-flash-pricing",
-   "title": "앤트그룹 Ling-3.3-flash 공식 가격 공개",
-   "summary": "모델 공개와 560B 사양은 보도됐으나 플래그십 모델 능가 주장은 미확인이다.",
-   "updated_at": "2026-12-29T07:03+09:00",
-   "verdict": {
-    "at": "2026-12-27T13:23+09:00",
-    "label": "핵심은 사실",
-    "line": "모델 공개와 560B 사양은 보도됐으나 플래그십 모델 능가 주장은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-neel-nanda-google-deepmind-resignation",
-   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
-   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
-   "updated_at": "2026-12-29T07:03+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:32+09:00",
-    "label": "핵심은 사실",
-    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-nagoya-nnt-architecture",
-   "title": "나고야대 연구진 NNT 아키텍처 성능 발표",
-   "summary": "X 게시물에 덧셈 점수가 실렸고, 나고야대 연구진의 논문과 실험 결과표는 확인되지 않았다.",
-   "updated_at": "2026-12-29T06:33+09:00",
-   "verdict": {
-    "at": "2026-12-28T18:26+09:00",
-    "label": "미확인",
-    "line": "X 게시물에 덧셈 점수가 실렸고, 나고야대 연구진의 논문과 실험 결과표는 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   }
  ]
