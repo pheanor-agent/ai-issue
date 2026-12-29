@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T07:49:32Z",
- "rev": "1d505b94b3e6",
+ "updated_at": "2026-12-29T08:04:54Z",
+ "rev": "15010627e498",
  "count": 369,
  "latest": [
+  {
+   "id": "20261226-inclusionai-ling-3-3-flash-pricing",
+   "title": "앤트그룹 Ling-3.3-flash 공식 가격 공개",
+   "summary": "앤트그룹이 공개한 링 3.3 플래시의 입력 요금은 100만 토큰당 2.20위안이다.",
+   "updated_at": "2026-12-29T17:02+09:00",
+   "verdict": {
+    "at": "2026-12-29T15:16+09:00",
+    "label": "핵심은 사실",
+    "line": "앤트그룹이 공개한 링 3.3 플래시의 입력 요금은 100만 토큰당 2.20위안이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-mistral-discovery-launch",
+   "title": "미스트랄 디스커버리 연구팀 출범 발표",
+   "summary": "미스트랄은 과학 연구 전담팀 디스커버리의 출범을 발표했다.",
+   "updated_at": "2026-12-29T17:02+09:00",
+   "verdict": {
+    "at": "2026-12-29T15:16+09:00",
+    "label": "사실",
+    "line": "미스트랄은 과학 연구 전담팀 디스커버리의 출범을 발표했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-naver-cloud-public-nks-breach",
    "title": "네이버클라우드 공공기관용 NKS 침해 및 관리자 정보 유출",
@@ -391,34 +419,6 @@
     "at": "2026-12-23T15:14+09:00",
     "label": "미확인",
     "line": "타건음으로 입력 문장을 추정했다는 시연 주장과 다시보기 비공개가 전해졌다."
-   },
-   "status": "paused",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-blue-brain-11d-brain",
-   "title": "소셜미디어에서 다시 소개된 블루브레인의 신피질 구조 연구",
-   "summary": "X 게시물은 최대 11차원을 주장했으나 해당 네트워크와 측정 결과는 미확인이다.",
-   "updated_at": "2026-12-29T13:48+09:00",
-   "verdict": {
-    "at": "2026-12-27T19:04+09:00",
-    "label": "미확인",
-    "line": "X 게시물은 최대 11차원을 주장했으나 해당 네트워크와 측정 결과는 미확인이다."
-   },
-   "status": "paused",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-owid-cyberattack-data-analysis",
-   "title": "아워 월드 인 데이터가 공개 건수와 실제 피해를 따로 집계한 이유",
-   "summary": "자료는 공개된 취약점과 실제 사용이 보고된 취약점을 따로 센다.",
-   "updated_at": "2026-12-29T13:48+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:08+09:00",
-    "label": "미확인",
-    "line": "자료는 공개된 취약점과 실제 사용이 보고된 취약점을 따로 센다."
    },
    "status": "paused",
    "category": "security",
