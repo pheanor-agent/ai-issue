@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T10:22:50Z",
- "rev": "ce31be8b8161",
+ "updated_at": "2026-12-29T10:35:03Z",
+ "rev": "a87f8732e9c7",
  "count": 369,
  "latest": [
+  {
+   "id": "20261224-hyundai-card-merchant-data-leak",
+   "title": "현대카드 가맹점주 정보 84만 건 유출 보도",
+   "summary": "보도에 따르면 현대카드 API가 설계 범위를 넘어 가맹점 정보 약 84만 건을 노출했다.",
+   "updated_at": "2026-12-29T19:32+09:00",
+   "verdict": {
+    "at": "2026-12-24T23:47+09:00",
+    "label": "사실",
+    "line": "보도에 따르면 현대카드 API가 설계 범위를 넘어 가맹점 정보 약 84만 건을 노출했다."
+   },
+   "status": "paused",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-mistral-nemochonk-nano-flash-release",
+   "title": "Mistral NemoChonk Nano·Flash 공개",
+   "summary": "Mistral은 Nvidia와 공동 사전학습한 Nano·Flash 가중치를 공개했다.",
+   "updated_at": "2026-12-29T19:32+09:00",
+   "verdict": {
+    "at": "2026-12-28T20:02+09:00",
+    "label": "사실",
+    "line": "Mistral은 Nvidia와 공동 사전학습한 Nano·Flash 가중치를 공개했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-muse-glimmer-1-5-release-2",
    "title": "Muse Glimmer 1.5 공개 발표",
@@ -393,34 +421,6 @@
     "line": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다."
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-sinclair-ai-aging-screening",
-   "title": "Sinclair, AI로 노화 역전 후보물질 가상 선별 완료 발표",
-   "summary": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다.",
-   "updated_at": "2026-12-29T15:32+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:11+09:00",
-    "label": "미확인",
-    "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-safety-policy-backlash",
-   "title": "Anthropic 안전 정책에 대한 학계·오픈소스 반발",
-   "summary": "OfficeChai와 Free Press Journal은 디클로드 구독 취소 운동을 보도했다.",
-   "updated_at": "2026-12-29T15:32+09:00",
-   "verdict": {
-    "at": "2026-12-29T15:32+09:00",
-    "label": "핵심은 사실",
-    "line": "OfficeChai와 Free Press Journal은 디클로드 구독 취소 운동을 보도했다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
