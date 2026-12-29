@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T06:49:44Z",
- "rev": "1073a32f1cd1",
+ "updated_at": "2026-12-29T07:05:34Z",
+ "rev": "2b75ac4a47c5",
  "count": 369,
  "latest": [
+  {
+   "id": "20261227-anthropic-ai-chip-design",
+   "title": "앤트로픽의 AMD 칩 활용과 자체 설계 관련 보도",
+   "summary": "AMD 3일 적응은 DeepTech·EET-China 보도 확인, NVIDIA 재설계설은 미확인",
+   "updated_at": "2026-12-29T16:03+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:15+09:00",
+    "label": "핵심은 사실",
+    "line": "AMD 3일 적응은 DeepTech·EET-China 보도 확인, NVIDIA 재설계설은 미확인"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-sergey-brin-remaking-google",
+   "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
+   "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
+   "updated_at": "2026-12-29T16:03+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:10+09:00",
+    "label": "사실",
+    "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261225-glm-5-4-license-cap-change",
    "title": "Zhipu GLM-5.4 라이선스 상업 상한 공개 뒤 축소 의혹",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "kr_controversy",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-hlavinka-shende-priority-dispute",
-   "title": "흐라빈카와 셴데 연구진의 논문 우선권 갈등 해결",
-   "summary": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다.",
-   "updated_at": "2026-12-29T13:17+09:00",
-   "verdict": {
-    "at": "2026-12-24T20:03+09:00",
-    "label": "미확인",
-    "line": "공동성명으로 화해 발표를 확인했으며, 우선권 침해 주장은 미확인이다."
-   },
-   "status": "paused",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-orca-claude-subscription-ban-risk",
-   "title": "엑스 이용자가 제기한 오르카 구독 연동 위험",
-   "summary": "Orca는 Claude Code 구독 연동을 안내했고, 계정 정지 우려는 X 이용자의 제보다.",
-   "updated_at": "2026-12-29T12:47+09:00",
-   "verdict": {
-    "at": "2026-12-28T19:47+09:00",
-    "label": "미확인",
-    "line": "Orca는 Claude Code 구독 연동을 안내했고, 계정 정지 우려는 X 이용자의 제보다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
