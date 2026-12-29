@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T14:21:03Z",
- "rev": "f39983804971",
+ "updated_at": "2026-12-29T14:35:48Z",
+ "rev": "d90ddf9744cf",
  "count": 369,
  "latest": [
+  {
+   "id": "20261229-anthropic-umber-finch-device-check",
+   "title": "클로드 데스크톱 기기 정보 수집 논란과 모바일 앱 후속 조치",
+   "summary": "회사 설명에 따르면 데스크톱 시험 대상은 개인 요금제 이용 계정의 10% 미만이었다.",
+   "updated_at": "2026-12-29T23:32+09:00",
+   "verdict": {
+    "at": "2026-12-29T14:06+09:00",
+    "label": "사실",
+    "line": "회사 설명에 따르면 데스크톱 시험 대상은 개인 요금제 이용 계정의 10% 미만이었다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-rattle-antt-release",
+   "title": "Anthropic 연구자들의 Rattle·AnTT 공개",
+   "summary": "앤트로픽은 Rattle을 연구용으로 공개했고, 1.5배는 예비 압축 해제 비교치다.",
+   "updated_at": "2026-12-29T23:32+09:00",
+   "verdict": {
+    "at": "2026-12-28T23:48+09:00",
+    "label": "핵심은 사실",
+    "line": "앤트로픽은 Rattle을 연구용으로 공개했고, 1.5배는 예비 압축 해제 비교치다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-asia-bank-account-hacks-deposit",
    "title": "인도 마하라슈트라은행 무단 이체 사건과 경찰 수사",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261204-frontier-ai-classical-crypto-risk",
-   "title": "프론티어 AI 관련 고전 암호 위험 논의와 PQC 전환 촉구",
-   "summary": "RSA-2048 붕괴 증거는 없고 PQC 권고는 별도 사안이다.",
-   "updated_at": "2026-12-29T19:17+09:00",
-   "verdict": {
-    "at": "2026-12-28T20:02+09:00",
-    "label": "핵심은 사실",
-    "line": "RSA-2048 붕괴 증거는 없고 PQC 권고는 별도 사안이다."
-   },
-   "status": "paused",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-nature-ai-science-transparency-editorial",
-   "title": "네이처가 AI 연구소에 투명한 연구 공개를 촉구한 이유",
-   "summary": "Nature는 연구 투명성 사설을 냈고, 웹사이트 장애가 며칠 지속됐는지는 미확인이다.",
-   "updated_at": "2026-12-29T19:02+09:00",
-   "verdict": {
-    "at": "2026-12-27T14:16+09:00",
-    "label": "핵심은 사실",
-    "line": "Nature는 연구 투명성 사설을 냈고, 웹사이트 장애가 며칠 지속됐는지는 미확인이다."
-   },
-   "status": "paused",
-   "category": "science",
    "events_count": 0
   }
  ]
