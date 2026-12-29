@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T00:09:16Z",
- "rev": "bbecb9da17bc",
+ "updated_at": "2026-12-29T00:20:36Z",
+ "rev": "cfc647008bfc",
  "count": 367,
  "latest": [
+  {
+   "id": "20261224-claude-goldreich-public-key-proof",
+   "title": "클로드의 연구 성과를 주장한 개인 게시물, 검증 주체는 불명확",
+   "summary": "두 회사의 공동 발표는 개인이 올린 글의 검증 여부를 밝히지 않았다.",
+   "updated_at": "2026-12-29T09:18+09:00",
+   "verdict": {
+    "at": "2026-12-24T07:47+09:00",
+    "label": "미확인",
+    "line": "두 회사의 공동 발표는 개인이 올린 글의 검증 여부를 밝히지 않았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261227-opencode-bloodshot-release",
    "title": "애노멀리코, 영화 제작 도구 블러드샷의 소스 코드 공개",
@@ -224,7 +238,7 @@
     "label": "핵심은 사실",
     "line": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "security",
    "events_count": 0
   },
@@ -309,20 +323,6 @@
     "line": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다."
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-claude-goldreich-public-key-proof",
-   "title": "클로드의 연구 성과를 주장한 개인 게시물, 검증 주체는 불명확",
-   "summary": "두 회사의 공동 발표는 개인이 올린 글의 검증 여부를 밝히지 않았다.",
-   "updated_at": "2026-12-29T03:18+09:00",
-   "verdict": {
-    "at": "2026-12-24T07:47+09:00",
-    "label": "미확인",
-    "line": "두 회사의 공동 발표는 개인이 올린 글의 검증 여부를 밝히지 않았다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
