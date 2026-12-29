@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T06:08:58Z",
- "rev": "c4ea972b609d",
+ "updated_at": "2026-12-29T06:20:31Z",
+ "rev": "f048ffc50b9e",
  "count": 369,
  "latest": [
+  {
+   "id": "20261223-the-loop-robot-rl-facility",
+   "title": "The Loop 실세계 로봇 강화학습 시설 공개",
+   "summary": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다.",
+   "updated_at": "2026-12-29T15:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:59+09:00",
+    "label": "사실",
+    "line": "피규어AI는 더 루프와 400대 운영 방식을 공개했으며, 최대 규모를 판단할 비교 자료는 없다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-silicon-valley-tech-spiritual-advisors",
+   "title": "실리콘밸리 기술업계의 점술가·점성술사 상담 보도",
+   "summary": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다.",
+   "updated_at": "2026-12-29T15:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:41+09:00",
+    "label": "미확인",
+    "line": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261228-sacks-anthropic-risk-claims",
    "title": "데이비드 색스의 Anthropic 위험성 비판 확산",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-openai-im2-run-pauses-agent-freeze",
-   "title": "OpenAI IM2 실행 중단·에이전트 동결 보도",
-   "summary": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다.",
-   "updated_at": "2026-12-29T12:07+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:45+09:00",
-    "label": "미확인",
-    "line": "포캐스트는 전체 41건 이상을 보도했고, IM2만의 중단 횟수는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-stanford-llm-dopamine-neurons",
-   "title": "스탠퍼드 연구진, LLM 내부 도파민 유사 뉴런 발견 발표",
-   "summary": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다.",
-   "updated_at": "2026-12-29T11:48+09:00",
-   "verdict": {
-    "at": "2026-12-24T06:33+09:00",
-    "label": "미확인",
-    "line": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
