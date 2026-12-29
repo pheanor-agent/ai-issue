@@ -1,9 +1,65 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T09:08:57Z",
- "rev": "c12a35577eb2",
+ "updated_at": "2026-12-29T09:19:49Z",
+ "rev": "2e53957bb10a",
  "count": 369,
  "latest": [
+  {
+   "id": "20261229-anthropic-umber-finch-device-check",
+   "title": "클로드 데스크톱 기기 정보 수집 논란과 모바일 앱 후속 조치",
+   "summary": "회사 설명에 따르면 데스크톱 시험 대상은 개인 요금제 이용 계정의 10% 미만이었다.",
+   "updated_at": "2026-12-29T18:17+09:00",
+   "verdict": {
+    "at": "2026-12-29T14:06+09:00",
+    "label": "사실",
+    "line": "회사 설명에 따르면 데스크톱 시험 대상은 개인 요금제 이용 계정의 10% 미만이었다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-gpt-6-3-sol-leak-rumor",
+   "title": "GPT-6.3 솔 가격과 성능 평가표 유출설",
+   "summary": "6.3 Sol 가격표는 유출 주장이고 공식 가격은 없다.",
+   "updated_at": "2026-12-29T18:17+09:00",
+   "verdict": {
+    "at": "2026-12-29T06:02+09:00",
+    "label": "미확인",
+    "line": "6.3 Sol 가격표는 유출 주장이고 공식 가격은 없다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-gemini-cryptanalysis-safeguards",
+   "title": "구글 딥마인드, 제미나이 두 모델에 암호 보안 안전장치 배포 시작",
+   "summary": "Google DeepMind는 Gemini 두 모델에 암호 분석 안전장치를 배포하기 시작했다.",
+   "updated_at": "2026-12-29T18:17+09:00",
+   "verdict": {
+    "at": "2026-12-28T15:17+09:00",
+    "label": "사실",
+    "line": "Google DeepMind는 Gemini 두 모델에 암호 분석 안전장치를 배포하기 시작했다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-stanford-llm-dopamine-neurons",
+   "title": "스탠퍼드 연구진, LLM 내부 도파민 유사 뉴런 발견 발표",
+   "summary": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다.",
+   "updated_at": "2026-12-29T18:17+09:00",
+   "verdict": {
+    "at": "2026-12-24T06:33+09:00",
+    "label": "미확인",
+    "line": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-nato-tech-war-cyber-cooperation",
    "title": "나토가 기술 기업과 논의한 전시 서비스 유지 방안",
@@ -44,20 +100,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-gpt-6-3-sol-leak-rumor",
-   "title": "GPT-6.3 솔 가격과 성능 평가표 유출설",
-   "summary": "6.3 Sol 가격표는 유출 주장이고 공식 가격은 없다.",
-   "updated_at": "2026-12-29T17:33+09:00",
-   "verdict": {
-    "at": "2026-12-29T06:02+09:00",
-    "label": "미확인",
-    "line": "6.3 Sol 가격표는 유출 주장이고 공식 가격은 없다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -380,48 +422,6 @@
    },
    "status": "paused",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-deepseek-training-infrastructure",
-   "title": "DeepSeek 내부 모델의 학습 인프라 개선",
-   "summary": "소식통은 DeepSeek가 성능 개선으로 차세대 학습 계획을 재검토한다고 전했다.",
-   "updated_at": "2026-12-29T14:32+09:00",
-   "verdict": {
-    "at": "2026-12-29T14:32+09:00",
-    "label": "미확인",
-    "line": "소식통은 DeepSeek가 성능 개선으로 차세대 학습 계획을 재검토한다고 전했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-harari-ai-financial-system",
-   "title": "하라리, AI 금융 시스템의 인간 통제력 약화 전망",
-   "summary": "하라리는 금융 AI의 불투명성 위험을 경고하면서 현재 인간 통제도 유지된다고 말했다.",
-   "updated_at": "2026-12-29T14:21+09:00",
-   "verdict": {
-    "at": "2026-12-27T16:33+09:00",
-    "label": "미확인",
-    "line": "하라리는 금융 AI의 불투명성 위험을 경고하면서 현재 인간 통제도 유지된다고 말했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-florida-military-aircraft-cuba-warning",
-   "title": "플로리다 군용기 이동과 쿠바 공역 보도",
-   "summary": "보도된 플로리다 공중급유기 집결은 확인되나 쿠바 작전·공역 경고와의 연결은 확인되지 않았다.",
-   "updated_at": "2026-12-29T14:21+09:00",
-   "verdict": {
-    "at": "2026-12-29T08:48+09:00",
-    "label": "핵심은 사실",
-    "line": "보도된 플로리다 공중급유기 집결은 확인되나 쿠바 작전·공역 경고와의 연결은 확인되지 않았다."
-   },
-   "status": "paused",
-   "category": "incident",
    "events_count": 0
   }
  ]
