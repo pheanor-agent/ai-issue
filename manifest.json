@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T07:08:59Z",
- "rev": "d81dca602b00",
+ "updated_at": "2026-12-29T07:21:00Z",
+ "rev": "23a8602a4b65",
  "count": 369,
  "latest": [
+  {
+   "id": "20261224-palantir-karp-closed-model-token",
+   "title": "Palantir CEO 카프의 폐쇄형 모델 데이터 수집 고발 발언",
+   "summary": "카프의 과금 비판과 소송 전망은 보도됐으나 저가 토큰의 데이터 수집 목적은 미확인이다.",
+   "updated_at": "2026-12-29T16:18+09:00",
+   "verdict": {
+    "at": "2026-12-24T17:20+09:00",
+    "label": "미확인",
+    "line": "카프의 과금 비판과 소송 전망은 보도됐으나 저가 토큰의 데이터 수집 목적은 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261227-anthropic-ai-chip-design",
    "title": "앤트로픽의 AMD 칩 활용과 자체 설계 관련 보도",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-meta-book-piracy-lawsuit",
-   "title": "메타 저작권 소송에서 도서 재배포가 쟁점에 오른 이유",
-   "summary": "크립토 브리핑은 기존 소송의 재배포 주장을 보도했으며 법원 판단은 미정이다.",
-   "updated_at": "2026-12-29T13:17+09:00",
-   "verdict": {
-    "at": "2026-12-24T10:09+09:00",
-    "label": "부풀려짐",
-    "line": "크립토 브리핑은 기존 소송의 재배포 주장을 보도했으며 법원 판단은 미정이다."
-   },
-   "status": "paused",
-   "category": "kr_controversy",
    "events_count": 0
   }
  ]
