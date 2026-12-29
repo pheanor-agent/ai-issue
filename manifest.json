@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T11:08:56Z",
- "rev": "a3f3e580fb8e",
+ "updated_at": "2026-12-29T11:20:24Z",
+ "rev": "78433983d2fe",
  "count": 369,
  "latest": [
+  {
+   "id": "20261226-ai-privacy-data-inference",
+   "title": "AI 기반 사생활 데이터 추론 위험 연구 소개",
+   "summary": "오픈AI는 영상 분석 도구를 안내했으며, 봉지 진동에서 음악을 복원했다는 결과는 미확인이다.",
+   "updated_at": "2026-12-29T20:17+09:00",
+   "verdict": {
+    "at": "2026-12-26T19:35+09:00",
+    "label": "미확인",
+    "line": "오픈AI는 영상 분석 도구를 안내했으며, 봉지 진동에서 음악을 복원했다는 결과는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-perplexity-hydra-1-flash-release-2",
+   "title": "Perplexity Hydra 1 Flash 공개와 벤치마크 성능 발표",
+   "summary": "퍼플렉시티의 모델 카드에 기반 모델과 학습 방식이 명시돼 있다.",
+   "updated_at": "2026-12-29T20:17+09:00",
+   "verdict": {
+    "at": "2026-12-29T20:17+09:00",
+    "label": "핵심은 사실",
+    "line": "퍼플렉시티의 모델 카드에 기반 모델과 학습 방식이 명시돼 있다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261224-canada-cyberattack-cash-run",
    "title": "캐나다 사이버공격 대비 현금 인출 러시 의혹",
@@ -393,34 +421,6 @@
     "line": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다."
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-palantir-karp-closed-model-token",
-   "title": "Palantir CEO 카프의 폐쇄형 모델 데이터 수집 고발 발언",
-   "summary": "카프의 과금 비판과 소송 전망은 보도됐으나 저가 토큰의 데이터 수집 목적은 미확인이다.",
-   "updated_at": "2026-12-29T16:18+09:00",
-   "verdict": {
-    "at": "2026-12-24T17:20+09:00",
-    "label": "미확인",
-    "line": "카프의 과금 비판과 소송 전망은 보도됐으나 저가 토큰의 데이터 수집 목적은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-anthropic-ai-chip-design",
-   "title": "앤트로픽의 AMD 칩 활용과 자체 설계 관련 보도",
-   "summary": "AMD 3일 적응은 DeepTech·EET-China 보도 확인, NVIDIA 재설계설은 미확인",
-   "updated_at": "2026-12-29T16:03+09:00",
-   "verdict": {
-    "at": "2026-12-27T13:15+09:00",
-    "label": "핵심은 사실",
-    "line": "AMD 3일 적응은 DeepTech·EET-China 보도 확인, NVIDIA 재설계설은 미확인"
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
