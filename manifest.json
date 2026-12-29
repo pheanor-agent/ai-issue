@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T01:19:47Z",
- "rev": "a42f3dda10a1",
+ "updated_at": "2026-12-29T01:35:44Z",
+ "rev": "a50ff9f523c5",
  "count": 367,
  "latest": [
+  {
+   "id": "20261223-anthropic-rsi-alignment-automation",
+   "title": "Anthropic RSI 전망과 정렬 자동화 구상 보도",
+   "summary": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다.",
+   "updated_at": "2026-12-29T10:32+09:00",
+   "verdict": {
+    "at": "2026-12-23T21:18+09:00",
+    "label": "미확인",
+    "line": "파이낸셜타임스가 내부 전망을 보도했으며, 실제 달성 시점은 확인되지 않았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261227-lastkv-kv-cache-reduction",
    "title": "연구진이 공개한 라스트KV의 캐시 메모리 절감 효과",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-cern-mistral-particle-physics-foundation-2",
-   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
-   "summary": "로이터는 개발 의향서 서명을 보도했다.",
-   "updated_at": "2026-12-29T00:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:25+09:00",
-    "label": "사실",
-    "line": "로이터는 개발 의향서 서명을 보도했다."
-   },
-   "status": "paused",
-   "category": "science",
    "events_count": 0
   }
  ]
