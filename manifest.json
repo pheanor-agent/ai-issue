@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T20:09:27Z",
- "rev": "05abdca42585",
+ "updated_at": "2026-12-29T20:20:42Z",
+ "rev": "b874883dca4c",
  "count": 369,
  "latest": [
   {
@@ -44,20 +44,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261229-github-agent-protein-folding-benchmark",
-   "title": "GitHub AI 에이전트 단백질 접힘 성능 경쟁",
-   "summary": "X 게시물이 제시한 3.25배 기록 돌파와 두 번째 모델의 37% 우위는 미확인이다.",
-   "updated_at": "2026-12-29T23:03+09:00",
-   "verdict": {
-    "at": "2026-12-29T14:05+09:00",
-    "label": "미확인",
-    "line": "X 게시물이 제시한 3.25배 기록 돌파와 두 번째 모델의 37% 우위는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -422,6 +408,20 @@
    },
    "status": "paused",
    "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-model-restrictions-backlash",
+   "title": "앤트로픽 모델 제한·성능 조정 및 각계 반발 보도",
+   "summary": "앤트로픽의 사전학습 연구 제한 발표와 이용자 반발이 각각 확인된다.",
+   "updated_at": "2026-12-29T18:48+09:00",
+   "verdict": {
+    "at": "2026-12-28T19:17+09:00",
+    "label": "핵심은 사실",
+    "line": "앤트로픽의 사전학습 연구 제한 발표와 이용자 반발이 각각 확인된다."
+   },
+   "status": "paused",
+   "category": "ai",
    "events_count": 0
   }
  ]
