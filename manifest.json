@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T13:35:21Z",
- "rev": "6ecee4dc2b9a",
+ "updated_at": "2026-12-29T13:49:43Z",
+ "rev": "954c31eff258",
  "count": 369,
  "latest": [
+  {
+   "id": "20261228-springer-nature-outage-dec-2026",
+   "title": "스프링거 네이처, 논문 열람·투고 서비스 단계적 복구 예고",
+   "summary": "접속 장애 관측은 확인됐지만 공격 원인과 전체 영향은 불명이다.",
+   "updated_at": "2026-12-29T22:48+09:00",
+   "verdict": {
+    "at": "2026-12-29T01:17+09:00",
+    "label": "핵심은 사실",
+    "line": "접속 장애 관측은 확인됐지만 공격 원인과 전체 영향은 불명이다."
+   },
+   "status": "paused",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-mo-gawdat-ai-jobs-education",
+   "title": "모 가댓의 AI 일자리 전망과 교육 조언",
+   "summary": "엑스 글은 2027년부터 12~15년이라는 전망을 전했으나 인터뷰 원문은 확인되지 않았다.",
+   "updated_at": "2026-12-29T22:48+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:16+09:00",
+    "label": "미확인",
+    "line": "엑스 글은 2027년부터 12~15년이라는 전망을 전했으나 인터뷰 원문은 확인되지 않았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261227-deepseek-training-infrastructure",
    "title": "DeepSeek 내부 모델의 학습 인프라 개선",
@@ -100,20 +128,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-springer-nature-outage-dec-2026",
-   "title": "스프링거 네이처, 논문 열람·투고 서비스 단계적 복구 예고",
-   "summary": "접속 장애 관측은 확인됐지만 공격 원인과 전체 영향은 불명이다.",
-   "updated_at": "2026-12-29T21:18+09:00",
-   "verdict": {
-    "at": "2026-12-29T01:17+09:00",
-    "label": "핵심은 사실",
-    "line": "접속 장애 관측은 확인됐지만 공격 원인과 전체 영향은 불명이다."
-   },
-   "status": "paused",
-   "category": "incident",
    "events_count": 0
   },
   {
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261229-anthropic-umber-finch-device-check",
-   "title": "클로드 데스크톱 기기 정보 수집 논란과 모바일 앱 후속 조치",
-   "summary": "회사 설명에 따르면 데스크톱 시험 대상은 개인 요금제 이용 계정의 10% 미만이었다.",
-   "updated_at": "2026-12-29T18:17+09:00",
-   "verdict": {
-    "at": "2026-12-29T14:06+09:00",
-    "label": "사실",
-    "line": "회사 설명에 따르면 데스크톱 시험 대상은 개인 요금제 이용 계정의 10% 미만이었다."
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]
