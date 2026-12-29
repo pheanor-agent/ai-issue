@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T13:49:43Z",
- "rev": "954c31eff258",
+ "updated_at": "2026-12-29T14:05:15Z",
+ "rev": "5461b77370f4",
  "count": 369,
  "latest": [
+  {
+   "id": "20261229-github-agent-protein-folding-benchmark",
+   "title": "GitHub AI 에이전트 단백질 접힘 성능 경쟁",
+   "summary": "X 게시물이 제시한 3.25배 기록 돌파와 두 번째 모델의 37% 우위는 미확인이다.",
+   "updated_at": "2026-12-29T23:03+09:00",
+   "verdict": {
+    "at": "2026-12-29T14:05+09:00",
+    "label": "미확인",
+    "line": "X 게시물이 제시한 3.25배 기록 돌파와 두 번째 모델의 37% 우위는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-springer-nature-outage-dec-2026",
    "title": "스프링거 네이처, 논문 열람·투고 서비스 단계적 복구 예고",
@@ -405,20 +419,6 @@
     "at": "2026-12-28T19:17+09:00",
     "label": "핵심은 사실",
     "line": "앤트로픽의 사전학습 연구 제한 발표와 이용자 반발이 각각 확인된다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-china-universities-ai-majors-restructure",
-   "title": "중국 대학의 전공 개편과 인문·예술 계열 축소 보도",
-   "summary": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다.",
-   "updated_at": "2026-12-29T18:33+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:06+09:00",
-    "label": "미확인",
-    "line": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다."
    },
    "status": "paused",
    "category": "ai",
