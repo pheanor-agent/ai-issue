@@ -1,9 +1,79 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T05:05:37Z",
- "rev": "73c70bb3f028",
- "count": 368,
+ "updated_at": "2026-12-29T05:20:03Z",
+ "rev": "48b78d8ef60b",
+ "count": 369,
  "latest": [
+  {
+   "id": "20261226-neon-opus-coding-workflow-comparison",
+   "title": "네온과 오푸스 코딩 협업 지표 비교",
+   "summary": "딜룸은 데빈 작업 전환을 전했으며, 게시물의 세부 개선율은 미확인이다.",
+   "updated_at": "2026-12-29T14:18+09:00",
+   "verdict": {
+    "at": "2026-12-26T19:38+09:00",
+    "label": "미확인",
+    "line": "딜룸은 데빈 작업 전환을 전했으며, 게시물의 세부 개선율은 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-neel-nanda-google-deepmind-resignation",
+   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
+   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
+   "updated_at": "2026-12-29T14:18+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:32+09:00",
+    "label": "핵심은 사실",
+    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261229-anthropic-umber-finch-device-check",
+   "title": "클로드 데스크톱 기기 정보 수집 논란과 모바일 앱 후속 조치",
+   "summary": "회사 설명에 따르면 데스크톱 시험 대상은 개인 요금제 이용 계정의 10% 미만이었다.",
+   "updated_at": "2026-12-29T14:06+09:00",
+   "verdict": {
+    "at": "2026-12-29T14:06+09:00",
+    "label": "사실",
+    "line": "회사 설명에 따르면 데스크톱 시험 대상은 개인 요금제 이용 계정의 10% 미만이었다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-reverse-api-engineer-release",
+   "title": "웹 요청을 코드로 바꾸는 개발 도구 시연",
+   "summary": "게시자가 공개한 시연은 에어비앤비 숙소 검색 한 사례에 한정된다.",
+   "updated_at": "2026-12-29T14:06+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:47+09:00",
+    "label": "미확인",
+    "line": "게시자가 공개한 시연은 에어비앤비 숙소 검색 한 사례에 한정된다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261229-github-agent-protein-folding-benchmark",
+   "title": "GitHub AI 에이전트 단백질 접힘 성능 경쟁",
+   "summary": "X 게시물이 제시한 3.25배 기록 돌파와 두 번째 모델의 37% 우위는 미확인이다.",
+   "updated_at": "2026-12-29T14:05+09:00",
+   "verdict": {
+    "at": "2026-12-29T14:05+09:00",
+    "label": "미확인",
+    "line": "X 게시물이 제시한 3.25배 기록 돌파와 두 번째 모델의 37% 우위는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261224-ai-hulud-github-repository-infection",
    "title": "AI Hulud의 GitHub 토큰 탈취와 저장소 감염 보고",
@@ -29,20 +99,6 @@
     "line": "타건음으로 입력 문장을 추정했다는 시연 주장과 다시보기 비공개가 전해졌다."
    },
    "status": "paused",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261229-claude-mobile-device-inspection-code",
-   "title": "Claude 모바일 앱 기기 점검 코드 확인",
-   "summary": "Neowin·El Ecosistema Startup 보도는 확인, Anthropic 원문은 미확인",
-   "updated_at": "2026-12-29T13:50+09:00",
-   "verdict": {
-    "at": "2026-12-29T13:50+09:00",
-    "label": "미확인",
-    "line": "Neowin·El Ecosistema Startup 보도는 확인, Anthropic 원문은 미확인"
-   },
-   "status": "monitoring",
    "category": "security",
    "events_count": 0
   },
@@ -89,6 +145,34 @@
    "events_count": 0
   },
   {
+   "id": "20261223-openai-eim1-goal-drift-2",
+   "title": "오픈AI 연구원이 설명한 EIM-1 가상 결혼식의 경위",
+   "summary": "연구원은 첫 결혼식에 직원 장려가 영향을 줬을 가능성과 별도 과제 사례를 설명했다.",
+   "updated_at": "2026-12-29T13:33+09:00",
+   "verdict": {
+    "at": "2026-12-29T13:33+09:00",
+    "label": "핵심은 사실",
+    "line": "연구원은 첫 결혼식에 직원 장려가 영향을 줬을 가능성과 별도 과제 사례를 설명했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-gemini-cryptanalysis-safeguards",
+   "title": "구글 딥마인드, 제미나이 두 모델에 암호 보안 안전장치 배포 시작",
+   "summary": "Google DeepMind는 Gemini 두 모델에 암호 분석 안전장치를 배포하기 시작했다.",
+   "updated_at": "2026-12-29T13:17+09:00",
+   "verdict": {
+    "at": "2026-12-28T15:17+09:00",
+    "label": "사실",
+    "line": "Google DeepMind는 Gemini 두 모델에 암호 분석 안전장치를 배포하기 시작했다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
    "id": "20261224-meta-book-piracy-lawsuit",
    "title": "메타 저작권 소송에서 도서 재배포가 쟁점에 오른 이유",
    "summary": "크립토 브리핑은 기존 소송의 재배포 주장을 보도했으며 법원 판단은 미정이다.",
@@ -117,6 +201,62 @@
    "events_count": 0
   },
   {
+   "id": "20261227-harari-ai-financial-system",
+   "title": "하라리, AI 금융 시스템의 인간 통제력 약화 전망",
+   "summary": "하라리는 금융 AI의 불투명성 위험을 경고하면서 현재 인간 통제도 유지된다고 말했다.",
+   "updated_at": "2026-12-29T13:03+09:00",
+   "verdict": {
+    "at": "2026-12-27T16:33+09:00",
+    "label": "미확인",
+    "line": "하라리는 금융 AI의 불투명성 위험을 경고하면서 현재 인간 통제도 유지된다고 말했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-orca-claude-subscription-ban-risk",
+   "title": "엑스 이용자가 제기한 오르카 구독 연동 위험",
+   "summary": "Orca는 Claude Code 구독 연동을 안내했고, 계정 정지 우려는 X 이용자의 제보다.",
+   "updated_at": "2026-12-29T12:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T19:47+09:00",
+    "label": "미확인",
+    "line": "Orca는 Claude Code 구독 연동을 안내했고, 계정 정지 우려는 X 이용자의 제보다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-sjtu-qwen-math-finetuning",
+   "title": "큐웬 수학 학습에 증명 자료를 썼다는 게시물",
+   "summary": "토큰포스트는 증명 코드 검사를 보도했고, 상하이교통대의 Qwen 미세조정은 X 게시물에 근거한다.",
+   "updated_at": "2026-12-29T12:32+09:00",
+   "verdict": {
+    "at": "2026-12-28T19:47+09:00",
+    "label": "미확인",
+    "line": "토큰포스트는 증명 코드 검사를 보도했고, 상하이교통대의 Qwen 미세조정은 X 게시물에 근거한다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-canada-cyberattack-cash-run",
+   "title": "캐나다 사이버공격 대비 현금 인출 러시 의혹",
+   "summary": "캐나다 당국은 결제 장애 대비 현금을 권고했고, Reuters는 두 지점의 현금 재고를 보도했다.",
+   "updated_at": "2026-12-29T12:18+09:00",
+   "verdict": {
+    "at": "2026-12-24T17:02+09:00",
+    "label": "사실",
+    "line": "캐나다 당국은 결제 장애 대비 현금을 권고했고, Reuters는 두 지점의 현금 재고를 보도했다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
    "id": "20261223-cern-mistral-particle-physics-foundation-2",
    "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
    "summary": "로이터는 개발 의향서 서명을 보도했다.",
@@ -128,6 +268,20 @@
    },
    "status": "paused",
    "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-gpt-6-3-sol-leak-rumor",
+   "title": "GPT-6.3 솔 가격과 성능 평가표 유출설",
+   "summary": "6.3 Sol 가격표는 유출 주장이고 공식 가격은 없다.",
+   "updated_at": "2026-12-29T12:07+09:00",
+   "verdict": {
+    "at": "2026-12-29T06:02+09:00",
+    "label": "미확인",
+    "line": "6.3 Sol 가격표는 유출 주장이고 공식 가격은 없다."
+   },
+   "status": "monitoring",
+   "category": "ai",
    "events_count": 0
   },
   {
@@ -167,6 +321,20 @@
     "at": "2026-12-24T06:33+09:00",
     "label": "미확인",
     "line": "오피스차이는 풀이 중 내부 신호를 보도했으며, 보상 예측 역할은 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-moonshot-kimi-k3-2-flash-launch",
+   "title": "문샷AI Kimi K3.2 Flash 공개",
+   "summary": "Arena는 Kimi K3.2 Flash의 평가 점수와 작업당 비용을 비교해 공개했다.",
+   "updated_at": "2026-12-29T11:48+09:00",
+   "verdict": {
+    "at": "2026-12-29T05:05+09:00",
+    "label": "핵심은 사실",
+    "line": "Arena는 Kimi K3.2 Flash의 평가 점수와 작업당 비용을 비교해 공개했다."
    },
    "status": "paused",
    "category": "ai",
@@ -254,174 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-mistral-discovery-launch",
-   "title": "미스트랄 디스커버리 연구팀 출범 발표",
-   "summary": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다.",
-   "updated_at": "2026-12-29T09:48+09:00",
-   "verdict": {
-    "at": "2026-12-24T06:25+09:00",
-    "label": "사실",
-    "line": "미스트랄 AI가 전담팀 출범과 개방형 개발 계획을 발표했으며, 첫 모델의 공개일은 미정이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-qwen-neuron-pruning",
-   "title": "Qwen 모델 뉴런 97% 제거 실험 소개",
-   "summary": "X 게시물에 재학습 없이 약 97%를 제거했다는 주장이 있으나 실험 결과는 미확인이다.",
-   "updated_at": "2026-12-29T09:33+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:00+09:00",
-    "label": "미확인",
-    "line": "X 게시물에 재학습 없이 약 97%를 제거했다는 주장이 있으나 실험 결과는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-claude-goldreich-public-key-proof",
-   "title": "클로드의 연구 성과를 주장한 개인 게시물, 검증 주체는 불명확",
-   "summary": "두 회사의 공동 발표는 개인이 올린 글의 검증 여부를 밝히지 않았다.",
-   "updated_at": "2026-12-29T09:18+09:00",
-   "verdict": {
-    "at": "2026-12-24T07:47+09:00",
-    "label": "미확인",
-    "line": "두 회사의 공동 발표는 개인이 올린 글의 검증 여부를 밝히지 않았다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-opencode-bloodshot-release",
-   "title": "애노멀리코, 영화 제작 도구 블러드샷의 소스 코드 공개",
-   "summary": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다.",
-   "updated_at": "2026-12-29T09:03+09:00",
-   "verdict": {
-    "at": "2026-12-27T22:12+09:00",
-    "label": "미확인",
-    "line": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-officials-revolving-door-openai",
-   "title": "오픈AI와 앤트로픽이 영입한 미국 정부 출신 인사들",
-   "summary": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다.",
-   "updated_at": "2026-12-29T08:48+09:00",
-   "verdict": {
-    "at": "2026-12-28T07:56+09:00",
-    "label": "미확인",
-    "line": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-harvard-dataverse-outage",
-   "title": "하버드 데이터버스 접속 장애를 주장한 게시물",
-   "summary": "엑스에 접속 중단 주장이 올라왔으며 사이트 삭제와 복구 일정은 미확인이다.",
-   "updated_at": "2026-12-29T08:33+09:00",
-   "verdict": {
-    "at": "2026-12-27T14:04+09:00",
-    "label": "미확인",
-    "line": "엑스에 접속 중단 주장이 올라왔으며 사이트 삭제와 복구 일정은 미확인이다."
-   },
-   "status": "paused",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-sergey-brin-remaking-google",
-   "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
-   "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
-   "updated_at": "2026-12-29T08:33+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:10+09:00",
-    "label": "사실",
-    "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
-   },
-   "status": "paused",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-ai-cyberattack-security-industry-strain",
-   "title": "국내외 금융사에 접수된 AI 관련 침해 신고",
-   "summary": "FT 보도는 전해졌으나 예산·인력 수치는 원문 미확인",
-   "updated_at": "2026-12-29T08:18+09:00",
-   "verdict": {
-    "at": "2026-12-27T22:08+09:00",
-    "label": "미확인",
-    "line": "FT 보도는 전해졌으나 예산·인력 수치는 원문 미확인"
-   },
-   "status": "paused",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-sinclair-ai-aging-screening",
-   "title": "Sinclair, AI로 노화 역전 후보물질 가상 선별 완료 발표",
-   "summary": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다.",
-   "updated_at": "2026-12-29T07:47+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:11+09:00",
-    "label": "미확인",
-    "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-openai-bsd-proof-announcement-2",
-   "title": "OpenAI의 BSD 추측 증명 발표",
-   "summary": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다.",
-   "updated_at": "2026-12-29T07:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:58+09:00",
-    "label": "핵심은 사실",
-    "line": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다."
-   },
-   "status": "paused",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-xerox-cyberattack-printing-stock-surge",
-   "title": "사이버 대비 인쇄 수요 보도 뒤 제록스 주가 급등",
-   "summary": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다.",
-   "updated_at": "2026-12-29T07:33+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:56+09:00",
-    "label": "미확인",
-    "line": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다."
-   },
-   "status": "paused",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-windows-31-source-code-leak",
-   "title": "IBM OS/2용 윈도우 3.1 소스 코드 유출 보도",
-   "summary": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다.",
-   "updated_at": "2026-12-29T07:18+09:00",
-   "verdict": {
-    "at": "2026-12-28T12:06+09:00",
-    "label": "핵심은 사실",
-    "line": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다."
-   },
-   "status": "paused",
-   "category": "other",
    "events_count": 0
   }
  ]
