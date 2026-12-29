@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T05:23:09Z",
- "rev": "dc80e77283e9",
+ "updated_at": "2026-12-29T05:34:42Z",
+ "rev": "f64ad98e426a",
  "count": 369,
  "latest": [
+  {
+   "id": "20261228-windows-31-source-code-leak",
+   "title": "IBM OS/2용 윈도우 3.1 소스 코드 유출 보도",
+   "summary": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다.",
+   "updated_at": "2026-12-29T14:32+09:00",
+   "verdict": {
+    "at": "2026-12-28T12:06+09:00",
+    "label": "핵심은 사실",
+    "line": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-deepseek-training-infrastructure",
+   "title": "DeepSeek 내부 모델의 학습 인프라 개선",
+   "summary": "소식통은 DeepSeek가 성능 개선으로 차세대 학습 계획을 재검토한다고 전했다.",
+   "updated_at": "2026-12-29T14:32+09:00",
+   "verdict": {
+    "at": "2026-12-29T14:32+09:00",
+    "label": "미확인",
+    "line": "소식통은 DeepSeek가 성능 개선으로 차세대 학습 계획을 재검토한다고 전했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261227-harari-ai-financial-system",
    "title": "하라리, AI 금융 시스템의 인간 통제력 약화 전망",
@@ -391,34 +419,6 @@
     "at": "2026-12-23T18:32+09:00",
     "label": "미확인",
     "line": "이데일리는 브린이 제미나이 개발에 연산 자원을 집중하려 했다고 보도했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-aschenbrenner-fund-loss",
-   "title": "아셴브레너 펀드 대규모 손실 보도",
-   "summary": "뉴요커는 여름 3분의 2 손실을, 월스트리트저널은 3분기 65% 손실을 전했다.",
-   "updated_at": "2026-12-29T10:48+09:00",
-   "verdict": {
-    "at": "2026-12-28T04:34+09:00",
-    "label": "핵심 미확인",
-    "line": "뉴요커는 여름 3분의 2 손실을, 월스트리트저널은 3분기 65% 손실을 전했다."
-   },
-   "status": "paused",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-anthropic-crypto-math-proofs-repository",
-   "title": "Anthropic 암호·수학 증명 저장소 공개",
-   "summary": "이코노미블록과 코인데스크는 연구 공개를 보도했고, 증명 200여 개는 미확인이다.",
-   "updated_at": "2026-12-29T10:48+09:00",
-   "verdict": {
-    "at": "2026-12-24T08:00+09:00",
-    "label": "핵심은 사실",
-    "line": "이코노미블록과 코인데스크는 연구 공개를 보도했고, 증명 200여 개는 미확인이다."
    },
    "status": "paused",
    "category": "ai",
