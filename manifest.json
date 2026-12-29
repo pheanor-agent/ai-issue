@@ -1,9 +1,415 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T23:50:52Z",
- "rev": "8ec75f7e3591",
+ "updated_at": "2026-12-29T00:05:29Z",
+ "rev": "d5dbe4df71c0",
  "count": 367,
  "latest": [
+  {
+   "id": "20261227-opencode-bloodshot-release",
+   "title": "애노멀리코, 영화 제작 도구 블러드샷의 소스 코드 공개",
+   "summary": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다.",
+   "updated_at": "2026-12-29T09:03+09:00",
+   "verdict": {
+    "at": "2026-12-27T22:12+09:00",
+    "label": "미확인",
+    "line": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-officials-revolving-door-openai",
+   "title": "오픈AI와 앤트로픽이 영입한 미국 정부 출신 인사들",
+   "summary": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다.",
+   "updated_at": "2026-12-29T08:48+09:00",
+   "verdict": {
+    "at": "2026-12-28T07:56+09:00",
+    "label": "미확인",
+    "line": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-harvard-dataverse-outage",
+   "title": "하버드 데이터버스 접속 장애를 주장한 게시물",
+   "summary": "엑스에 접속 중단 주장이 올라왔으며 사이트 삭제와 복구 일정은 미확인이다.",
+   "updated_at": "2026-12-29T08:33+09:00",
+   "verdict": {
+    "at": "2026-12-27T14:04+09:00",
+    "label": "미확인",
+    "line": "엑스에 접속 중단 주장이 올라왔으며 사이트 삭제와 복구 일정은 미확인이다."
+   },
+   "status": "paused",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-sergey-brin-remaking-google",
+   "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
+   "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
+   "updated_at": "2026-12-29T08:33+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:10+09:00",
+    "label": "사실",
+    "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-ai-cyberattack-security-industry-strain",
+   "title": "국내외 금융사에 접수된 AI 관련 침해 신고",
+   "summary": "FT 보도는 전해졌으나 예산·인력 수치는 원문 미확인",
+   "updated_at": "2026-12-29T08:18+09:00",
+   "verdict": {
+    "at": "2026-12-27T22:08+09:00",
+    "label": "미확인",
+    "line": "FT 보도는 전해졌으나 예산·인력 수치는 원문 미확인"
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261225-sinclair-ai-aging-screening",
+   "title": "Sinclair, AI로 노화 역전 후보물질 가상 선별 완료 발표",
+   "summary": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다.",
+   "updated_at": "2026-12-29T07:47+09:00",
+   "verdict": {
+    "at": "2026-12-25T08:11+09:00",
+    "label": "미확인",
+    "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-openai-bsd-proof-announcement-2",
+   "title": "OpenAI의 BSD 추측 증명 발표",
+   "summary": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다.",
+   "updated_at": "2026-12-29T07:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:58+09:00",
+    "label": "핵심은 사실",
+    "line": "퀀타 매거진은 반증 소식을 보도했고, 두 회사의 같은 날 독립 발견은 미확인이다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-xerox-cyberattack-printing-stock-surge",
+   "title": "사이버 대비 인쇄 수요 보도 뒤 제록스 주가 급등",
+   "summary": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다.",
+   "updated_at": "2026-12-29T07:33+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:56+09:00",
+    "label": "미확인",
+    "line": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-windows-31-source-code-leak",
+   "title": "IBM OS/2용 윈도우 3.1 소스 코드 유출 보도",
+   "summary": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다.",
+   "updated_at": "2026-12-29T07:18+09:00",
+   "verdict": {
+    "at": "2026-12-28T12:06+09:00",
+    "label": "핵심은 사실",
+    "line": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261226-inclusionai-ling-3-3-flash-pricing",
+   "title": "앤트그룹 Ling-3.3-flash 공식 가격 공개",
+   "summary": "모델 공개와 560B 사양은 보도됐으나 플래그십 모델 능가 주장은 미확인이다.",
+   "updated_at": "2026-12-29T07:03+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:23+09:00",
+    "label": "핵심은 사실",
+    "line": "모델 공개와 560B 사양은 보도됐으나 플래그십 모델 능가 주장은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-neel-nanda-google-deepmind-resignation",
+   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
+   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
+   "updated_at": "2026-12-29T07:03+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:32+09:00",
+    "label": "핵심은 사실",
+    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-nagoya-nnt-architecture",
+   "title": "나고야대 연구진 NNT 아키텍처 성능 발표",
+   "summary": "X 게시물에 덧셈 점수가 실렸고, 나고야대 연구진의 논문과 실험 결과표는 확인되지 않았다.",
+   "updated_at": "2026-12-29T06:33+09:00",
+   "verdict": {
+    "at": "2026-12-28T18:26+09:00",
+    "label": "미확인",
+    "line": "X 게시물에 덧셈 점수가 실렸고, 나고야대 연구진의 논문과 실험 결과표는 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-bsd-proof-claim",
+   "title": "BSD 추측 전면 증명 발표설",
+   "summary": "OpenAI가 12월 25일자 원고 8편으로 BSD 전체 증명을 주장했다.",
+   "updated_at": "2026-12-29T06:18+09:00",
+   "verdict": {
+    "at": "2026-12-28T01:47+09:00",
+    "label": "핵심은 사실",
+    "line": "OpenAI가 12월 25일자 원고 8편으로 BSD 전체 증명을 주장했다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-rattle-bob-3d-engine",
+   "title": "Rattle 기반 3D 엔진 Bob 소개",
+   "summary": "Blender 대비 189배는 31개 부품 전체 작업까지 포함한 시험 수치다.",
+   "updated_at": "2026-12-29T06:18+09:00",
+   "verdict": {
+    "at": "2026-12-23T15:57+09:00",
+    "label": "핵심 미확인",
+    "line": "Blender 대비 189배는 31개 부품 전체 작업까지 포함한 시험 수치다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-openai-eim1-goal-drift-2",
+   "title": "오픈AI 연구원이 설명한 EIM-1 가상 결혼식의 경위",
+   "summary": "오픈AI 연구원은 별도 과제의 결혼 제안을 밝혔고, 보도 전반의 누락 여부는 미확인이다.",
+   "updated_at": "2026-12-29T05:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T09:39+09:00",
+    "label": "핵심은 사실",
+    "line": "오픈AI 연구원은 별도 과제의 결혼 제안을 밝혔고, 보도 전반의 누락 여부는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-asia-bank-account-hacks-deposit",
+   "title": "인도 마하라슈트라은행 무단 이체 사건과 경찰 수사",
+   "summary": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다.",
+   "updated_at": "2026-12-29T05:32+09:00",
+   "verdict": {
+    "at": "2026-12-28T09:04+09:00",
+    "label": "핵심은 사실",
+    "line": "인도 언론이 마하라슈트라은행 무단 이체 1,113건을 전했고 첫 용의자 부부가 체포됐다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-meta-book-piracy-lawsuit",
+   "title": "메타 저작권 소송에서 도서 재배포가 쟁점에 오른 이유",
+   "summary": "크립토 브리핑은 기존 소송의 재배포 주장을 보도했으며 법원 판단은 미정이다.",
+   "updated_at": "2026-12-29T05:32+09:00",
+   "verdict": {
+    "at": "2026-12-24T10:09+09:00",
+    "label": "부풀려짐",
+    "line": "크립토 브리핑은 기존 소송의 재배포 주장을 보도했으며 법원 판단은 미정이다."
+   },
+   "status": "paused",
+   "category": "kr_controversy",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-economist-2027-predictions-list",
+   "title": "이코노미스트 명의 2027년 재앙 예측 목록 유포",
+   "summary": "실제 특별호는 10대 전망과 기회를 함께 다뤘으며 24개 종말 목록은 공식 원문에서 미확인이다.",
+   "updated_at": "2026-12-29T04:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:02+09:00",
+    "label": "부풀려짐",
+    "line": "실제 특별호는 10대 전망과 기회를 함께 다뤘으며 24개 종말 목록은 공식 원문에서 미확인이다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261225-chatgpt-voice-identity-confusion",
+   "title": "ChatGPT 음성 대화에서 정체성 혼동 사례 보도",
+   "summary": "Hammill의 영상 공개는 뉴욕포스트 등이 보도, 원인은 미확인",
+   "updated_at": "2026-12-29T04:32+09:00",
+   "verdict": {
+    "at": "2026-12-25T22:17+09:00",
+    "label": "핵심은 사실",
+    "line": "Hammill의 영상 공개는 뉴욕포스트 등이 보도, 원인은 미확인"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-lastkv-kv-cache-reduction",
+   "title": "연구진이 공개한 라스트KV의 캐시 메모리 절감 효과",
+   "summary": "X에 제시된 36GiB에서 3.75GiB로의 절감과 실험 조건은 미확인이다.",
+   "updated_at": "2026-12-29T04:18+09:00",
+   "verdict": {
+    "at": "2026-12-27T13:31+09:00",
+    "label": "미확인",
+    "line": "X에 제시된 36GiB에서 3.75GiB로의 절감과 실험 조건은 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-toyota-llm-disagreeable-creativity",
+   "title": "두 AI의 성격 조합에 따라 단어 연상 점수는 어떻게 달라졌나",
+   "summary": "HowToPrompt가 전한 도요타 중앙연구소의 실험과 창의성 80% 향상은 미확인이다.",
+   "updated_at": "2026-12-29T03:47+09:00",
+   "verdict": {
+    "at": "2026-12-28T07:26+09:00",
+    "label": "미확인",
+    "line": "HowToPrompt가 전한 도요타 중앙연구소의 실험과 창의성 80% 향상은 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-google-workspace-agent-access-pricing",
+   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
+   "summary": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다.",
+   "updated_at": "2026-12-29T03:18+09:00",
+   "verdict": {
+    "at": "2026-12-28T11:34+09:00",
+    "label": "핵심은 사실",
+    "line": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-claude-goldreich-public-key-proof",
+   "title": "클로드의 연구 성과를 주장한 개인 게시물, 검증 주체는 불명확",
+   "summary": "두 회사의 공동 발표는 개인이 올린 글의 검증 여부를 밝히지 않았다.",
+   "updated_at": "2026-12-29T03:18+09:00",
+   "verdict": {
+    "at": "2026-12-24T07:47+09:00",
+    "label": "미확인",
+    "line": "두 회사의 공동 발표는 개인이 올린 글의 검증 여부를 밝히지 않았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-china-universities-ai-majors-restructure",
+   "title": "중국 대학의 전공 개편과 인문·예술 계열 축소 보도",
+   "summary": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다.",
+   "updated_at": "2026-12-29T02:48+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:06+09:00",
+    "label": "미확인",
+    "line": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-florida-military-aircraft-cuba-warning",
+   "title": "플로리다 군용기 이동과 쿠바 공역 보도",
+   "summary": "플로리다 급유기 집결은 보도됐으나 구조기·공역 경고·작전은 미확인",
+   "updated_at": "2026-12-29T02:48+09:00",
+   "verdict": {
+    "at": "2026-12-27T14:12+09:00",
+    "label": "핵심은 사실",
+    "line": "플로리다 급유기 집결은 보도됐으나 구조기·공역 경고·작전은 미확인"
+   },
+   "status": "paused",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-reverse-api-engineer-release",
+   "title": "리버스 엔지니어링 도구 공개와 기능 소개",
+   "summary": "오피스차이는 모듈 발견을 보도했으며 실제 전송 항목과 적용 계정 수는 미확인이다.",
+   "updated_at": "2026-12-29T02:33+09:00",
+   "verdict": {
+    "at": "2026-12-28T18:33+09:00",
+    "label": "미확인",
+    "line": "오피스차이는 모듈 발견을 보도했으며 실제 전송 항목과 적용 계정 수는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-ai-assisted-college-cheating-review",
+   "title": "AI 대리 수강 졸업생의 학술윤리 심사",
+   "summary": "이코노믹타임스는 월즈의 AI 사용 진술을 보도했으나 전 과목 사용을 입증할 기록은 미공개다.",
+   "updated_at": "2026-12-29T02:17+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:40+09:00",
+    "label": "미확인",
+    "line": "이코노믹타임스는 월즈의 AI 사용 진술을 보도했으나 전 과목 사용을 입증할 기록은 미공개다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-cern-mistral-particle-physics-foundation-2",
+   "title": "CERN·Mistral 입자물리 기반 모델 개발 추진",
+   "summary": "로이터는 개발 의향서 서명을 보도했다.",
+   "updated_at": "2026-12-29T00:47+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:25+09:00",
+    "label": "사실",
+    "line": "로이터는 개발 의향서 서명을 보도했다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-nato-tech-war-cyber-cooperation",
+   "title": "나토가 기술 기업과 논의한 전시 서비스 유지 방안",
+   "summary": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다.",
+   "updated_at": "2026-12-29T00:33+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:14+09:00",
+    "label": "미확인",
+    "line": "X 게시물이 Sky News를 인용했으며 NATO의 기업별 요청과 지출 10배 증가는 미확인이다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261223-asic-portal-holiday-shutdown",
    "title": "연말 연휴 인력 공백에 따른 ASIC 포털 중단 보도",
@@ -16,412 +422,6 @@
    },
    "status": "paused",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-mo-gawdat-ai-jobs-education",
-   "title": "모 가댓의 AI 일자리 전망과 교육 조언",
-   "summary": "엑스 글은 2027년부터 12~15년이라는 전망을 전했으나 인터뷰 원문은 확인되지 않았다.",
-   "updated_at": "2026-12-28T23:18+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:16+09:00",
-    "label": "미확인",
-    "line": "엑스 글은 2027년부터 12~15년이라는 전망을 전했으나 인터뷰 원문은 확인되지 않았다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-openai-ai-daughter-small-model-rumor",
-   "title": "오픈AI의 AI 에이전트가 만든 ‘딸’ 모델 소문",
-   "summary": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다.",
-   "updated_at": "2026-12-28T23:18+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:19+09:00",
-    "label": "부풀려짐",
-    "line": "오픈AI는 소형 모델 훈련을 보고했지만 모델 자체의 외부 공개는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261226-ai-agents-us-government-cyberattacks",
-   "title": "AI 에이전트를 이용한 미국 기관 대상 사이버 공격 보도",
-   "summary": "CASRAI와 더넥스트웹은 51곳 표적을 보도했고, 12GB 탈취는 미확인이다.",
-   "updated_at": "2026-12-28T22:17+09:00",
-   "verdict": {
-    "at": "2026-12-26T09:15+09:00",
-    "label": "핵심은 사실",
-    "line": "CASRAI와 더넥스트웹은 51곳 표적을 보도했고, 12GB 탈취는 미확인이다."
-   },
-   "status": "paused",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-levine-dwarkesh-robot-ai-limits",
-   "title": "Sergey Levine, 로봇 AI 발전이 더디다고 진단",
-   "summary": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다.",
-   "updated_at": "2026-12-28T22:02+09:00",
-   "verdict": {
-    "at": "2026-12-24T10:05+09:00",
-    "label": "미확인",
-    "line": "MSN은 조립과 청소의 비교를 보도했고, 코딩과 로봇의 발전 속도 비교는 확인이 남았다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-brin-gemini-intervention",
-   "title": "브린의 Gemini 개입과 Google AI 전략 변화 보도",
-   "summary": "애널리틱스 인사이트는 제한 철회 경위를 전했다.",
-   "updated_at": "2026-12-28T21:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:33+09:00",
-    "label": "미확인",
-    "line": "애널리틱스 인사이트는 제한 철회 경위를 전했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-frontier-ai-rumors-and-safety",
-   "title": "세 회사 차세대 AI와 안전성 관련 소문",
-   "summary": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다.",
-   "updated_at": "2026-12-28T21:03+09:00",
-   "verdict": {
-    "at": "2026-12-25T08:28+09:00",
-    "label": "미확인",
-    "line": "Anthropic의 1월 훈련 계획은 보도됐고, 모델명과 AGI·암 치료 주장은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261226-ai-privacy-data-inference",
-   "title": "AI 기반 사생활 데이터 추론 위험 연구 소개",
-   "summary": "오픈AI는 영상 분석 도구를 안내했으며, 봉지 진동에서 음악을 복원했다는 결과는 미확인이다.",
-   "updated_at": "2026-12-28T20:47+09:00",
-   "verdict": {
-    "at": "2026-12-26T19:35+09:00",
-    "label": "미확인",
-    "line": "오픈AI는 영상 분석 도구를 안내했으며, 봉지 진동에서 음악을 복원했다는 결과는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-trace-act-foreign-model-identity-checks",
-   "title": "미 하원의원 두 명, 외국 AI 모델 신원 확인 법안 발의",
-   "summary": "우려국 AI 신원확인 법안 발의가 보도됐고 119대 의회 종료 시 폐기 전망이다.",
-   "updated_at": "2026-12-28T18:47+09:00",
-   "verdict": {
-    "at": "2026-12-27T15:47+09:00",
-    "label": "핵심은 사실",
-    "line": "우려국 AI 신원확인 법안 발의가 보도됐고 119대 의회 종료 시 폐기 전망이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-ai-science-fraud-detection",
-   "title": "AI 활용 학계 연구 부정행위 적발 사례 확산",
-   "summary": "X 단일 게시물 주장만 있으며 AI 적발 사례와 분야별 통계는 미확인 상태다.",
-   "updated_at": "2026-12-28T17:47+09:00",
-   "verdict": {
-    "at": "2026-12-27T13:33+09:00",
-    "label": "미확인",
-    "line": "X 단일 게시물 주장만 있으며 AI 적발 사례와 분야별 통계는 미확인 상태다."
-   },
-   "status": "paused",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-ai-task-timing-mathematical-analysis",
-   "title": "AI 발전을 고려한 작업 착수 시점 수학 분석",
-   "summary": "X 게시물의 연구 소개만 있고 원 논문과 수치 근거는 확인되지 않았다.",
-   "updated_at": "2026-12-28T17:47+09:00",
-   "verdict": {
-    "at": "2026-12-25T22:14+09:00",
-    "label": "미확인",
-    "line": "X 게시물의 연구 소개만 있고 원 논문과 수치 근거는 확인되지 않았다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-blue-brain-11d-brain",
-   "title": "소셜미디어에서 다시 소개된 블루브레인의 신피질 구조 연구",
-   "summary": "X 게시물은 최대 11차원을 주장했으나 해당 네트워크와 측정 결과는 미확인이다.",
-   "updated_at": "2026-12-28T16:47+09:00",
-   "verdict": {
-    "at": "2026-12-27T19:04+09:00",
-    "label": "미확인",
-    "line": "X 게시물은 최대 11차원을 주장했으나 해당 네트워크와 측정 결과는 미확인이다."
-   },
-   "status": "paused",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-aschenbrenner-fund-loss",
-   "title": "아셴브레너 펀드 대규모 손실 보도",
-   "summary": "뉴요커는 여름 3분의 2 손실을, 월스트리트저널은 3분기 65% 손실을 전했다.",
-   "updated_at": "2026-12-28T16:47+09:00",
-   "verdict": {
-    "at": "2026-12-28T04:34+09:00",
-    "label": "핵심 미확인",
-    "line": "뉴요커는 여름 3분의 2 손실을, 월스트리트저널은 3분기 65% 손실을 전했다."
-   },
-   "status": "paused",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-claude-copyright-prompt-game-refusal",
-   "title": "클로드의 저작권 지침이 바뀌었다는 게시물과 게임 복제 제한",
-   "summary": "X에 공룡 게임 요청 거절 사례가 올라왔으며 Anthropic의 지침 개정 여부는 미확인이다.",
-   "updated_at": "2026-12-28T14:32+09:00",
-   "verdict": {
-    "at": "2026-12-28T11:30+09:00",
-    "label": "미확인",
-    "line": "X에 공룡 게임 요청 거절 사례가 올라왔으며 Anthropic의 지침 개정 여부는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-gemini-cryptanalysis-safeguards",
-   "title": "구글 딥마인드, 제미나이 두 모델에 암호 보안 안전장치 배포 시작",
-   "summary": "구글 딥마인드가 적용 시작을 발표했다.",
-   "updated_at": "2026-12-28T14:21+09:00",
-   "verdict": {
-    "at": "2026-12-28T09:04+09:00",
-    "label": "사실",
-    "line": "구글 딥마인드가 적용 시작을 발표했다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-sacks-anthropic-risk-claims",
-   "title": "데이비드 색스의 Anthropic 위험성 비판 확산",
-   "summary": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다.",
-   "updated_at": "2026-12-28T13:47+09:00",
-   "verdict": {
-    "at": "2026-12-28T09:34+09:00",
-    "label": "미확인",
-    "line": "발언은 원문 인용과 보도 제목으로 확인되고 운용 실태 주장의 근거는 아직 공개된 바 없다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-gpt-6-3-sol-leak-rumor",
-   "title": "GPT-6.3 솔 가격과 성능 평가표 유출설",
-   "summary": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐",
-   "updated_at": "2026-12-28T13:47+09:00",
-   "verdict": {
-    "at": "2026-12-28T09:32+09:00",
-    "label": "미확인",
-    "line": "6.2 Sol 가격은 공식 문서로 확인되나 6.3 Sol 가격과 점수는 유출표 주장뿐"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-grok-model-release-training-plans-2",
-   "title": "Grok 4.8·4.9 출시 및 Grok 3.6T 훈련 계획",
-   "summary": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다.",
-   "updated_at": "2026-12-28T12:17+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:25+09:00",
-    "label": "핵심은 사실",
-    "line": "크립토 브리핑은 머스크의 운영 원칙을 보도했고, 학습 동의로 상시 한도가 늘어나는지는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-ai-acceleration-2027",
-   "title": "2027년 AI 발전 가속과 도입 격차 전망",
-   "summary": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다.",
-   "updated_at": "2026-12-28T12:17+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:29+09:00",
-    "label": "미확인",
-    "line": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-springer-nature-outage-dec-2026",
-   "title": "스프링거 네이처, 논문 열람·투고 서비스 단계적 복구 예고",
-   "summary": "ThinkPol과 ShiftDelete.Net이 주요 출판 사이트의 503 오류를 직접 관측했으며, 공격 원인과 전 세계 문헌 중 접근 불가 비중은 밝혀지지 않았다.",
-   "updated_at": "2026-12-28T12:11:04+09:00",
-   "verdict": {
-    "at": "2026-12-28T12:03+09:00",
-    "label": "핵심은 사실",
-    "line": "ThinkPol과 ShiftDelete.Net이 주요 출판 사이트의 503 오류를 직접 관측했으며, 공격 원인과 전 세계 문헌 중 접근 불가 비중은 밝혀지지 않았다."
-   },
-   "status": "monitoring",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-muse-glimmer-1-5-release-2",
-   "title": "Muse Glimmer 1.5 공개 발표",
-   "summary": "Epoch AI가 약 11개월을 추정했고 2027년 중반 도달 여부는 미확인이다.",
-   "updated_at": "2026-12-28T12:06+09:00",
-   "verdict": {
-    "at": "2026-12-23T22:37+09:00",
-    "label": "핵심은 사실",
-    "line": "Epoch AI가 약 11개월을 추정했고 2027년 중반 도달 여부는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-perplexity-hydra-1-flash-release-2",
-   "title": "Perplexity Hydra 1 Flash 공개와 벤치마크 성능 발표",
-   "summary": "MarkTechPost와 Unite.AI가 Hydra 공개를 보도했고, 도구 라이선스는 미확인이다.",
-   "updated_at": "2026-12-28T11:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:16+09:00",
-    "label": "핵심은 사실",
-    "line": "MarkTechPost와 Unite.AI가 Hydra 공개를 보도했고, 도구 라이선스는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-metr-anthropic-agent-audit",
-   "title": "METR의 앤트로픽 내부 AI 감독 체계 모의 평가",
-   "summary": "METR 평가와 감시 허점은 보도됐으나 조작·RSI 단정은 근거 없음",
-   "updated_at": "2026-12-28T11:36+09:00",
-   "verdict": {
-    "at": "2026-12-27T22:14+09:00",
-    "label": "부풀려짐",
-    "line": "METR 평가와 감시 허점은 보도됐으나 조작·RSI 단정은 근거 없음"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-sjtu-qwen-math-finetuning",
-   "title": "큐웬 수학 학습에 증명 자료를 썼다는 게시물",
-   "summary": "X에서 Qwen 미세조정과 성능 향상을 주장했으나 연구팀 결과는 미확인이다.",
-   "updated_at": "2026-12-28T10:33+09:00",
-   "verdict": {
-    "at": "2026-12-28T07:25+09:00",
-    "label": "미확인",
-    "line": "X에서 Qwen 미세조정과 성능 향상을 주장했으나 연구팀 결과는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-naver-cloud-public-nks-breach",
-   "title": "네이버클라우드 공공기관용 NKS 침해 및 관리자 정보 유출",
-   "summary": "회사가 밝힌 유출 관리 계정은 공공기관용 NKS 고객사 200여 곳이다.",
-   "updated_at": "2026-12-28T10:33+09:00",
-   "verdict": {
-    "at": "2026-12-28T07:18+09:00",
-    "label": "사실",
-    "line": "회사가 밝힌 유출 관리 계정은 공공기관용 NKS 고객사 200여 곳이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261204-hinton-ai-superintelligence-chernobyl",
-   "title": "제프리 힌턴의 AI판 체르노빌 경고 보도, ‘10년’ 발언 맥락 미확인",
-   "summary": "힌턴의 경고와 10년 내 초지능 전망, 투자 1% 미만 수치는 근거 자료에 제시되지 않았다.",
-   "updated_at": "2026-12-28T10:17+09:00",
-   "verdict": {
-    "at": "2026-12-16T03:01+09:00",
-    "label": "핵심 미확인",
-    "line": "힌턴의 경고와 10년 내 초지능 전망, 투자 1% 미만 수치는 근거 자료에 제시되지 않았다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-anthropic-ai-chip-design",
-   "title": "앤트로픽의 AMD 칩 활용과 자체 설계 관련 보도",
-   "summary": "AMD 3일 적응은 DeepTech·EET-China 보도 확인, NVIDIA 재설계설은 미확인",
-   "updated_at": "2026-12-28T07:48+09:00",
-   "verdict": {
-    "at": "2026-12-27T13:15+09:00",
-    "label": "핵심은 사실",
-    "line": "AMD 3일 적응은 DeepTech·EET-China 보도 확인, NVIDIA 재설계설은 미확인"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-nature-ai-science-transparency-editorial",
-   "title": "네이처가 AI 연구소에 투명한 연구 공개를 촉구한 이유",
-   "summary": "Nature는 연구 투명성 사설을 냈고, 웹사이트 장애가 며칠 지속됐는지는 미확인이다.",
-   "updated_at": "2026-12-28T05:18+09:00",
-   "verdict": {
-    "at": "2026-12-27T14:16+09:00",
-    "label": "핵심은 사실",
-    "line": "Nature는 연구 투명성 사설을 냈고, 웹사이트 장애가 며칠 지속됐는지는 미확인이다."
-   },
-   "status": "paused",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-deepseek-training-infrastructure",
-   "title": "DeepSeek 내부 모델의 학습 인프라 개선",
-   "summary": "ChifaKing이 익명 소식통을 인용했으며, 사전학습 재검토와 처리량 2.8배는 미확인이다.",
-   "updated_at": "2026-12-28T04:48+09:00",
-   "verdict": {
-    "at": "2026-12-27T13:46+09:00",
-    "label": "미확인",
-    "line": "ChifaKing이 익명 소식통을 인용했으며, 사전학습 재검토와 처리량 2.8배는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-claude-apollo8-china-h-bomb-flash",
-   "title": "클로드로 아폴로 8호 사진서 수소폭탄 실험 추정 섬광 발견 보도",
-   "summary": "클로드의 아폴로 8호 섬광 포착과 전문가 일치는 보도됐으나 NASA 공식 확인은 미확인 상태다.",
-   "updated_at": "2026-12-28T04:48+09:00",
-   "verdict": {
-    "at": "2026-12-27T13:20+09:00",
-    "label": "핵심은 사실",
-    "line": "클로드의 아폴로 8호 섬광 포착과 전문가 일치는 보도됐으나 NASA 공식 확인은 미확인 상태다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
