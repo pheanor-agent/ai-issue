@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T11:20:24Z",
- "rev": "78433983d2fe",
+ "updated_at": "2026-12-29T11:35:05Z",
+ "rev": "8d1984ddf875",
  "count": 369,
  "latest": [
+  {
+   "id": "20261228-sjtu-qwen-math-finetuning",
+   "title": "큐웬 수학 학습에 증명 자료를 썼다는 게시물",
+   "summary": "이 데이터로 27B Qwen을 미세조정해 수학 증명 능력이 향상됐다고 원문이 주장한다.",
+   "updated_at": "2026-12-29T20:32+09:00",
+   "verdict": {
+    "at": "2026-12-29T20:32+09:00",
+    "label": "미확인",
+    "line": "이 데이터로 27B Qwen을 미세조정해 수학 증명 능력이 향상됐다고 원문이 주장한다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-gpt-63-astra-jfk-analysis-claim",
+   "title": "GPT-6.3 Astra가 JFK 암살을 3분 56초에 풀었다는 설",
+   "summary": "한 X 계정이 게시물 본문에서 언급했을 뿐 분석 음원이나 근거 문서는 없다.",
+   "updated_at": "2026-12-29T20:32+09:00",
+   "verdict": {
+    "at": "2026-12-29T20:32+09:00",
+    "label": "미확인",
+    "line": "한 X 계정이 게시물 본문에서 언급했을 뿐 분석 음원이나 근거 문서는 없다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261226-ai-privacy-data-inference",
    "title": "AI 기반 사생활 데이터 추론 위험 연구 소개",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-qwen-neuron-pruning",
-   "title": "Qwen 모델 뉴런 97% 제거 실험 소개",
-   "summary": "X 게시물에 재학습 없이 약 97%를 제거했다는 주장이 있으나 실험 결과는 미확인이다.",
-   "updated_at": "2026-12-29T16:47+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:00+09:00",
-    "label": "미확인",
-    "line": "X 게시물에 재학습 없이 약 97%를 제거했다는 주장이 있으나 실험 결과는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-opencode-bloodshot-release",
-   "title": "애노멀리코, 영화 제작 도구 블러드샷의 소스 코드 공개",
-   "summary": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다.",
-   "updated_at": "2026-12-29T16:32+09:00",
-   "verdict": {
-    "at": "2026-12-27T22:12+09:00",
-    "label": "미확인",
-    "line": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
