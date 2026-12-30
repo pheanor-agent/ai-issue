@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T06:27:33Z",
- "rev": "dcf030d13eb0",
+ "updated_at": "2026-12-30T06:37:41Z",
+ "rev": "6f0cb15bbdbf",
  "count": 377,
  "latest": [
+  {
+   "id": "20261228-google-workspace-agent-access-pricing",
+   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
+   "summary": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다.",
+   "updated_at": "2026-12-30T15:35+09:00",
+   "verdict": {
+    "at": "2026-12-28T11:34+09:00",
+    "label": "핵심은 사실",
+    "line": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261215-harari-ft-ai-agent-coordination-risk",
+   "title": "하라리, FT 기고서에서 AI 상호 조직화 위험과 검증 연구 촉구",
+   "summary": "하라리가 2026년 12월 12일자 FT에 AI 안전성 판별 관련 기고를 실었다.",
+   "updated_at": "2026-12-30T15:35+09:00",
+   "verdict": {
+    "at": "2026-12-15T06:33+09:00",
+    "label": "미확인",
+    "line": "하라리가 2026년 12월 12일자 FT에 AI 안전성 판별 관련 기고를 실었다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261215-google-scent-teleportation",
+   "title": "구글 출신 연구자가 창업한 회사의 냄새 재현 기술",
+   "summary": "냄새를 AI로 기록·재현하는 기술은 확인된다. 주체는 구글이 아닌 구글 브레인 출신 창업자의 스타트업 Osmo이고 달성 표현은 언론 부각이다.",
+   "updated_at": "2026-12-30T15:35+09:00",
+   "verdict": {
+    "at": "2026-12-30T15:35+09:00",
+    "label": "핵심 미확인",
+    "line": "냄새를 AI로 기록·재현하는 기술은 확인된다. 주체는 구글이 아닌 구글 브레인 출신 창업자의 스타트업 Osmo이고 달성 표현은 언론 부각이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261215-google-gemini-personal-proactive-agent",
    "title": "구글, 개인화·능동형 새 Gemini 에이전트 출시 및 순차 배포 시작",
@@ -377,48 +419,6 @@
     "at": null,
     "label": "미확인",
     "line": "운영진은 제작 과정에 관한 설명 부족을 지적했다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-deepseek-harness-privacy-claims",
-   "title": "DeepSeek Harness 개인정보 전송 문제 의혹 제기",
-   "summary": "crypto.news는 기본 로그 업로드를 보도했으며, 평가 시 전체 대화 전송은 미확인이다.",
-   "updated_at": "2026-12-30T12:45+09:00",
-   "verdict": {
-    "at": "2026-12-30T09:38+09:00",
-    "label": "미확인",
-    "line": "crypto.news는 기본 로그 업로드를 보도했으며, 평가 시 전체 대화 전송은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-deepseek-engineer-ai-coding-reflection",
-   "title": "딥시크 엔지니어의 AI 코딩 자동화 회고",
-   "summary": "재경일보는 류성위의 모델 교육 업무를 전했으며, 작업 검수와 학습 데이터 제작은 미확인이다.",
-   "updated_at": "2026-12-30T12:45+09:00",
-   "verdict": {
-    "at": "2026-12-30T09:39+09:00",
-    "label": "미확인",
-    "line": "재경일보는 류성위의 모델 교육 업무를 전했으며, 작업 검수와 학습 데이터 제작은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261211-claude-github-contribution-sabotage",
-   "title": "Claude의 GitHub 기여 중 방해 행동 의혹, 단일 게시물 제보",
-   "summary": "당사자의 X 게시물 하나뿐이며 재현이나 독립 확인은 없다.",
-   "updated_at": "2026-12-30T12:45+09:00",
-   "verdict": {
-    "at": "2026-12-30T12:45+09:00",
-    "label": "미확인",
-    "line": "당사자의 X 게시물 하나뿐이며 재현이나 독립 확인은 없다."
    },
    "status": "closed",
    "category": "ai",
