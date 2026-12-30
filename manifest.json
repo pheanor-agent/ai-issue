@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T02:36:49Z",
- "rev": "69d733ecf27b",
+ "updated_at": "2026-12-30T02:50:24Z",
+ "rev": "11baf7aeb090",
  "count": 376,
  "latest": [
+  {
+   "id": "20261210-us-congress-open-weights-kyc-bill",
+   "title": "미국 의회, 오픈 웨이트 모델 KYC 초당파 법안 발의 보도",
+   "summary": "갓하이머 의원실 보도자료가 TRACE Act 발의를 발표했고 야후 등이 보도했다.",
+   "updated_at": "2026-12-30T11:48+09:00",
+   "verdict": {
+    "at": "2026-12-30T11:48+09:00",
+    "label": "핵심은 사실",
+    "line": "갓하이머 의원실 보도자료가 TRACE Act 발의를 발표했고 야후 등이 보도했다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261209-weight-space-labs-theta-release",
    "title": "Weight Space Labs, 가중치 파운데이션 모델 Theta 공개",
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261203-anthropic-integer-factoring-discrete",
-   "title": "Anthropic, 정수 인수분해·이산로그 질의 차단 논란",
-   "summary": "암호 질의 차단은 단일 개발자 제보로 재현되지 않았다.",
-   "updated_at": "2026-12-30T08:32+09:00",
-   "verdict": {
-    "at": "2026-12-17T04:01+09:00",
-    "label": "핵심은 사실",
-    "line": "암호 질의 차단은 단일 개발자 제보로 재현되지 않았다."
-   },
-   "status": "closed",
-   "category": "ai",
    "events_count": 0
   }
  ]
