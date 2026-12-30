@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T00:24:43Z",
- "rev": "8c47270e110a",
- "count": 371,
+ "updated_at": "2026-12-30T00:32:40Z",
+ "rev": "aff1cebe6f21",
+ "count": 373,
  "latest": [
+  {
+   "id": "20261230-nih-ai-misconduct-federal-review",
+   "title": "NIH, AI로 적발된 연구부정 의혹 전수 조사 이관 발표",
+   "summary": "Crypto Briefing 등은 X 발언을 보도했고, 실제 ORI 조사 착수와 예산은 미확인이다.",
+   "updated_at": "2026-12-30T09:27+09:00",
+   "verdict": {
+    "at": "2026-12-30T09:27+09:00",
+    "label": "사실",
+    "line": "Crypto Briefing 등은 X 발언을 보도했고, 실제 ORI 조사 착수와 예산은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-nature-aging-covid-brain-data",
+   "title": "Nature Aging 코로나 뇌 연구 데이터 조작 의혹",
+   "summary": "X에 도표 수치 재현 주장이 게시됐으며 279만 개 일치 여부는 미확인이다.",
+   "updated_at": "2026-12-30T09:26+09:00",
+   "verdict": {
+    "at": "2026-12-30T09:26+09:00",
+    "label": "미확인",
+    "line": "X에 도표 수치 재현 주장이 게시됐으며 279만 개 일치 여부는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261230-telegram-tinyasr-release",
    "title": "텔레그램, 온디바이스 음성 인식 모델 TinyASR 공개",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-claude-opus-sonnet-5-6",
-   "title": "Anthropic Claude Opus 5.6·Sonnet 5.6 소개",
-   "summary": "앤트로픽은 오퍼스 5.6과 소넷 5.6의 출시를 발표했다.",
-   "updated_at": "2026-12-30T05:02+09:00",
-   "verdict": {
-    "at": "2026-12-29T15:16+09:00",
-    "label": "핵심은 사실",
-    "line": "앤트로픽은 오퍼스 5.6과 소넷 5.6의 출시를 발표했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261220-quest-diagnostics-patient-data-breach",
-   "title": "Quest Diagnostics 환자 데이터 침해 사고",
-   "summary": "Quest Diagnostics의 검사 시스템에서 환자 정보가 노출돼 약 245만 명에게 통지한다고 복수 매체가 보도했으며, 노출 항목은 개인마다 다르고 현재 조사 상태와 미국 병원·의사의 약 절반에 서비스를 제공한다는 주장은 확인되지 않았다.",
-   "updated_at": "2026-12-30T05:02+09:00",
-   "verdict": {
-    "at": "2026-12-20T13:47+09:00",
-    "label": "핵심은 사실",
-    "line": "Quest Diagnostics의 검사 시스템에서 환자 정보가 노출돼 약 245만 명에게 통지한다고 복수 매체가 보도했으며, 노출 항목은 개인마다 다르고 현재 조사 상태와 미국 병원·의사의 약 절반에 서비스를 제공한다는 주장은 확인되지 않았다."
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]
