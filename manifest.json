@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T04:37:06Z",
- "rev": "59d1d89b43c3",
+ "updated_at": "2026-12-30T04:47:07Z",
+ "rev": "8775ad684c46",
  "count": 376,
  "latest": [
+  {
+   "id": "20261212-samsung-vendor-hack-data-leak",
+   "title": "삼성전자 협력업체 경유 해킹으로 내부 문서·TV 시청기록 유출 조사",
+   "summary": "협력업체 경유 내부 문서 유출은 보도됐으나 시청기록 15만 건은 미확인이다",
+   "updated_at": "2026-12-30T13:45+09:00",
+   "verdict": {
+    "at": "2026-12-15T05:36+09:00",
+    "label": "핵심은 사실",
+    "line": "협력업체 경유 내부 문서 유출은 보도됐으나 시청기록 15만 건은 미확인이다"
+   },
+   "status": "closed",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261212-open-source-shared-memory-layer-mcp",
+   "title": "SQLite+MCP로 코딩 에이전트 메모리 공유하는 오픈소스 레이어 공개",
+   "summary": "원문 미확보로 프로젝트 실존은 미확인, 유사 개념은 다수 존재",
+   "updated_at": "2026-12-30T13:45+09:00",
+   "verdict": {
+    "at": "2026-12-15T05:36+09:00",
+    "label": "미확인",
+    "line": "원문 미확보로 프로젝트 실존은 미확인, 유사 개념은 다수 존재"
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261211-tesla-samsung-taylor-fab-talent",
    "title": "테슬라, 삼성 테일러 팹 엔지니어 고급 인력 유출 발생",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261207-apple-ai-agent-app-store",
-   "title": "애플, AI 에이전트 전용 앱스토어 검토 보도",
-   "summary": "X 게시물이 블룸버그 인용으로 애플의 AI 에이전트 앱스토어 논의와 TechWoven 대체 검토를 전했다. 원 보도 확인은 아직 없다.",
-   "updated_at": "2026-12-30T10:02+09:00",
-   "verdict": {
-    "at": "2026-12-17T00:31+09:00",
-    "label": "핵심은 사실",
-    "line": "X 게시물이 블룸버그 인용으로 애플의 AI 에이전트 앱스토어 논의와 TechWoven 대체 검토를 전했다. 원 보도 확인은 아직 없다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261229-anthropic-umber-finch-device-check",
-   "title": "클로드 데스크톱 기기 정보 수집 논란과 모바일 앱 후속 조치",
-   "summary": "회사 설명에 따르면 데스크톱 시험 대상은 개인 요금제 이용 계정의 10% 미만이었다.",
-   "updated_at": "2026-12-30T09:53+09:00",
-   "verdict": {
-    "at": "2026-12-29T14:06+09:00",
-    "label": "사실",
-    "line": "회사 설명에 따르면 데스크톱 시험 대상은 개인 요금제 이용 계정의 10% 미만이었다."
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]
