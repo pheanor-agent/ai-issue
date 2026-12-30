@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T00:48:45Z",
- "rev": "fe6c6672883c",
- "count": 375,
+ "updated_at": "2026-12-30T00:52:35Z",
+ "rev": "8fd835971515",
+ "count": 376,
  "latest": [
+  {
+   "id": "20261230-2026-12-congress-ai-safety-hearing",
+   "title": "머스크·올트먼·저커버그, 2월 의회 AI 안전 청문회 소환",
+   "summary": "뉴욕타임스가 하원 증언 일정을 보도했으며 법적 소환장 발부 여부는 미확인이다.",
+   "updated_at": "2026-12-30T09:48+09:00",
+   "verdict": {
+    "at": "2026-12-30T09:48+09:00",
+    "label": "미확인",
+    "line": "뉴욕타임스가 하원 증언 일정을 보도했으며 법적 소환장 발부 여부는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261230-deepseek-engineer-ai-coding-reflection",
    "title": "딥시크 엔지니어의 AI 코딩 자동화 회고",
@@ -405,20 +419,6 @@
     "at": "2026-12-30T05:32+09:00",
     "label": "핵심은 사실",
     "line": "퍼플렉시티는 GLM-5.3-Flash를 추가 학습한 Hydra 1 Flash를 공개했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-muse-glimmer-1-5-release",
-   "title": "Muse Glimmer 1.5 공개",
-   "summary": "온라인 테크 팁스와 AI타임스는 메타가 가중치를 아파치 2.0으로 배포했다고 전했다.",
-   "updated_at": "2026-12-30T05:32+09:00",
-   "verdict": {
-    "at": "2026-12-30T05:32+09:00",
-    "label": "핵심은 사실",
-    "line": "온라인 테크 팁스와 AI타임스는 메타가 가중치를 아파치 2.0으로 배포했다고 전했다."
    },
    "status": "paused",
    "category": "ai",
