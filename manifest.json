@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T00:40:42Z",
- "rev": "c844410e85d8",
- "count": 374,
+ "updated_at": "2026-12-30T00:43:08Z",
+ "rev": "59969ae14aca",
+ "count": 375,
  "latest": [
+  {
+   "id": "20261230-deepseek-engineer-ai-coding-reflection",
+   "title": "딥시크 엔지니어의 AI 코딩 자동화 회고",
+   "summary": "재경일보는 류성위의 모델 교육 업무를 전했으며, 작업 검수와 학습 데이터 제작은 미확인이다.",
+   "updated_at": "2026-12-30T09:39+09:00",
+   "verdict": {
+    "at": "2026-12-30T09:39+09:00",
+    "label": "미확인",
+    "line": "재경일보는 류성위의 모델 교육 업무를 전했으며, 작업 검수와 학습 데이터 제작은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261230-deepseek-harness-privacy-claims",
    "title": "DeepSeek Harness 개인정보 전송 문제 의혹 제기",
@@ -407,20 +421,6 @@
     "line": "온라인 테크 팁스와 AI타임스는 메타가 가중치를 아파치 2.0으로 배포했다고 전했다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261229-github-agent-protein-folding-benchmark",
-   "title": "GitHub AI 에이전트 단백질 접힘 성능 경쟁",
-   "summary": "X 게시물은 3.25배 기록 돌파와 두 번째 모델의 37% 우위를 각각 제시했다.",
-   "updated_at": "2026-12-30T05:17+09:00",
-   "verdict": {
-    "at": "2026-12-30T05:17+09:00",
-    "label": "미확인",
-    "line": "X 게시물은 3.25배 기록 돌파와 두 번째 모델의 37% 우위를 각각 제시했다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }
