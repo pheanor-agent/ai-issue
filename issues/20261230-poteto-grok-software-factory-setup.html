@@ -1,0 +1,267 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>poteto의 Grok Bot 소프트웨어 팩토리 설정 공개 | AI 소식 이슈</title><meta name="description" content="12월 29일 X의 szw666888 계정은 poteto가 작업 배정, 코드 작성, 동작 검증을 나눠 맡기는 Grok Bot 개발 절차를 7단계로 정리해 소개했다. 게시물은 검토 대기와 동작 검증 누락을 줄이기 위해 병합 전에 실행 영상을 남기고, 야간 자동 병합을 쓰더라도 로그인과 결제 변경은 사람의 승인을 받는다고 설명했다. 같은 게시물은 6월부터 10월까지 팀의 월간 PR 병합 수가 809건에서 10,926건으로 늘었다고 주장했다."><link rel="icon" href="../favicon.svg?v=6feb46da" type="image/svg+xml"><link rel="icon" href="../favicon.ico?v=6feb46da" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=6feb46da"><link rel="alternate" type="application/rss+xml" title="AI 이슈" href="../feed.xml"><link rel="preload" href="../fonts/PretendardSubset.woff2" as="font" type="font/woff2" crossorigin><script>(function(){try{var t=localStorage.getItem("ai-news-theme")||localStorage.getItem("ai-issue-theme");if(t==="dark"||t==="light"){document.documentElement.setAttribute("data-theme",t);return;}}catch(e){}if(window.matchMedia&&window.matchMedia("(prefers-color-scheme:dark)").matches)document.documentElement.setAttribute("data-theme","dark");else document.documentElement.setAttribute("data-theme","light");})();</script><link rel="stylesheet" href="../ai-base.css?v=16df2d73"><link rel="stylesheet" href="../ai.css?v=16df2d73"><link rel="stylesheet" href="../insight-mast.css?v=16df2d73"><link rel="stylesheet" href="../issue_cards.css?v=16df2d73"></head><body><a class="skip" href="#main">본문으로</a><header class="top u-bar"><div class="wrap"><div class="u-left"><a class="brand u-brand" href="https://ai.pheanor.com/insight/"><i></i>AI 소식</a><nav class="svc u-svc" aria-label="서비스"><a href="https://ai.pheanor.com/insight/">인사이트</a><a href="../index.html" aria-current="page">이슈</a></nav></div><div class="u-right"><a class="u-link" href="../find.html">원문으로 찾기</a><a class="u-link" href="../feed.xml">RSS</a><button type="button" class="u-theme" id="ai-theme-btn" title="테마 전환">테마</button></div></div></header><nav class="insight-nav issue-nav" data-issue-nav="true" aria-label="이슈 탐색"><a href="../index.html" data-issue-section="map">이슈 지도</a><a href="../index.html?view=threads" data-issue-section="threads">타임라인</a><a href="../archive.html" data-issue-section="archive">전체 이슈</a></nav><main id="main" class="wrap"><article class="read issue-detail"><nav class="crumb issue-location" aria-label="위치"><span>AI</span><a href="../index.html#focus=20261230-poteto-grok-software-factory-setup">지도에서 이 이슈 보기</a></nav><h1>poteto의 Grok Bot 소프트웨어 팩토리 설정 공개</h1><div class="reader-detail"><p class="reader-intro">12월 29일 X의 szw666888 계정은 poteto가 작업 배정, 코드 작성, 동작 검증을 나눠 맡기는 Grok Bot 개발 절차를 7단계로 정리해 소개했다. 게시물은 검토 대기와 동작 검증 누락을 줄이기 위해 병합 전에 실행 영상을 남기고, 야간 자동 병합을 쓰더라도 로그인과 결제 변경은 사람의 승인을 받는다고 설명했다. 같은 게시물은 6월부터 10월까지 팀의 월간 PR 병합 수가 809건에서 10,926건으로 늘었다고 주장했다.</p><section class="reader-checks"><h2>핵심 확인 사항</h2><div class="reader-check-grid"><div><h3>확인된 내용</h3><ul><li>X의 szw666888 계정은 poteto의 개발 절차를 7단계로 소개했다.</li><li>게시물에 연결된 poteto의 공개 GitHub 저장소 noodle은 에이전트 관리 도구로 소개돼 있다.</li></ul></div><div><h3>아직 단정하면 안 되는 것</h3><ul><li>poteto가 동일한 Grok Bot 7단계 절차를 직접 공개하고 게시물에 적힌 승인 조건대로 운영했다고 단정할 수 없다.</li><li>팀의 월간 PR 병합 수가 809건에서 10,926건으로 늘었고 개인 병합은 3,127건, 롤백은 약 1/200이었다는 집계는 확인되지 않았다.</li></ul></div></div></section><section class="reader-cautions"><h3>읽을 때 주의할 점</h3><ul><li>X 게시물이 제시한 팀 병합 건수는 기여자가 15명에서 227명으로 늘었다는 설명과 함께 읽어야 한다. 병합량만으로 자동화가 생산성이나 코드 품질을 얼마나 바꿨는지 판단할 수 없다.</li><li>X 게시물은 스킬 60개와 작업 절차 22종을 제시했고, Mochi가 10월 30일 읽은 pstack 문서는 스킬과 원칙을 합해 58개, 작업 절차는 23종으로 집계됐다.</li></ul></section><section class="reader-turns"><h2>주요 보도와 발표</h2><ol><li><a class="reader-date" href="#ev=2026-12-29&amp;event=65f9fa22a9e0b72541d2d3fa"><time datetime="2026-12-29">2026-12-29</time></a><div><p>미확인 주장 · poteto가 Grok Bot으로 병렬 에이전트를 돌리는 소프트웨어 팩토리 7단계 설정과 공개 저장소를 공유했다.</p><div class="reader-sources"><a href="https://x.com/szw666888/status/2137842085164363829" rel="noopener">@szw666888 게시물</a></div></div></li></ol></section><section class="reader-now"><h2>현재 상황</h2><p class="reader-status">현재 판정 <strong>미확인</strong></p><p>X 계정은 7단계를 소개했지만 poteto의 직접 공개와 병합 실적은 확인되지 않았다.</p><h3>남은 쟁점</h3><ul><li>poteto의 원본 발표나 운영 문서가 확보되는 시점에 공개일과 7단계 구성, 승인 예외를 대조한다.</li><li>poteto가 공개한 운영 문서에 Grok Bot과 Matcha의 역할, 야간 병합 권한이 함께 명시되는지</li></ul></section></div><section class="issue-background"><h2>이슈 배경</h2><p>10월 17일 note.com에 실린 글은 Cursor용으로 공개된 pstack의 문서를 바탕으로 Claude Code 설치 방법과 작업 유형별 절차를 소개했다.</p><small><a href="https://note.com/waaasaaaviii/n/nc3af8108891c?hl=ko" target="_blank" rel="noopener noreferrer">note.com ↗</a></small><p>12월 29일 X 게시물은 작업을 배정하는 봇과 코드를 작성하고 검증하는 봇을 나누는 운영 흐름을 소개하면서 poteto의 공개 에이전트 관리 저장소 noodle을 연결했다.</p><small><a href="https://x.com/szw666888/status/2137842085164363829" target="_blank" rel="noopener noreferrer">x.com ↗</a></small><p>10월 30일 note.com에서 Mochi는 작은 Swift 버그 수정 실험에서 pstack 절차를 적용한 쪽이 Linux에서 충돌을 찾아 수정했고, Mac의 Claude Code에서는 두 방식 모두 충돌하지 않았다고 보고했다.</p><small><a href="https://note.com/mochirepo/n/n9239cdce14eb?hl=ko" target="_blank" rel="noopener noreferrer">note.com ↗</a></small></section><section class="issue-follow"><h2>남은 쟁점</h2><p>poteto가 공개한 운영 문서에 Grok Bot과 Matcha의 역할, 야간 병합 권한이 함께 명시되는지</p></section><div class="issue-detail-folds"><details class="issue-detail-fold"><summary>판정 근거와 평가</summary><section class="issue-verdict" aria-labelledby="h-current-verdict"><h2 id="h-current-verdict">이슈 전체 판정</h2><p class="issue-verdict-status">미확인</p><p>X 계정은 7단계를 소개했지만 poteto의 직접 공개와 병합 실적은 확인되지 않았다.</p></section><p class="obs">출처 3건</p><div class="meta"><b>이슈 상태 · 확인 중</b><span>최초 등록 2026-12-30 15:59 KST</span><span>마지막 새 정보 2026-12-30 15:59 KST</span><span>마지막 기록 갱신 2026-12-30 15:59 KST</span><span>대표 주장 근거 단계 · 소문</span><span>다음 확인 2026-12-30 18:59 KST</span></div><section class="vg-sec" aria-labelledby="h-eval-viz"><h2 id="h-eval-viz" class="vg-detail-heading">이슈 평가</h2>
+    <div class="vg-metrics">
+      <div class="vg-mcard"><div class="vg-mlab"><span>이슈 근거 단계</span><span>누적 2건</span></div><div class="vg-mval"><b>소문</b> 단계</div><div class="vg-steps4"><span class="cur">소문</span><span class="">정황</span><span class="">보도</span><span class="">공식</span></div></div>
+      <div class="vg-mcard"><div class="vg-mlab"><span>파급력 등급</span></div><div class="vg-mval"><b>작음</b></div></div>
+      <div class="vg-mcard"><div class="vg-mlab"><span>개연성 등급</span></div><div class="vg-mval"><b>낮음</b></div></div>
+    </div></section><section><h2>얼마나 번지고, 얼마나 그럴듯한가</h2><dl class="kv"><div><dt>파급</dt><dd><b>작음 (산업)</b>X 게시물은 개발 봇의 작업 배정부터 병합까지 7단계 절차를 소개했다.</dd></div><div><dt>개연성</dt><dd><b>낮음</b>공개된 pstack 자료에는 작업별 검증 절차가 소개돼 있어 게시물의 역할 분담 설명과 양립한다. 7단계 운영과 팀 성과가 같은 사례에서 나온 것인지는 X 게시물의 설명에 의존한다.</dd></div></dl></section></details><details class="issue-detail-fold"><summary>개별 주장 근거 단계 4개</summary><ol class="claims"><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">poteto는 Grok Bot 기반 소프트웨어 팩토리 7단계 설정을 공개했다<span class=core>핵심</span></div><p class="claim-stage">개별 주장 근거 · 소문</p><p>X의 szw666888 계정이 감자 7단계 설정이라며 소개했다.</p><p>추가 확인에 필요한 근거: Grok Bot 7단계를 담은 poteto의 원본 발표가 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">6월부터 10월까지 팀의 월간 PR 병합 수가 809건에서 10,926건으로 늘었다</div><p class="claim-stage">개별 주장 근거 · 소문</p><p>X 게시물은 월간 병합이 809건에서 10,926건, 기여자가 15명에서 227명으로 늘었다고 적었다.</p><p>추가 확인에 필요한 근거: 대상 저장소와 집계 기간이 명시된 월별 PR 기록이 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">poteto의 개인 월간 PR 병합 수는 3,127건, 롤백 비율은 약 1/200이다</div><p class="claim-stage">개별 주장 근거 · 소문</p><p>X 게시물은 개인 월간 병합이 685건에서 3,127건으로 늘고 롤백은 약 1/200이라고 적었다.</p><p>추가 확인에 필요한 근거: 기간과 분모를 명시한 개인 병합·롤백 집계가 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">검증·규칙 단계를 거치지 않은 야간 자동 병합은 위험하다</div><p class="claim-stage">개별 주장 근거 · 소문</p><p>X 게시물은 실행 영상을 병합 조건으로 두고 로그인과 결제 변경은 사람의 승인을 받으라고 했다.</p><p>추가 확인에 필요한 근거: 검증 유무에 따른 야간 병합 장애 비교 기록이 나오면</p></div></li></ol></details><details class="issue-detail-fold"><summary>전망과 확인할 것</summary><section><h2>확인할 것</h2><p class="h2note">아래 자료가 나오면 다시 검토합니다.</p><ul class="watch"><li>poteto의 원본 발표나 운영 문서가 확보되는 시점에 공개일과 7단계 구성, 승인 예외를 대조한다.</li><li>팀이 PR 집계 자료를 공개하는 시점에 6월과 10월의 월별 병합 수, 개인 롤백 건수와 분모를 확인한다.</li><li>poteto가 공개한 운영 문서에 Grok Bot과 Matcha의 역할, 야간 병합 권한이 함께 명시되는지</li><li>팀의 6월과 10월 병합 기록에서 집계 대상 저장소와 기여자 범위가 같은지</li><li>개인 병합과 롤백 기록에 집계 기간과 롤백의 분모가 명시되는지</li></ul></section></details></div><section class="related-issues"><h2>함께 볼 관련 이슈</h2><ul><li><a href="20261211-dgx-spark-qwen-inference-leaderboard.html">DGX Spark에서 Qwen4-35B-A3B 속도 1.8배 경신 보도</a><small>AI · 미확인</small></li><li><a href="20261225-ai-task-timing-mathematical-analysis.html">AI 발전을 고려한 작업 착수 시점 수학 분석</a><small>AI · 주요 내용 확인, 일부 세부 사항 미확인</small></li><li><a href="20261221-grok-build-mac-vms-android-emulator.html">Grok Build, 가상 맥·안드로이드 테스트 지원</a><small>AI · 사실</small></li><li><a href="20261221-grok-bot-training-usage-limits.html">머스크, Grok Bot 사용 한도와 데이터 학습 조건 밝혀</a><small>AI · 주요 내용 확인, 일부 세부 사항 미확인</small></li></ul></section><p class="h2note">이슈 업데이트 2026-12-30 15:59 KST</p><section><h2>이야기가 쌓인 과정</h2><p class="h2note">시각은 한국시간입니다.</p><div data-event-history><ol class="tl"><li id="ev=2026-12-29" data-event-id="65f9fa22a9e0b72541d2d3fa" data-event-day="2026-12-29" data-report-day="2026-12-29"><div class="timeline-dates" id="ev=2026-12-29&amp;event=65f9fa22a9e0b72541d2d3fa"><span>발생일 미상</span><span>보도·발표 2026-12-29 18:24</span><span>기록 2026-12-30 15:59</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><div>poteto가 Grok Bot으로 병렬 에이전트를 돌리는 소프트웨어 팩토리 7단계 설정과 공개 저장소를 공유했다.<details class="event-sources"><summary>출처 1건</summary><ul><li><a href="https://x.com/szw666888/status/2137842085164363829">@szw666888 게시물</a><time>2026-12-29</time></li></ul></details></div></li><li data-event-id="70b186e2665eeed1b67ab8ab" data-event-day="2026-12-29" data-report-day="2026-12-29"><div class="timeline-dates" id="ev=2026-12-29&amp;event=70b186e2665eeed1b67ab8ab"><span>발생 2026-12-29 18:24</span><span>보도·발표 2026-12-29 18:24</span><span>기록 2026-12-30 15:59</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><div>X의 szw666888 계정이 poteto의 개발 봇 운영법을 7단계로 소개했다.<details class="event-sources"><summary>출처 1건</summary><ul><li><a href="https://x.com/szw666888/status/2137842085164363829">@szw666888 게시물</a><time>2026-12-29</time></li></ul></details></div></li></ol></div></section><section><h2>출처</h2><details class="more"><summary>모든 출처 3건</summary><ol class="src"><li><a href="https://x.com/szw666888/status/2137842085164363829" rel="noopener">@szw666888 원문(X)</a> <small>2차 출처</small></li><li><a href="https://note.com/waaasaaaviii/n/nc3af8108891c?hl=ko" rel="noopener">[10/17 오늘의 AI 뉴스] Cursor용 플러그인 &#x27;pstack&#x27;의 Claude Code 지원과 모델 분담을 통한 구현 워크플로우</a> <small>2차 출처</small></li><li><a href="https://note.com/mochirepo/n/n9239cdce14eb?hl=ko" rel="noopener">Cursor 엔지니어의 스킬 모음 &#x27;pstack&#x27;을 Swift의 작은 버그 수정으로 테스트해 보았다. Linux에서는 차이가 났지만, Mac에서는 차이가 없었다</a> <small>2차 출처</small></li></ol></details></section></article></main><footer><div class="wrap">이슈는 확인 전 주장을 함께 다룹니다. 판정과 근거 단계는 마지막 확인 시각 기준이며 바뀔 수 있습니다. 투자 판단의 근거로 쓰지 마십시오. <a href="../feed.xml">RSS</a></div></footer><script src="../issue_cards.js?v=16df2d73"></script><script>
+(function(){
+  var NS = 'http://www.w3.org/2000/svg';
+  function ensureTip(c){
+    var t = c.querySelector('.vg-tip');
+    if(!t){ t = document.createElement('div'); t.className = 'vg-tip'; t.setAttribute('aria-hidden','true'); c.appendChild(t); }
+    return t;
+  }
+  function showTip(c, target, text){
+    var t = ensureTip(c), cr = c.getBoundingClientRect(), tr = target.getBoundingClientRect();
+    t.textContent = text;
+    t.style.left = Math.max(70, Math.min(cr.width - 70, tr.left - cr.left + tr.width/2)) + 'px';
+    t.style.top = Math.max(20, tr.top - cr.top) + 'px';
+    t.classList.add('on');
+  }
+  function hideTip(c){ var t = c.querySelector('.vg-tip'); if(t) t.classList.remove('on'); }
+
+  // 1. 관심 분야 칩 필터
+  document.querySelectorAll('.vg-chips').forEach(function(bar){
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('button[data-topic]');
+      if(!btn) return;
+      var topic = btn.getAttribute('data-topic');
+      bar.querySelectorAll('button').forEach(function(b){ b.classList.toggle('on', b === btn); });
+      document.querySelectorAll('.vg-pt').forEach(function(pt){
+        pt.classList.toggle('is-dim', !(topic === 'all' || pt.getAttribute('data-topic') === topic));
+      });
+      document.querySelectorAll('.cards .card[data-topic]').forEach(function(card){
+        card.classList.toggle('is-hidden', !(topic === 'all' || card.getAttribute('data-topic') === topic));
+      });
+    });
+  });
+
+  // 2. 2컬럼 스플릿 플로팅 지도 ↔ 우측 인스펙터 카드 실시간 연동
+  document.querySelectorAll('[data-scatter]').forEach(function(box){
+    var insp = box.querySelector('.vg-insp');
+    var deskSvg = box.querySelector('svg.vg-desk');
+    var cxL = deskSvg ? deskSvg.querySelector('.vg-cx') : null;
+    var cyL = deskSvg ? deskSvg.querySelector('.vg-cy') : null;
+    var cGrp = deskSvg ? deskSvg.querySelector('.vg-constellation') : null;
+    var pinned = null;
+
+    function drawLinks(pt){
+      if(!cGrp || !deskSvg) return;
+      cGrp.innerHTML = '';
+      var th = pt ? pt.getAttribute('data-thread') : '';
+      if(!th) return;
+      var x1 = parseFloat(pt.getAttribute('data-x')||'0'), y1 = parseFloat(pt.getAttribute('data-y')||'0');
+      deskSvg.querySelectorAll('.vg-pt[data-thread="' + th + '"]').forEach(function(o){
+        if(o === pt) return;
+        var x2 = parseFloat(o.getAttribute('data-x')||'0'), y2 = parseFloat(o.getAttribute('data-y')||'0');
+        var p = document.createElementNS(NS, 'path');
+        p.setAttribute('d', 'M'+x1+' '+y1+' Q'+((x1+x2)/2)+' '+((y1+y2)/2-14)+' '+x2+' '+y2);
+        cGrp.appendChild(p);
+      });
+    }
+    function setCross(pt){
+      if(!cxL || !cyL) return;
+      if(!pt){ cxL.classList.remove('on'); cyL.classList.remove('on'); return; }
+      var x = pt.getAttribute('data-x'), y = pt.getAttribute('data-y');
+      if(!x || !y) return;
+      cxL.setAttribute('x1',x); cxL.setAttribute('x2',x); cxL.classList.add('on');
+      cyL.setAttribute('y1',y); cyL.setAttribute('y2',y); cyL.classList.add('on');
+    }
+    function renderInsp(pt){
+      if(!insp || !pt) return;
+      var st = pt.getAttribute('data-st') || 'R';
+      var stName = pt.getAttribute('data-stname') || '';
+      var impW = pt.getAttribute('data-impw') || '보통', impP = pt.getAttribute('data-impp') || '60';
+      var plW = pt.getAttribute('data-plw') || '보통', plP = pt.getAttribute('data-plp') || '60';
+      var verdict = pt.getAttribute('data-verdict') || '';
+      insp.innerHTML =
+        '<div><div class="vg-insp-top"><span class="vg-pill ' + st + '">' + stName + '</span><span>' + verdict + '</span></div>' +
+        '<h3>' + (pt.getAttribute('data-title')||'') + '</h3>' +
+        '<p>' + (pt.getAttribute('data-line')||'') + '</p></div>' +
+        '<div><div class="vg-insp-bars">' +
+        '<div class="vg-ib"><label><span>파급력</span><b>' + impW + '</b></label><div class="bar"><i style="width:' + impP + '%"></i></div></div>' +
+        '<div class="vg-ib"><label><span>개연성</span><b>' + plW + '</b></label><div class="bar"><i style="width:' + plP + '%"></i></div></div>' +
+        '</div><div class="vg-insp-foot"><small>' + (pt.getAttribute('data-thname')||'독립 이슈') + '</small>' +
+        '<a class="vg-btn" href="' + (pt.getAttribute('data-url')||'#') + '">이슈 열기</a></div></div>';
+    }
+
+    box.addEventListener('mouseover', function(ev){
+      var pt = ev.target.closest('.vg-pt');
+      if(pt){
+        setCross(pt); drawLinks(pt);
+        if(!pinned) renderInsp(pt);
+        showTip(box.querySelector('.vg-canvas-wrap') || box, pt, pt.getAttribute('data-short') || '');
+      }
+    });
+    box.addEventListener('mouseout', function(ev){
+      if(ev.target.closest('.vg-pt')){
+        hideTip(box.querySelector('.vg-canvas-wrap') || box);
+        setCross(pinned); drawLinks(pinned);
+      }
+    });
+    box.addEventListener('click', function(ev){
+      var pt = ev.target.closest('.vg-pt');
+      if(pt){
+        pinned = pt;
+        var th = pt.getAttribute('data-thread') || '';
+        box.querySelectorAll('.vg-pt').forEach(function(p){
+          var same = (p === pt) || (th && p.getAttribute('data-thread') === th);
+          p.classList.toggle('is-sel', p === pt);
+          p.classList.toggle('is-dim', !same);
+        });
+        setCross(pt); drawLinks(pt); renderInsp(pt);
+        return;
+      }
+      if(ev.target.closest('svg')){
+        pinned = null;
+        box.querySelectorAll('.vg-pt').forEach(function(p){ p.classList.remove('is-sel','is-dim'); });
+        setCross(null); drawLinks(null);
+      }
+    });
+  });
+
+  // 3. 줄기 지도: 점 클릭 시에만 하단 1줄 요약 바 열림 / 줄기 클릭 시 연결 강조
+  document.querySelectorAll('[data-thread-viz]').forEach(function(box){
+    IssueCards.threadHover(box);
+    var readout = box.querySelector('.vg-readout');
+    var cards = JSON.parse(document.getElementById("thread-cards")?.textContent || "{}");
+    var activeLane = null;
+    function focusLane(lid, toggle = true){
+      activeLane = toggle && activeLane === lid ? null : lid;
+      var linked = new Set(activeLane ? [activeLane] : []);
+      if(activeLane){
+        box.querySelectorAll('[data-link-a]').forEach(function(lk){
+          var a = lk.getAttribute('data-link-a'), b = lk.getAttribute('data-link-b');
+          if(a === activeLane) linked.add(b);
+          if(b === activeLane) linked.add(a);
+        });
+      }
+      box.querySelectorAll('.vg-lane').forEach(function(el){
+        const id = el.getAttribute("data-lane-id");
+        el.classList.toggle("is-focused", activeLane === id);
+        el.classList.toggle("is-dim", Boolean(activeLane && !linked.has(id)));
+      });
+    }
+    box.addEventListener('mouseover', function(ev){
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n) return;
+      var h = ev.target.closest('[data-lane-hit]');
+      if(h){ showTip(box, h, (h.textContent||'') + ' · 연결 강조'); }
+    });
+    box.addEventListener('mouseout', function(ev){
+      if(ev.target.closest('.vg-node[data-ev]') || ev.target.closest('[data-lane-hit]')) hideTip(box);
+    });
+    function showNode(n){
+      box.querySelectorAll(".vg-node.is-sel").forEach(x => x.classList.remove("is-sel"));
+      n.classList.add("is-sel");
+      const id = n.closest(".vg-lane")?.dataset.laneId;
+      const url = n.dataset.url;
+      const card = cards[id];
+      if (card) {
+        IssueCards.threadCard(readout, card, url, n.dataset.ev, n.dataset.meta, n.dataset.sources);
+        const home = document.querySelector(".u-svc [aria-current=page]");
+        if (home) home.href = "../index.html#focus=" + encodeURIComponent(id);
+      } else {
+        readout.textContent = n.dataset.meta + " " + n.dataset.ev;
+      }
+      readout.classList.add("on");
+    }
+    box.addEventListener("click", function(ev){
+      const point = ev.target.closest(".vg-node[data-ev]");
+      if (point && readout) {
+        showNode(point);
+        if (cards[point.closest(".vg-lane")?.dataset.laneId]) readout.scrollIntoView({block: "nearest"});
+        return;
+      }
+      const label = ev.target.closest("[data-lane-hit]");
+      if (label) focusLane(label.dataset.laneHit);
+    });
+    box.addEventListener("keydown", function(ev){
+      const point = ev.target.closest(".vg-node[data-ev]");
+      if (!point || (ev.key !== "Enter" && ev.key !== " ")) return;
+      ev.preventDefault();
+      showNode(point);
+      readout.querySelector("summary")?.focus();
+    });
+    function applyFocus(){
+      const rawId = IssueCards.hashValue("focus");
+      const aliasData = document.getElementById("thread-aliases");
+      const aliases = aliasData ? JSON.parse(aliasData.textContent) : {};
+      const id = Object.prototype.hasOwnProperty.call(aliases, rawId) ? aliases[rawId] : rawId;
+      const lane = Array.from(box.querySelectorAll(".vg-lane")).find(
+        el => el.dataset.laneId === id && el.closest("svg").getClientRects().length
+      );
+      if (!lane) {
+        if (activeLane) focusLane(activeLane);
+        const entry = document.getElementById("focus=" + id);
+        if (entry) entry.scrollIntoView({block: "nearest"});
+        return;
+      }
+      focusLane(id, false);
+      const points = lane.querySelectorAll(".vg-node[data-ev]");
+      if (points.length) showNode(points[points.length - 1]);
+      lane.scrollIntoView({block: "nearest", inline: "nearest"});
+    }
+    if (document.getElementById("thread-cards")) {
+      applyFocus();
+      window.addEventListener("hashchange", applyFocus);
+    }
+  });
+  IssueCards.detailHash();
+
+  // 4. 이슈 상세 궤적 노드 클릭
+  document.querySelectorAll('[data-traj-viz]').forEach(function(box){
+    var readout = box.querySelector('.vg-readout');
+    var meta = readout.querySelector('.vr-meta');
+    var text = readout.querySelector('.vr-text');
+    var status = box.querySelector('[role=status]');
+    var link = readout.querySelector('.vr-link');
+    function select(node){
+      box.querySelectorAll('.vg-node.is-sel').forEach(function(previous){
+        previous.classList.remove('is-sel');
+        previous.setAttribute('aria-pressed', 'false');
+      });
+      node.classList.add('is-sel');
+      node.setAttribute('aria-pressed', 'true');
+      meta.textContent = node.dataset.meta;
+      text.textContent = node.dataset.ev;
+      link.href = node.dataset.url;
+      readout.classList.add('on');
+      status.textContent = node.dataset.meta + '. ' + node.dataset.ev;
+    }
+    box.addEventListener('mouseover', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(node) showTip(box, node, node.dataset.kw || '');
+    });
+    box.addEventListener('mouseout', function(ev){
+      if(ev.target.closest('.vg-node[data-ev]')) hideTip(box);
+    });
+    box.addEventListener('click', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(node) select(node);
+    });
+    box.addEventListener('keydown', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(!node || (ev.key !== 'Enter' && ev.key !== ' ')) return;
+      ev.preventDefault();
+      select(node);
+    });
+  });
+
+  // 5. 카드 미니 타임라인 점 클릭 → 인라인 요약
+  document.querySelectorAll('.card .strip').forEach(function(st){
+    var card = st.closest('.card');
+    if(!card) return;
+    st.addEventListener('click', function(ev){
+      var dot = ev.target.closest('i[data-ev]');
+      if(!dot) return;
+      st.querySelectorAll('i.is-sel').forEach(function(d){ d.classList.remove('is-sel'); });
+      dot.classList.add('is-sel');
+      var out = card.querySelector('.strip-readout');
+      if(!out){ out = document.createElement('div'); out.className = 'strip-readout'; out.setAttribute('aria-live','polite'); card.appendChild(out); }
+      out.innerHTML = '<b>' + (dot.getAttribute('data-meta')||'') + '</b>' + (dot.getAttribute('data-ev')||'');
+      out.classList.add('on');
+    });
+  });
+})();
+</script><script>(function(){var b=document.getElementById("ai-theme-btn");if(!b)return;function s(){b.textContent=(document.documentElement.getAttribute("data-theme")==="dark")?"라이트":"다크";}s();b.addEventListener("click",function(){var n=(document.documentElement.getAttribute("data-theme")==="dark")?"light":"dark";document.documentElement.setAttribute("data-theme",n);try{localStorage.setItem("ai-news-theme",n);localStorage.setItem("ai-issue-theme",n);}catch(e){}s();});})();</script></body></html>
