@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T07:49:39Z",
- "rev": "77a06016c1c5",
+ "updated_at": "2026-12-30T07:52:37Z",
+ "rev": "4a00c68b0a96",
  "count": 387,
  "latest": [
+  {
+   "id": "20261230-research-sites-outages-coincidence",
+   "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
+   "summary": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다.",
+   "updated_at": "2026-12-30T16:49+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:49+09:00",
+    "label": "미확인",
+    "line": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261216-anthropic-humanoid-robot-rumor",
+   "title": "Anthropic '피지컬 AI·휴머노이드 로봇 2주 내 공개' 주장, 공식 근거 없음",
+   "summary": "익명 계정의 단일 주장이며, 2주 내 공개를 뒷받침하는 공식 발표나 언론 보도가 없다.",
+   "updated_at": "2026-12-30T16:49+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:49+09:00",
+    "label": "미확인",
+    "line": "익명 계정의 단일 주장이며, 2주 내 공개를 뒷받침하는 공식 발표나 언론 보도가 없다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261216-anthropic-economic-index-december-2026",
+   "title": "Anthropic Economic Index 12월 보고서, AI 노출 산업 생산성 20% 상승 발표",
+   "summary": "미국의 AI 노출 산업(소프트웨어·금융 등) 근로자 생산성이 2022년 이후 20% 상승했다.",
+   "updated_at": "2026-12-30T16:49+09:00",
+   "verdict": {
+    "at": "2026-12-16T19:02+09:00",
+    "label": "사실",
+    "line": "미국의 AI 노출 산업(소프트웨어·금융 등) 근로자 생산성이 2022년 이후 20% 상승했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261230-biology-breakthroughs-year-roundup",
    "title": "지난 1년 생명과학 성과 10가지 소개",
@@ -141,20 +183,6 @@
     "line": "제작자는 X에서 소파 드럼을 소개했으며 실제 제작과 작동은 별도 자료로 확인되지 않았다."
    },
    "status": "closed",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-research-sites-outages-coincidence",
-   "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
-   "summary": "스프링거 네이처는 시스템 중단을 공지했으며 연구 부정행위 보도와의 연관성은 확인되지 않았다.",
-   "updated_at": "2026-12-30T16:06+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:06+09:00",
-    "label": "미확인",
-    "line": "스프링거 네이처는 시스템 중단을 공지했으며 연구 부정행위 보도와의 연관성은 확인되지 않았다."
-   },
-   "status": "monitoring",
    "category": "other",
    "events_count": 0
   },
@@ -393,34 +421,6 @@
     "line": "모델 공개는 보도됐으나 평가 수치는 시험별로 분리해야 한다."
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261214-deepmind-alphafold-kinome-release",
-   "title": "DeepMind, AlphaFold Kinome과 1억 5천만 건 공개",
-   "summary": "Google DeepMind 공식 블로그가 공개를 발표했고 다수 언론이 스위치 예측 모델로 보도했다.",
-   "updated_at": "2026-12-30T14:45+09:00",
-   "verdict": {
-    "at": "2026-12-30T14:45+09:00",
-    "label": "사실",
-    "line": "Google DeepMind 공식 블로그가 공개를 발표했고 다수 언론이 스위치 예측 모델로 보도했다."
-   },
-   "status": "paused",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261214-anthropic-490k-ai-survey-release",
-   "title": "Anthropic, 180개국 49만 명 AI 인식 조사 결과 공개",
-   "summary": "Anthropic 공식 게시물과 여러 언론 보도가 규모와 대화 공개를 확인했다.",
-   "updated_at": "2026-12-30T14:35+09:00",
-   "verdict": {
-    "at": "2026-12-22T00:06+09:00",
-    "label": "사실",
-    "line": "Anthropic 공식 게시물과 여러 언론 보도가 규모와 대화 공개를 확인했다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
