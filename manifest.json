@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T04:27:40Z",
- "rev": "639139e00be9",
+ "updated_at": "2026-12-30T04:37:06Z",
+ "rev": "59d1d89b43c3",
  "count": 376,
  "latest": [
+  {
+   "id": "20261211-tesla-samsung-taylor-fab-talent",
+   "title": "테슬라, 삼성 테일러 팹 엔지니어 고급 인력 유출 발생",
+   "summary": "연봉 20만 달러 조건의 테슬라 이직 사례는 매일경제의 보도를 근거로 한다.",
+   "updated_at": "2026-12-30T13:35+09:00",
+   "verdict": {
+    "at": "2026-12-17T12:03+09:00",
+    "label": "사실",
+    "line": "연봉 20만 달러 조건의 테슬라 이직 사례는 매일경제의 보도를 근거로 한다."
+   },
+   "status": "monitoring",
+   "category": "kr_controversy",
+   "events_count": 0
+  },
   {
    "id": "20261211-suleyman-model-welfare-warning",
    "title": "술레이만이 앤트로픽의 AI 복지 논의에 제기한 우려",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-model-restrictions-backlash",
-   "title": "앤트로픽 모델 제한·성능 조정 및 각계 반발 보도",
-   "summary": "앤트로픽의 사전학습 연구 제한 발표와 이용자 반발이 각각 확인된다.",
-   "updated_at": "2026-12-30T09:53+09:00",
-   "verdict": {
-    "at": "2026-12-28T19:17+09:00",
-    "label": "핵심은 사실",
-    "line": "앤트로픽의 사전학습 연구 제한 발표와 이용자 반발이 각각 확인된다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
