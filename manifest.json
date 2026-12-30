@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T13:37:19Z",
- "rev": "3ea3d63e5460",
+ "updated_at": "2026-12-30T14:07:47Z",
+ "rev": "170acaf2b20e",
  "count": 387,
  "latest": [
+  {
+   "id": "20261221-math-solved-countdown",
+   "title": "수학 문제 해결 41일 남았다는 풍자",
+   "summary": "X 게시물은 인용 글의 70일을 41일로 줄여 모든 수학 문제가 풀린다는 풍자를 이어갔다.",
+   "updated_at": "2026-12-30T23:05+09:00",
+   "verdict": {
+    "at": "2026-12-30T23:05+09:00",
+    "label": "미확인",
+    "line": "X 게시물은 인용 글의 70일을 41일로 줄여 모든 수학 문제가 풀린다는 풍자를 이어갔다."
+   },
+   "status": "closed",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261221-local-ai-hardware-question-flagging",
    "title": "로컬 AI 하드웨어 질문 위험 분류 논란",
@@ -407,20 +421,6 @@
     "line": "작성자는 구체적인 작업과 주간 한도를 선택 기준으로 제시했다."
    },
    "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-neuron-ttf-font-image-model",
-   "title": "폰트 파일 기반 온디바이스 이미지 모델 Neuron.ttf 공개",
-   "summary": "개발자가 X에서 Neuron.ttf를 발표했으며 파일 배포와 성능 재현은 미확인이다.",
-   "updated_at": "2026-12-30T19:35+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:28+09:00",
-    "label": "미확인",
-    "line": "개발자가 X에서 Neuron.ttf를 발표했으며 파일 배포와 성능 재현은 미확인이다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }
