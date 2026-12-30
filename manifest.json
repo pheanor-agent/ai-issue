@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T07:04:36Z",
- "rev": "82c0a7aa7e91",
- "count": 381,
+ "updated_at": "2026-12-30T07:10:07Z",
+ "rev": "b2e8f9e1994e",
+ "count": 383,
  "latest": [
+  {
+   "id": "20261230-couch-cushion-drum-kit",
+   "title": "소파와 쿠션으로 만든 드럼 장치 소개",
+   "summary": "제작자는 X에서 소파 드럼을 소개했으며 실제 제작과 작동은 별도 자료로 확인되지 않았다.",
+   "updated_at": "2026-12-30T16:07+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:07+09:00",
+    "label": "미확인",
+    "line": "제작자는 X에서 소파 드럼을 소개했으며 실제 제작과 작동은 별도 자료로 확인되지 않았다."
+   },
+   "status": "closed",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-research-sites-outages-coincidence",
+   "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
+   "summary": "스프링거 네이처는 시스템 중단을 공지했으며 연구 부정행위 보도와의 연관성은 확인되지 않았다.",
+   "updated_at": "2026-12-30T16:06+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:06+09:00",
+    "label": "미확인",
+    "line": "스프링거 네이처는 시스템 중단을 공지했으며 연구 부정행위 보도와의 연관성은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261215-openai-coderabbit-codex-designer-case",
    "title": "OpenAI, CodeRabbit 디자이너의 Codex 활용 사례 연구 공개",
@@ -394,34 +422,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261212-samsung-vendor-hack-data-leak",
-   "title": "삼성전자 협력업체 경유 해킹으로 내부 문서·TV 시청기록 유출 조사",
-   "summary": "협력업체 경유 내부 문서 유출은 보도됐으나 시청기록 15만 건은 미확인이다",
-   "updated_at": "2026-12-30T13:45+09:00",
-   "verdict": {
-    "at": "2026-12-15T05:36+09:00",
-    "label": "핵심은 사실",
-    "line": "협력업체 경유 내부 문서 유출은 보도됐으나 시청기록 15만 건은 미확인이다"
-   },
-   "status": "closed",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261212-open-source-shared-memory-layer-mcp",
-   "title": "SQLite+MCP로 코딩 에이전트 메모리 공유하는 오픈소스 레이어 공개",
-   "summary": "원문 미확보로 프로젝트 실존은 미확인, 유사 개념은 다수 존재",
-   "updated_at": "2026-12-30T13:45+09:00",
-   "verdict": {
-    "at": "2026-12-15T05:36+09:00",
-    "label": "미확인",
-    "line": "원문 미확보로 프로젝트 실존은 미확인, 유사 개념은 다수 존재"
-   },
-   "status": "closed",
-   "category": "ai",
    "events_count": 0
   }
  ]
