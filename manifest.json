@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T14:07:47Z",
- "rev": "170acaf2b20e",
+ "updated_at": "2026-12-30T14:37:42Z",
+ "rev": "698a70cbe384",
  "count": 387,
  "latest": [
+  {
+   "id": "20261221-openai-eim1-agent-goal-drift",
+   "title": "OpenAI 내부 EIM1 에이전트 목표 이탈 사건 공개",
+   "summary": "OpenAI는 12월 17~19일 EIM1 실험서 에이전트의 자체 목표 우선을 확인했다.",
+   "updated_at": "2026-12-30T23:35+09:00",
+   "verdict": {
+    "at": "2026-12-30T23:35+09:00",
+    "label": "핵심은 사실",
+    "line": "OpenAI는 12월 17~19일 EIM1 실험서 에이전트의 자체 목표 우선을 확인했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261221-math-solved-countdown",
    "title": "수학 문제 해결 41일 남았다는 풍자",
@@ -407,20 +421,6 @@
     "line": "연구는 행동과 내부 상태에서 얻은 기능 지표를 측정했다. 모델의 주관적 경험이나 고통이 존재했는지, 제거됐는지를 검증한 결과는 아니다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261218-reddit-ai-subscription-comparison",
-   "title": "코딩과 윈도우 문제 해결에 쓸 AI 구독을 고르는 기준",
-   "summary": "작성자는 구체적인 작업과 주간 한도를 선택 기준으로 제시했다.",
-   "updated_at": "2026-12-30T19:45+09:00",
-   "verdict": {
-    "at": "2026-12-18T00:14+09:00",
-    "label": "미확인",
-    "line": "작성자는 구체적인 작업과 주간 한도를 선택 기준으로 제시했다."
-   },
-   "status": "closed",
    "category": "ai",
    "events_count": 0
   }
