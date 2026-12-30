@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T09:29:19Z",
- "rev": "c7b1eed9d702",
+ "updated_at": "2026-12-30T09:38:24Z",
+ "rev": "cd04ad88e4e9",
  "count": 387,
  "latest": [
+  {
+   "id": "20261217-overact-llm-proactive-over-authorization",
+   "title": "LLM 에이전트 무단 개인정보 과잉 수집 연구 'OverAct' 공개",
+   "summary": "오버액트 연구진은 네 계열의 모델 일곱 개를 시험한 결과를 논문으로 공개했다.",
+   "updated_at": "2026-12-30T18:35+09:00",
+   "verdict": {
+    "at": "2026-12-30T18:35+09:00",
+    "label": "핵심은 사실",
+    "line": "오버액트 연구진은 네 계열의 모델 일곱 개를 시험한 결과를 논문으로 공개했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261217-lutnick-exit-odds-rumor",
+   "title": "루트닉 경질·사임 확률 60%설, 폴리마켓·설문 원자료 미확인",
+   "summary": "상원 증언 일정·의회 조사 지지율은 보도됐으나 폴리마켓 3월 31일 퇴임 계약·약 60% 가격은 미검증이다.",
+   "updated_at": "2026-12-30T18:35+09:00",
+   "verdict": {
+    "at": "2026-12-17T18:15+09:00",
+    "label": "핵심 미확인",
+    "line": "상원 증언 일정·의회 조사 지지율은 보도됐으나 폴리마켓 3월 31일 퇴임 계약·약 60% 가격은 미검증이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261230-research-sites-outages-coincidence",
    "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
@@ -393,34 +421,6 @@
     "line": "OpenAI 공식 사례 연구로 디자이너의 Codex 활용 배포와 20분 제작은 확인, 효과의 일반화는 미확인"
    },
    "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-poteto-grok-software-factory-setup",
-   "title": "poteto의 Grok Bot 소프트웨어 팩토리 설정 공개",
-   "summary": "X 계정은 7단계를 소개했지만 poteto의 직접 공개와 병합 실적은 확인되지 않았다.",
-   "updated_at": "2026-12-30T15:59+09:00",
-   "verdict": {
-    "at": "2026-12-30T15:59+09:00",
-    "label": "미확인",
-    "line": "X 계정은 7단계를 소개했지만 poteto의 직접 공개와 병합 실적은 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-meta-stem-fission-open-source",
-   "title": "Meta, 음원 분리 모델 Stem Fission 오픈소스 공개",
-   "summary": "Meta의 GitHub 저장소에 MIT가 표시됐으며 가중치 적용 범위는 미확인이다.",
-   "updated_at": "2026-12-30T15:58+09:00",
-   "verdict": {
-    "at": "2026-12-30T15:58+09:00",
-    "label": "미확인",
-    "line": "Meta의 GitHub 저장소에 MIT가 표시됐으며 가중치 적용 범위는 미확인이다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }
