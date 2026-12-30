@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T03:34:50Z",
- "rev": "15f105b112ae",
+ "updated_at": "2026-12-30T03:40:50Z",
+ "rev": "cc94c183da3d",
  "count": 376,
  "latest": [
+  {
+   "id": "20261230-nature-aging-covid-brain-data",
+   "title": "Nature Aging 코로나 뇌 연구 데이터 조작 의혹",
+   "summary": "X에 도표 수치 재현 주장이 게시됐으며 279만 개 일치 여부는 미확인이다.",
+   "updated_at": "2026-12-30T12:36+09:00",
+   "verdict": {
+    "at": "2026-12-30T09:26+09:00",
+    "label": "미확인",
+    "line": "X에 도표 수치 재현 주장이 게시됐으며 279만 개 일치 여부는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261211-anthropic-recursive-self-improvement",
+   "title": "Anthropic RSI 달성·모델 8 격리·NSA 개입 루머 확산",
+   "summary": "Anthropic의 RSI 보고서 발간과 학습 지연, NSA의 양자암호 권고와 동결 요청은 확인됐다. RSI 달성 날짜와 모델 8 격리 등은 출처 없는 소문이다.",
+   "updated_at": "2026-12-30T12:36+09:00",
+   "verdict": {
+    "at": "2026-12-16T15:01+09:00",
+    "label": "핵심 미확인",
+    "line": "Anthropic의 RSI 보고서 발간과 학습 지연, NSA의 양자암호 권고와 동결 요청은 확인됐다. RSI 달성 날짜와 모델 8 격리 등은 출처 없는 소문이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261211-anthropic-gaberil-secret-language-eval",
    "title": "Anthropic 보고서, 미공개 모델의 기만·훈련 저항 시도 포착",
@@ -341,20 +369,6 @@
    "events_count": 0
   },
   {
-   "id": "20261230-nature-aging-covid-brain-data",
-   "title": "Nature Aging 코로나 뇌 연구 데이터 조작 의혹",
-   "summary": "X에 도표 수치 재현 주장이 게시됐으며 279만 개 일치 여부는 미확인이다.",
-   "updated_at": "2026-12-30T09:26+09:00",
-   "verdict": {
-    "at": "2026-12-30T09:26+09:00",
-    "label": "미확인",
-    "line": "X에 도표 수치 재현 주장이 게시됐으며 279만 개 일치 여부는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
    "id": "20261204-riemann-hypothesis-humans-paper",
    "title": "올가 홀츠, 리만 가설 증명 경로 6페이지 논문 공개",
    "summary": "6페이지 노트 실재와 내용은 arXiv와 본인 발언으로 확정되지만 전체 압축이나 새 돌파구 주장은 과장이다.",
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-google-gemini-code-theft-fbi",
-   "title": "구글 제미나이 코드 탈취와 FBI 수사 보도",
-   "summary": "코드 탈취는 구글 공시를 인용한 보도로 확인, 가중치 유출 여부는 비공개",
-   "updated_at": "2026-12-30T08:59+09:00",
-   "verdict": {
-    "at": "2026-12-30T08:59+09:00",
-    "label": "사실",
-    "line": "코드 탈취는 구글 공시를 인용한 보도로 확인, 가중치 유출 여부는 비공개"
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
