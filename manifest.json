@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T08:57:21Z",
- "rev": "dd96a0b87fe2",
+ "updated_at": "2026-12-30T09:09:36Z",
+ "rev": "b7d96544f1a9",
  "count": 387,
  "latest": [
+  {
+   "id": "20261217-allstate-ai-cyber-attack-outage",
+   "title": "Allstate, AI 사이버 공격으로 인한 서비스 장애 발표",
+   "summary": "올스테이트가 AI 기반 사이버 공격을 11월 장애 원인으로 공식 공시했다.",
+   "updated_at": "2026-12-30T18:05+09:00",
+   "verdict": {
+    "at": "2026-12-19T02:03+09:00",
+    "label": "사실",
+    "line": "올스테이트가 AI 기반 사이버 공격을 11월 장애 원인으로 공식 공시했다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261216-tutor-intelligence-skydive-robot-arm",
+   "title": "Tutor Intelligence, OpenAI Skydive로 실제 로봇 팔 원격 조작 시연 공개",
+   "summary": "Tutor Intelligence 창업자가 OpenAI의 신규 컴퓨터 조작 에이전트 Skydive를 웹 제어 패널에 연결해 로봇 팔로 블록 집어 넣기를 시연한 것은 OpenAI 공식 발표와 복수 언론 보도로 확인되며, 속도 세부 수치와 가정 진입 시점 앞당겨진다는 평가는 일부 해석·과장이다.",
+   "updated_at": "2026-12-30T18:05+09:00",
+   "verdict": {
+    "at": "2026-12-17T11:02+09:00",
+    "label": "핵심은 사실",
+    "line": "Tutor Intelligence 창업자가 OpenAI의 신규 컴퓨터 조작 에이전트 Skydive를 웹 제어 패널에 연결해 로봇 팔로 블록 집어 넣기를 시연한 것은 OpenAI 공식 발표와 복수 언론 보도로 확인되며, 속도 세부 수치와 가정 진입 시점 앞당겨진다는 평가는 일부 해석·과장이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261230-research-sites-outages-coincidence",
    "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
@@ -393,34 +421,6 @@
     "line": "프레드 가오와 SBS는 9월 발언으로 전했고, 중국어 원문은 미확인이다."
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261215-kung-fu-santa-preview-video-rumor",
-   "title": "익명 영상 모델 'Kung Fu Santa Preview' 상위권설",
-   "summary": "FourWeekMBA가 1위를 보도했지만 여러 언론은 같은 날 HappyWan 1위를 보도했다",
-   "updated_at": "2026-12-30T15:45+09:00",
-   "verdict": {
-    "at": "2026-12-30T15:45+09:00",
-    "label": "미확인",
-    "line": "FourWeekMBA가 1위를 보도했지만 여러 언론은 같은 날 HappyWan 1위를 보도했다"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261215-harari-ft-ai-agent-coordination-risk",
-   "title": "하라리, FT 기고서에서 AI 상호 조직화 위험과 검증 연구 촉구",
-   "summary": "하라리가 2026년 12월 12일자 FT에 AI 안전성 판별 관련 기고를 실었다.",
-   "updated_at": "2026-12-30T15:35+09:00",
-   "verdict": {
-    "at": "2026-12-15T06:33+09:00",
-    "label": "미확인",
-    "line": "하라리가 2026년 12월 12일자 FT에 AI 안전성 판별 관련 기고를 실었다."
-   },
-   "status": "closed",
    "category": "ai",
    "events_count": 0
   }
