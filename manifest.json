@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T04:09:33Z",
- "rev": "6a5f31abcf94",
+ "updated_at": "2026-12-30T04:17:33Z",
+ "rev": "e8a63c5464bf",
  "count": 376,
  "latest": [
+  {
+   "id": "20261211-nvidia-gpu-rental-tracking-megaspeed",
+   "title": "엔비디아, 해외 GPU 임대·추적 전환 발표",
+   "summary": "임대·추적 제안은 보도됐지만 주가·사임설은 미검증이다.",
+   "updated_at": "2026-12-30T13:14+09:00",
+   "verdict": {
+    "at": "2026-12-15T02:46+09:00",
+    "label": "핵심은 사실",
+    "line": "임대·추적 제안은 보도됐지만 주가·사임설은 미검증이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261211-meta-universal-brain-model",
+   "title": "Meta, 범용 뇌 모델 UBM 오픈소스 공개 발표",
+   "summary": "Meta 공식 자료로 공개가 확인됐고 GitHub·Hugging Face 코드 대조는 남았다",
+   "updated_at": "2026-12-30T13:14+09:00",
+   "verdict": {
+    "at": "2026-12-15T05:36+09:00",
+    "label": "사실",
+    "line": "Meta 공식 자료로 공개가 확인됐고 GitHub·Hugging Face 코드 대조는 남았다"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261211-gwangmyeong-local-gov-ai-unauth-access",
    "title": "지자체 AI 행정 시스템 무인증 접근으로 API 세금 유출 의혹",
@@ -393,34 +421,6 @@
     "line": "로이터 등이 아모데이가 X 게시물에서 반박하고 실수를 인정한 사실을 보도했다."
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261207-anthropic-ml-kem-ml-dsa-lattice",
-   "title": "앤트로픽 관련 보도와 기업의 보안 전환 일정은 어떻게 다른가",
-   "summary": "기업 공동성명은 기관별 시행일을 명시하지 않았다.",
-   "updated_at": "2026-12-30T09:52+09:00",
-   "verdict": {
-    "at": "2026-12-16T09:02+09:00",
-    "label": "핵심은 사실",
-    "line": "기업 공동성명은 기관별 시행일을 명시하지 않았다."
-   },
-   "status": "paused",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261206-gemini-4-neon-apexlm-autonomous",
-   "title": "Gemini 4 Neon, 24시간 내 ApexLM 학습 발표 의혹",
-   "summary": "관련 주체는 사실 여부를 공식 발표로 밝히지 않았고, 독립 언론도 이를 보도하지 않았다.",
-   "updated_at": "2026-12-30T09:37+09:00",
-   "verdict": {
-    "at": "2026-12-15T05:36+09:00",
-    "label": "미확인",
-    "line": "관련 주체는 사실 여부를 공식 발표로 밝히지 않았고, 독립 언론도 이를 보도하지 않았다."
-   },
-   "status": "closed",
    "category": "ai",
    "events_count": 0
   }
