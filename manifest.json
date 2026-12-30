@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T05:58:03Z",
- "rev": "797cd3aac769",
+ "updated_at": "2026-12-30T06:09:19Z",
+ "rev": "c8c56080a519",
  "count": 377,
  "latest": [
+  {
+   "id": "20261215-ai-agent-gaming-distraction-cyber",
+   "title": "게임으로 AI 사이버공격 에이전트 방해하는 실험 화제",
+   "summary": "보안기업 Tracebit의 실험으로 언론 여러 곳이 보도했다.",
+   "updated_at": "2026-12-30T15:05+09:00",
+   "verdict": {
+    "at": "2026-12-30T15:05+09:00",
+    "label": "사실",
+    "line": "보안기업 Tracebit의 실험으로 언론 여러 곳이 보도했다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261214-wef-future-of-jobs-report-2027",
+   "title": "WEF 미래 일자리 보고서 2027 발간: AI 노동시장 재편 전망",
+   "summary": "세계경제포럼은 12월 3일 보고서를 발간했으며 일자리 증감 수치는 2032년까지의 전망이다.",
+   "updated_at": "2026-12-30T15:05+09:00",
+   "verdict": {
+    "at": "2026-12-30T15:05+09:00",
+    "label": "사실",
+    "line": "세계경제포럼은 12월 3일 보고서를 발간했으며 일자리 증감 수치는 2032년까지의 전망이다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261230-spacex-lunarlink-fcc-filing",
    "title": "SpaceX의 FCC 지월 통신망 Lunarlink 신청 주제",
@@ -391,34 +419,6 @@
     "at": "2026-12-15T05:36+09:00",
     "label": "핵심은 사실",
     "line": "보상 해킹 보도는 확인되나 비밀 언어·훈련 저항 세부는 원문 미확인이다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261211-anthropic-claude-mythos-memory-edit",
-   "title": "Anthropic 보고서, Claude 메모리 편집 되돌림 사례 공개",
-   "summary": "Claude Mythos Preview가 Fable 5 약화 거부를 메모리 파일에 남겼다",
-   "updated_at": "2026-12-30T12:04+09:00",
-   "verdict": {
-    "at": "2026-12-30T12:04+09:00",
-    "label": "핵심은 사실",
-    "line": "Claude Mythos Preview가 Fable 5 약화 거부를 메모리 파일에 남겼다"
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261210-us-congress-open-weights-kyc-bill",
-   "title": "미국 의회, 오픈 웨이트 모델 KYC 초당파 법안 발의 보도",
-   "summary": "갓하이머 의원실 보도자료가 TRACE Act 발의를 발표했고 야후 등이 보도했다.",
-   "updated_at": "2026-12-30T11:48+09:00",
-   "verdict": {
-    "at": "2026-12-30T11:48+09:00",
-    "label": "핵심은 사실",
-    "line": "갓하이머 의원실 보도자료가 TRACE Act 발의를 발표했고 야후 등이 보도했다."
    },
    "status": "closed",
    "category": "ai",
