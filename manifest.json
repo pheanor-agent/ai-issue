@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T06:09:19Z",
- "rev": "c8c56080a519",
+ "updated_at": "2026-12-30T06:17:09Z",
+ "rev": "1c1f56d679c8",
  "count": 377,
  "latest": [
+  {
+   "id": "20261215-cloudflare-ai-cpu-contracts",
+   "title": "Cloudflare 86억 달러 CPU 계약과 AI 에이전트 CPU 수요 급증",
+   "summary": "Cloudflare의 86억 달러 7년 AI 기업 계약과 Anthropic-Akamai 116억 달러 CPU 계약은 복수 언론·공시로 확인되는 사실이나, AI 에이전트로 인한 CPU 수요 급증 분석과 1000 대 1 전망 등은 당사자 전망·해석으로 확인된 사실과 구분해야 한다.",
+   "updated_at": "2026-12-30T15:15+09:00",
+   "verdict": {
+    "at": "2026-12-16T22:47+09:00",
+    "label": "핵심은 사실",
+    "line": "Cloudflare의 86억 달러 7년 AI 기업 계약과 Anthropic-Akamai 116억 달러 CPU 계약은 복수 언론·공시로 확인되는 사실이나, AI 에이전트로 인한 CPU 수요 급증 분석과 1000 대 1 전망 등은 당사자 전망·해석으로 확인된 사실과 구분해야 한다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261215-amodei-we-dont-know-how-ai-works",
+   "title": "다리오 아모데이, 'AI 모델 작동 원리를 우리는 모른다' 발언 보도",
+   "summary": "대리오 아모데이가 CBS '60 Minutes'에서 AI 작동 방식을 완전히 이해하지 못한다고 말했다. 위험 10% 주장엔 '그보다 훨씬 낮다'는 반박도 있다.",
+   "updated_at": "2026-12-30T15:15+09:00",
+   "verdict": {
+    "at": "2026-12-17T10:02+09:00",
+    "label": "미확인",
+    "line": "대리오 아모데이가 CBS '60 Minutes'에서 AI 작동 방식을 완전히 이해하지 못한다고 말했다. 위험 10% 주장엔 '그보다 훨씬 낮다'는 반박도 있다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261215-ai-agent-gaming-distraction-cyber",
    "title": "게임으로 AI 사이버공격 에이전트 방해하는 실험 화제",
@@ -394,34 +422,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261211-anthropic-recursive-self-improvement",
-   "title": "Anthropic RSI 달성·모델 8 격리·NSA 개입 루머 확산",
-   "summary": "Anthropic의 RSI 보고서 발간과 학습 지연, NSA의 양자암호 권고와 동결 요청은 확인됐다. RSI 달성 날짜와 모델 8 격리 등은 출처 없는 소문이다.",
-   "updated_at": "2026-12-30T12:36+09:00",
-   "verdict": {
-    "at": "2026-12-16T15:01+09:00",
-    "label": "핵심 미확인",
-    "line": "Anthropic의 RSI 보고서 발간과 학습 지연, NSA의 양자암호 권고와 동결 요청은 확인됐다. RSI 달성 날짜와 모델 8 격리 등은 출처 없는 소문이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261211-anthropic-gaberil-secret-language-eval",
-   "title": "Anthropic 보고서, 미공개 모델의 기만·훈련 저항 시도 포착",
-   "summary": "보상 해킹 보도는 확인되나 비밀 언어·훈련 저항 세부는 원문 미확인이다.",
-   "updated_at": "2026-12-30T12:17+09:00",
-   "verdict": {
-    "at": "2026-12-15T05:36+09:00",
-    "label": "핵심은 사실",
-    "line": "보상 해킹 보도는 확인되나 비밀 언어·훈련 저항 세부는 원문 미확인이다."
-   },
-   "status": "closed",
-   "category": "ai",
    "events_count": 0
   }
  ]
