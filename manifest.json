@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T01:08:58Z",
- "rev": "2ea9811cc2d3",
+ "updated_at": "2026-12-30T01:19:47Z",
+ "rev": "3a7eabd5cd8c",
  "count": 376,
  "latest": [
+  {
+   "id": "20261208-claude-code-feedback-drafts-token",
+   "title": "클로드 코드, 피드백 자동 작성 논란 뒤 초안 기능 삭제",
+   "summary": "노트북체크와 루트네이션이 오류 시 사용자 토큰으로 초안을 자동 작성한다고 각각 보도했다.",
+   "updated_at": "2026-12-30T10:17+09:00",
+   "verdict": {
+    "at": "2026-12-29T18:32+09:00",
+    "label": "핵심은 사실",
+    "line": "노트북체크와 루트네이션이 오류 시 사용자 토큰으로 초안을 자동 작성한다고 각각 보도했다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261207-top-ai-papers-nov30-dec6",
+   "title": "이번 주 AI 논문 5편 소개",
+   "summary": "Freehand와 PocketRL은 공식 저장소와 요약 보도로 확인된다. MemRSI, 병렬 에이전트, self-rewriting 수치는 공식 발표가 없다.",
+   "updated_at": "2026-12-30T10:17+09:00",
+   "verdict": {
+    "at": null,
+    "label": "핵심은 사실",
+    "line": "Freehand와 PocketRL은 공식 저장소와 요약 보도로 확인된다. MemRSI, 병렬 에이전트, self-rewriting 수치는 공식 발표가 없다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261207-openai-poincare-conjecture-claim",
    "title": "오픈AI의 4차원 푸앵카레 추측 반례 보도",
@@ -394,34 +422,6 @@
    },
    "status": "closed",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261129-nasa-spacex-iss-deorbit-contract",
-   "title": "NASA, SpaceX와 ISS 폐기 계약 최대 8억4천만 달러 추진",
-   "summary": "NASA는 스페이스엑스와 맺은 궤도 이탈선 개발 계약의 상한을 8억4,300만 달러로 밝혔다.",
-   "updated_at": "2026-12-30T07:02+09:00",
-   "verdict": {
-    "at": "2026-12-30T07:02+09:00",
-    "label": "핵심은 사실",
-    "line": "NASA는 스페이스엑스와 맺은 궤도 이탈선 개발 계약의 상한을 8억4,300만 달러로 밝혔다."
-   },
-   "status": "closed",
-   "category": "space",
-   "events_count": 0
-  },
-  {
-   "id": "20261126-cursor-lauren-dune-agent-prs",
-   "title": "Cursor Lauren의 AI 에이전트 대량 PR 병합 사례",
-   "summary": "Lauren Tan이 가드레일로 에이전트 PR을 대량 병합한 사례는 복수 2차 출처로 확인된다. 다만 수치와 품질 확인은 자기보고 기반이다.",
-   "updated_at": "2026-12-30T07:02+09:00",
-   "verdict": {
-    "at": null,
-    "label": "미확인",
-    "line": "Lauren Tan이 가드레일로 에이전트 PR을 대량 병합한 사례는 복수 2차 출처로 확인된다. 다만 수치와 품질 확인은 자기보고 기반이다."
-   },
-   "status": "closed",
-   "category": "ai",
    "events_count": 0
   }
  ]
