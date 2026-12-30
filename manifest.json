@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T05:27:06Z",
- "rev": "a5510999cd3e",
+ "updated_at": "2026-12-30T05:38:24Z",
+ "rev": "2b44aede0f01",
  "count": 376,
  "latest": [
+  {
+   "id": "20261214-anthropic-490k-ai-survey-release",
+   "title": "Anthropic, 180개국 49만 명 AI 인식 조사 결과 공개",
+   "summary": "Anthropic 공식 게시물과 여러 언론 보도가 규모와 대화 공개를 확인했다.",
+   "updated_at": "2026-12-30T14:35+09:00",
+   "verdict": {
+    "at": "2026-12-22T00:06+09:00",
+    "label": "사실",
+    "line": "Anthropic 공식 게시물과 여러 언론 보도가 규모와 대화 공개를 확인했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261214-amodei-60minutes-extinction-probability",
+   "title": "아모데이, 60 Minutes에서 AI 멸종 확률 질문에 수치 거부",
+   "summary": "아모데이는 위험을 10%보다 훨씬 낮게 본다고 말했다.",
+   "updated_at": "2026-12-30T14:35+09:00",
+   "verdict": {
+    "at": "2026-12-16T15:01+09:00",
+    "label": "핵심은 사실",
+    "line": "아모데이는 위험을 10%보다 훨씬 낮게 본다고 말했다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261213-us-gov-open-weights-crackdown-rumor",
    "title": "미국 정부·프론티어 연구소의 오픈 웨이트 KYC 규제 추진 의혹",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261208-higgsfield-15b-valuation-series-b",
-   "title": "힉스필드 시리즈 B 추가 투자와 기업가치 150억 달러 보도",
-   "summary": "15억 달러 이상 조달은 보도로 확인되나 150억 달러 밸류는 공식 확인 전이다.",
-   "updated_at": "2026-12-30T10:47+09:00",
-   "verdict": {
-    "at": "2026-12-15T05:36+09:00",
-    "label": "사실",
-    "line": "15억 달러 이상 조달은 보도로 확인되나 150억 달러 밸류는 공식 확인 전이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-nih-ai-misconduct-federal-review",
-   "title": "NIH, AI로 적발된 연구부정 의혹 전수 조사 이관 발표",
-   "summary": "Crypto Briefing 등은 X 발언을 보도했고, 실제 ORI 조사 착수와 예산은 미확인이다.",
-   "updated_at": "2026-12-30T10:33+09:00",
-   "verdict": {
-    "at": "2026-12-30T09:27+09:00",
-    "label": "사실",
-    "line": "Crypto Briefing 등은 X 발언을 보도했고, 실제 ORI 조사 착수와 예산은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
