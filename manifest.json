@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T10:07:37Z",
- "rev": "1e1a3882e47a",
+ "updated_at": "2026-12-30T10:17:20Z",
+ "rev": "64e9fb2116ab",
  "count": 387,
  "latest": [
+  {
+   "id": "20261218-meta-muse-chat-mixup-report",
+   "title": "Meta Muse 대화방에 낯선 사진·메시지가 나타났다는 제보",
+   "summary": "서로 다른 Meta Muse 계정의 메시지가 한 이용자의 대화에 들어왔다는 제보다.",
+   "updated_at": "2026-12-30T19:15+09:00",
+   "verdict": {
+    "at": "2026-12-30T19:15+09:00",
+    "label": "미확인",
+    "line": "서로 다른 Meta Muse 계정의 메시지가 한 이용자의 대화에 들어왔다는 제보다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261230-poteto-grok-software-factory-setup",
    "title": "poteto의 Grok Bot 소프트웨어 팩토리 설정 공개",
@@ -405,20 +419,6 @@
     "at": "2026-12-30T17:04+09:00",
     "label": "핵심은 사실",
     "line": "Anthropic에서 AI 에이전트 작업 시간이 2025년 말 이후 약 500배 증가했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261216-anthropic-humanoid-robot-rumor",
-   "title": "Anthropic '피지컬 AI·휴머노이드 로봇 2주 내 공개' 주장, 공식 근거 없음",
-   "summary": "익명 계정의 단일 주장이며, 2주 내 공개를 뒷받침하는 공식 발표나 언론 보도가 없다.",
-   "updated_at": "2026-12-30T16:49+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:49+09:00",
-    "label": "미확인",
-    "line": "익명 계정의 단일 주장이며, 2주 내 공개를 뒷받침하는 공식 발표나 언론 보도가 없다."
    },
    "status": "paused",
    "category": "ai",
