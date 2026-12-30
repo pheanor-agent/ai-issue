@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T00:20:46Z",
- "rev": "f59e3c5084a6",
- "count": 370,
+ "updated_at": "2026-12-30T00:24:43Z",
+ "rev": "8c47270e110a",
+ "count": 371,
  "latest": [
+  {
+   "id": "20261230-telegram-tinyasr-release",
+   "title": "텔레그램, 온디바이스 음성 인식 모델 TinyASR 공개",
+   "summary": "Apache 2.0 공개와 트렌딩 1위는 사실이나 전 언어 최고 성능은 과장됐다.",
+   "updated_at": "2026-12-30T09:20+09:00",
+   "verdict": {
+    "at": "2026-12-30T09:20+09:00",
+    "label": "부풀려짐",
+    "line": "Apache 2.0 공개와 트렌딩 1위는 사실이나 전 언어 최고 성능은 과장됐다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261204-riemann-hypothesis-humans-paper",
    "title": "올가 홀츠, 리만 가설 증명 경로 6페이지 논문 공개",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261220-perplexity-hydra-1-flash-release",
-   "title": "Perplexity, 공개 가중치 연구 모델 Hydra 1 Flash 출시",
-   "summary": "퍼플렉시티는 Hydra 1 Flash 가중치를 MIT 라이선스로 공개했다.",
-   "updated_at": "2026-12-30T04:47+09:00",
-   "verdict": {
-    "at": "2026-12-29T15:16+09:00",
-    "label": "핵심은 사실",
-    "line": "퍼플렉시티는 Hydra 1 Flash 가중치를 MIT 라이선스로 공개했다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
