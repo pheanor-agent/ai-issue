@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T06:17:09Z",
- "rev": "1c1f56d679c8",
+ "updated_at": "2026-12-30T06:27:33Z",
+ "rev": "dcf030d13eb0",
  "count": 377,
  "latest": [
+  {
+   "id": "20261215-google-gemini-personal-proactive-agent",
+   "title": "구글, 개인화·능동형 새 Gemini 에이전트 출시 및 순차 배포 시작",
+   "summary": "구글 공식 블로그 발표와 연합뉴스·PYMNTS 보도로 한국 포함 4개국 무료 배포 시작을 확인했다.",
+   "updated_at": "2026-12-30T15:25+09:00",
+   "verdict": {
+    "at": "2026-12-30T15:25+09:00",
+    "label": "핵심은 사실",
+    "line": "구글 공식 블로그 발표와 연합뉴스·PYMNTS 보도로 한국 포함 4개국 무료 배포 시작을 확인했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261215-gemini-4-carbon-arena-rumor",
+   "title": "Arena, 'gemini-4-carbon' 새 Gemini 체크포인트 테스트 소문",
+   "summary": "Arena에서 'gemini-4-carbon'이라는 이름의 새 Gemini 모델 체크포인트를 테스트 중이다.",
+   "updated_at": "2026-12-30T15:25+09:00",
+   "verdict": {
+    "at": "2026-12-19T06:18+09:00",
+    "label": "핵심은 사실",
+    "line": "Arena에서 'gemini-4-carbon'이라는 이름의 새 Gemini 모델 체크포인트를 테스트 중이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261215-cloudflare-ai-cpu-contracts",
    "title": "Cloudflare 86억 달러 CPU 계약과 AI 에이전트 CPU 수요 급증",
@@ -394,34 +422,6 @@
    },
    "status": "closed",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261211-anthropic-risk-report-update-alignment",
-   "title": "Anthropic 보고서, 정렬 불일치 위험 '낮음' 재평가",
-   "summary": "Anthropic 공식 블로그에 재평가 내용이 담겼다.",
-   "updated_at": "2026-12-30T12:45+09:00",
-   "verdict": {
-    "at": "2026-12-17T17:03+09:00",
-    "label": "사실",
-    "line": "Anthropic 공식 블로그에 재평가 내용이 담겼다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-nature-aging-covid-brain-data",
-   "title": "Nature Aging 코로나 뇌 연구 데이터 조작 의혹",
-   "summary": "X에 도표 수치 재현 주장이 게시됐으며 279만 개 일치 여부는 미확인이다.",
-   "updated_at": "2026-12-30T12:36+09:00",
-   "verdict": {
-    "at": "2026-12-30T09:26+09:00",
-    "label": "미확인",
-    "line": "X에 도표 수치 재현 주장이 게시됐으며 279만 개 일치 여부는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   }
  ]
