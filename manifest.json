@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T11:08:40Z",
- "rev": "450072f0d4f7",
+ "updated_at": "2026-12-30T11:17:17Z",
+ "rev": "63e3e655c566",
  "count": 387,
  "latest": [
+  {
+   "id": "20261219-claude-conjectures",
+   "title": "앤트로픽, 클로드가 제안한 생물학 가설 소개 및 실험 검증 예고",
+   "summary": "공개된 270개 가설 중 초기 실험 근거는 4건이다.",
+   "updated_at": "2026-12-30T20:15+09:00",
+   "verdict": {
+    "at": "2026-12-19T00:09+09:00",
+    "label": "핵심은 사실",
+    "line": "공개된 270개 가설 중 초기 실험 근거는 4건이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261230-telegram-tinyasr-release",
    "title": "텔레그램, 온디바이스 음성 인식 모델 TinyASR 공개",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-biology-breakthroughs-year-roundup",
-   "title": "지난 1년 생명과학 성과 10가지 소개",
-   "summary": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다.",
-   "updated_at": "2026-12-30T18:25+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:46+09:00",
-    "label": "미확인",
-    "line": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   }
  ]
