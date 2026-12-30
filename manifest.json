@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T01:52:05Z",
- "rev": "81e571d5884b",
+ "updated_at": "2026-12-30T02:07:51Z",
+ "rev": "da526a65ef07",
  "count": 376,
  "latest": [
+  {
+   "id": "20261230-2026-12-congress-ai-safety-hearing",
+   "title": "머스크·올트먼·저커버그, 2월 의회 AI 안전 청문회 소환",
+   "summary": "이코노믹타임스는 머스크 등 5명이 2월 9일 하원 청문회 증언에 동의했다고 보도했다.",
+   "updated_at": "2026-12-30T11:03+09:00",
+   "verdict": {
+    "at": "2026-12-30T11:03+09:00",
+    "label": "핵심 미확인",
+    "line": "이코노믹타임스는 머스크 등 5명이 2월 9일 하원 청문회 증언에 동의했다고 보도했다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261209-deepmind-vector-embedding-geometric",
+   "title": "구글 딥마인드, 단일 벡터 임베딩 한계 증명과 LIMIT 벤치마크 공개",
+   "summary": "구글 딥마인드 GitHub 저장소와 arXiv 논문이 단일 벡터 임베딩의 이론적 하한을 공식적으로 제시한다.",
+   "updated_at": "2026-12-30T11:03+09:00",
+   "verdict": {
+    "at": "2026-12-30T11:03+09:00",
+    "label": "핵심은 사실",
+    "line": "구글 딥마인드 GitHub 저장소와 arXiv 논문이 단일 벡터 임베딩의 이론적 하한을 공식적으로 제시한다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261209-craftworlds-minecraft-ai-social",
+   "title": "CraftWorlds AI 100명 사회 실험 1차 보고서 공개",
+   "summary": "1차 실험과 Round 1 보고서 공개는 확인, 세부 수치는 미확인 상태다.",
+   "updated_at": "2026-12-30T11:03+09:00",
+   "verdict": {
+    "at": "2026-12-15T05:36+09:00",
+    "label": "미확인",
+    "line": "1차 실험과 Round 1 보고서 공개는 확인, 세부 수치는 미확인 상태다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261230-telegram-tinyasr-release",
    "title": "텔레그램, 온디바이스 음성 인식 모델 TinyASR 공개",
@@ -201,20 +243,6 @@
    "events_count": 0
   },
   {
-   "id": "20261230-2026-12-congress-ai-safety-hearing",
-   "title": "머스크·올트먼·저커버그, 2월 의회 AI 안전 청문회 소환",
-   "summary": "뉴욕타임스가 하원 증언 일정을 보도했으며 법적 소환장 발부 여부는 미확인이다.",
-   "updated_at": "2026-12-30T09:48+09:00",
-   "verdict": {
-    "at": "2026-12-30T09:48+09:00",
-    "label": "미확인",
-    "line": "뉴욕타임스가 하원 증언 일정을 보도했으며 법적 소환장 발부 여부는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261230-deepseek-engineer-ai-coding-reflection",
    "title": "딥시크 엔지니어의 AI 코딩 자동화 회고",
    "summary": "재경일보는 류성위의 모델 교육 업무를 전했으며, 작업 검수와 학습 데이터 제작은 미확인이다.",
@@ -394,34 +422,6 @@
    },
    "status": "closed",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261202-claude-mouse-brain-digital-clone",
-   "title": "생쥐 한 마리의 반응을 클로드로 예측한 실험",
-   "summary": "Gabriel Ocana-Santero가 X에서 직접 발표했고 36kr이 보도했다.",
-   "updated_at": "2026-12-30T08:17+09:00",
-   "verdict": {
-    "at": null,
-    "label": "핵심 미확인",
-    "line": "Gabriel Ocana-Santero가 X에서 직접 발표했고 36kr이 보도했다."
-   },
-   "status": "closed",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261201-korea-memory-golden-time-warning",
-   "title": "삼성·SK하이닉스 반도체 호황 골든타임 2~3년 경고와 중국 메모리 추격",
-   "summary": "골든타임 전망은 서로 달라 기간을 하나로 확정하기 어렵다.",
-   "updated_at": "2026-12-30T08:02+09:00",
-   "verdict": {
-    "at": null,
-    "label": "핵심은 사실",
-    "line": "골든타임 전망은 서로 달라 기간을 하나로 확정하기 어렵다."
-   },
-   "status": "closed",
-   "category": "other",
    "events_count": 0
   }
  ]
