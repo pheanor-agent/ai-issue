@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T08:39:46Z",
- "rev": "6df22d845078",
+ "updated_at": "2026-12-30T08:47:32Z",
+ "rev": "81f434c61a7a",
  "count": 387,
  "latest": [
+  {
+   "id": "20261216-google-lyria-4-music-model-release",
+   "title": "구글, 음악 생성 모델 Lyria 4 공개 및 Gemini API·AI Studio 제공",
+   "summary": "구글 공식 블로그에 Lyria 4 공개 발표가 있다.",
+   "updated_at": "2026-12-30T17:45+09:00",
+   "verdict": {
+    "at": "2026-12-17T18:04+09:00",
+    "label": "사실",
+    "line": "구글 공식 블로그에 Lyria 4 공개 발표가 있다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261216-google-gemini-decision-2-release",
    "title": "구글, 신규 결정 모델 Gemini Decision 2 출시",
@@ -405,20 +419,6 @@
     "at": "2026-12-30T15:25+09:00",
     "label": "핵심은 사실",
     "line": "구글 공식 블로그 발표와 연합뉴스·PYMNTS 보도로 한국 포함 4개국 무료 배포 시작을 확인했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261215-gemini-4-carbon-arena-rumor",
-   "title": "Arena, 'gemini-4-carbon' 새 Gemini 체크포인트 테스트 소문",
-   "summary": "Arena에서 'gemini-4-carbon'이라는 이름의 새 Gemini 모델 체크포인트를 테스트 중이다.",
-   "updated_at": "2026-12-30T15:25+09:00",
-   "verdict": {
-    "at": "2026-12-19T06:18+09:00",
-    "label": "핵심은 사실",
-    "line": "Arena에서 'gemini-4-carbon'이라는 이름의 새 Gemini 모델 체크포인트를 테스트 중이다."
    },
    "status": "paused",
    "category": "ai",
