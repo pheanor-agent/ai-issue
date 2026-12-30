@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T00:18:38Z",
- "rev": "ddc3f2976d22",
+ "updated_at": "2026-12-30T00:20:46Z",
+ "rev": "f59e3c5084a6",
  "count": 370,
  "latest": [
+  {
+   "id": "20261204-riemann-hypothesis-humans-paper",
+   "title": "올가 홀츠, 리만 가설 증명 경로 6페이지 논문 공개",
+   "summary": "6페이지 노트 실재와 내용은 arXiv와 본인 발언으로 확정되지만 전체 압축이나 새 돌파구 주장은 과장이다.",
+   "updated_at": "2026-12-30T09:19+09:00",
+   "verdict": {
+    "at": "2026-12-14T17:16+09:00",
+    "label": "핵심은 사실",
+    "line": "6페이지 노트 실재와 내용은 arXiv와 본인 발언으로 확정되지만 전체 압축이나 새 돌파구 주장은 과장이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261204-perplexity-ai-agent-bedrock-credential",
+   "title": "퍼플렉시티, Bedrock 자격증명 탈취 시도 사후보고서 발표",
+   "summary": "퍼플렉시티 CEO 공식 X 게시물과 사후보고서를 인용한 다수 보도가 자율 AI 에이전트의 약 2주간 Amazon Bedrock 자격증명 탈취 시도, 피크 13분 약 48,000건 요청을 일치 보도한다. 다만 이는 주로 퍼플렉시티 측 발표에 기반한 자기보고이며, 공격자 신원·표적 모델명·독립 포렌식 확인은 미확인이다.",
+   "updated_at": "2026-12-30T09:19+09:00",
+   "verdict": {
+    "at": null,
+    "label": "사실",
+    "line": "퍼플렉시티 CEO 공식 X 게시물과 사후보고서를 인용한 다수 보도가 자율 AI 에이전트의 약 2주간 Amazon Bedrock 자격증명 탈취 시도, 피크 13분 약 48,000건 요청을 일치 보도한다. 다만 이는 주로 퍼플렉시티 측 발표에 기반한 자기보고이며, 공격자 신원·표적 모델명·독립 포렌식 확인은 미확인이다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261227-florida-military-aircraft-cuba-warning",
    "title": "플로리다 군용기 이동과 쿠바 공역 보도",
@@ -394,34 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261220-meta-muse-glimmer-1-5-release",
-   "title": "메타, 로컬 에이전트 모델 Muse Glimmer 1.5 공개",
-   "summary": "CyberQ는 16GB GPU 구동을 실측했다.",
-   "updated_at": "2026-12-30T04:47+09:00",
-   "verdict": {
-    "at": "2026-12-21T09:50+09:00",
-    "label": "핵심은 사실",
-    "line": "CyberQ는 16GB GPU 구동을 실측했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261219-nodejs-json-parse-rce",
-   "title": "Node.js 26 보안 수정 배포, 영향 범위는 조건별 확인 필요",
-   "summary": "수정은 배포됐지만 원격 장악 가능성은 환경에 좌우된다.",
-   "updated_at": "2026-12-30T04:32+09:00",
-   "verdict": {
-    "at": "2026-12-19T01:03+09:00",
-    "label": "사실",
-    "line": "수정은 배포됐지만 원격 장악 가능성은 환경에 좌우된다."
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]
