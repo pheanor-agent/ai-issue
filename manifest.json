@@ -1,9 +1,65 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T09:58:32Z",
- "rev": "63451036a4ab",
+ "updated_at": "2026-12-30T10:07:37Z",
+ "rev": "1e1a3882e47a",
  "count": 387,
  "latest": [
+  {
+   "id": "20261230-poteto-grok-software-factory-setup",
+   "title": "poteto의 Grok Bot 소프트웨어 팩토리 설정 공개",
+   "summary": "X 계정은 7단계를 소개했지만 poteto의 직접 공개와 병합 실적은 확인되지 않았다.",
+   "updated_at": "2026-12-30T19:05+09:00",
+   "verdict": {
+    "at": "2026-12-30T15:59+09:00",
+    "label": "미확인",
+    "line": "X 계정은 7단계를 소개했지만 poteto의 직접 공개와 병합 실적은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-meta-stem-fission-open-source",
+   "title": "Meta, 음원 분리 모델 Stem Fission 오픈소스 공개",
+   "summary": "Meta의 GitHub 저장소에 MIT가 표시됐으며 가중치 적용 범위는 미확인이다.",
+   "updated_at": "2026-12-30T19:05+09:00",
+   "verdict": {
+    "at": "2026-12-30T15:58+09:00",
+    "label": "미확인",
+    "line": "Meta의 GitHub 저장소에 MIT가 표시됐으며 가중치 적용 범위는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-ai-cuda-kernel-ascend-porting-study",
+   "title": "AI의 CUDA 커널 Ascend 변환·최적화 연구 공개",
+   "summary": "X 게시자는 커널 변환 성공률을 제시했으나 논문 공개와 실험 수치는 확인되지 않았다.",
+   "updated_at": "2026-12-30T19:05+09:00",
+   "verdict": {
+    "at": "2026-12-30T15:56+09:00",
+    "label": "미확인",
+    "line": "X 게시자는 커널 변환 성공률을 제시했으나 논문 공개와 실험 수치는 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261218-google-search-sign-in-limit",
+   "title": "구글 검색, 데스크톱 비로그인 이용자에게 결과 4페이지부터 로그인 요청",
+   "summary": "비로그인 데스크톱 구글 검색에서 4페이지를 열 때 로그인 요청이 나타났고 일부 순위 추적 도구도 접근 문제를 겪었다. 정확히 30개에서 차단된다는 설명은 부정확하며 전 세계 적용 범위는 확인되지 않았다.",
+   "updated_at": "2026-12-30T19:05+09:00",
+   "verdict": {
+    "at": "2026-12-19T18:46+09:00",
+    "label": "핵심은 사실",
+    "line": "비로그인 데스크톱 구글 검색에서 4페이지를 열 때 로그인 요청이 나타났고 일부 순위 추적 도구도 접근 문제를 겪었다. 정확히 30개에서 차단된다는 설명은 부정확하며 전 세계 적용 범위는 확인되지 않았다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261230-research-sites-outages-coincidence",
    "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
@@ -365,62 +421,6 @@
     "line": "익명 계정의 단일 주장이며, 2주 내 공개를 뒷받침하는 공식 발표나 언론 보도가 없다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261216-anthropic-economic-index-december-2026",
-   "title": "Anthropic Economic Index 12월 보고서, AI 노출 산업 생산성 20% 상승 발표",
-   "summary": "미국의 AI 노출 산업(소프트웨어·금융 등) 근로자 생산성이 2022년 이후 20% 상승했다.",
-   "updated_at": "2026-12-30T16:49+09:00",
-   "verdict": {
-    "at": "2026-12-16T19:02+09:00",
-    "label": "사실",
-    "line": "미국의 AI 노출 산업(소프트웨어·금융 등) 근로자 생산성이 2022년 이후 20% 상승했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-openbmb-vox-cpm2-release",
-   "title": "OpenBMB, 음성 생성 모델 VoxCPM2 공개",
-   "summary": "X 작성자는 새 목소리 설계가 가능하다고 소개했고, OpenBMB의 버전 지원은 미확인이다.",
-   "updated_at": "2026-12-30T16:43+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:43+09:00",
-    "label": "미확인",
-    "line": "X 작성자는 새 목소리 설계가 가능하다고 소개했고, OpenBMB의 버전 지원은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-google-workspace-agent-access-pricing",
-   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
-   "summary": "유나이트AI는 헬륨 무료 제공을 보도했고, 젬마 4의 일일 1만 4,400회 공통 적용은 미확인이다.",
-   "updated_at": "2026-12-30T16:37+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:37+09:00",
-    "label": "핵심은 사실",
-    "line": "유나이트AI는 헬륨 무료 제공을 보도했고, 젬마 4의 일일 1만 4,400회 공통 적용은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-claude-youtube-transcript-refusal",
-   "title": "Claude의 본인 유튜브 대본 분석 거부 사례",
-   "summary": "제작자가 X에 거부 경험을 공개했으며, Claude의 실제 응답과 적용 범위는 미확인이다.",
-   "updated_at": "2026-12-30T16:35+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:35+09:00",
-    "label": "미확인",
-    "line": "제작자가 X에 거부 경험을 공개했으며, Claude의 실제 응답과 적용 범위는 미확인이다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }
