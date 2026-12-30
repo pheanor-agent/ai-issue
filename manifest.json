@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T12:41:53Z",
- "rev": "40f72130b1b9",
+ "updated_at": "2026-12-30T12:49:01Z",
+ "rev": "3a508c3148db",
  "count": 387,
  "latest": [
+  {
+   "id": "20261221-brin-gemini-coding-rules",
+   "title": "브린의 구글 사내 제미나이 코딩 규정 변경 과정 공개 여부 미확인",
+   "summary": "X 게시물은 브린의 회고를 전했으며 구글의 규정 개정 여부와 적용 범위는 미확인이다.",
+   "updated_at": "2026-12-30T21:45+09:00",
+   "verdict": {
+    "at": "2026-12-21T09:55+09:00",
+    "label": "미확인",
+    "line": "X 게시물은 브린의 회고를 전했으며 구글의 규정 개정 여부와 적용 범위는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261221-bob-rattle-3d-engine",
+   "title": "개발자, Rattle 기반 Bob의 31개 부품 시험 결과 공개",
+   "summary": "개발자는 1.35MB AI 에이전트용 3D 엔진 Bob을 공개했고, 31개 부품 시험에서 Blender와 Sculta보다 빨랐다고 밝혔다.",
+   "updated_at": "2026-12-30T21:45+09:00",
+   "verdict": {
+    "at": "2026-12-30T21:45+09:00",
+    "label": "핵심 미확인",
+    "line": "개발자는 1.35MB AI 에이전트용 3D 엔진 Bob을 공개했고, 31개 부품 시험에서 Blender와 Sculta보다 빨랐다고 밝혔다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261221-astra-keystroke-privacy-risk",
    "title": "AI 분석 우려에 치지직 스트리머들 다시보기 조정",
@@ -393,34 +421,6 @@
     "line": "깃허브에 12월 16일 병합한 변경 요청 20593번이 남아 있다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261218-meta-muse-chat-mixup-report",
-   "title": "Meta Muse 대화방에 낯선 사진·메시지가 나타났다는 제보",
-   "summary": "서로 다른 Meta Muse 계정의 메시지가 한 이용자의 대화에 들어왔다는 제보다.",
-   "updated_at": "2026-12-30T19:15+09:00",
-   "verdict": {
-    "at": "2026-12-30T19:15+09:00",
-    "label": "미확인",
-    "line": "서로 다른 Meta Muse 계정의 메시지가 한 이용자의 대화에 들어왔다는 제보다."
-   },
-   "status": "paused",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-poteto-grok-software-factory-setup",
-   "title": "poteto의 Grok Bot 소프트웨어 팩토리 설정 공개",
-   "summary": "X 계정은 7단계를 소개했지만 poteto의 직접 공개와 병합 실적은 확인되지 않았다.",
-   "updated_at": "2026-12-30T19:05+09:00",
-   "verdict": {
-    "at": "2026-12-30T15:59+09:00",
-    "label": "미확인",
-    "line": "X 계정은 7단계를 소개했지만 poteto의 직접 공개와 병합 실적은 확인되지 않았다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }
