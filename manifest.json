@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T06:37:41Z",
- "rev": "6f0cb15bbdbf",
+ "updated_at": "2026-12-30T06:48:58Z",
+ "rev": "90f8df88d066",
  "count": 377,
  "latest": [
+  {
+   "id": "20261215-kung-fu-santa-preview-video-rumor",
+   "title": "익명 영상 모델 'Kung Fu Santa Preview' 상위권설",
+   "summary": "FourWeekMBA가 1위를 보도했지만 여러 언론은 같은 날 HappyWan 1위를 보도했다",
+   "updated_at": "2026-12-30T15:45+09:00",
+   "verdict": {
+    "at": "2026-12-30T15:45+09:00",
+    "label": "미확인",
+    "line": "FourWeekMBA가 1위를 보도했지만 여러 언론은 같은 날 HappyWan 1위를 보도했다"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-google-workspace-agent-access-pricing",
    "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "kr_controversy",
-   "events_count": 0
-  },
-  {
-   "id": "20261211-claude-math-knight-reddit",
-   "title": "클로드로 나이트를 만들었다는 레딧 글은 삭제됐다",
-   "summary": "운영진은 제작 과정에 관한 설명 부족을 지적했다.",
-   "updated_at": "2026-12-30T13:01+09:00",
-   "verdict": {
-    "at": null,
-    "label": "미확인",
-    "line": "운영진은 제작 과정에 관한 설명 부족을 지적했다."
-   },
-   "status": "closed",
-   "category": "ai",
    "events_count": 0
   }
  ]
