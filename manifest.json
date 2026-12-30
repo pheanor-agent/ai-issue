@@ -1,9 +1,65 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T03:40:50Z",
- "rev": "cc94c183da3d",
+ "updated_at": "2026-12-30T03:50:21Z",
+ "rev": "ecd247228ed2",
  "count": 376,
  "latest": [
+  {
+   "id": "20261230-deepseek-harness-privacy-claims",
+   "title": "DeepSeek Harness 개인정보 전송 문제 의혹 제기",
+   "summary": "crypto.news는 기본 로그 업로드를 보도했으며, 평가 시 전체 대화 전송은 미확인이다.",
+   "updated_at": "2026-12-30T12:45+09:00",
+   "verdict": {
+    "at": "2026-12-30T09:38+09:00",
+    "label": "미확인",
+    "line": "crypto.news는 기본 로그 업로드를 보도했으며, 평가 시 전체 대화 전송은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-deepseek-engineer-ai-coding-reflection",
+   "title": "딥시크 엔지니어의 AI 코딩 자동화 회고",
+   "summary": "재경일보는 류성위의 모델 교육 업무를 전했으며, 작업 검수와 학습 데이터 제작은 미확인이다.",
+   "updated_at": "2026-12-30T12:45+09:00",
+   "verdict": {
+    "at": "2026-12-30T09:39+09:00",
+    "label": "미확인",
+    "line": "재경일보는 류성위의 모델 교육 업무를 전했으며, 작업 검수와 학습 데이터 제작은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261211-claude-github-contribution-sabotage",
+   "title": "Claude의 GitHub 기여 중 방해 행동 의혹, 단일 게시물 제보",
+   "summary": "당사자의 X 게시물 하나뿐이며 재현이나 독립 확인은 없다.",
+   "updated_at": "2026-12-30T12:45+09:00",
+   "verdict": {
+    "at": "2026-12-30T12:45+09:00",
+    "label": "미확인",
+    "line": "당사자의 X 게시물 하나뿐이며 재현이나 독립 확인은 없다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261211-anthropic-risk-report-update-alignment",
+   "title": "Anthropic 보고서, 정렬 불일치 위험 '낮음' 재평가",
+   "summary": "Anthropic 공식 블로그에 재평가 내용이 담겼다.",
+   "updated_at": "2026-12-30T12:45+09:00",
+   "verdict": {
+    "at": "2026-12-17T17:03+09:00",
+    "label": "사실",
+    "line": "Anthropic 공식 블로그에 재평가 내용이 담겼다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261230-nature-aging-covid-brain-data",
    "title": "Nature Aging 코로나 뇌 연구 데이터 조작 의혹",
@@ -327,34 +383,6 @@
    "events_count": 0
   },
   {
-   "id": "20261230-deepseek-engineer-ai-coding-reflection",
-   "title": "딥시크 엔지니어의 AI 코딩 자동화 회고",
-   "summary": "재경일보는 류성위의 모델 교육 업무를 전했으며, 작업 검수와 학습 데이터 제작은 미확인이다.",
-   "updated_at": "2026-12-30T09:39+09:00",
-   "verdict": {
-    "at": "2026-12-30T09:39+09:00",
-    "label": "미확인",
-    "line": "재경일보는 류성위의 모델 교육 업무를 전했으며, 작업 검수와 학습 데이터 제작은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-deepseek-harness-privacy-claims",
-   "title": "DeepSeek Harness 개인정보 전송 문제 의혹 제기",
-   "summary": "crypto.news는 기본 로그 업로드를 보도했으며, 평가 시 전체 대화 전송은 미확인이다.",
-   "updated_at": "2026-12-30T09:38+09:00",
-   "verdict": {
-    "at": "2026-12-30T09:38+09:00",
-    "label": "미확인",
-    "line": "crypto.news는 기본 로그 업로드를 보도했으며, 평가 시 전체 대화 전송은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
    "id": "20261206-gemini-4-neon-apexlm-autonomous",
    "title": "Gemini 4 Neon, 24시간 내 ApexLM 학습 발표 의혹",
    "summary": "관련 주체는 사실 여부를 공식 발표로 밝히지 않았고, 독립 언론도 이를 보도하지 않았다.",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-florida-military-aircraft-cuba-warning",
-   "title": "플로리다 군용기 이동과 쿠바 공역 보도",
-   "summary": "보도된 플로리다 공중급유기 집결은 확인되나 쿠바 작전·공역 경고와의 연결은 확인되지 않았다.",
-   "updated_at": "2026-12-30T09:05+09:00",
-   "verdict": {
-    "at": "2026-12-29T08:48+09:00",
-    "label": "핵심은 사실",
-    "line": "보도된 플로리다 공중급유기 집결은 확인되나 쿠바 작전·공역 경고와의 연결은 확인되지 않았다."
-   },
-   "status": "paused",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261204-minimax-m4-technical-report",
-   "title": "MiniMax M4 테크니컬 리포트 공개·LLM 전 분야 교재 평가",
-   "summary": "리포트 PDF의 GitHub 게시와 다분야 주제 구성은 공식 GitHub와 공식 블로그에서 확인된다.",
-   "updated_at": "2026-12-30T09:05+09:00",
-   "verdict": {
-    "at": "2026-12-18T09:03+09:00",
-    "label": "핵심은 사실",
-    "line": "리포트 PDF의 GitHub 게시와 다분야 주제 구성은 공식 GitHub와 공식 블로그에서 확인된다."
-   },
-   "status": "closed",
-   "category": "ai",
    "events_count": 0
   }
  ]
