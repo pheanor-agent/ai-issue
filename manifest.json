@@ -1,9 +1,65 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T09:48:33Z",
- "rev": "311fbf0b439b",
+ "updated_at": "2026-12-30T09:58:32Z",
+ "rev": "63451036a4ab",
  "count": 387,
  "latest": [
+  {
+   "id": "20261230-research-sites-outages-coincidence",
+   "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
+   "summary": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다.",
+   "updated_at": "2026-12-30T18:55+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:49+09:00",
+    "label": "미확인",
+    "line": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-deepseek-liu-shengyu-essay-anthropic-agi",
+   "title": "DeepSeek 류승여, Anthropic AGI 독점 경고 에세이 발표",
+   "summary": "프레드 가오와 SBS는 9월 발언으로 전했고, 중국어 원문은 미확인이다.",
+   "updated_at": "2026-12-30T18:55+09:00",
+   "verdict": {
+    "at": "2026-12-30T15:54+09:00",
+    "label": "미확인",
+    "line": "프레드 가오와 SBS는 9월 발언으로 전했고, 중국어 원문은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261218-epstein-files-unshredded",
+   "title": "엡스타인 사건 파쇄 문서의 AI 재구성 패널 공개",
+   "summary": "프로젝트 글은 검토 후 공개한 재구성 패널의 수를 182개로 명시한다.",
+   "updated_at": "2026-12-30T18:55+09:00",
+   "verdict": {
+    "at": "2026-12-30T18:55+09:00",
+    "label": "핵심은 사실",
+    "line": "프로젝트 글은 검토 후 공개한 재구성 패널의 수를 182개로 명시한다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261218-comfy-tatami-release",
+   "title": "Comfy Org, PBR 재질 맵 추정 모델 Comfy Tatami 공개",
+   "summary": "공식 공개 글과 가중치 모델 카드의 Apache 2.0 표시를 확인했다.",
+   "updated_at": "2026-12-30T18:55+09:00",
+   "verdict": {
+    "at": "2026-12-18T00:19+09:00",
+    "label": "사실",
+    "line": "공식 공개 글과 가중치 모델 카드의 Apache 2.0 표시를 확인했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261230-nature-aging-covid-brain-data",
    "title": "Nature Aging 코로나 뇌 연구 데이터 조작 의혹",
@@ -86,20 +142,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-research-sites-outages-coincidence",
-   "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
-   "summary": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다.",
-   "updated_at": "2026-12-30T18:25+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:49+09:00",
-    "label": "미확인",
-    "line": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다."
-   },
-   "status": "monitoring",
-   "category": "other",
    "events_count": 0
   },
   {
@@ -377,48 +419,6 @@
     "at": "2026-12-30T16:35+09:00",
     "label": "미확인",
     "line": "제작자가 X에 거부 경험을 공개했으며, Claude의 실제 응답과 적용 범위는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261215-zju-jepa-18m-robot-claim",
-   "title": "절저장대 박사생, 18M 모델 zero-shot 로봇 제어 의혹 확산",
-   "summary": "본인 X 게시물 요약과 확산 영상 외에 인물·발표 사실을 확인할 출처가 없다.",
-   "updated_at": "2026-12-30T16:32+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:32+09:00",
-    "label": "미확인",
-    "line": "본인 X 게시물 요약과 확산 영상 외에 인물·발표 사실을 확인할 출처가 없다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261215-openai-skydive-chatgpt-desktop-agent",
-   "title": "ChatGPT macOS 데스크톱에 조작 에이전트 'Skydive' 출시",
-   "summary": "중복 항목으로 삭제",
-   "updated_at": "2026-12-30T16:32+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:32+09:00",
-    "label": "핵심은 사실",
-    "line": "중복 항목으로 삭제"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-neuron-ttf-font-image-model",
-   "title": "폰트 파일 기반 온디바이스 이미지 모델 Neuron.ttf 공개",
-   "summary": "개발자가 X에서 Neuron.ttf를 발표했으며 파일 배포와 성능 재현은 미확인이다.",
-   "updated_at": "2026-12-30T16:28+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:28+09:00",
-    "label": "미확인",
-    "line": "개발자가 X에서 Neuron.ttf를 발표했으며 파일 배포와 성능 재현은 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
