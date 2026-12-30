@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T11:39:08Z",
- "rev": "b5ecb3abaaa9",
+ "updated_at": "2026-12-30T11:49:04Z",
+ "rev": "81d9e6c60ff7",
  "count": 387,
  "latest": [
+  {
+   "id": "20261220-anthropic-rattle-research-preview",
+   "title": "앤트로픽, Rattle 연구 미리보기 공개와 성능 목표 제시",
+   "summary": "Rattle 속도 수치는 목표치이며 실측 근거가 없다.",
+   "updated_at": "2026-12-30T20:45+09:00",
+   "verdict": {
+    "at": "2026-12-20T03:16+09:00",
+    "label": "핵심은 사실",
+    "line": "Rattle 속도 수치는 목표치이며 실측 근거가 없다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261219-mistral-5-nano-flash-preview",
    "title": "미스트랄 5 나노·플래시 공개 프리뷰",
@@ -405,20 +419,6 @@
     "at": "2026-12-17T14:48+09:00",
     "label": "핵심은 사실",
     "line": "샌드플로우가 코드 형태 3D 에셋을 생성하는 오픈 소소 모델 Dust(2B~9B)를 공개했다는 핵심 주장은 복수 매체 보도로 확인되지만, 벤치마크 수위, 라이선스, 코퍼스 규모 등 세부 주장은 검색으로 확인되지 않았다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261217-overact-llm-proactive-over-authorization",
-   "title": "LLM 에이전트 무단 개인정보 과잉 수집 연구 'OverAct' 공개",
-   "summary": "오버액트 연구진은 네 계열의 모델 일곱 개를 시험한 결과를 논문으로 공개했다.",
-   "updated_at": "2026-12-30T18:35+09:00",
-   "verdict": {
-    "at": "2026-12-30T18:35+09:00",
-    "label": "핵심은 사실",
-    "line": "오버액트 연구진은 네 계열의 모델 일곱 개를 시험한 결과를 논문으로 공개했다."
    },
    "status": "paused",
    "category": "ai",
