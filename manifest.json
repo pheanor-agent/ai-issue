@@ -1,9 +1,65 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T10:38:27Z",
- "rev": "fc0b318442f1",
+ "updated_at": "2026-12-30T10:50:03Z",
+ "rev": "b150be48c9b7",
  "count": 387,
  "latest": [
+  {
+   "id": "20261230-openbmb-vox-cpm2-release",
+   "title": "OpenBMB, 음성 생성 모델 VoxCPM2 공개",
+   "summary": "X 작성자는 새 목소리 설계가 가능하다고 소개했고, OpenBMB의 버전 지원은 미확인이다.",
+   "updated_at": "2026-12-30T19:45+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:43+09:00",
+    "label": "미확인",
+    "line": "X 작성자는 새 목소리 설계가 가능하다고 소개했고, OpenBMB의 버전 지원은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-google-workspace-agent-access-pricing",
+   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
+   "summary": "유나이트AI는 헬륨 무료 제공을 보도했고, 젬마 4의 일일 1만 4,400회 공통 적용은 미확인이다.",
+   "updated_at": "2026-12-30T19:45+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:37+09:00",
+    "label": "핵심은 사실",
+    "line": "유나이트AI는 헬륨 무료 제공을 보도했고, 젬마 4의 일일 1만 4,400회 공통 적용은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261218-sentience-engineering-preprint",
+   "title": "Sentience Engineering 사전논문, AI 의식 관련 기능 지표 감소 보고",
+   "summary": "연구는 행동과 내부 상태에서 얻은 기능 지표를 측정했다. 모델의 주관적 경험이나 고통이 존재했는지, 제거됐는지를 검증한 결과는 아니다.",
+   "updated_at": "2026-12-30T19:45+09:00",
+   "verdict": {
+    "at": "2026-12-18T07:30+09:00",
+    "label": "부풀려짐",
+    "line": "연구는 행동과 내부 상태에서 얻은 기능 지표를 측정했다. 모델의 주관적 경험이나 고통이 존재했는지, 제거됐는지를 검증한 결과는 아니다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261218-reddit-ai-subscription-comparison",
+   "title": "코딩과 윈도우 문제 해결에 쓸 AI 구독을 고르는 기준",
+   "summary": "작성자는 구체적인 작업과 주간 한도를 선택 기준으로 제시했다.",
+   "updated_at": "2026-12-30T19:45+09:00",
+   "verdict": {
+    "at": "2026-12-18T00:14+09:00",
+    "label": "미확인",
+    "line": "작성자는 구체적인 작업과 주간 한도를 선택 기준으로 제시했다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261230-neuron-ttf-font-image-model",
    "title": "폰트 파일 기반 온디바이스 이미지 모델 Neuron.ttf 공개",
@@ -363,62 +419,6 @@
     "at": "2026-12-17T11:02+09:00",
     "label": "핵심은 사실",
     "line": "Tutor Intelligence 창업자가 OpenAI의 신규 컴퓨터 조작 에이전트 Skydive를 웹 제어 패널에 연결해 로봇 팔로 블록 집어 넣기를 시연한 것은 OpenAI 공식 발표와 복수 언론 보도로 확인되며, 속도 세부 수치와 가정 진입 시점 앞당겨진다는 평가는 일부 해석·과장이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261216-reddit-single-ai-private-forum",
-   "title": "레딧 이용자, 단일 AI 봇 953개로 구성된 비공개 게임 포럼 구축 화제",
-   "summary": "X 단일 게시물뿐이고 독립 확인이 전혀 없어 핵심 주장 전체가 미확인 상태다.",
-   "updated_at": "2026-12-30T17:55+09:00",
-   "verdict": {
-    "at": "2026-12-16T00:04+09:00",
-    "label": "미확인",
-    "line": "X 단일 게시물뿐이고 독립 확인이 전혀 없어 핵심 주장 전체가 미확인 상태다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261216-nvidia-one-millisecond-china-export",
-   "title": "엔비디아 AI 칩 대중 반출 차단용 1밀리초 검증 방식 소문",
-   "summary": "칩의 위치를 1밀리초 단위로 판별하자는 방안은 법안에 담긴 제안이다.",
-   "updated_at": "2026-12-30T17:55+09:00",
-   "verdict": {
-    "at": "2026-12-23T00:32+09:00",
-    "label": "사실",
-    "line": "칩의 위치를 1밀리초 단위로 판별하자는 방안은 법안에 담긴 제안이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261216-google-lyria-4-music-model-release",
-   "title": "구글, 음악 생성 모델 Lyria 4 공개 및 Gemini API·AI Studio 제공",
-   "summary": "구글 공식 블로그에 Lyria 4 공개 발표가 있다.",
-   "updated_at": "2026-12-30T17:45+09:00",
-   "verdict": {
-    "at": "2026-12-17T18:04+09:00",
-    "label": "사실",
-    "line": "구글 공식 블로그에 Lyria 4 공개 발표가 있다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261216-google-gemini-decision-2-release",
-   "title": "구글, 신규 결정 모델 Gemini Decision 2 출시",
-   "summary": "구글이 신규 결정 모델 Gemini Decision 2를 출시했다.",
-   "updated_at": "2026-12-30T17:35+09:00",
-   "verdict": {
-    "at": "2026-12-30T17:35+09:00",
-    "label": "사실",
-    "line": "구글이 신규 결정 모델 Gemini Decision 2를 출시했다."
    },
    "status": "paused",
    "category": "ai",
