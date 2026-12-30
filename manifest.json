@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T10:17:20Z",
- "rev": "64e9fb2116ab",
+ "updated_at": "2026-12-30T10:27:32Z",
+ "rev": "f7c742f4ba3f",
  "count": 387,
  "latest": [
+  {
+   "id": "20261218-own-your-phone-initiative",
+   "title": "유럽연합 스마트폰 부트로더 잠금 해제·하드웨어 증명 금지 시민발의 추진설",
+   "summary": "부트로더 해제·OS 선택권 캠페인 정황은 있으나 EU 시민발의 등록·하드웨어 증명 금지 조항은 미확인이다.",
+   "updated_at": "2026-12-30T19:25+09:00",
+   "verdict": {
+    "at": "2026-12-18T06:04+09:00",
+    "label": "미확인",
+    "line": "부트로더 해제·OS 선택권 캠페인 정황은 있으나 EU 시민발의 등록·하드웨어 증명 금지 조항은 미확인이다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261218-ollama-metal-cache-bypass",
+   "title": "올라마의 대형 모델 로딩 변경이 기본 브랜치에 병합됐다",
+   "summary": "깃허브에 12월 16일 병합한 변경 요청 20593번이 남아 있다.",
+   "updated_at": "2026-12-30T19:25+09:00",
+   "verdict": {
+    "at": "2026-12-18T00:13+09:00",
+    "label": "사실",
+    "line": "깃허브에 12월 16일 병합한 변경 요청 20593번이 남아 있다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261218-meta-muse-chat-mixup-report",
    "title": "Meta Muse 대화방에 낯선 사진·메시지가 나타났다는 제보",
@@ -391,34 +419,6 @@
     "at": "2026-12-29T15:16+09:00",
     "label": "핵심은 사실",
     "line": "앤트그룹이 공개한 링 3.3 플래시의 입력 요금은 100만 토큰당 2.20위안이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261216-barnes-noble-hack",
-   "title": "Barnes & Noble 해킹 및 고객 정보 유출 의혹",
-   "summary": "해킹은 자사 시스템 밖의 외부 마케팅 업체 Yotpo에서 발생했고 결제 정보 유출은 없었다.",
-   "updated_at": "2026-12-30T17:04+09:00",
-   "verdict": {
-    "at": "2026-12-18T21:03+09:00",
-    "label": "사실",
-    "line": "해킹은 자사 시스템 밖의 외부 마케팅 업체 Yotpo에서 발생했고 결제 정보 유출은 없었다."
-   },
-   "status": "paused",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261216-anthropic-scaling-agents-report",
-   "title": "Anthropic Institute, 사내 에이전트 팀 500배 확장 보고서 공개",
-   "summary": "Anthropic에서 AI 에이전트 작업 시간이 2025년 말 이후 약 500배 증가했다.",
-   "updated_at": "2026-12-30T17:04+09:00",
-   "verdict": {
-    "at": "2026-12-30T17:04+09:00",
-    "label": "핵심은 사실",
-    "line": "Anthropic에서 AI 에이전트 작업 시간이 2025년 말 이후 약 500배 증가했다."
    },
    "status": "paused",
    "category": "ai",
