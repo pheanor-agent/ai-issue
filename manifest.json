@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T04:17:33Z",
- "rev": "e8a63c5464bf",
+ "updated_at": "2026-12-30T04:27:40Z",
+ "rev": "639139e00be9",
  "count": 376,
  "latest": [
+  {
+   "id": "20261211-suleyman-model-welfare-warning",
+   "title": "술레이만이 앤트로픽의 AI 복지 논의에 제기한 우려",
+   "summary": "에세이 발표와 Claude 헌법 명시는 확인되나 일부 해석은 과장 가능",
+   "updated_at": "2026-12-30T13:25+09:00",
+   "verdict": {
+    "at": "2026-12-15T05:36+09:00",
+    "label": "핵심은 사실",
+    "line": "에세이 발표와 Claude 헌법 명시는 확인되나 일부 해석은 과장 가능"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261211-nvidia-gpu-rental-tracking-megaspeed",
    "title": "엔비디아, 해외 GPU 임대·추적 전환 발표",
@@ -407,20 +421,6 @@
     "line": "앤트로픽의 사전학습 연구 제한 발표와 이용자 반발이 각각 확인된다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261207-anthropic-safety-lobbying",
-   "title": "아모데이, Anthropic AI 안전 입법 로비 일관성 비판에 반박",
-   "summary": "로이터 등이 아모데이가 X 게시물에서 반박하고 실수를 인정한 사실을 보도했다.",
-   "updated_at": "2026-12-30T09:52+09:00",
-   "verdict": {
-    "at": "2026-12-16T20:31+09:00",
-    "label": "사실",
-    "line": "로이터 등이 아모데이가 X 게시물에서 반박하고 실수를 인정한 사실을 보도했다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }
