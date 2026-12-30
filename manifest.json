@@ -1,20 +1,48 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T01:35:22Z",
- "rev": "52608ee05441",
+ "updated_at": "2026-12-30T01:52:05Z",
+ "rev": "81e571d5884b",
  "count": 376,
  "latest": [
   {
    "id": "20261230-telegram-tinyasr-release",
    "title": "텔레그램, 온디바이스 음성 인식 모델 TinyASR 공개",
-   "summary": "Apache 2.0 공개와 트렌딩 1위는 사실이나 전 언어 최고 성능은 과장됐다.",
-   "updated_at": "2026-12-30T10:33+09:00",
+   "summary": "TinyASR은 75개 언어를 지원하는 온디바이스 음성 인식 모델이라고 발표했다",
+   "updated_at": "2026-12-30T10:47+09:00",
    "verdict": {
-    "at": "2026-12-30T09:20+09:00",
-    "label": "부풀려짐",
-    "line": "Apache 2.0 공개와 트렌딩 1위는 사실이나 전 언어 최고 성능은 과장됐다."
+    "at": "2026-12-30T10:47+09:00",
+    "label": "핵심은 사실",
+    "line": "TinyASR은 75개 언어를 지원하는 온디바이스 음성 인식 모델이라고 발표했다"
    },
    "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261208-sk-hynix-hbm-base-die-compute",
+   "title": "SK하이닉스, HBM 베이스 다이에 연산 통합하는 차세대 설계 검토",
+   "summary": "차세대 HBM 설계 검토 보도는 있으나 회사 공식 확인은 없다.",
+   "updated_at": "2026-12-30T10:47+09:00",
+   "verdict": {
+    "at": "2026-12-15T05:36+09:00",
+    "label": "핵심은 사실",
+    "line": "차세대 HBM 설계 검토 보도는 있으나 회사 공식 확인은 없다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261208-higgsfield-15b-valuation-series-b",
+   "title": "힉스필드 시리즈 B 추가 투자와 기업가치 150억 달러 보도",
+   "summary": "15억 달러 이상 조달은 보도로 확인되나 150억 달러 밸류는 공식 확인 전이다.",
+   "updated_at": "2026-12-30T10:47+09:00",
+   "verdict": {
+    "at": "2026-12-15T05:36+09:00",
+    "label": "사실",
+    "line": "15억 달러 이상 조달은 보도로 확인되나 150억 달러 밸류는 공식 확인 전이다."
+   },
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
@@ -394,34 +422,6 @@
    },
    "status": "closed",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261201-google-antigravity-tos-cross-tool",
-   "title": "Google Antigravity, 크로스툴 호출 허용 약관 개정 보도",
-   "summary": "ACP 연동은 공식 기능으로 문서화됐으나 약관 개정은 커뮤니티 보도 수준이다. OAuth 토큰 금지 조항은 이번 검색 범위에 없었다.",
-   "updated_at": "2026-12-30T07:47+09:00",
-   "verdict": {
-    "at": "2026-12-15T09:06+09:00",
-    "label": "사실",
-    "line": "ACP 연동은 공식 기능으로 문서화됐으나 약관 개정은 커뮤니티 보도 수준이다. OAuth 토큰 금지 조항은 이번 검색 범위에 없었다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261130-platos-key-llm-representation-rotation",
-   "title": "Plato's Key: 독립 학습 LLM 간 표현 회전 재사용 기법 발표",
-   "summary": "복수 2차 출처가 회전+전역 스케일 전이를 보도하나 회전만 강조하면 전역 스케일이 빠진다.",
-   "updated_at": "2026-12-30T07:47+09:00",
-   "verdict": {
-    "at": "2026-12-30T07:47+09:00",
-    "label": "핵심은 사실",
-    "line": "복수 2차 출처가 회전+전역 스케일 전이를 보도하나 회전만 강조하면 전역 스케일이 빠진다."
-   },
-   "status": "closed",
-   "category": "ai",
    "events_count": 0
   }
  ]
