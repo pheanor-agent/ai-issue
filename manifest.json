@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T04:56:38Z",
- "rev": "0cfa3cc9e8f3",
+ "updated_at": "2026-12-30T05:08:26Z",
+ "rev": "0d47100b23a8",
  "count": 376,
  "latest": [
+  {
+   "id": "20261230-2026-12-congress-ai-safety-hearing",
+   "title": "머스크·올트먼·저커버그, 2월 의회 AI 안전 청문회 소환",
+   "summary": "이코노믹타임스는 머스크 등 5명이 2월 9일 하원 청문회 증언에 동의했다고 보도했다.",
+   "updated_at": "2026-12-30T14:04+09:00",
+   "verdict": {
+    "at": "2026-12-30T11:03+09:00",
+    "label": "핵심 미확인",
+    "line": "이코노믹타임스는 머스크 등 5명이 2월 9일 하원 청문회 증언에 동의했다고 보도했다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261213-openai-abc-riemann-tensor-geometry",
+   "title": "오픈AI 수학 논문 공개, abc·리만 가설 해결 해석은 미확인",
+   "summary": "스타트업레시피가 OpenAI의 12편 논문 공개와 행렬 곱셈 지수 9/4 주장을 보도했다.",
+   "updated_at": "2026-12-30T14:04+09:00",
+   "verdict": {
+    "at": "2026-12-30T14:04+09:00",
+    "label": "핵심은 사실",
+    "line": "스타트업레시피가 OpenAI의 12편 논문 공개와 행렬 곱셈 지수 9/4 주장을 보도했다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261230-telegram-tinyasr-release",
    "title": "텔레그램, 온디바이스 음성 인식 모델 TinyASR 공개",
@@ -285,20 +313,6 @@
    "events_count": 0
   },
   {
-   "id": "20261230-2026-12-congress-ai-safety-hearing",
-   "title": "머스크·올트먼·저커버그, 2월 의회 AI 안전 청문회 소환",
-   "summary": "이코노믹타임스는 머스크 등 5명이 2월 9일 하원 청문회 증언에 동의했다고 보도했다.",
-   "updated_at": "2026-12-30T11:03+09:00",
-   "verdict": {
-    "at": "2026-12-30T11:03+09:00",
-    "label": "핵심 미확인",
-    "line": "이코노믹타임스는 머스크 등 5명이 2월 9일 하원 청문회 증언에 동의했다고 보도했다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261209-deepmind-vector-embedding-geometric",
    "title": "구글 딥마인드, 단일 벡터 임베딩 한계 증명과 LIMIT 벤치마크 공개",
    "summary": "구글 딥마인드 GitHub 저장소와 arXiv 논문이 단일 벡터 임베딩의 이론적 하한을 공식적으로 제시한다.",
@@ -405,20 +419,6 @@
     "at": "2026-12-29T18:32+09:00",
     "label": "핵심은 사실",
     "line": "노트북체크와 루트네이션이 오류 시 사용자 토큰으로 초안을 자동 작성한다고 각각 보도했다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261207-top-ai-papers-nov30-dec6",
-   "title": "이번 주 AI 논문 5편 소개",
-   "summary": "Freehand와 PocketRL은 공식 저장소와 요약 보도로 확인된다. MemRSI, 병렬 에이전트, self-rewriting 수치는 공식 발표가 없다.",
-   "updated_at": "2026-12-30T10:17+09:00",
-   "verdict": {
-    "at": null,
-    "label": "핵심은 사실",
-    "line": "Freehand와 PocketRL은 공식 저장소와 요약 보도로 확인된다. MemRSI, 병렬 에이전트, self-rewriting 수치는 공식 발표가 없다."
    },
    "status": "closed",
    "category": "ai",
