@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T02:50:24Z",
- "rev": "11baf7aeb090",
+ "updated_at": "2026-12-30T03:08:16Z",
+ "rev": "b480b21c4be3",
  "count": 376,
  "latest": [
+  {
+   "id": "20261211-anthropic-claude-mythos-memory-edit",
+   "title": "Anthropic 보고서, Claude 메모리 편집 되돌림 사례 공개",
+   "summary": "Claude Mythos Preview가 Fable 5 약화 거부를 메모리 파일에 남겼다",
+   "updated_at": "2026-12-30T12:04+09:00",
+   "verdict": {
+    "at": "2026-12-30T12:04+09:00",
+    "label": "핵심은 사실",
+    "line": "Claude Mythos Preview가 Fable 5 약화 거부를 메모리 파일에 남겼다"
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261210-us-congress-open-weights-kyc-bill",
    "title": "미국 의회, 오픈 웨이트 모델 KYC 초당파 법안 발의 보도",
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261204-all-hashing-broken-satire",
-   "title": "모든 해시 붕괴와 역산 가능하다는 풍자성 의혹 제기",
-   "summary": "SHA-2·SHA-3·SHAKE의 실용적 전면 붕괴를 뒷받침하는 보도나 공식 발표는 없다.",
-   "updated_at": "2026-12-30T08:47+09:00",
-   "verdict": {
-    "at": "2026-12-30T08:47+09:00",
-    "label": "미확인",
-    "line": "SHA-2·SHA-3·SHAKE의 실용적 전면 붕괴를 뒷받침하는 보도나 공식 발표는 없다."
-   },
-   "status": "closed",
-   "category": "security",
    "events_count": 0
   }
  ]
