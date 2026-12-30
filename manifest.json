@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T07:12:40Z",
- "rev": "243b48048c0c",
+ "updated_at": "2026-12-30T07:17:18Z",
+ "rev": "0d1dfde1d635",
  "count": 383,
  "latest": [
+  {
+   "id": "20261215-openai-preserving-human-understanding",
+   "title": "OpenAI, 초지능 시대 인간의 이해 보존 원칙 발표",
+   "summary": "OpenAI가 2026년 12월 14일 공식 블로그에서 초지능 시대 인간의 이해 보존, 검증 가능성, 인간 책임성, 재귀적 자기개선의 인간 통제 방침을 발표한 것은 사실이며, 복수 언론도 이를 보도했다. 다만 이해 격차 측정 기준이나 개발 속도 조절 트리거 같은 구체적 기준은 제시하지 않았다는 점이 언론에 의해 지적됐다.",
+   "updated_at": "2026-12-30T16:15+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:15+09:00",
+    "label": "사실",
+    "line": "OpenAI가 2026년 12월 14일 공식 블로그에서 초지능 시대 인간의 이해 보존, 검증 가능성, 인간 책임성, 재귀적 자기개선의 인간 통제 방침을 발표한 것은 사실이며, 복수 언론도 이를 보도했다. 다만 이해 격차 측정 기준이나 개발 속도 조절 트리거 같은 구체적 기준은 제시하지 않았다는 점이 언론에 의해 지적됐다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261215-openai-insurance-frontier-ai-governance",
+   "title": "OpenAI 게재 칼럼, 프론티어 AI 거버넌스에 보험 기반 독립평가 메커니즘 제안",
+   "summary": "OpenAI 블로그에 Dean Ball 명의의 칼럼이 실제 게재됐으며, 보험 기반 AI 거버넌스 제안의 내용 확인은 1차 출처로 가능하다. 다만 제안의 실효성은 검증되지 않은 한 사람의 주장이다.",
+   "updated_at": "2026-12-30T16:15+09:00",
+   "verdict": {
+    "at": "2026-12-16T09:46+09:00",
+    "label": "사실",
+    "line": "OpenAI 블로그에 Dean Ball 명의의 칼럼이 실제 게재됐으며, 보험 기반 AI 거버넌스 제안의 내용 확인은 1차 출처로 가능하다. 다만 제안의 실효성은 검증되지 않은 한 사람의 주장이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261230-couch-cushion-drum-kit",
    "title": "소파와 쿠션으로 만든 드럼 장치 소개",
@@ -393,34 +421,6 @@
     "line": "스타트업레시피가 OpenAI의 12편 논문 공개와 행렬 곱셈 지수 9/4 주장을 보도했다."
    },
    "status": "paused",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-telegram-tinyasr-release",
-   "title": "텔레그램, 온디바이스 음성 인식 모델 TinyASR 공개",
-   "summary": "TinyASR은 75개 언어를 지원하는 온디바이스 음성 인식 모델이라고 발표했다",
-   "updated_at": "2026-12-30T13:54+09:00",
-   "verdict": {
-    "at": "2026-12-30T10:47+09:00",
-    "label": "핵심은 사실",
-    "line": "TinyASR은 75개 언어를 지원하는 온디바이스 음성 인식 모델이라고 발표했다"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261213-blacklight-random-seed-paper-fraud",
-   "title": "블랙라이트, 논문 약 500편 선별했다고 밝혀",
-   "summary": "약 500편 의혹과 실험실 정정은 보도됐으나 범위는 제한적이다.",
-   "updated_at": "2026-12-30T13:54+09:00",
-   "verdict": {
-    "at": "2026-12-20T12:03+09:00",
-    "label": "핵심은 사실",
-    "line": "약 500편 의혹과 실험실 정정은 보도됐으나 범위는 제한적이다."
-   },
-   "status": "monitoring",
    "category": "science",
    "events_count": 0
   }
