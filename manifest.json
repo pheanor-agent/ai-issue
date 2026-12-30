@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T04:47:07Z",
- "rev": "8775ad684c46",
+ "updated_at": "2026-12-30T04:56:38Z",
+ "rev": "0cfa3cc9e8f3",
  "count": 376,
  "latest": [
+  {
+   "id": "20261230-telegram-tinyasr-release",
+   "title": "텔레그램, 온디바이스 음성 인식 모델 TinyASR 공개",
+   "summary": "TinyASR은 75개 언어를 지원하는 온디바이스 음성 인식 모델이라고 발표했다",
+   "updated_at": "2026-12-30T13:54+09:00",
+   "verdict": {
+    "at": "2026-12-30T10:47+09:00",
+    "label": "핵심은 사실",
+    "line": "TinyASR은 75개 언어를 지원하는 온디바이스 음성 인식 모델이라고 발표했다"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261213-blacklight-random-seed-paper-fraud",
+   "title": "블랙라이트, 논문 약 500편 선별했다고 밝혀",
+   "summary": "약 500편 의혹과 실험실 정정은 보도됐으나 범위는 제한적이다.",
+   "updated_at": "2026-12-30T13:54+09:00",
+   "verdict": {
+    "at": "2026-12-20T12:03+09:00",
+    "label": "핵심은 사실",
+    "line": "약 500편 의혹과 실험실 정정은 보도됐으나 범위는 제한적이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261212-samsung-vendor-hack-data-leak",
    "title": "삼성전자 협력업체 경유 해킹으로 내부 문서·TV 시청기록 유출 조사",
@@ -299,20 +327,6 @@
    "events_count": 0
   },
   {
-   "id": "20261230-telegram-tinyasr-release",
-   "title": "텔레그램, 온디바이스 음성 인식 모델 TinyASR 공개",
-   "summary": "TinyASR은 75개 언어를 지원하는 온디바이스 음성 인식 모델이라고 발표했다",
-   "updated_at": "2026-12-30T10:47+09:00",
-   "verdict": {
-    "at": "2026-12-30T10:47+09:00",
-    "label": "핵심은 사실",
-    "line": "TinyASR은 75개 언어를 지원하는 온디바이스 음성 인식 모델이라고 발표했다"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261208-sk-hynix-hbm-base-die-compute",
    "title": "SK하이닉스, HBM 베이스 다이에 연산 통합하는 차세대 설계 검토",
    "summary": "차세대 HBM 설계 검토 보도는 있으나 회사 공식 확인은 없다.",
@@ -407,20 +421,6 @@
     "line": "Freehand와 PocketRL은 공식 저장소와 요약 보도로 확인된다. MemRSI, 병렬 에이전트, self-rewriting 수치는 공식 발표가 없다."
    },
    "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261207-openai-poincare-conjecture-claim",
-   "title": "오픈AI의 4차원 푸앵카레 추측 반례 보도",
-   "summary": "푸앵카레 반증 주장은 독립 수학 검증 전이다.",
-   "updated_at": "2026-12-30T10:02+09:00",
-   "verdict": {
-    "at": "2026-12-20T16:22+09:00",
-    "label": "사실",
-    "line": "푸앵카레 반증 주장은 독립 수학 검증 전이다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
