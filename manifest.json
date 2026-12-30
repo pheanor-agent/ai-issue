@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T00:54:29Z",
- "rev": "7e0759b6e374",
+ "updated_at": "2026-12-30T01:04:57Z",
+ "rev": "31b7a1353a0e",
  "count": 376,
  "latest": [
+  {
+   "id": "20261207-openai-poincare-conjecture-claim",
+   "title": "오픈AI의 4차원 푸앵카레 추측 반례 보도",
+   "summary": "푸앵카레 반증 주장은 독립 수학 검증 전이다.",
+   "updated_at": "2026-12-30T10:02+09:00",
+   "verdict": {
+    "at": "2026-12-20T16:22+09:00",
+    "label": "사실",
+    "line": "푸앵카레 반증 주장은 독립 수학 검증 전이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261207-apple-ai-agent-app-store",
+   "title": "애플, AI 에이전트 전용 앱스토어 검토 보도",
+   "summary": "X 게시물이 블룸버그 인용으로 애플의 AI 에이전트 앱스토어 논의와 TechWoven 대체 검토를 전했다. 원 보도 확인은 아직 없다.",
+   "updated_at": "2026-12-30T10:02+09:00",
+   "verdict": {
+    "at": "2026-12-17T00:31+09:00",
+    "label": "핵심은 사실",
+    "line": "X 게시물이 블룸버그 인용으로 애플의 AI 에이전트 앱스토어 논의와 TechWoven 대체 검토를 전했다. 원 보도 확인은 아직 없다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261229-anthropic-umber-finch-device-check",
    "title": "클로드 데스크톱 기기 정보 수집 논란과 모바일 앱 후속 조치",
@@ -394,34 +422,6 @@
    },
    "status": "closed",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-bsd-proof-claim",
-   "title": "BSD 추측 전면 증명 발표설",
-   "summary": "OpenAI가 12월 25일자 원고 8편으로 BSD 전체 증명을 주장했다.",
-   "updated_at": "2026-12-30T06:32+09:00",
-   "verdict": {
-    "at": "2026-12-28T01:47+09:00",
-    "label": "핵심은 사실",
-    "line": "OpenAI가 12월 25일자 원고 8편으로 BSD 전체 증명을 주장했다."
-   },
-   "status": "paused",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261117-us-bank-service-outage",
-   "title": "미국 주요 은행 고객들, 온라인 계좌 접속 장애 신고",
-   "summary": "미국 주요 은행들이 광범위한 서비스 장애 보고에 직면했다.",
-   "updated_at": "2026-12-30T06:32+09:00",
-   "verdict": {
-    "at": "2026-12-30T06:32+09:00",
-    "label": "핵심은 사실",
-    "line": "미국 주요 은행들이 광범위한 서비스 장애 보고에 직면했다."
-   },
-   "status": "closed",
-   "category": "incident",
    "events_count": 0
   }
  ]
