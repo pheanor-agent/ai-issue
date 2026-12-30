@@ -1,20 +1,48 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T10:57:52Z",
- "rev": "ddb6c6048ff4",
+ "updated_at": "2026-12-30T11:08:40Z",
+ "rev": "450072f0d4f7",
  "count": 387,
  "latest": [
   {
    "id": "20261230-telegram-tinyasr-release",
    "title": "텔레그램, 온디바이스 음성 인식 모델 TinyASR 공개",
    "summary": "TinyASR은 75개 언어를 지원하는 온디바이스 음성 인식 모델이라고 발표했다",
-   "updated_at": "2026-12-30T19:55+09:00",
+   "updated_at": "2026-12-30T20:05+09:00",
    "verdict": {
     "at": "2026-12-30T10:47+09:00",
     "label": "핵심은 사실",
     "line": "TinyASR은 75개 언어를 지원하는 온디바이스 음성 인식 모델이라고 발표했다"
    },
    "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-2026-12-congress-ai-safety-hearing",
+   "title": "머스크·올트먼·저커버그, 2월 의회 AI 안전 청문회 소환",
+   "summary": "이코노믹타임스는 머스크 등 5명이 2월 9일 하원 청문회 증언에 동의했다고 보도했다.",
+   "updated_at": "2026-12-30T20:05+09:00",
+   "verdict": {
+    "at": "2026-12-30T11:03+09:00",
+    "label": "핵심 미확인",
+    "line": "이코노믹타임스는 머스크 등 5명이 2월 9일 하원 청문회 증언에 동의했다고 보도했다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261219-brin-google-ai-shakeup",
+   "title": "FT, 브린의 구글 AI 칩 배분 영향력 확대 보도",
+   "summary": "브린의 제미나이 관여 확대는 보도됐으나 전사 연산권 장악과 Gemini 4의 판도 역전은 미확인이다.",
+   "updated_at": "2026-12-30T20:05+09:00",
+   "verdict": {
+    "at": "2026-12-21T09:28+09:00",
+    "label": "부풀려짐",
+    "line": "브린의 제미나이 관여 확대는 보도됐으나 전사 연산권 장악과 Gemini 4의 판도 역전은 미확인이다."
+   },
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
@@ -394,34 +422,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261217-ibm-rad-tfm-tabular-foundation-models",
-   "title": "IBM Research, RAD-TFM으로 표형 파운데이션 모델 약점 개선 프레임워크 발표(NeurIPS 2026)",
-   "summary": "IBM 공식 블로그와 복수 언론이 수치를 교차 확인했으나, 성능 주장은 IBM 자체 평가라 제3자 검증은 미정",
-   "updated_at": "2026-12-30T18:25+09:00",
-   "verdict": {
-    "at": "2026-12-17T00:01+09:00",
-    "label": "사실",
-    "line": "IBM 공식 블로그와 복수 언론이 수치를 교차 확인했으나, 성능 주장은 IBM 자체 평가라 제3자 검증은 미정"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261217-huggingface-diffusers-js-release",
-   "title": "Hugging Face, 브라우저 로컬 확산 모델 라이브러리 Diffusers.js 공개",
-   "summary": "Hugging Face 공식 블로그 발표와 복수 독립 언론 교차 보도로 라이브러리 공개 자체는 확인됨",
-   "updated_at": "2026-12-30T18:15+09:00",
-   "verdict": {
-    "at": "2026-12-17T00:02+09:00",
-    "label": "사실",
-    "line": "Hugging Face 공식 블로그 발표와 복수 독립 언론 교차 보도로 라이브러리 공개 자체는 확인됨"
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
