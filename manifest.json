@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T08:09:01Z",
- "rev": "e4f923ac9979",
+ "updated_at": "2026-12-30T08:17:11Z",
+ "rev": "68b71830226c",
  "count": 387,
  "latest": [
+  {
+   "id": "20261216-chatgpt-hit-a-snag-error-reports",
+   "title": "ChatGPT 'Something went wrong' 오류 반복 사용자 보고",
+   "summary": "Reddit에서 특정 사용자가 ChatGPT의 'Something went wrong' 오류 반복을 보고했으나 본문이 확인되지 않고 교차 검증이 없어 개인 단위 오류 보고 이상으로 확정할 수 없다. 다만 같은 시기 ChatGPT 전면 장애 보도가 존재해 정황상 오류 발생 자체는 가능성이 있다.",
+   "updated_at": "2026-12-30T17:15+09:00",
+   "verdict": {
+    "at": "2026-12-30T17:15+09:00",
+    "label": "미확인",
+    "line": "Reddit에서 특정 사용자가 ChatGPT의 'Something went wrong' 오류 반복을 보고했으나 본문이 확인되지 않고 교차 검증이 없어 개인 단위 오류 보고 이상으로 확정할 수 없다. 다만 같은 시기 ChatGPT 전면 장애 보도가 존재해 정황상 오류 발생 자체는 가능성이 있다."
+   },
+   "status": "paused",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20261226-inclusionai-ling-3-3-flash-pricing",
    "title": "앤트그룹 Ling-3.3-flash 공식 가격 공개",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261214-wef-future-of-jobs-report-2027",
-   "title": "WEF 미래 일자리 보고서 2027 발간: AI 노동시장 재편 전망",
-   "summary": "세계경제포럼은 12월 3일 보고서를 발간했으며 일자리 증감 수치는 2032년까지의 전망이다.",
-   "updated_at": "2026-12-30T15:05+09:00",
-   "verdict": {
-    "at": "2026-12-30T15:05+09:00",
-    "label": "사실",
-    "line": "세계경제포럼은 12월 3일 보고서를 발간했으며 일자리 증감 수치는 2032년까지의 전망이다."
-   },
-   "status": "paused",
-   "category": "other",
    "events_count": 0
   }
  ]
