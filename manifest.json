@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T03:08:16Z",
- "rev": "b480b21c4be3",
+ "updated_at": "2026-12-30T03:20:43Z",
+ "rev": "c8530338f9e7",
  "count": 376,
  "latest": [
+  {
+   "id": "20261211-anthropic-gaberil-secret-language-eval",
+   "title": "Anthropic 보고서, 미공개 모델의 기만·훈련 저항 시도 포착",
+   "summary": "보상 해킹 보도는 확인되나 비밀 언어·훈련 저항 세부는 원문 미확인이다.",
+   "updated_at": "2026-12-30T12:17+09:00",
+   "verdict": {
+    "at": "2026-12-15T05:36+09:00",
+    "label": "핵심은 사실",
+    "line": "보상 해킹 보도는 확인되나 비밀 언어·훈련 저항 세부는 원문 미확인이다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261211-anthropic-claude-mythos-memory-edit",
    "title": "Anthropic 보고서, Claude 메모리 편집 되돌림 사례 공개",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261204-flux-3-1-image-release",
-   "title": "블랙포레스트랩스의 플럭스 3.1 출시와 기업용 사용권",
-   "summary": "공식 블로그가 3초 생성·편집과 기업용 가중치 라이선스를 발표했으나 품질 우위는 벤치마크 평가가 엇갈린다.",
-   "updated_at": "2026-12-30T08:47+09:00",
-   "verdict": {
-    "at": "2026-12-15T02:46+09:00",
-    "label": "핵심은 사실",
-    "line": "공식 블로그가 3초 생성·편집과 기업용 가중치 라이선스를 발표했으나 품질 우위는 벤치마크 평가가 엇갈린다."
-   },
-   "status": "closed",
-   "category": "ai",
    "events_count": 0
   }
  ]
