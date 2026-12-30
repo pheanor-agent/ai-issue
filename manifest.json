@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T02:21:29Z",
- "rev": "b4c3ccda842c",
+ "updated_at": "2026-12-30T02:36:49Z",
+ "rev": "69d733ecf27b",
  "count": 376,
  "latest": [
+  {
+   "id": "20261209-weight-space-labs-theta-release",
+   "title": "Weight Space Labs, 가중치 파운데이션 모델 Theta 공개",
+   "summary": "공식 웹사이트, X 게시물, Hugging Face 모델 카드가 공개와 인코딩·디코딩 방식을 확인한다.",
+   "updated_at": "2026-12-30T11:33+09:00",
+   "verdict": {
+    "at": "2026-12-30T11:33+09:00",
+    "label": "핵심은 사실",
+    "line": "공식 웹사이트, X 게시물, Hugging Face 모델 카드가 공개와 인코딩·디코딩 방식을 확인한다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261230-2026-12-congress-ai-safety-hearing",
    "title": "머스크·올트먼·저커버그, 2월 의회 AI 안전 청문회 소환",
@@ -405,20 +419,6 @@
     "at": "2026-12-17T04:01+09:00",
     "label": "핵심은 사실",
     "line": "암호 질의 차단은 단일 개발자 제보로 재현되지 않았다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261202-google-ai-chip-design-blackbox-mass",
-   "title": "구글이 TPU 설계에 도입한 AI 부품 배치 기술",
-   "summary": "구글 강화학습 칩 플로어플래닝 생산 적용과 부울-피타고라스 200TB 증명은 공식으로 확인된다. 낙서 배선, 고립 회로, 설계 복사 실패, 블랙박스화는 소문이다.",
-   "updated_at": "2026-12-30T08:17+09:00",
-   "verdict": {
-    "at": null,
-    "label": "핵심 미확인",
-    "line": "구글 강화학습 칩 플로어플래닝 생산 적용과 부울-피타고라스 200TB 증명은 공식으로 확인된다. 낙서 배선, 고립 회로, 설계 복사 실패, 블랙박스화는 소문이다."
    },
    "status": "closed",
    "category": "ai",
