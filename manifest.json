@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T09:17:32Z",
- "rev": "4630ba9e082b",
+ "updated_at": "2026-12-30T09:29:19Z",
+ "rev": "c7b1eed9d702",
  "count": 387,
  "latest": [
+  {
+   "id": "20261230-research-sites-outages-coincidence",
+   "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
+   "summary": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다.",
+   "updated_at": "2026-12-30T18:25+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:49+09:00",
+    "label": "미확인",
+    "line": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-biology-breakthroughs-year-roundup",
+   "title": "지난 1년 생명과학 성과 10가지 소개",
+   "summary": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다.",
+   "updated_at": "2026-12-30T18:25+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:46+09:00",
+    "label": "미확인",
+    "line": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261217-ibm-rad-tfm-tabular-foundation-models",
+   "title": "IBM Research, RAD-TFM으로 표형 파운데이션 모델 약점 개선 프레임워크 발표(NeurIPS 2026)",
+   "summary": "IBM 공식 블로그와 복수 언론이 수치를 교차 확인했으나, 성능 주장은 IBM 자체 평가라 제3자 검증은 미정",
+   "updated_at": "2026-12-30T18:25+09:00",
+   "verdict": {
+    "at": "2026-12-17T00:01+09:00",
+    "label": "사실",
+    "line": "IBM 공식 블로그와 복수 언론이 수치를 교차 확인했으나, 성능 주장은 IBM 자체 평가라 제3자 검증은 미정"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261217-huggingface-diffusers-js-release",
    "title": "Hugging Face, 브라우저 로컬 확산 모델 라이브러리 Diffusers.js 공개",
@@ -44,34 +86,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-research-sites-outages-coincidence",
-   "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
-   "summary": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다.",
-   "updated_at": "2026-12-30T17:55+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:49+09:00",
-    "label": "미확인",
-    "line": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다."
-   },
-   "status": "monitoring",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-biology-breakthroughs-year-roundup",
-   "title": "지난 1년 생명과학 성과 10가지 소개",
-   "summary": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다.",
-   "updated_at": "2026-12-30T17:55+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:46+09:00",
-    "label": "미확인",
-    "line": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   },
   {
@@ -405,20 +419,6 @@
     "at": "2026-12-30T15:58+09:00",
     "label": "미확인",
     "line": "Meta의 GitHub 저장소에 MIT가 표시됐으며 가중치 적용 범위는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-ai-cuda-kernel-ascend-porting-study",
-   "title": "AI의 CUDA 커널 Ascend 변환·최적화 연구 공개",
-   "summary": "X 게시자는 커널 변환 성공률을 제시했으나 논문 공개와 실험 수치는 확인되지 않았다.",
-   "updated_at": "2026-12-30T15:56+09:00",
-   "verdict": {
-    "at": "2026-12-30T15:56+09:00",
-    "label": "미확인",
-    "line": "X 게시자는 커널 변환 성공률을 제시했으나 논문 공개와 실험 수치는 확인되지 않았다."
    },
    "status": "monitoring",
    "category": "ai",
