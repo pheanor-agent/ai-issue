@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T12:49:01Z",
- "rev": "3a508c3148db",
+ "updated_at": "2026-12-30T12:57:46Z",
+ "rev": "c9e61648a601",
  "count": 387,
  "latest": [
+  {
+   "id": "20261221-grok-build-mac-vms-android-emulator",
+   "title": "Grok Build, 가상 맥·안드로이드 테스트 지원",
+   "summary": "그록은 가상 맥과 리눅스 에뮬레이터 지원을 발표했다.",
+   "updated_at": "2026-12-30T21:55+09:00",
+   "verdict": {
+    "at": "2026-12-21T13:19+09:00",
+    "label": "사실",
+    "line": "그록은 가상 맥과 리눅스 에뮬레이터 지원을 발표했다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261221-grok-bot-training-usage-limits",
+   "title": "머스크, Grok Bot 사용 한도와 데이터 학습 조건 밝혀",
+   "summary": "손익분기 또는 학습 동의 원칙은 보도됐지만 상시 한도는 불명이다.",
+   "updated_at": "2026-12-30T21:55+09:00",
+   "verdict": {
+    "at": "2026-12-21T14:32+09:00",
+    "label": "핵심은 사실",
+    "line": "손익분기 또는 학습 동의 원칙은 보도됐지만 상시 한도는 불명이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261221-brin-gemini-coding-rules",
    "title": "브린의 구글 사내 제미나이 코딩 규정 변경 과정 공개 여부 미확인",
@@ -391,34 +419,6 @@
     "at": null,
     "label": "핵심은 사실",
     "line": "코딩 에이전트 출시는 보도됐으나 벤치마크 1위는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261218-own-your-phone-initiative",
-   "title": "유럽연합 스마트폰 부트로더 잠금 해제·하드웨어 증명 금지 시민발의 추진설",
-   "summary": "부트로더 해제·OS 선택권 캠페인 정황은 있으나 EU 시민발의 등록·하드웨어 증명 금지 조항은 미확인이다.",
-   "updated_at": "2026-12-30T19:25+09:00",
-   "verdict": {
-    "at": "2026-12-18T06:04+09:00",
-    "label": "미확인",
-    "line": "부트로더 해제·OS 선택권 캠페인 정황은 있으나 EU 시민발의 등록·하드웨어 증명 금지 조항은 미확인이다."
-   },
-   "status": "paused",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261218-ollama-metal-cache-bypass",
-   "title": "올라마의 대형 모델 로딩 변경이 기본 브랜치에 병합됐다",
-   "summary": "깃허브에 12월 16일 병합한 변경 요청 20593번이 남아 있다.",
-   "updated_at": "2026-12-30T19:25+09:00",
-   "verdict": {
-    "at": "2026-12-18T00:13+09:00",
-    "label": "사실",
-    "line": "깃허브에 12월 16일 병합한 변경 요청 20593번이 남아 있다."
    },
    "status": "paused",
    "category": "ai",
