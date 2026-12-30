@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T05:47:18Z",
- "rev": "0e7f5fba5da9",
- "count": 376,
+ "updated_at": "2026-12-30T05:58:03Z",
+ "rev": "797cd3aac769",
+ "count": 377,
  "latest": [
+  {
+   "id": "20261230-spacex-lunarlink-fcc-filing",
+   "title": "SpaceX의 FCC 지월 통신망 Lunarlink 신청 주제",
+   "summary": "질량 투사체 문구는 소셜미디어 게시물 하나에만 있고 보도에서는 찾지 못했다.",
+   "updated_at": "2026-12-30T14:55+09:00",
+   "verdict": {
+    "at": "2026-12-30T11:48+09:00",
+    "label": "핵심 미확인",
+    "line": "질량 투사체 문구는 소셜미디어 게시물 하나에만 있고 보도에서는 찾지 못했다."
+   },
+   "status": "monitoring",
+   "category": "space",
+   "events_count": 0
+  },
+  {
+   "id": "20261214-qwen4-finetune-vs-qfn-rumor",
+   "title": "큐웬4를 추가 학습하겠다는 레딧 이용자의 계획",
+   "summary": "레딧 게시물 제목의 계획 언급만 근거이고 본문 확보는 이뤄지지 않았다",
+   "updated_at": "2026-12-30T14:55+09:00",
+   "verdict": {
+    "at": "2026-12-30T14:55+09:00",
+    "label": "미확인",
+    "line": "레딧 게시물 제목의 계획 언급만 근거이고 본문 확보는 이뤄지지 않았다"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261214-deepseek-v4-1-flash-1214-release",
+   "title": "딥시크 V4.1-Flash-1214, MIT 라이선스로 공개됐다고 보도",
+   "summary": "모델 공개는 보도됐으나 평가 수치는 시험별로 분리해야 한다.",
+   "updated_at": "2026-12-30T14:55+09:00",
+   "verdict": {
+    "at": "2026-12-23T00:07+09:00",
+    "label": "사실",
+    "line": "모델 공개는 보도됐으나 평가 수치는 시험별로 분리해야 한다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261214-deepmind-alphafold-kinome-release",
    "title": "DeepMind, AlphaFold Kinome과 1억 5천만 건 공개",
@@ -377,48 +419,6 @@
     "at": "2026-12-30T11:48+09:00",
     "label": "핵심은 사실",
     "line": "갓하이머 의원실 보도자료가 TRACE Act 발의를 발표했고 야후 등이 보도했다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261209-weight-space-labs-theta-release",
-   "title": "Weight Space Labs, 가중치 파운데이션 모델 Theta 공개",
-   "summary": "공식 웹사이트, X 게시물, Hugging Face 모델 카드가 공개와 인코딩·디코딩 방식을 확인한다.",
-   "updated_at": "2026-12-30T11:33+09:00",
-   "verdict": {
-    "at": "2026-12-30T11:33+09:00",
-    "label": "핵심은 사실",
-    "line": "공식 웹사이트, X 게시물, Hugging Face 모델 카드가 공개와 인코딩·디코딩 방식을 확인한다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261209-deepmind-vector-embedding-geometric",
-   "title": "구글 딥마인드, 단일 벡터 임베딩 한계 증명과 LIMIT 벤치마크 공개",
-   "summary": "구글 딥마인드 GitHub 저장소와 arXiv 논문이 단일 벡터 임베딩의 이론적 하한을 공식적으로 제시한다.",
-   "updated_at": "2026-12-30T11:03+09:00",
-   "verdict": {
-    "at": "2026-12-30T11:03+09:00",
-    "label": "핵심은 사실",
-    "line": "구글 딥마인드 GitHub 저장소와 arXiv 논문이 단일 벡터 임베딩의 이론적 하한을 공식적으로 제시한다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261209-craftworlds-minecraft-ai-social",
-   "title": "CraftWorlds AI 100명 사회 실험 1차 보고서 공개",
-   "summary": "1차 실험과 Round 1 보고서 공개는 확인, 세부 수치는 미확인 상태다.",
-   "updated_at": "2026-12-30T11:03+09:00",
-   "verdict": {
-    "at": "2026-12-15T05:36+09:00",
-    "label": "미확인",
-    "line": "1차 실험과 Round 1 보고서 공개는 확인, 세부 수치는 미확인 상태다."
    },
    "status": "closed",
    "category": "ai",
