@@ -1,9 +1,65 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T07:34:18Z",
- "rev": "eeb6b908c733",
- "count": 384,
+ "updated_at": "2026-12-30T07:41:42Z",
+ "rev": "565eb61c2e96",
+ "count": 385,
  "latest": [
+  {
+   "id": "20261228-google-workspace-agent-access-pricing",
+   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
+   "summary": "유나이트AI는 헬륨 무료 제공을 보도했고, 젬마 4의 일일 1만 4,400회 공통 적용은 미확인이다.",
+   "updated_at": "2026-12-30T16:37+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:37+09:00",
+    "label": "핵심은 사실",
+    "line": "유나이트AI는 헬륨 무료 제공을 보도했고, 젬마 4의 일일 1만 4,400회 공통 적용은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-claude-youtube-transcript-refusal",
+   "title": "Claude의 본인 유튜브 대본 분석 거부 사례",
+   "summary": "제작자가 X에 거부 경험을 공개했으며, Claude의 실제 응답과 적용 범위는 미확인이다.",
+   "updated_at": "2026-12-30T16:35+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:35+09:00",
+    "label": "미확인",
+    "line": "제작자가 X에 거부 경험을 공개했으며, Claude의 실제 응답과 적용 범위는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261215-zju-jepa-18m-robot-claim",
+   "title": "절저장대 박사생, 18M 모델 zero-shot 로봇 제어 의혹 확산",
+   "summary": "본인 X 게시물 요약과 확산 영상 외에 인물·발표 사실을 확인할 출처가 없다.",
+   "updated_at": "2026-12-30T16:32+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:32+09:00",
+    "label": "미확인",
+    "line": "본인 X 게시물 요약과 확산 영상 외에 인물·발표 사실을 확인할 출처가 없다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261215-openai-skydive-chatgpt-desktop-agent",
+   "title": "ChatGPT macOS 데스크톱에 조작 에이전트 'Skydive' 출시",
+   "summary": "중복 항목으로 삭제",
+   "updated_at": "2026-12-30T16:32+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:32+09:00",
+    "label": "핵심은 사실",
+    "line": "중복 항목으로 삭제"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261230-neuron-ttf-font-image-model",
    "title": "폰트 파일 기반 온디바이스 이미지 모델 Neuron.ttf 공개",
@@ -155,20 +211,6 @@
     "line": "FourWeekMBA가 1위를 보도했지만 여러 언론은 같은 날 HappyWan 1위를 보도했다"
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-google-workspace-agent-access-pricing",
-   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
-   "summary": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다.",
-   "updated_at": "2026-12-30T15:35+09:00",
-   "verdict": {
-    "at": "2026-12-28T11:34+09:00",
-    "label": "핵심은 사실",
-    "line": "구글은 접근 방식과 과금 정책을 두 단계로 적용한다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   },
@@ -379,48 +421,6 @@
     "line": "공모 차단 주장은 익명 소스뿐이나 오픈 웨이트 규제 논의는 여러 매체가 보도 중이다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261213-reddit-llamam-anthropic-openai-trust",
-   "title": "Reddit서 Anthropic·OpenAI 발표 신뢰성 비판 여론 확산",
-   "summary": "레딧에 불신 비판 글이 올라온 사실만 확인된다.",
-   "updated_at": "2026-12-30T14:15+09:00",
-   "verdict": {
-    "at": null,
-    "label": "미확인",
-    "line": "레딧에 불신 비판 글이 올라온 사실만 확인된다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261213-openai-math-repo-dec12-update",
-   "title": "OpenAI 수학 저장소 12월 12일 업데이트, 철회 논문 방침 공개",
-   "summary": "X 게시물과 언론 보도가 저장소 상태에 관한 내용을 전했다.",
-   "updated_at": "2026-12-30T14:15+09:00",
-   "verdict": {
-    "at": "2026-12-30T14:15+09:00",
-    "label": "사실",
-    "line": "X 게시물과 언론 보도가 저장소 상태에 관한 내용을 전했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-2026-12-congress-ai-safety-hearing",
-   "title": "머스크·올트먼·저커버그, 2월 의회 AI 안전 청문회 소환",
-   "summary": "이코노믹타임스는 머스크 등 5명이 2월 9일 하원 청문회 증언에 동의했다고 보도했다.",
-   "updated_at": "2026-12-30T14:04+09:00",
-   "verdict": {
-    "at": "2026-12-30T11:03+09:00",
-    "label": "핵심 미확인",
-    "line": "이코노믹타임스는 머스크 등 5명이 2월 9일 하원 청문회 증언에 동의했다고 보도했다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }
