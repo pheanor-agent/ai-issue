@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T10:50:03Z",
- "rev": "b150be48c9b7",
+ "updated_at": "2026-12-30T10:57:52Z",
+ "rev": "ddb6c6048ff4",
  "count": 387,
  "latest": [
+  {
+   "id": "20261230-telegram-tinyasr-release",
+   "title": "텔레그램, 온디바이스 음성 인식 모델 TinyASR 공개",
+   "summary": "TinyASR은 75개 언어를 지원하는 온디바이스 음성 인식 모델이라고 발표했다",
+   "updated_at": "2026-12-30T19:55+09:00",
+   "verdict": {
+    "at": "2026-12-30T10:47+09:00",
+    "label": "핵심은 사실",
+    "line": "TinyASR은 75개 언어를 지원하는 온디바이스 음성 인식 모델이라고 발표했다"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261218-shanghai-brain-organoid-wafer",
+   "title": "상하이 스타트업, 뇌 오가노이드 웨이퍼 연결 결과와 증설 계획 공개",
+   "summary": "회사의 단일 웨이퍼 800개 검증 보고는 두 매체에서 확인되며, 실험 결과의 독립 재현과 저전력 성능은 미확인이다.",
+   "updated_at": "2026-12-30T19:55+09:00",
+   "verdict": {
+    "at": "2026-12-18T00:23+09:00",
+    "label": "미확인",
+    "line": "회사의 단일 웨이퍼 800개 검증 보고는 두 매체에서 확인되며, 실험 결과의 독립 재현과 저전력 성능은 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261230-openbmb-vox-cpm2-release",
    "title": "OpenBMB, 음성 생성 모델 VoxCPM2 공개",
@@ -391,34 +419,6 @@
     "at": "2026-12-17T00:02+09:00",
     "label": "사실",
     "line": "Hugging Face 공식 블로그 발표와 복수 독립 언론 교차 보도로 라이브러리 공개 자체는 확인됨"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261217-allstate-ai-cyber-attack-outage",
-   "title": "Allstate, AI 사이버 공격으로 인한 서비스 장애 발표",
-   "summary": "올스테이트가 AI 기반 사이버 공격을 11월 장애 원인으로 공식 공시했다.",
-   "updated_at": "2026-12-30T18:05+09:00",
-   "verdict": {
-    "at": "2026-12-19T02:03+09:00",
-    "label": "사실",
-    "line": "올스테이트가 AI 기반 사이버 공격을 11월 장애 원인으로 공식 공시했다."
-   },
-   "status": "paused",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261216-tutor-intelligence-skydive-robot-arm",
-   "title": "Tutor Intelligence, OpenAI Skydive로 실제 로봇 팔 원격 조작 시연 공개",
-   "summary": "Tutor Intelligence 창업자가 OpenAI의 신규 컴퓨터 조작 에이전트 Skydive를 웹 제어 패널에 연결해 로봇 팔로 블록 집어 넣기를 시연한 것은 OpenAI 공식 발표와 복수 언론 보도로 확인되며, 속도 세부 수치와 가정 진입 시점 앞당겨진다는 평가는 일부 해석·과장이다.",
-   "updated_at": "2026-12-30T18:05+09:00",
-   "verdict": {
-    "at": "2026-12-17T11:02+09:00",
-    "label": "핵심은 사실",
-    "line": "Tutor Intelligence 창업자가 OpenAI의 신규 컴퓨터 조작 에이전트 Skydive를 웹 제어 패널에 연결해 로봇 팔로 블록 집어 넣기를 시연한 것은 OpenAI 공식 발표와 복수 언론 보도로 확인되며, 속도 세부 수치와 가정 진입 시점 앞당겨진다는 평가는 일부 해석·과장이다."
    },
    "status": "paused",
    "category": "ai",
