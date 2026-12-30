@@ -1,9 +1,65 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T00:52:35Z",
- "rev": "8fd835971515",
+ "updated_at": "2026-12-30T00:54:29Z",
+ "rev": "7e0759b6e374",
  "count": 376,
  "latest": [
+  {
+   "id": "20261229-anthropic-umber-finch-device-check",
+   "title": "클로드 데스크톱 기기 정보 수집 논란과 모바일 앱 후속 조치",
+   "summary": "회사 설명에 따르면 데스크톱 시험 대상은 개인 요금제 이용 계정의 10% 미만이었다.",
+   "updated_at": "2026-12-30T09:53+09:00",
+   "verdict": {
+    "at": "2026-12-29T14:06+09:00",
+    "label": "사실",
+    "line": "회사 설명에 따르면 데스크톱 시험 대상은 개인 요금제 이용 계정의 10% 미만이었다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-model-restrictions-backlash",
+   "title": "앤트로픽 모델 제한·성능 조정 및 각계 반발 보도",
+   "summary": "앤트로픽의 사전학습 연구 제한 발표와 이용자 반발이 각각 확인된다.",
+   "updated_at": "2026-12-30T09:53+09:00",
+   "verdict": {
+    "at": "2026-12-28T19:17+09:00",
+    "label": "핵심은 사실",
+    "line": "앤트로픽의 사전학습 연구 제한 발표와 이용자 반발이 각각 확인된다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261207-anthropic-safety-lobbying",
+   "title": "아모데이, Anthropic AI 안전 입법 로비 일관성 비판에 반박",
+   "summary": "로이터 등이 아모데이가 X 게시물에서 반박하고 실수를 인정한 사실을 보도했다.",
+   "updated_at": "2026-12-30T09:52+09:00",
+   "verdict": {
+    "at": "2026-12-16T20:31+09:00",
+    "label": "사실",
+    "line": "로이터 등이 아모데이가 X 게시물에서 반박하고 실수를 인정한 사실을 보도했다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261207-anthropic-ml-kem-ml-dsa-lattice",
+   "title": "앤트로픽 관련 보도와 기업의 보안 전환 일정은 어떻게 다른가",
+   "summary": "기업 공동성명은 기관별 시행일을 명시하지 않았다.",
+   "updated_at": "2026-12-30T09:52+09:00",
+   "verdict": {
+    "at": "2026-12-16T09:02+09:00",
+    "label": "핵심은 사실",
+    "line": "기업 공동성명은 기관별 시행일을 명시하지 않았다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261230-2026-12-congress-ai-safety-hearing",
    "title": "머스크·올트먼·저커버그, 2월 의회 AI 안전 청문회 소환",
@@ -366,62 +422,6 @@
    },
    "status": "closed",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-gpt-6-3-sol-leak-rumor",
-   "title": "GPT-6.3 솔 가격과 성능 평가표 유출설",
-   "summary": "6.3 Sol 가격표는 유출 주장이고 공식 가격은 없다.",
-   "updated_at": "2026-12-30T06:17+09:00",
-   "verdict": {
-    "at": "2026-12-29T06:02+09:00",
-    "label": "미확인",
-    "line": "6.3 Sol 가격표는 유출 주장이고 공식 가격은 없다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261115-wsj-singapore-fabricated-statements",
-   "title": "WSJ 보도 조작 의혹에 싱가포르 정부 반박",
-   "summary": "브라이언 차우의 'WSJ 조작' 주장과 싱가포르 MHA의 부인 보도는 확인된다. 조작 여부는 소문과 정황 단계로 남는다.",
-   "updated_at": "2026-12-30T06:04+09:00",
-   "verdict": {
-    "at": null,
-    "label": "미확인",
-    "line": "브라이언 차우의 'WSJ 조작' 주장과 싱가포르 MHA의 부인 보도는 확인된다. 조작 여부는 소문과 정황 단계로 남는다."
-   },
-   "status": "closed",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261115-multi-country-outage-spread",
-   "title": "여러 국가로 확산하는 서비스 장애 원인 의문",
-   "summary": "74개국 영향 보도는 있으나 확산 경로는 미확인이다.",
-   "updated_at": "2026-12-30T06:04+09:00",
-   "verdict": {
-    "at": null,
-    "label": "미확인",
-    "line": "74개국 영향 보도는 있으나 확산 경로는 미확인이다."
-   },
-   "status": "closed",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-perplexity-hydra-1-flash-release",
-   "title": "Perplexity Hydra 1 Flash 공개",
-   "summary": "퍼플렉시티는 GLM-5.3-Flash를 추가 학습한 Hydra 1 Flash를 공개했다.",
-   "updated_at": "2026-12-30T05:32+09:00",
-   "verdict": {
-    "at": "2026-12-30T05:32+09:00",
-    "label": "핵심은 사실",
-    "line": "퍼플렉시티는 GLM-5.3-Flash를 추가 학습한 Hydra 1 Flash를 공개했다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
