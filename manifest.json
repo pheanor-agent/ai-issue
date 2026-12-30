@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T11:57:17Z",
- "rev": "9149678d2b42",
+ "updated_at": "2026-12-30T12:07:43Z",
+ "rev": "7fecb53a1141",
  "count": 387,
  "latest": [
+  {
+   "id": "20261220-elad-gil-ai-acceleration-2027",
+   "title": "엘라드 길의 2027년 AI 가속화 전망",
+   "summary": "엘라드 길이 AI 역량과 도입 속도의 격차를 근거로 2027년 가속을 전망한 내용은 저자 원문에 실려 있다.",
+   "updated_at": "2026-12-30T21:05+09:00",
+   "verdict": {
+    "at": "2026-12-20T12:06+09:00",
+    "label": "핵심은 사실",
+    "line": "엘라드 길이 AI 역량과 도입 속도의 격차를 근거로 2027년 가속을 전망한 내용은 저자 원문에 실려 있다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261220-commerce-entity-list-47-entities",
+   "title": "미 상무부, 기업·개인 47개 대상 Entity List 등재",
+   "summary": "미 상무부가 국가안보를 이유로 47개 기업을 Entity List에 추가하고 있다.",
+   "updated_at": "2026-12-30T21:05+09:00",
+   "verdict": {
+    "at": "2026-12-21T19:47+09:00",
+    "label": "핵심은 사실",
+    "line": "미 상무부가 국가안보를 이유로 47개 기업을 Entity List에 추가하고 있다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261230-spacex-lunarlink-fcc-filing",
    "title": "SpaceX의 FCC 지월 통신망 Lunarlink 신청 주제",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261218-comfy-tatami-release",
-   "title": "Comfy Org, PBR 재질 맵 추정 모델 Comfy Tatami 공개",
-   "summary": "공식 공개 글과 가중치 모델 카드의 Apache 2.0 표시를 확인했다.",
-   "updated_at": "2026-12-30T18:55+09:00",
-   "verdict": {
-    "at": "2026-12-18T00:19+09:00",
-    "label": "사실",
-    "line": "공식 공개 글과 가중치 모델 카드의 Apache 2.0 표시를 확인했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-nature-aging-covid-brain-data",
-   "title": "Nature Aging 코로나 뇌 연구 데이터 조작 의혹",
-   "summary": "X에 도표 수치 재현 주장이 게시됐으며 279만 개 일치 여부는 미확인이다.",
-   "updated_at": "2026-12-30T18:45+09:00",
-   "verdict": {
-    "at": "2026-12-30T09:26+09:00",
-    "label": "미확인",
-    "line": "X에 도표 수치 재현 주장이 게시됐으며 279만 개 일치 여부는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   }
  ]
