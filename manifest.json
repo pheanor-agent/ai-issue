@@ -1,9 +1,65 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T08:47:32Z",
- "rev": "81f434c61a7a",
+ "updated_at": "2026-12-30T08:57:21Z",
+ "rev": "dd96a0b87fe2",
  "count": 387,
  "latest": [
+  {
+   "id": "20261230-research-sites-outages-coincidence",
+   "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
+   "summary": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다.",
+   "updated_at": "2026-12-30T17:55+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:49+09:00",
+    "label": "미확인",
+    "line": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-biology-breakthroughs-year-roundup",
+   "title": "지난 1년 생명과학 성과 10가지 소개",
+   "summary": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다.",
+   "updated_at": "2026-12-30T17:55+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:46+09:00",
+    "label": "미확인",
+    "line": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261216-reddit-single-ai-private-forum",
+   "title": "레딧 이용자, 단일 AI 봇 953개로 구성된 비공개 게임 포럼 구축 화제",
+   "summary": "X 단일 게시물뿐이고 독립 확인이 전혀 없어 핵심 주장 전체가 미확인 상태다.",
+   "updated_at": "2026-12-30T17:55+09:00",
+   "verdict": {
+    "at": "2026-12-16T00:04+09:00",
+    "label": "미확인",
+    "line": "X 단일 게시물뿐이고 독립 확인이 전혀 없어 핵심 주장 전체가 미확인 상태다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261216-nvidia-one-millisecond-china-export",
+   "title": "엔비디아 AI 칩 대중 반출 차단용 1밀리초 검증 방식 소문",
+   "summary": "칩의 위치를 1밀리초 단위로 판별하자는 방안은 법안에 담긴 제안이다.",
+   "updated_at": "2026-12-30T17:55+09:00",
+   "verdict": {
+    "at": "2026-12-23T00:32+09:00",
+    "label": "사실",
+    "line": "칩의 위치를 1밀리초 단위로 판별하자는 방안은 법안에 담긴 제안이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261216-google-lyria-4-music-model-release",
    "title": "구글, 음악 생성 모델 Lyria 4 공개 및 Gemini API·AI Studio 제공",
@@ -30,34 +86,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-research-sites-outages-coincidence",
-   "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
-   "summary": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다.",
-   "updated_at": "2026-12-30T17:25+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:49+09:00",
-    "label": "미확인",
-    "line": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다."
-   },
-   "status": "monitoring",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-biology-breakthroughs-year-roundup",
-   "title": "지난 1년 생명과학 성과 10가지 소개",
-   "summary": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다.",
-   "updated_at": "2026-12-30T17:25+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:46+09:00",
-    "label": "미확인",
-    "line": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   },
   {
@@ -393,34 +421,6 @@
     "line": "하라리가 2026년 12월 12일자 FT에 AI 안전성 판별 관련 기고를 실었다."
    },
    "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261215-google-scent-teleportation",
-   "title": "구글 출신 연구자가 창업한 회사의 냄새 재현 기술",
-   "summary": "냄새를 AI로 기록·재현하는 기술은 확인된다. 주체는 구글이 아닌 구글 브레인 출신 창업자의 스타트업 Osmo이고 달성 표현은 언론 부각이다.",
-   "updated_at": "2026-12-30T15:35+09:00",
-   "verdict": {
-    "at": "2026-12-30T15:35+09:00",
-    "label": "핵심 미확인",
-    "line": "냄새를 AI로 기록·재현하는 기술은 확인된다. 주체는 구글이 아닌 구글 브레인 출신 창업자의 스타트업 Osmo이고 달성 표현은 언론 부각이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261215-google-gemini-personal-proactive-agent",
-   "title": "구글, 개인화·능동형 새 Gemini 에이전트 출시 및 순차 배포 시작",
-   "summary": "구글 공식 블로그 발표와 연합뉴스·PYMNTS 보도로 한국 포함 4개국 무료 배포 시작을 확인했다.",
-   "updated_at": "2026-12-30T15:25+09:00",
-   "verdict": {
-    "at": "2026-12-30T15:25+09:00",
-    "label": "핵심은 사실",
-    "line": "구글 공식 블로그 발표와 연합뉴스·PYMNTS 보도로 한국 포함 4개국 무료 배포 시작을 확인했다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
