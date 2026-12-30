@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T06:58:57Z",
- "rev": "0c2350354d4b",
- "count": 379,
+ "updated_at": "2026-12-30T07:04:36Z",
+ "rev": "82c0a7aa7e91",
+ "count": 381,
  "latest": [
+  {
+   "id": "20261215-openai-coderabbit-codex-designer-case",
+   "title": "OpenAI, CodeRabbit 디자이너의 Codex 활용 사례 연구 공개",
+   "summary": "OpenAI 공식 사례 연구로 디자이너의 Codex 활용 배포와 20분 제작은 확인, 효과의 일반화는 미확인",
+   "updated_at": "2026-12-30T16:02+09:00",
+   "verdict": {
+    "at": "2026-12-15T09:03+09:00",
+    "label": "사실",
+    "line": "OpenAI 공식 사례 연구로 디자이너의 Codex 활용 배포와 20분 제작은 확인, 효과의 일반화는 미확인"
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-poteto-grok-software-factory-setup",
+   "title": "poteto의 Grok Bot 소프트웨어 팩토리 설정 공개",
+   "summary": "X 계정은 7단계를 소개했지만 poteto의 직접 공개와 병합 실적은 확인되지 않았다.",
+   "updated_at": "2026-12-30T15:59+09:00",
+   "verdict": {
+    "at": "2026-12-30T15:59+09:00",
+    "label": "미확인",
+    "line": "X 계정은 7단계를 소개했지만 poteto의 직접 공개와 병합 실적은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-meta-stem-fission-open-source",
+   "title": "Meta, 음원 분리 모델 Stem Fission 오픈소스 공개",
+   "summary": "Meta의 GitHub 저장소에 MIT가 표시됐으며 가중치 적용 범위는 미확인이다.",
+   "updated_at": "2026-12-30T15:58+09:00",
+   "verdict": {
+    "at": "2026-12-30T15:58+09:00",
+    "label": "미확인",
+    "line": "Meta의 GitHub 저장소에 MIT가 표시됐으며 가중치 적용 범위는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261230-ai-cuda-kernel-ascend-porting-study",
    "title": "AI의 CUDA 커널 Ascend 변환·최적화 연구 공개",
@@ -379,48 +421,6 @@
     "line": "원문 미확보로 프로젝트 실존은 미확인, 유사 개념은 다수 존재"
    },
    "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261211-tesla-samsung-taylor-fab-talent",
-   "title": "테슬라, 삼성 테일러 팹 엔지니어 고급 인력 유출 발생",
-   "summary": "연봉 20만 달러 조건의 테슬라 이직 사례는 매일경제의 보도를 근거로 한다.",
-   "updated_at": "2026-12-30T13:35+09:00",
-   "verdict": {
-    "at": "2026-12-17T12:03+09:00",
-    "label": "사실",
-    "line": "연봉 20만 달러 조건의 테슬라 이직 사례는 매일경제의 보도를 근거로 한다."
-   },
-   "status": "monitoring",
-   "category": "kr_controversy",
-   "events_count": 0
-  },
-  {
-   "id": "20261211-suleyman-model-welfare-warning",
-   "title": "술레이만이 앤트로픽의 AI 복지 논의에 제기한 우려",
-   "summary": "에세이 발표와 Claude 헌법 명시는 확인되나 일부 해석은 과장 가능",
-   "updated_at": "2026-12-30T13:25+09:00",
-   "verdict": {
-    "at": "2026-12-15T05:36+09:00",
-    "label": "핵심은 사실",
-    "line": "에세이 발표와 Claude 헌법 명시는 확인되나 일부 해석은 과장 가능"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261211-nvidia-gpu-rental-tracking-megaspeed",
-   "title": "엔비디아, 해외 GPU 임대·추적 전환 발표",
-   "summary": "임대·추적 제안은 보도됐지만 주가·사임설은 미검증이다.",
-   "updated_at": "2026-12-30T13:14+09:00",
-   "verdict": {
-    "at": "2026-12-15T02:46+09:00",
-    "label": "핵심은 사실",
-    "line": "임대·추적 제안은 보도됐지만 주가·사임설은 미검증이다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
