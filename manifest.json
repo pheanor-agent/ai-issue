@@ -1,9 +1,65 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T01:19:47Z",
- "rev": "3a7eabd5cd8c",
+ "updated_at": "2026-12-30T01:35:22Z",
+ "rev": "52608ee05441",
  "count": 376,
  "latest": [
+  {
+   "id": "20261230-telegram-tinyasr-release",
+   "title": "텔레그램, 온디바이스 음성 인식 모델 TinyASR 공개",
+   "summary": "Apache 2.0 공개와 트렌딩 1위는 사실이나 전 언어 최고 성능은 과장됐다.",
+   "updated_at": "2026-12-30T10:33+09:00",
+   "verdict": {
+    "at": "2026-12-30T09:20+09:00",
+    "label": "부풀려짐",
+    "line": "Apache 2.0 공개와 트렌딩 1위는 사실이나 전 언어 최고 성능은 과장됐다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-nih-ai-misconduct-federal-review",
+   "title": "NIH, AI로 적발된 연구부정 의혹 전수 조사 이관 발표",
+   "summary": "Crypto Briefing 등은 X 발언을 보도했고, 실제 ORI 조사 착수와 예산은 미확인이다.",
+   "updated_at": "2026-12-30T10:33+09:00",
+   "verdict": {
+    "at": "2026-12-30T09:27+09:00",
+    "label": "사실",
+    "line": "Crypto Briefing 등은 X 발언을 보도했고, 실제 ORI 조사 착수와 예산은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261208-happywan-higgsfield-arena",
+   "title": "HappyWan AI 비디오 공개와 Higgsfield Arena 1위",
+   "summary": "핵심 사양과 Arena 1위 데뷔는 회사 발표를 근거로 하며, 화질·물리 우위와 Seedance 대비 성능은 독립 벤치마크가 아직 부족하다.",
+   "updated_at": "2026-12-30T10:33+09:00",
+   "verdict": {
+    "at": "2026-12-20T04:46+09:00",
+    "label": "사실",
+    "line": "핵심 사양과 Arena 1위 데뷔는 회사 발표를 근거로 하며, 화질·물리 우위와 Seedance 대비 성능은 독립 벤치마크가 아직 부족하다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261208-component-lead-time-supply-shift",
+   "title": "GPU·DRAM·eSSD·CPU 부품의 납기와 수급 변화",
+   "summary": "네 부품 리드타임 단축은 추적표로 확인됐다.",
+   "updated_at": "2026-12-30T10:33+09:00",
+   "verdict": {
+    "at": "2026-12-15T05:36+09:00",
+    "label": "사실",
+    "line": "네 부품 리드타임 단축은 추적표로 확인됐다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261208-claude-code-feedback-drafts-token",
    "title": "클로드 코드, 피드백 자동 작성 논란 뒤 초안 기능 삭제",
@@ -173,20 +229,6 @@
    "events_count": 0
   },
   {
-   "id": "20261230-nih-ai-misconduct-federal-review",
-   "title": "NIH, AI로 적발된 연구부정 의혹 전수 조사 이관 발표",
-   "summary": "Crypto Briefing 등은 X 발언을 보도했고, 실제 ORI 조사 착수와 예산은 미확인이다.",
-   "updated_at": "2026-12-30T09:27+09:00",
-   "verdict": {
-    "at": "2026-12-30T09:27+09:00",
-    "label": "사실",
-    "line": "Crypto Briefing 등은 X 발언을 보도했고, 실제 ORI 조사 착수와 예산은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261230-nature-aging-covid-brain-data",
    "title": "Nature Aging 코로나 뇌 연구 데이터 조작 의혹",
    "summary": "X에 도표 수치 재현 주장이 게시됐으며 279만 개 일치 여부는 미확인이다.",
@@ -198,20 +240,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-telegram-tinyasr-release",
-   "title": "텔레그램, 온디바이스 음성 인식 모델 TinyASR 공개",
-   "summary": "Apache 2.0 공개와 트렌딩 1위는 사실이나 전 언어 최고 성능은 과장됐다.",
-   "updated_at": "2026-12-30T09:20+09:00",
-   "verdict": {
-    "at": "2026-12-30T09:20+09:00",
-    "label": "부풀려짐",
-    "line": "Apache 2.0 공개와 트렌딩 1위는 사실이나 전 언어 최고 성능은 과장됐다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -394,34 +422,6 @@
    },
    "status": "closed",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261130-google-antigravity-4x-billing-claim",
-   "title": "Gemini 비기본 경로 4배 과금 의혹",
-   "summary": "커스텀 에이전트 쿼터 약 4배 소모 주장은 2차 출처로 전해지며 프록시·금액 등 세부는 남았다.",
-   "updated_at": "2026-12-30T07:33+09:00",
-   "verdict": {
-    "at": "2026-12-15T09:06+09:00",
-    "label": "핵심은 사실",
-    "line": "커스텀 에이전트 쿼터 약 4배 소모 주장은 2차 출처로 전해지며 프록시·금액 등 세부는 남았다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261130-albania-vpn-youtube-spotify-ads",
-   "title": "알바니아 VPN으로 YouTube·Spotify 광고 차단 의혹",
-   "summary": "알바니아에서 광고가 전면 불법이라는 주장은 사실이 아니다. VPN으로 광고가 줄어든다는 보고는 있으나 검증이 부족하고 광고 제거를 보장하지 않는다.",
-   "updated_at": "2026-12-30T07:17+09:00",
-   "verdict": {
-    "at": null,
-    "label": "미확인",
-    "line": "알바니아에서 광고가 전면 불법이라는 주장은 사실이 아니다. VPN으로 광고가 줄어든다는 보고는 있으나 검증이 부족하고 광고 제거를 보장하지 않는다."
-   },
-   "status": "closed",
-   "category": "other",
    "events_count": 0
   }
  ]
