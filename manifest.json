@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T06:48:58Z",
- "rev": "90f8df88d066",
- "count": 377,
+ "updated_at": "2026-12-30T06:58:57Z",
+ "rev": "0c2350354d4b",
+ "count": 379,
  "latest": [
+  {
+   "id": "20261230-ai-cuda-kernel-ascend-porting-study",
+   "title": "AI의 CUDA 커널 Ascend 변환·최적화 연구 공개",
+   "summary": "X 게시자는 커널 변환 성공률을 제시했으나 논문 공개와 실험 수치는 확인되지 않았다.",
+   "updated_at": "2026-12-30T15:56+09:00",
+   "verdict": {
+    "at": "2026-12-30T15:56+09:00",
+    "label": "미확인",
+    "line": "X 게시자는 커널 변환 성공률을 제시했으나 논문 공개와 실험 수치는 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-deepseek-liu-shengyu-essay-anthropic-agi",
+   "title": "DeepSeek 류승여, Anthropic AGI 독점 경고 에세이 발표",
+   "summary": "프레드 가오와 SBS는 9월 발언으로 전했고, 중국어 원문은 미확인이다.",
+   "updated_at": "2026-12-30T15:54+09:00",
+   "verdict": {
+    "at": "2026-12-30T15:54+09:00",
+    "label": "미확인",
+    "line": "프레드 가오와 SBS는 9월 발언으로 전했고, 중국어 원문은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261215-kung-fu-santa-preview-video-rumor",
    "title": "익명 영상 모델 'Kung Fu Santa Preview' 상위권설",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261211-meta-universal-brain-model",
-   "title": "Meta, 범용 뇌 모델 UBM 오픈소스 공개 발표",
-   "summary": "Meta 공식 자료로 공개가 확인됐고 GitHub·Hugging Face 코드 대조는 남았다",
-   "updated_at": "2026-12-30T13:14+09:00",
-   "verdict": {
-    "at": "2026-12-15T05:36+09:00",
-    "label": "사실",
-    "line": "Meta 공식 자료로 공개가 확인됐고 GitHub·Hugging Face 코드 대조는 남았다"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261211-gwangmyeong-local-gov-ai-unauth-access",
-   "title": "지자체 AI 행정 시스템 무인증 접근으로 API 세금 유출 의혹",
-   "summary": "소셜 미디어 발언만 존재하고, 광명시 공식 입장이나 언론 보도는 아직 없다.",
-   "updated_at": "2026-12-30T13:01+09:00",
-   "verdict": {
-    "at": "2026-12-30T13:01+09:00",
-    "label": "미확인",
-    "line": "소셜 미디어 발언만 존재하고, 광명시 공식 입장이나 언론 보도는 아직 없다."
-   },
-   "status": "closed",
-   "category": "kr_controversy",
    "events_count": 0
   }
  ]
