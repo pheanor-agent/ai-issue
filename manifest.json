@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T07:52:37Z",
- "rev": "4a00c68b0a96",
+ "updated_at": "2026-12-30T08:09:01Z",
+ "rev": "e4f923ac9979",
  "count": 387,
  "latest": [
+  {
+   "id": "20261226-inclusionai-ling-3-3-flash-pricing",
+   "title": "앤트그룹 Ling-3.3-flash 공식 가격 공개",
+   "summary": "앤트그룹이 공개한 링 3.3 플래시의 입력 요금은 100만 토큰당 2.20위안이다.",
+   "updated_at": "2026-12-30T17:04+09:00",
+   "verdict": {
+    "at": "2026-12-29T15:16+09:00",
+    "label": "핵심은 사실",
+    "line": "앤트그룹이 공개한 링 3.3 플래시의 입력 요금은 100만 토큰당 2.20위안이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261216-barnes-noble-hack",
+   "title": "Barnes & Noble 해킹 및 고객 정보 유출 의혹",
+   "summary": "해킹은 자사 시스템 밖의 외부 마케팅 업체 Yotpo에서 발생했고 결제 정보 유출은 없었다.",
+   "updated_at": "2026-12-30T17:04+09:00",
+   "verdict": {
+    "at": "2026-12-18T21:03+09:00",
+    "label": "사실",
+    "line": "해킹은 자사 시스템 밖의 외부 마케팅 업체 Yotpo에서 발생했고 결제 정보 유출은 없었다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261216-anthropic-scaling-agents-report",
+   "title": "Anthropic Institute, 사내 에이전트 팀 500배 확장 보고서 공개",
+   "summary": "Anthropic에서 AI 에이전트 작업 시간이 2025년 말 이후 약 500배 증가했다.",
+   "updated_at": "2026-12-30T17:04+09:00",
+   "verdict": {
+    "at": "2026-12-30T17:04+09:00",
+    "label": "핵심은 사실",
+    "line": "Anthropic에서 AI 에이전트 작업 시간이 2025년 말 이후 약 500배 증가했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261230-research-sites-outages-coincidence",
    "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
@@ -380,48 +422,6 @@
    },
    "status": "paused",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-spacex-lunarlink-fcc-filing",
-   "title": "SpaceX의 FCC 지월 통신망 Lunarlink 신청 주제",
-   "summary": "질량 투사체 문구는 소셜미디어 게시물 하나에만 있고 보도에서는 찾지 못했다.",
-   "updated_at": "2026-12-30T14:55+09:00",
-   "verdict": {
-    "at": "2026-12-30T11:48+09:00",
-    "label": "핵심 미확인",
-    "line": "질량 투사체 문구는 소셜미디어 게시물 하나에만 있고 보도에서는 찾지 못했다."
-   },
-   "status": "monitoring",
-   "category": "space",
-   "events_count": 0
-  },
-  {
-   "id": "20261214-qwen4-finetune-vs-qfn-rumor",
-   "title": "큐웬4를 추가 학습하겠다는 레딧 이용자의 계획",
-   "summary": "레딧 게시물 제목의 계획 언급만 근거이고 본문 확보는 이뤄지지 않았다",
-   "updated_at": "2026-12-30T14:55+09:00",
-   "verdict": {
-    "at": "2026-12-30T14:55+09:00",
-    "label": "미확인",
-    "line": "레딧 게시물 제목의 계획 언급만 근거이고 본문 확보는 이뤄지지 않았다"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261214-deepseek-v4-1-flash-1214-release",
-   "title": "딥시크 V4.1-Flash-1214, MIT 라이선스로 공개됐다고 보도",
-   "summary": "모델 공개는 보도됐으나 평가 수치는 시험별로 분리해야 한다.",
-   "updated_at": "2026-12-30T14:55+09:00",
-   "verdict": {
-    "at": "2026-12-23T00:07+09:00",
-    "label": "사실",
-    "line": "모델 공개는 보도됐으나 평가 수치는 시험별로 분리해야 한다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
