@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T12:57:46Z",
- "rev": "c9e61648a601",
+ "updated_at": "2026-12-30T13:07:26Z",
+ "rev": "7c287ef4dfa3",
  "count": 387,
  "latest": [
+  {
+   "id": "20261230-research-sites-outages-coincidence",
+   "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
+   "summary": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다.",
+   "updated_at": "2026-12-30T22:05+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:49+09:00",
+    "label": "미확인",
+    "line": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261221-kinglet-kimi-k3-2-flash-rumor",
+   "title": "코드 아레나의 ‘kinglet’이 키미 차기 모델이라는 추측",
+   "summary": "최초 게시자가 직접 공식 확인이 없다고 명시했다.",
+   "updated_at": "2026-12-30T22:05+09:00",
+   "verdict": {
+    "at": "2026-12-21T00:16+09:00",
+    "label": "미확인",
+    "line": "최초 게시자가 직접 공식 확인이 없다고 명시했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261221-grok-build-mac-vms-android-emulator",
    "title": "Grok Build, 가상 맥·안드로이드 테스트 지원",
@@ -393,34 +421,6 @@
     "line": "제작자가 X에 거부 경험을 공개했으며, Claude의 실제 응답과 적용 범위는 미확인이다."
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261218-pickle-poppy-korea-partners",
-   "title": "피클의 포피 공통 식별 방식 도입 계획과 국내 기업 20여 곳의 설계 파트너 합류",
-   "summary": "피클의 포피 전자서명 기반 공통 식별 방식 우선 도입 계획과 국내 기업 20여 곳의 설계 파트너 합류 발표는 확인됐으며, 참여사별 예약·주문 상용 연동과 적용 일정은 미확인이다.",
-   "updated_at": "2026-12-30T19:35+09:00",
-   "verdict": {
-    "at": "2026-12-19T04:18+09:00",
-    "label": "사실",
-    "line": "피클의 포피 전자서명 기반 공통 식별 방식 우선 도입 계획과 국내 기업 20여 곳의 설계 파트너 합류 발표는 확인됐으며, 참여사별 예약·주문 상용 연동과 적용 일정은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261218-perplexity-engineering-launch",
-   "title": "퍼플렉시티 코딩 에이전트 출시, 벤치마크 1위는 미확인",
-   "summary": "코딩 에이전트 출시는 보도됐으나 벤치마크 1위는 미확인이다.",
-   "updated_at": "2026-12-30T19:35+09:00",
-   "verdict": {
-    "at": null,
-    "label": "핵심은 사실",
-    "line": "코딩 에이전트 출시는 보도됐으나 벤치마크 1위는 미확인이다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
