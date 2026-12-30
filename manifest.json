@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T11:17:17Z",
- "rev": "63e3e655c566",
+ "updated_at": "2026-12-30T11:28:37Z",
+ "rev": "d384c4c56fbf",
  "count": 387,
  "latest": [
+  {
+   "id": "20261219-mistral-5-nano-flash-preview",
+   "title": "미스트랄 5 나노·플래시 공개 프리뷰",
+   "summary": "Nano·Flash 공개 프리뷰는 API 릴리스 노트로 확인된다.",
+   "updated_at": "2026-12-30T20:25+09:00",
+   "verdict": {
+    "at": "2026-12-21T10:00+09:00",
+    "label": "핵심은 사실",
+    "line": "Nano·Flash 공개 프리뷰는 API 릴리스 노트로 확인된다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261219-claude-conjectures",
    "title": "앤트로픽, 클로드가 제안한 생물학 가설 소개 및 실험 검증 예고",
@@ -405,20 +419,6 @@
     "at": "2026-12-30T18:35+09:00",
     "label": "핵심은 사실",
     "line": "오버액트 연구진은 네 계열의 모델 일곱 개를 시험한 결과를 논문으로 공개했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261217-lutnick-exit-odds-rumor",
-   "title": "루트닉 경질·사임 확률 60%설, 폴리마켓·설문 원자료 미확인",
-   "summary": "상원 증언 일정·의회 조사 지지율은 보도됐으나 폴리마켓 3월 31일 퇴임 계약·약 60% 가격은 미검증이다.",
-   "updated_at": "2026-12-30T18:35+09:00",
-   "verdict": {
-    "at": "2026-12-17T18:15+09:00",
-    "label": "핵심 미확인",
-    "line": "상원 증언 일정·의회 조사 지지율은 보도됐으나 폴리마켓 3월 31일 퇴임 계약·약 60% 가격은 미검증이다."
    },
    "status": "paused",
    "category": "ai",
