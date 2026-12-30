@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T05:38:24Z",
- "rev": "2b44aede0f01",
+ "updated_at": "2026-12-30T05:47:18Z",
+ "rev": "0e7f5fba5da9",
  "count": 376,
  "latest": [
+  {
+   "id": "20261214-deepmind-alphafold-kinome-release",
+   "title": "DeepMind, AlphaFold Kinome과 1억 5천만 건 공개",
+   "summary": "Google DeepMind 공식 블로그가 공개를 발표했고 다수 언론이 스위치 예측 모델로 보도했다.",
+   "updated_at": "2026-12-30T14:45+09:00",
+   "verdict": {
+    "at": "2026-12-30T14:45+09:00",
+    "label": "사실",
+    "line": "Google DeepMind 공식 블로그가 공개를 발표했고 다수 언론이 스위치 예측 모델로 보도했다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261214-anthropic-490k-ai-survey-release",
    "title": "Anthropic, 180개국 49만 명 AI 인식 조사 결과 공개",
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261208-sk-hynix-hbm-base-die-compute",
-   "title": "SK하이닉스, HBM 베이스 다이에 연산 통합하는 차세대 설계 검토",
-   "summary": "차세대 HBM 설계 검토 보도는 있으나 회사 공식 확인은 없다.",
-   "updated_at": "2026-12-30T10:47+09:00",
-   "verdict": {
-    "at": "2026-12-15T05:36+09:00",
-    "label": "핵심은 사실",
-    "line": "차세대 HBM 설계 검토 보도는 있으나 회사 공식 확인은 없다."
-   },
-   "status": "paused",
-   "category": "other",
    "events_count": 0
   }
  ]
