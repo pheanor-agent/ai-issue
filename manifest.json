@@ -1,9 +1,65 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T08:17:11Z",
- "rev": "68b71830226c",
+ "updated_at": "2026-12-30T08:28:19Z",
+ "rev": "f7c18ede2bc5",
  "count": 387,
  "latest": [
+  {
+   "id": "20261230-research-sites-outages-coincidence",
+   "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
+   "summary": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다.",
+   "updated_at": "2026-12-30T17:25+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:49+09:00",
+    "label": "미확인",
+    "line": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다."
+   },
+   "status": "monitoring",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-biology-breakthroughs-year-roundup",
+   "title": "지난 1년 생명과학 성과 10가지 소개",
+   "summary": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다.",
+   "updated_at": "2026-12-30T17:25+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:46+09:00",
+    "label": "미확인",
+    "line": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261216-google-ai-in-science-early-insights",
+   "title": "구글·딥마인드·MIT FutureTech, AI in Science 실증 연구 결과 공개",
+   "summary": "개별 연구 사례는 발표됐지만 과학 전반의 가속은 입증되지 않았다.",
+   "updated_at": "2026-12-30T17:25+09:00",
+   "verdict": {
+    "at": "2026-12-20T06:01+09:00",
+    "label": "사실",
+    "line": "개별 연구 사례는 발표됐지만 과학 전반의 가속은 입증되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261216-google-afbf-farmers-partnership",
+   "title": "구글, 미국 농무국 연합회와 다년간 파트너십으로 농업인 AI 지원 발표",
+   "summary": "구글이 미국 농무국 연합회와 다년간 파트너십을 체결해 미국 농업인과 목장주를 지원한다고 발표했다.",
+   "updated_at": "2026-12-30T17:25+09:00",
+   "verdict": {
+    "at": "2026-12-30T17:25+09:00",
+    "label": "사실",
+    "line": "구글이 미국 농무국 연합회와 다년간 파트너십을 체결해 미국 농업인과 목장주를 지원한다고 발표했다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261216-chatgpt-hit-a-snag-error-reports",
    "title": "ChatGPT 'Something went wrong' 오류 반복 사용자 보고",
@@ -61,20 +117,6 @@
    "events_count": 0
   },
   {
-   "id": "20261230-research-sites-outages-coincidence",
-   "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
-   "summary": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다.",
-   "updated_at": "2026-12-30T16:49+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:49+09:00",
-    "label": "미확인",
-    "line": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다."
-   },
-   "status": "monitoring",
-   "category": "other",
-   "events_count": 0
-  },
-  {
    "id": "20261216-anthropic-humanoid-robot-rumor",
    "title": "Anthropic '피지컬 AI·휴머노이드 로봇 2주 내 공개' 주장, 공식 근거 없음",
    "summary": "익명 계정의 단일 주장이며, 2주 내 공개를 뒷받침하는 공식 발표나 언론 보도가 없다.",
@@ -100,20 +142,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-biology-breakthroughs-year-roundup",
-   "title": "지난 1년 생명과학 성과 10가지 소개",
-   "summary": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다.",
-   "updated_at": "2026-12-30T16:46+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:46+09:00",
-    "label": "미확인",
-    "line": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   },
   {
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261215-amodei-we-dont-know-how-ai-works",
-   "title": "다리오 아모데이, 'AI 모델 작동 원리를 우리는 모른다' 발언 보도",
-   "summary": "대리오 아모데이가 CBS '60 Minutes'에서 AI 작동 방식을 완전히 이해하지 못한다고 말했다. 위험 10% 주장엔 '그보다 훨씬 낮다'는 반박도 있다.",
-   "updated_at": "2026-12-30T15:15+09:00",
-   "verdict": {
-    "at": "2026-12-17T10:02+09:00",
-    "label": "미확인",
-    "line": "대리오 아모데이가 CBS '60 Minutes'에서 AI 작동 방식을 완전히 이해하지 못한다고 말했다. 위험 10% 주장엔 '그보다 훨씬 낮다'는 반박도 있다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261215-ai-agent-gaming-distraction-cyber",
-   "title": "게임으로 AI 사이버공격 에이전트 방해하는 실험 화제",
-   "summary": "보안기업 Tracebit의 실험으로 언론 여러 곳이 보도했다.",
-   "updated_at": "2026-12-30T15:05+09:00",
-   "verdict": {
-    "at": "2026-12-30T15:05+09:00",
-    "label": "사실",
-    "line": "보안기업 Tracebit의 실험으로 언론 여러 곳이 보도했다."
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]
