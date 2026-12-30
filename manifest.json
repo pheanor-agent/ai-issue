@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T09:09:36Z",
- "rev": "b7d96544f1a9",
+ "updated_at": "2026-12-30T09:17:32Z",
+ "rev": "4630ba9e082b",
  "count": 387,
  "latest": [
+  {
+   "id": "20261217-huggingface-diffusers-js-release",
+   "title": "Hugging Face, 브라우저 로컬 확산 모델 라이브러리 Diffusers.js 공개",
+   "summary": "Hugging Face 공식 블로그 발표와 복수 독립 언론 교차 보도로 라이브러리 공개 자체는 확인됨",
+   "updated_at": "2026-12-30T18:15+09:00",
+   "verdict": {
+    "at": "2026-12-17T00:02+09:00",
+    "label": "사실",
+    "line": "Hugging Face 공식 블로그 발표와 복수 독립 언론 교차 보도로 라이브러리 공개 자체는 확인됨"
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261217-allstate-ai-cyber-attack-outage",
    "title": "Allstate, AI 사이버 공격으로 인한 서비스 장애 발표",
@@ -405,20 +419,6 @@
     "at": "2026-12-30T15:56+09:00",
     "label": "미확인",
     "line": "X 게시자는 커널 변환 성공률을 제시했으나 논문 공개와 실험 수치는 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-deepseek-liu-shengyu-essay-anthropic-agi",
-   "title": "DeepSeek 류승여, Anthropic AGI 독점 경고 에세이 발표",
-   "summary": "프레드 가오와 SBS는 9월 발언으로 전했고, 중국어 원문은 미확인이다.",
-   "updated_at": "2026-12-30T15:54+09:00",
-   "verdict": {
-    "at": "2026-12-30T15:54+09:00",
-    "label": "미확인",
-    "line": "프레드 가오와 SBS는 9월 발언으로 전했고, 중국어 원문은 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
