@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T07:41:42Z",
- "rev": "565eb61c2e96",
- "count": 385,
+ "updated_at": "2026-12-30T07:49:39Z",
+ "rev": "77a06016c1c5",
+ "count": 387,
  "latest": [
+  {
+   "id": "20261230-biology-breakthroughs-year-roundup",
+   "title": "지난 1년 생명과학 성과 10가지 소개",
+   "summary": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다.",
+   "updated_at": "2026-12-30T16:46+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:46+09:00",
+    "label": "미확인",
+    "line": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261230-openbmb-vox-cpm2-release",
+   "title": "OpenBMB, 음성 생성 모델 VoxCPM2 공개",
+   "summary": "X 작성자는 새 목소리 설계가 가능하다고 소개했고, OpenBMB의 버전 지원은 미확인이다.",
+   "updated_at": "2026-12-30T16:43+09:00",
+   "verdict": {
+    "at": "2026-12-30T16:43+09:00",
+    "label": "미확인",
+    "line": "X 작성자는 새 목소리 설계가 가능하다고 소개했고, OpenBMB의 버전 지원은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-google-workspace-agent-access-pricing",
    "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
@@ -391,34 +419,6 @@
     "at": "2026-12-22T00:06+09:00",
     "label": "사실",
     "line": "Anthropic 공식 게시물과 여러 언론 보도가 규모와 대화 공개를 확인했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261214-amodei-60minutes-extinction-probability",
-   "title": "아모데이, 60 Minutes에서 AI 멸종 확률 질문에 수치 거부",
-   "summary": "아모데이는 위험을 10%보다 훨씬 낮게 본다고 말했다.",
-   "updated_at": "2026-12-30T14:35+09:00",
-   "verdict": {
-    "at": "2026-12-16T15:01+09:00",
-    "label": "핵심은 사실",
-    "line": "아모데이는 위험을 10%보다 훨씬 낮게 본다고 말했다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261213-us-gov-open-weights-crackdown-rumor",
-   "title": "미국 정부·프론티어 연구소의 오픈 웨이트 KYC 규제 추진 의혹",
-   "summary": "공모 차단 주장은 익명 소스뿐이나 오픈 웨이트 규제 논의는 여러 매체가 보도 중이다.",
-   "updated_at": "2026-12-30T14:25+09:00",
-   "verdict": {
-    "at": "2026-12-30T14:25+09:00",
-    "label": "핵심 미확인",
-    "line": "공모 차단 주장은 익명 소스뿐이나 오픈 웨이트 규제 논의는 여러 매체가 보도 중이다."
    },
    "status": "paused",
    "category": "ai",
