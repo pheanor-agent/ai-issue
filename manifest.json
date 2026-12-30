@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T12:07:43Z",
- "rev": "7fecb53a1141",
+ "updated_at": "2026-12-30T12:17:54Z",
+ "rev": "71ea991aa2a6",
  "count": 387,
  "latest": [
+  {
+   "id": "20261220-mistral-vibe-bytes-agents-rumor",
+   "title": "미스트랄, Vibe용 AI 에이전트 Bytes 개발설",
+   "summary": "미스트랄은 Vibe를 장기 작업용 에이전트로 공식 소개하고 있으며, TestingCatalog가 보도한 Bytes의 백그라운드 작업, 역할 템플릿, 맞춤 아이콘, ‘Hire Byte’ 버튼은 개발 화면에서 포착됐다는 주장으로 실제 작동과 출시 여부는 미확인이다.",
+   "updated_at": "2026-12-30T21:15+09:00",
+   "verdict": {
+    "at": "2026-12-30T21:15+09:00",
+    "label": "미확인",
+    "line": "미스트랄은 Vibe를 장기 작업용 에이전트로 공식 소개하고 있으며, TestingCatalog가 보도한 Bytes의 백그라운드 작업, 역할 템플릿, 맞춤 아이콘, ‘Hire Byte’ 버튼은 개발 화면에서 포착됐다는 주장으로 실제 작동과 출시 여부는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261220-grok-model-release-plans",
+   "title": "그록 4.8·4.9 출시 전망과 3.6T 학습 계획",
+   "summary": "머스크가 그록 4.8과 4.9의 출시 목표와 3.6조 매개변수 모델의 학습 계획을 공개했다.",
+   "updated_at": "2026-12-30T21:15+09:00",
+   "verdict": {
+    "at": "2026-12-21T15:57+09:00",
+    "label": "핵심은 사실",
+    "line": "머스크가 그록 4.8과 4.9의 출시 목표와 3.6조 매개변수 모델의 학습 계획을 공개했다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261220-elad-gil-ai-acceleration-2027",
    "title": "엘라드 길의 2027년 AI 가속화 전망",
@@ -394,34 +422,6 @@
    },
    "status": "monitoring",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-deepseek-liu-shengyu-essay-anthropic-agi",
-   "title": "DeepSeek 류승여, Anthropic AGI 독점 경고 에세이 발표",
-   "summary": "프레드 가오와 SBS는 9월 발언으로 전했고, 중국어 원문은 미확인이다.",
-   "updated_at": "2026-12-30T18:55+09:00",
-   "verdict": {
-    "at": "2026-12-30T15:54+09:00",
-    "label": "미확인",
-    "line": "프레드 가오와 SBS는 9월 발언으로 전했고, 중국어 원문은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261218-epstein-files-unshredded",
-   "title": "엡스타인 사건 파쇄 문서의 AI 재구성 패널 공개",
-   "summary": "프로젝트 글은 검토 후 공개한 재구성 패널의 수를 182개로 명시한다.",
-   "updated_at": "2026-12-30T18:55+09:00",
-   "verdict": {
-    "at": "2026-12-30T18:55+09:00",
-    "label": "핵심은 사실",
-    "line": "프로젝트 글은 검토 후 공개한 재구성 패널의 수를 182개로 명시한다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
