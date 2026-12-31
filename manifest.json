@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T04:10:55Z",
- "rev": "10617bcfc7e6",
- "count": 414,
+ "updated_at": "2026-12-31T04:17:32Z",
+ "rev": "c5dd5ec26993",
+ "count": 415,
  "latest": [
   {
    "id": "20261222-anthropic-constitution-v2-agent",
@@ -257,6 +257,20 @@
    "events_count": 0
   },
   {
+   "id": "20261231-baylor-scott-white-breach",
+   "title": "베일러 스콧 앤 화이트 헬스 대규모 개인정보 유출",
+   "summary": "CBS 텍사스는 주 신고 기록을 인용해 텍사스 주민 790만 명 이상이 영향을 받았다고 보도했다.",
+   "updated_at": "2026-12-31T09:34+09:00",
+   "verdict": {
+    "at": "2026-12-31T09:34+09:00",
+    "label": "미확인",
+    "line": "CBS 텍사스는 주 신고 기록을 인용해 텍사스 주민 790만 명 이상이 영향을 받았다고 보도했다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
    "id": "20261231-california-ab1709-injunction-denied",
    "title": "미 연방법원, 캘리포니아 AB 1709 효력정지 신청 기각과 플랫폼 항소",
    "summary": "CNA와 데일리 저널이 효력정지 신청 기각을 전했으며, 명령 원문과 구글의 항소 입장은 확인이 남아 있다.",
@@ -405,20 +419,6 @@
     "at": "2026-12-22T06:32+09:00",
     "label": "미확인",
     "line": "THE Journal은 직원 60%의 숙련 저하 체감을 보도했고, 저가 구독의 인과는 미확인이다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-local-ai-hardware-question-flagged",
-   "title": "로컬 AI 하드웨어 질문을 위험 표시했다는 게시",
-   "summary": "게시자는 로컬 AI용 하드웨어 추천 요청이 위험한 질문으로 표시됐다고 말했다.",
-   "updated_at": "2026-12-31T06:34+09:00",
-   "verdict": {
-    "at": "2026-12-31T06:34+09:00",
-    "label": "미확인",
-    "line": "게시자는 로컬 AI용 하드웨어 추천 요청이 위험한 질문으로 표시됐다고 말했다."
    },
    "status": "closed",
    "category": "ai",
