@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T09:38:33Z",
- "rev": "837bfe947674",
+ "updated_at": "2026-12-31T10:07:40Z",
+ "rev": "d198ddc01f53",
  "count": 418,
  "latest": [
+  {
+   "id": "20261223-asic-portal-holiday-shutdown",
+   "title": "호주 증권투자위원회, 연말 온라인 등기부와 포털 일시 중단",
+   "summary": "ASIC은 12월 23일부터 1월 4일까지 온라인 등기부와 포털을 중단한다고 공지했다.",
+   "updated_at": "2026-12-31T19:05+09:00",
+   "verdict": {
+    "at": "2026-12-29T15:16+09:00",
+    "label": "핵심은 사실",
+    "line": "ASIC은 12월 23일부터 1월 4일까지 온라인 등기부와 포털을 중단한다고 공지했다."
+   },
+   "status": "closed",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20261223-anthropic-rattle-language",
    "title": "Anthropic, 증명 기반 언어 Rattle 공개",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-bitcoin-price-reclaims-50000",
-   "title": "비트코인 가격 5만 달러 회복",
-   "summary": "코인게코 화면은 50,773.85달러를 표시했으며, 24시간 표의 3.8%와 상단의 5.5%는 서로 다르다.",
-   "updated_at": "2026-12-31T09:42+09:00",
-   "verdict": {
-    "at": "2026-12-31T09:42+09:00",
-    "label": "미확인",
-    "line": "코인게코 화면은 50,773.85달러를 표시했으며, 24시간 표의 3.8%와 상단의 5.5%는 서로 다르다."
-   },
-   "status": "closed",
-   "category": "other",
    "events_count": 0
   }
  ]
