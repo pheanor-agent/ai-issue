@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T12:37:59Z",
- "rev": "2d1708414719",
+ "updated_at": "2026-12-31T13:08:11Z",
+ "rev": "c32538019b51",
  "count": 418,
  "latest": [
+  {
+   "id": "20261223-cern-mistral-particle-physics-foundation",
+   "title": "CERN·Mistral, 입자물리 기초 모델 훈련 계획",
+   "summary": "로이터는 모의 충돌 학습 계획을 보도했고, 실험 기록 1엑사바이트 제공은 근거가 없다.",
+   "updated_at": "2026-12-31T22:06+09:00",
+   "verdict": {
+    "at": "2026-12-23T04:06+09:00",
+    "label": "부풀려짐",
+    "line": "로이터는 모의 충돌 학습 계획을 보도했고, 실험 기록 1엑사바이트 제공은 근거가 없다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261231-italy-ai-cyberattack-surge",
    "title": "이탈리아 정부, AI 활용 사이버 공격 급증 발표",
@@ -407,20 +421,6 @@
     "line": "더 타임스 오브 인디아는 피차이 개입 요청을 보도했으며, 규정 개정일과 적용 범위는 미확인이다."
    },
    "status": "paused",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-rattle-lean-debate-reaction",
-   "title": "래틀 계정이 린과의 논쟁을 끝내고 싶다고 쓴 이유는 불분명",
-   "summary": "계정이 남긴 한 문장은 비교 방법을 설명하지 않는다.",
-   "updated_at": "2026-12-31T11:35+09:00",
-   "verdict": {
-    "at": "2026-12-31T11:35+09:00",
-    "label": "미확인",
-    "line": "계정이 남긴 한 문장은 비교 방법을 설명하지 않는다."
-   },
-   "status": "closed",
    "category": "other",
    "events_count": 0
   }
