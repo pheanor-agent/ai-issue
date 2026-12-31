@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T13:39:08Z",
- "rev": "89d74e4aeff3",
+ "updated_at": "2026-12-31T14:08:24Z",
+ "rev": "c5e81883b349",
  "count": 418,
  "latest": [
+  {
+   "id": "20261223-claude-opus-sonnet-56-launch",
+   "title": "Claude Opus·Sonnet 5.6 출시 발표",
+   "summary": "Anthropic은 Opus·Sonnet 5.6을 출시했고, 별도 게시물은 일부 이용 혜택을 소개했다.",
+   "updated_at": "2026-12-31T23:06+09:00",
+   "verdict": {
+    "at": "2026-12-24T12:31+09:00",
+    "label": "핵심은 사실",
+    "line": "Anthropic은 Opus·Sonnet 5.6을 출시했고, 별도 게시물은 일부 이용 혜택을 소개했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-claude-local-ai-risk-flag",
    "title": "Claude의 로컬 AI 관련 질문 위험 표시 사례",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-nvidia-server-smuggling-korea-fire",
-   "title": "엔비디아 서버 중국 밀수와 한국 데이터센터 방화 제안 보도",
-   "summary": "디인포메이션이 방화 제안 증언을 보도했으며 실제 방화와 대전 화재의 연관성은 미확인이다.",
-   "updated_at": "2026-12-31T12:34+09:00",
-   "verdict": {
-    "at": "2026-12-31T12:34+09:00",
-    "label": "미확인",
-    "line": "디인포메이션이 방화 제안 증언을 보도했으며 실제 방화와 대전 화재의 연관성은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
