@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T03:21:06Z",
- "rev": "64aea3c13c40",
- "count": 391,
+ "updated_at": "2026-12-31T03:32:50Z",
+ "rev": "5927de8e3fef",
+ "count": 392,
  "latest": [
+  {
+   "id": "20261231-musk-opens-grok-5-beta",
+   "title": "머스크, Grok 5 베타 제한 공개",
+   "summary": "머스크 X 게시물로 베타 한정 공개 발표 확인, 세부 점수와 일반 공개 일정은 미확인",
+   "updated_at": "2026-12-31T12:27+09:00",
+   "verdict": {
+    "at": "2026-12-31T12:27+09:00",
+    "label": "사실",
+    "line": "머스크 X 게시물로 베타 한정 공개 발표 확인, 세부 점수와 일반 공개 일정은 미확인"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-sergey-brin-remaking-google",
+   "title": "파이낸셜타임스, 브린의 구글 조직 개편과 제미나이 칩 배분 보도",
+   "summary": "더 타임스 오브 인디아는 피차이 개입 요청을 보도했으며, 규정 개정일과 적용 범위는 미확인이다.",
+   "updated_at": "2026-12-31T12:20+09:00",
+   "verdict": {
+    "at": "2026-12-22T06:16+09:00",
+    "label": "핵심은 사실",
+    "line": "더 타임스 오브 인디아는 피차이 개입 요청을 보도했으며, 규정 개정일과 적용 범위는 미확인이다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261222-rattle-lean-debate-reaction",
    "title": "래틀 계정이 린과의 논쟁을 끝내고 싶다고 쓴 이유는 불분명",
@@ -393,34 +421,6 @@
     "line": "X 게시물은 인용 글의 70일을 41일로 줄여 모든 수학 문제가 풀린다는 풍자를 이어갔다."
    },
    "status": "closed",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261221-local-ai-hardware-question-flagging",
-   "title": "로컬 AI 하드웨어 질문 위험 분류 논란",
-   "summary": "X 게시자는 안전 제한이 없는 모델을 다루지 않았고 장비 추천만 물었다고 전했다.",
-   "updated_at": "2026-12-30T22:35+09:00",
-   "verdict": {
-    "at": "2026-12-30T22:35+09:00",
-    "label": "미확인",
-    "line": "X 게시자는 안전 제한이 없는 모델을 다루지 않았고 장비 추천만 물었다고 전했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-research-sites-outages-coincidence",
-   "title": "여러 연구 사이트 중단과 연구 부정행위 보도 시점의 겹침",
-   "summary": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다.",
-   "updated_at": "2026-12-30T22:05+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:49+09:00",
-    "label": "미확인",
-    "line": "X 게시물은 시기가 겹쳤다고 주장했고 스프링거 네이처는 데이터 보호를 위해 시스템을 중단했다고 밝혔다."
-   },
-   "status": "monitoring",
    "category": "other",
    "events_count": 0
   }
