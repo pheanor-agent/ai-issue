@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T11:37:46Z",
- "rev": "94560d87d919",
+ "updated_at": "2026-12-31T12:08:06Z",
+ "rev": "a615bc8947aa",
  "count": 418,
  "latest": [
+  {
+   "id": "20261223-brin-google-remaking-article",
+   "title": "브린의 구글 재편을 다룬 기사",
+   "summary": "파이낸셜타임스는 일부 연산 재배정을 보도했고, 브린의 AI 전권과 Gemini 4 성과는 미확인이다.",
+   "updated_at": "2026-12-31T21:05+09:00",
+   "verdict": {
+    "at": "2026-12-23T04:44+09:00",
+    "label": "핵심은 사실",
+    "line": "파이낸셜타임스는 일부 연산 재배정을 보도했고, 브린의 AI 전권과 Gemini 4 성과는 미확인이다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261223-brin-google-ai-organization",
    "title": "브린의 구글 AI 조직 개입을 다룬 보도",
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-openai-skydive-security-privacy",
-   "title": "OpenAI Skydive 보안·개인정보 우려 보도",
-   "summary": "디지털포커스는 화면 전송을 보도했으나 실제 송금과 자기 복제 웜의 증거는 제시되지 않았다.",
-   "updated_at": "2026-12-31T11:05+09:00",
-   "verdict": {
-    "at": "2026-12-22T05:33+09:00",
-    "label": "부풀려짐",
-    "line": "디지털포커스는 화면 전송을 보도했으나 실제 송금과 자기 복제 웜의 증거는 제시되지 않았다."
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]
