@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T09:12:42Z",
- "rev": "4268c5fe861c",
- "count": 417,
+ "updated_at": "2026-12-31T09:24:44Z",
+ "rev": "58baeb9b43a4",
+ "count": 418,
  "latest": [
+  {
+   "id": "20261231-italy-finance-cyber-year-end",
+   "title": "이탈리아 금융권 연말 사이버 공격 잇따라 보도",
+   "summary": "로이터는 금융사 수십 곳의 피해를 보도했고, 약 30곳이라는 집계는 미확인이다.",
+   "updated_at": "2026-12-31T18:20+09:00",
+   "verdict": {
+    "at": "2026-12-31T18:20+09:00",
+    "label": "핵심 미확인",
+    "line": "로이터는 금융사 수십 곳의 피해를 보도했고, 약 30곳이라는 집계는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261223-anthropic-claude-rd-leadership-metrics",
    "title": "Anthropic, Claude의 연구개발 주도 수치 공개",
@@ -405,20 +419,6 @@
     "at": "2026-12-31T09:41+09:00",
     "label": "미확인",
     "line": "Semafor가 전한 2028년은 개장 목표이며 8GW의 적용 범위는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-schumer-ai-guardrails-google-leak",
-   "title": "슈머, 구글 정보 유출 뒤 AI 안전 입법 촉구 보도",
-   "summary": "MSN은 슈머의 AI 안전 입법 촉구를 보도했으며 구체 법안은 제시하지 않았다.",
-   "updated_at": "2026-12-31T09:38+09:00",
-   "verdict": {
-    "at": "2026-12-31T09:38+09:00",
-    "label": "미확인",
-    "line": "MSN은 슈머의 AI 안전 입법 촉구를 보도했으며 구체 법안은 제시하지 않았다."
    },
    "status": "monitoring",
    "category": "ai",
