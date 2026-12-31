@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T11:08:07Z",
- "rev": "7b604cc88980",
+ "updated_at": "2026-12-31T11:37:46Z",
+ "rev": "94560d87d919",
  "count": 418,
  "latest": [
+  {
+   "id": "20261223-brin-google-ai-organization",
+   "title": "브린의 구글 AI 조직 개입을 다룬 보도",
+   "summary": "파이낸셜타임스는 브린의 AI 개입 확대를 보도했으며, 경쟁력 회복을 이끌었다는 인과는 미확인이다.",
+   "updated_at": "2026-12-31T20:35+09:00",
+   "verdict": {
+    "at": "2026-12-23T04:46+09:00",
+    "label": "핵심은 사실",
+    "line": "파이낸셜타임스는 브린의 AI 개입 확대를 보도했으며, 경쟁력 회복을 이끌었다는 인과는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-brin-all-in-google-ai",
    "title": "Brin, Google 복귀·AI 활용 경험 발언 보도",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-openai-bsd-proof-report",
-   "title": "OpenAI의 BSD 추측 증명 발표 보도",
-   "summary": "퀀타 매거진과 민심뉴스는 896쪽 원고를, 조선비즈는 원고와 코드 공개를 보도했다.",
-   "updated_at": "2026-12-31T10:36+09:00",
-   "verdict": {
-    "at": "2026-12-31T10:36+09:00",
-    "label": "핵심은 사실",
-    "line": "퀀타 매거진과 민심뉴스는 896쪽 원고를, 조선비즈는 원고와 코드 공개를 보도했다."
-   },
-   "status": "paused",
-   "category": "science",
    "events_count": 0
   }
  ]
