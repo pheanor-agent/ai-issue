@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T21:34:22Z",
- "rev": "a84500fb9e61",
+ "updated_at": "2026-12-31T21:39:13Z",
+ "rev": "4eadc38409b8",
  "count": 432,
  "latest": [
   {
@@ -336,7 +336,7 @@
     "label": "부풀려짐",
     "line": "Anthropic의 헌법 v2는 다른 AI 에이전트의 불법 작업을 거부하고 이를 사람에게 알리도록 지시한다."
    },
-   "status": "paused",
+   "status": "closed",
    "category": "ai",
    "events_count": 0
   },
