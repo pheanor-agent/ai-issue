@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T04:05:52Z",
- "rev": "659819b08550",
- "count": 402,
+ "updated_at": "2026-12-31T04:08:06Z",
+ "rev": "b39e07bde6fb",
+ "count": 413,
  "latest": [
   {
    "id": "20261222-anthropic-constitution-v2-agent",
@@ -187,6 +187,20 @@
    "events_count": 0
   },
   {
+   "id": "20261231-bitcoin-price-reclaims-50000",
+   "title": "비트코인 가격 5만 달러 회복",
+   "summary": "코인게코 화면은 50,773.85달러를 표시했으며, 24시간 표의 3.8%와 상단의 5.5%는 서로 다르다.",
+   "updated_at": "2026-12-31T09:42+09:00",
+   "verdict": {
+    "at": "2026-12-31T09:42+09:00",
+    "label": "미확인",
+    "line": "코인게코 화면은 50,773.85달러를 표시했으며, 24시간 표의 3.8%와 상단의 5.5%는 서로 다르다."
+   },
+   "status": "closed",
+   "category": "other",
+   "events_count": 0
+  },
+  {
    "id": "20261231-openai-accelerators-ohio-data-center",
    "title": "OpenAI의 자체 가속기와 오하이오 데이터센터 계획",
    "summary": "Semafor가 전한 2028년은 개장 목표이며 8GW의 적용 범위는 미확인이다.",
@@ -195,6 +209,20 @@
     "at": "2026-12-31T09:41+09:00",
     "label": "미확인",
     "line": "Semafor가 전한 2028년은 개장 목표이며 8GW의 적용 범위는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261231-schumer-ai-guardrails-google-leak",
+   "title": "슈머, 구글 정보 유출 뒤 AI 안전 입법 촉구 보도",
+   "summary": "MSN은 슈머의 AI 안전 입법 촉구를 보도했으며 구체 법안은 제시하지 않았다.",
+   "updated_at": "2026-12-31T09:38+09:00",
+   "verdict": {
+    "at": "2026-12-31T09:38+09:00",
+    "label": "미확인",
+    "line": "MSN은 슈머의 AI 안전 입법 촉구를 보도했으며 구체 법안은 제시하지 않았다."
    },
    "status": "monitoring",
    "category": "ai",
@@ -212,6 +240,20 @@
    },
    "status": "monitoring",
    "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261231-california-ab1709-injunction-denied",
+   "title": "미 연방법원, 캘리포니아 AB 1709 효력정지 신청 기각과 플랫폼 항소",
+   "summary": "CNA와 데일리 저널이 효력정지 신청 기각을 전했으며, 명령 원문과 구글의 항소 입장은 확인이 남아 있다.",
+   "updated_at": "2026-12-31T09:32+09:00",
+   "verdict": {
+    "at": "2026-12-31T09:32+09:00",
+    "label": "미확인",
+    "line": "CNA와 데일리 저널이 효력정지 신청 기각을 전했으며, 명령 원문과 구글의 항소 입장은 확인이 남아 있다."
+   },
+   "status": "monitoring",
+   "category": "other",
    "events_count": 0
   },
   {
@@ -268,6 +310,20 @@
    },
    "status": "monitoring",
    "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261231-openai-financial-pressure-altman",
+   "title": "오픈AI 실적 부진과 알트먼 교체론 보도",
+   "summary": "매출 열세는 보도로 확인, 손실·영업 부진 수치는 원전 미확인",
+   "updated_at": "2026-12-31T08:54+09:00",
+   "verdict": {
+    "at": "2026-12-31T08:54+09:00",
+    "label": "핵심은 사실",
+    "line": "매출 열세는 보도로 확인, 손실·영업 부진 수치는 원전 미확인"
+   },
+   "status": "monitoring",
+   "category": "ai",
    "events_count": 0
   },
   {
@@ -366,62 +422,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-cyberattack-vulnerability-trends",
-   "title": "취약점 발견이 늘어도 전체 사고 추세를 단정하기 어려운 이유",
-   "summary": "자료 수집 범위와 관측 방법의 변화도 건수에 영향을 준다.",
-   "updated_at": "2026-12-31T05:34+09:00",
-   "verdict": {
-    "at": "2026-12-22T17:31+09:00",
-    "label": "미확인",
-    "line": "자료 수집 범위와 관측 방법의 변화도 건수에 영향을 준다."
-   },
-   "status": "paused",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-cern-mistral-particle-physics-model",
-   "title": "CERN·Mistral 입자물리 모델 개발 계획 보도",
-   "summary": "로이터가 전한 학습 계획은 모의 충돌을 쓰며, 실험 데이터 1엑사바이트 이관 여부는 불명확하다.",
-   "updated_at": "2026-12-31T05:05+09:00",
-   "verdict": {
-    "at": "2026-12-22T04:46+09:00",
-    "label": "부풀려짐",
-    "line": "로이터가 전한 학습 계획은 모의 충돌을 쓰며, 실험 데이터 1엑사바이트 이관 여부는 불명확하다."
-   },
-   "status": "paused",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-bob-3d-engine-rattle",
-   "title": "Anthropic Rattle로 만든 Bob 3D 엔진 소개",
-   "summary": "개발자가 공개한 밥의 실행 파일 크기는 1,249,792바이트다.",
-   "updated_at": "2026-12-31T04:35+09:00",
-   "verdict": {
-    "at": "2026-12-29T15:16+09:00",
-    "label": "핵심은 사실",
-    "line": "개발자가 공개한 밥의 실행 파일 크기는 1,249,792바이트다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-rattle-antt-release",
-   "title": "Anthropic 연구진, Rattle과 AnTT 공개",
-   "summary": "Anthropic 깃허브에 연구판이 공개됐고, X에 소개된 빌드 수치의 독립 재현은 미확인이다.",
-   "updated_at": "2026-12-31T04:05+09:00",
-   "verdict": {
-    "at": "2026-12-22T05:47+09:00",
-    "label": "핵심은 사실",
-    "line": "Anthropic 깃허브에 연구판이 공개됐고, X에 소개된 빌드 수치의 독립 재현은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
