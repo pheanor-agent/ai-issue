@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T03:49:05Z",
- "rev": "b0897bfb3515",
- "count": 394,
+ "updated_at": "2026-12-31T04:02:51Z",
+ "rev": "7f34f01c191c",
+ "count": 402,
  "latest": [
+  {
+   "id": "20261231-korea-frontier-ai-consortium-call",
+   "title": "과기정통부, 프론티어 AI 사업 컨소시엄 공모 발표",
+   "summary": "정부 4조 6450억 원 출자와 공모 일정은 보도됐으나 최종 참여사와 공개 범위는 미정이다.",
+   "updated_at": "2026-12-31T12:56+09:00",
+   "verdict": {
+    "at": "2026-12-31T12:56+09:00",
+    "label": "사실",
+    "line": "정부 4조 6450억 원 출자와 공모 일정은 보도됐으나 최종 참여사와 공개 범위는 미정이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261231-zhipu-investor-meeting-outlook",
+   "title": "Zhipu 투자자 회의서 GLM 개발·매출·상장 전망 공개",
+   "summary": "ARR 30억 달러 목표는 AInvest가 전했으나 GLM 5.5 일정과 상장 주장은 미확인이다.",
+   "updated_at": "2026-12-31T12:51+09:00",
+   "verdict": {
+    "at": "2026-12-31T12:51+09:00",
+    "label": "미확인",
+    "line": "ARR 30억 달러 목표는 AInvest가 전했으나 GLM 5.5 일정과 상장 주장은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261231-openai-math-results-cancellation",
    "title": "OpenAI 수학 결과 722건의 고차항 상쇄 해석",
@@ -145,6 +173,34 @@
    "events_count": 0
   },
   {
+   "id": "20261231-openai-accelerators-ohio-data-center",
+   "title": "OpenAI의 자체 가속기와 오하이오 데이터센터 계획",
+   "summary": "Semafor가 전한 2028년은 개장 목표이며 8GW의 적용 범위는 미확인이다.",
+   "updated_at": "2026-12-31T09:41+09:00",
+   "verdict": {
+    "at": "2026-12-31T09:41+09:00",
+    "label": "미확인",
+    "line": "Semafor가 전한 2028년은 개장 목표이며 8GW의 적용 범위는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261231-bell-short-term-insurance-breach",
+   "title": "벨소액단기보험 웹 취약점 침해로 약 9만6천 명 정보 유출 우려",
+   "summary": "보안대책Lab은 회사의 유출 가능성 발표와 웹 신청 중단을 보도했으며, 회사 공지 원문과 실제 유출 규모는 확인이 남아 있다.",
+   "updated_at": "2026-12-31T09:37+09:00",
+   "verdict": {
+    "at": "2026-12-31T09:37+09:00",
+    "label": "미확인",
+    "line": "보안대책Lab은 회사의 유출 가능성 발표와 웹 신청 중단을 보도했으며, 회사 공지 원문과 실제 유출 규모는 확인이 남아 있다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
    "id": "20261231-anthropic-intrusion-attempt-blocked",
    "title": "Anthropic, Google과 유사 방식 해킹 시도 차단 보도",
    "summary": "매일경제는 로이터를 인용해 차단을 전했으며 앤트로픽의 공식 설명은 미확인이다.",
@@ -198,6 +254,20 @@
    },
    "status": "monitoring",
    "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261231-xai-claude-distillation-access-cutoff",
+   "title": "xAI의 Claude 증류 및 접근 차단 NYT 보도",
+   "summary": "NYT와 복수 매체는 차단을 보도했으며 차단 주체를 서로 다르게 전했다.",
+   "updated_at": "2026-12-31T08:49+09:00",
+   "verdict": {
+    "at": "2026-12-31T08:49+09:00",
+    "label": "핵심은 사실",
+    "line": "NYT와 복수 매체는 차단을 보도했으며 차단 주체를 서로 다르게 전했다."
+   },
+   "status": "monitoring",
+   "category": "ai",
    "events_count": 0
   },
   {
@@ -349,76 +419,6 @@
     "at": "2026-12-22T14:01+09:00",
     "label": "핵심은 사실",
     "line": "앤트로픽은 다음 오퍼스부터 일부 사전학습 연구 요청을 제한할 계획이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-ai-college-completion-confession-review",
-   "title": "AI 대리 대학 이수 고백 후 학술 윤리 심사 착수 보도",
-   "summary": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다.",
-   "updated_at": "2026-12-31T03:04+09:00",
-   "verdict": {
-    "at": "2026-12-22T15:53+09:00",
-    "label": "미확인",
-    "line": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다."
-   },
-   "status": "paused",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-ai-acceleration-2027",
-   "title": "2027년 AI 가속과 보급 격차 전망",
-   "summary": "엘라드 길은 2027년 가속을 전망했으나 10배 가속은 미확인이다.",
-   "updated_at": "2026-12-31T02:35+09:00",
-   "verdict": {
-    "at": "2026-12-22T04:01+09:00",
-    "label": "미확인",
-    "line": "엘라드 길은 2027년 가속을 전망했으나 10배 가속은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261221-senate-ai-chip-export-controls",
-   "title": "미 상원, AI 칩 대중국 수출통제 법안 만장일치 통과",
-   "summary": "CNBC와 전자신문은 해당 조항을 국방수권법과 별도로 처리했다고 보도했다.",
-   "updated_at": "2026-12-31T02:05+09:00",
-   "verdict": {
-    "at": "2026-12-31T02:05+09:00",
-    "label": "사실",
-    "line": "CNBC와 전자신문은 해당 조항을 국방수권법과 별도로 처리했다고 보도했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261221-rattle-lean-debate",
-   "title": "Rattle과 Lean 논쟁",
-   "summary": "RattleClient는 논쟁이 끝나길 바란다고 썼다.",
-   "updated_at": "2026-12-31T01:05+09:00",
-   "verdict": {
-    "at": "2026-12-21T09:42+09:00",
-    "label": "미확인",
-    "line": "RattleClient는 논쟁이 끝나길 바란다고 썼다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261221-rattle-deletion-pr",
-   "title": "Anthropic Rattle 무단 연구 활용 반발과 삭제 PR 확산설",
-   "summary": "Rattle 삭제 PR은 올라왔지만 병합되지 않았다.",
-   "updated_at": "2026-12-31T00:35+09:00",
-   "verdict": {
-    "at": "2026-12-22T04:31+09:00",
-    "label": "핵심은 사실",
-    "line": "Rattle 삭제 PR은 올라왔지만 병합되지 않았다."
    },
    "status": "paused",
    "category": "ai",
