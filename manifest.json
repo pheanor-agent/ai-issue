@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T06:17:37Z",
- "rev": "012de0dd4968",
- "count": 415,
+ "updated_at": "2026-12-31T06:29:43Z",
+ "rev": "80131f5f9970",
+ "count": 416,
  "latest": [
+  {
+   "id": "20261231-italy-ai-cyberattack-surge",
+   "title": "이탈리아 정부, AI 활용 사이버 공격 급증 발표",
+   "summary": "이탈리아 정부는 사고 1,422건을 발표했으며 AI가 증가분에 기여한 규모는 공개하지 않았다.",
+   "updated_at": "2026-12-31T15:26+09:00",
+   "verdict": {
+    "at": "2026-12-31T15:26+09:00",
+    "label": "미확인",
+    "line": "이탈리아 정부는 사고 1,422건을 발표했으며 AI가 증가분에 기여한 규모는 공개하지 않았다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261223-ai-assisted-college-cheating",
    "title": "AI 대필 대학 수료 사례와 학업 윤리 심사 보도",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-openai-financial-pressure-altman",
-   "title": "오픈AI 실적 부진과 알트먼 교체론 보도",
-   "summary": "매출 열세는 보도로 확인, 손실·영업 부진 수치는 원전 미확인",
-   "updated_at": "2026-12-31T08:54+09:00",
-   "verdict": {
-    "at": "2026-12-31T08:54+09:00",
-    "label": "핵심은 사실",
-    "line": "매출 열세는 보도로 확인, 손실·영업 부진 수치는 원전 미확인"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
