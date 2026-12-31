@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T05:27:29Z",
- "rev": "b1a23192eb91",
+ "updated_at": "2026-12-31T05:38:14Z",
+ "rev": "598e06e72d66",
  "count": 415,
  "latest": [
+  {
+   "id": "20261223-ai-acceleration-2027-forecast",
+   "title": "AI 역량과 도입 가속에 대한 2027년 전망",
+   "summary": "엘라드 길의 X 글은 2027년 변곡점을 전망했으며, 열 배의 비교 기준은 제시하지 않았다.",
+   "updated_at": "2026-12-31T14:35+09:00",
+   "verdict": {
+    "at": "2026-12-23T03:53+09:00",
+    "label": "미확인",
+    "line": "엘라드 길의 X 글은 2027년 변곡점을 전망했으며, 열 배의 비교 기준은 제시하지 않았다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-perplexity-hydra-1-flash-release-2",
    "title": "Perplexity Hydra 1 Flash 공개와 벤치마크 성능 발표",
@@ -405,20 +419,6 @@
     "at": "2026-12-31T08:49+09:00",
     "label": "핵심은 사실",
     "line": "NYT와 복수 매체는 차단을 보도했으며 차단 주체를 서로 다르게 전했다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-mistral-nemochonk-nano-flash-release",
-   "title": "Mistral NemoChonk Nano·Flash 공개",
-   "summary": "미스트랄은 두 모델을 공개했으며, 폐쇄형까지 포함한 가격 대비 성능 우위는 미확인이다.",
-   "updated_at": "2026-12-31T08:35+09:00",
-   "verdict": {
-    "at": "2026-12-22T03:47+09:00",
-    "label": "부풀려짐",
-    "line": "미스트랄은 두 모델을 공개했으며, 폐쇄형까지 포함한 가격 대비 성능 우위는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
