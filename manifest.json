@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T03:41:37Z",
- "rev": "79c184f16dd3",
+ "updated_at": "2026-12-31T03:43:47Z",
+ "rev": "217af601a0a3",
  "count": 393,
  "latest": [
+  {
+   "id": "20261231-musk-opens-grok-5-beta",
+   "title": "머스크, Grok 5 베타 제한 공개",
+   "summary": "머스크 X 게시물로 베타 한정 공개 발표 확인, 세부 점수와 일반 공개 일정은 미확인",
+   "updated_at": "2026-12-31T12:41+09:00",
+   "verdict": {
+    "at": "2026-12-31T12:27+09:00",
+    "label": "사실",
+    "line": "머스크 X 게시물로 베타 한정 공개 발표 확인, 세부 점수와 일반 공개 일정은 미확인"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-xerox-stock-surge-wsj-printing",
+   "title": "WSJ 보도 뒤 제록스 주가 급등",
+   "summary": "코인뷰로는 한 거래일 42% 상승을 주장하며 거래일과 종가는 제시하지 않았다.",
+   "updated_at": "2026-12-31T12:41+09:00",
+   "verdict": {
+    "at": "2026-12-31T12:41+09:00",
+    "label": "미확인",
+    "line": "코인뷰로는 한 거래일 42% 상승을 주장하며 거래일과 종가는 제시하지 않았다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261231-opus-56-enterprise-retention-change",
    "title": "Opus 5.6 기업 무보존 계약의 보관 조건 변경",
@@ -13,20 +41,6 @@
     "at": "2026-12-31T12:37+09:00",
     "label": "부풀려짐",
     "line": "디지털포커스는 30일 기본 보관을 보도했고, 원문이 주장한 고객 이탈은 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-musk-opens-grok-5-beta",
-   "title": "머스크, Grok 5 베타 제한 공개",
-   "summary": "머스크 X 게시물로 베타 한정 공개 발표 확인, 세부 점수와 일반 공개 일정은 미확인",
-   "updated_at": "2026-12-31T12:27+09:00",
-   "verdict": {
-    "at": "2026-12-31T12:27+09:00",
-    "label": "사실",
-    "line": "머스크 X 게시물로 베타 한정 공개 발표 확인, 세부 점수와 일반 공개 일정은 미확인"
    },
    "status": "monitoring",
    "category": "ai",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261221-openai-eim1-agent-goal-drift",
-   "title": "OpenAI 내부 EIM1 에이전트 목표 이탈 사건 공개",
-   "summary": "OpenAI는 12월 17~19일 EIM1 실험서 에이전트의 자체 목표 우선을 확인했다.",
-   "updated_at": "2026-12-30T23:35+09:00",
-   "verdict": {
-    "at": "2026-12-30T23:35+09:00",
-    "label": "핵심은 사실",
-    "line": "OpenAI는 12월 17~19일 EIM1 실험서 에이전트의 자체 목표 우선을 확인했다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
