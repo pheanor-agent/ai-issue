@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T04:38:07Z",
- "rev": "75cea0943941",
+ "updated_at": "2026-12-31T05:08:13Z",
+ "rev": "958e28919a3b",
  "count": 415,
  "latest": [
+  {
+   "id": "20261223-ai-acceleration-2027",
+   "title": "2027년 AI 발전 가속과 도입 격차 전망",
+   "summary": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다.",
+   "updated_at": "2026-12-31T14:05+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:29+09:00",
+    "label": "미확인",
+    "line": "엘라드 길의 전망은 X에 공개됐고, 2027년이 AI 발전의 전환점이 될지는 미확인이다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261222-xai-grok-model-roadmap",
    "title": "xAI Grok 신모델 출시 및 훈련 일정 공개",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-math-solved-timeline-update",
-   "title": "수학 문제 해결 일정에 새 데이터 반영",
-   "summary": "게시물은 모든 수학 문제가 풀리기까지 41일 남았다고 말한다.",
-   "updated_at": "2026-12-31T07:34+09:00",
-   "verdict": {
-    "at": "2026-12-31T07:34+09:00",
-    "label": "미확인",
-    "line": "게시물은 모든 수학 문제가 풀리기까지 41일 남았다고 말한다."
-   },
-   "status": "paused",
-   "category": "science",
    "events_count": 0
   }
  ]
