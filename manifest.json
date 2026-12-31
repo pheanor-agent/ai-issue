@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T00:58:06Z",
- "rev": "58f3203de198",
+ "updated_at": "2026-12-31T01:09:07Z",
+ "rev": "222d9711b6a0",
  "count": 391,
  "latest": [
+  {
+   "id": "20261222-openai-anthropic-eth-refutation-report",
+   "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
+   "summary": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다.",
+   "updated_at": "2026-12-31T10:06+09:00",
+   "verdict": {
+    "at": "2026-12-22T15:57+09:00",
+    "label": "미확인",
+    "line": "MLQ.ai는 가설 반증을 보도했으나 양사의 독립 반증은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261222-neel-nanda-google-departure-ai-safety",
    "title": "Neel Nanda, Google 퇴사와 AI 안전 경고",
@@ -405,20 +419,6 @@
     "at": "2026-12-21T14:32+09:00",
     "label": "핵심은 사실",
     "line": "손익분기 또는 학습 동의 원칙은 보도됐지만 상시 한도는 불명이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261221-brin-gemini-coding-rules",
-   "title": "브린의 구글 사내 제미나이 코딩 규정 변경 과정 공개 여부 미확인",
-   "summary": "X 게시물은 브린의 회고를 전했으며 구글의 규정 개정 여부와 적용 범위는 미확인이다.",
-   "updated_at": "2026-12-30T21:45+09:00",
-   "verdict": {
-    "at": "2026-12-21T09:55+09:00",
-    "label": "미확인",
-    "line": "X 게시물은 브린의 회고를 전했으며 구글의 규정 개정 여부와 적용 범위는 미확인이다."
    },
    "status": "paused",
    "category": "ai",
