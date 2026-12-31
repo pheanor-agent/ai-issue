@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T15:40:23Z",
- "rev": "8a2cca567f18",
- "count": 425,
+ "updated_at": "2026-12-31T15:46:09Z",
+ "rev": "be5765dbbb37",
+ "count": 427,
  "latest": [
   {
    "id": "20261223-kimi-k3-2-flash-launch",
@@ -341,20 +341,6 @@
    "events_count": 0
   },
   {
-   "id": "20261231-korea-frontier-ai-consortium-call",
-   "title": "과기정통부, 프론티어 AI 사업 컨소시엄 공모 발표",
-   "summary": "정부 4조 6450억 원 출자와 공모 일정은 보도됐으나 최종 참여사와 공개 범위는 미정이다.",
-   "updated_at": "2026-12-31T12:56+09:00",
-   "verdict": {
-    "at": "2026-12-31T12:56+09:00",
-    "label": "사실",
-    "line": "정부 4조 6450억 원 출자와 공모 일정은 보도됐으나 최종 참여사와 공개 범위는 미정이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261231-zhipu-investor-meeting-outlook",
    "title": "Zhipu 투자자 회의서 GLM 개발·매출·상장 전망 공개",
    "summary": "ARR 30억 달러 목표는 AInvest가 전했으나 GLM 5.5 일정과 상장 주장은 미확인이다.",
@@ -422,6 +408,20 @@
    },
    "status": "monitoring",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261231-nvidia-server-smuggling-korea-fire",
+   "title": "엔비디아 서버 중국 밀수와 한국 데이터센터 방화 제안 보도",
+   "summary": "디인포메이션이 방화 제안 증언을 보도했으며 실제 방화와 대전 화재의 연관성은 미확인이다.",
+   "updated_at": "2026-12-31T12:34+09:00",
+   "verdict": {
+    "at": "2026-12-31T12:34+09:00",
+    "label": "미확인",
+    "line": "디인포메이션이 방화 제안 증언을 보도했으며 실제 방화와 대전 화재의 연관성은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
    "events_count": 0
   }
  ]
