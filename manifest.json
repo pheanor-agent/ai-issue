@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T08:38:00Z",
- "rev": "a91f22a9d02e",
- "count": 416,
+ "updated_at": "2026-12-31T09:10:06Z",
+ "rev": "75f2728ff768",
+ "count": 417,
  "latest": [
+  {
+   "id": "20261231-gpt-63-astra-vinyl-audio-reconstruction",
+   "title": "GPT 6.3 Astra의 레코드 소리 복원 활용 사례",
+   "summary": "맷 베톤은 복원 시연을 공개했으며, 독립 재현 결과와 모델의 작업 범위는 미확인이다.",
+   "updated_at": "2026-12-31T18:05+09:00",
+   "verdict": {
+    "at": "2026-12-31T18:05+09:00",
+    "label": "미확인",
+    "line": "맷 베톤은 복원 시연을 공개했으며, 독립 재현 결과와 모델의 작업 범위는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-anthropic-claude-5-6-launch",
    "title": "Anthropic, Claude 5.6 모델 출시 발표",
@@ -405,20 +419,6 @@
     "at": "2026-12-31T09:37+09:00",
     "label": "미확인",
     "line": "보안대책Lab은 회사의 유출 가능성 발표와 웹 신청 중단을 보도했으며, 회사 공지 원문과 실제 유출 규모는 확인이 남아 있다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-baylor-scott-white-breach",
-   "title": "베일러 스콧 앤 화이트 헬스 대규모 개인정보 유출",
-   "summary": "CBS 텍사스는 주 신고 기록을 인용해 텍사스 주민 790만 명 이상이 영향을 받았다고 보도했다.",
-   "updated_at": "2026-12-31T09:34+09:00",
-   "verdict": {
-    "at": "2026-12-31T09:34+09:00",
-    "label": "미확인",
-    "line": "CBS 텍사스는 주 신고 기록을 인용해 텍사스 주민 790만 명 이상이 영향을 받았다고 보도했다."
    },
    "status": "monitoring",
    "category": "security",
