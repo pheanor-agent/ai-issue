@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T06:57:31Z",
- "rev": "20aaa52dd750",
+ "updated_at": "2026-12-31T07:07:36Z",
+ "rev": "476cd05002ed",
  "count": 416,
  "latest": [
+  {
+   "id": "20261223-ai-subscription-skill-concentration",
+   "title": "저가 AI 구독의 숙련 저하와 지능 집중 우려",
+   "summary": "X 작성자가 제시한 1,200유로 환산액과 장기 숙련 저하는 미확인이다.",
+   "updated_at": "2026-12-31T16:05+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:02+09:00",
+    "label": "미확인",
+    "line": "X 작성자가 제시한 1,200유로 환산액과 장기 숙련 저하는 미확인이다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261231-italy-ai-cyberattack-surge",
    "title": "이탈리아 정부, AI 활용 사이버 공격 급증 발표",
@@ -405,20 +419,6 @@
     "at": "2026-12-31T09:01+09:00",
     "label": "미확인",
     "line": "실리콘앵글은 위험 대상 지목을 보도했으며, 모든 사용자에 대한 즉시 폐기 권고는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-trapman-ai-honeypot-release",
-   "title": "AI 해킹 에이전트용 허니팟 Trapman 공개",
-   "summary": "GitHub에서 공개를 확인했고, 시험의 토큰 소모량과 서버 부하는 검증이 남았다.",
-   "updated_at": "2026-12-31T08:57+09:00",
-   "verdict": {
-    "at": "2026-12-31T08:57+09:00",
-    "label": "미확인",
-    "line": "GitHub에서 공개를 확인했고, 시험의 토큰 소모량과 서버 부하는 검증이 남았다."
    },
    "status": "monitoring",
    "category": "security",
