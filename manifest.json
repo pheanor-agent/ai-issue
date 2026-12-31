@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T04:08:06Z",
- "rev": "b39e07bde6fb",
- "count": 413,
+ "updated_at": "2026-12-31T04:10:55Z",
+ "rev": "10617bcfc7e6",
+ "count": 414,
  "latest": [
   {
    "id": "20261222-anthropic-constitution-v2-agent",
@@ -100,6 +100,20 @@
    },
    "status": "monitoring",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261231-nvidia-server-smuggling-korea-fire",
+   "title": "엔비디아 서버 중국 밀수와 한국 데이터센터 방화 제안 보도",
+   "summary": "디인포메이션이 방화 제안 증언을 보도했으며 실제 방화와 대전 화재의 연관성은 미확인이다.",
+   "updated_at": "2026-12-31T12:34+09:00",
+   "verdict": {
+    "at": "2026-12-31T12:34+09:00",
+    "label": "미확인",
+    "line": "디인포메이션이 방화 제안 증언을 보도했으며 실제 방화와 대전 화재의 연관성은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
    "events_count": 0
   },
   {
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-december-cybersecurity-incidents",
-   "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
-   "summary": "크립토브리핑은 JFrog의 조사 결과를 전했고, 사이버시큐리티뉴스는 의심 스킬의 인기 순위 노출을 보도했다.",
-   "updated_at": "2026-12-31T06:10+09:00",
-   "verdict": {
-    "at": "2026-12-31T06:10+09:00",
-    "label": "핵심은 사실",
-    "line": "크립토브리핑은 JFrog의 조사 결과를 전했고, 사이버시큐리티뉴스는 의심 스킬의 인기 순위 노출을 보도했다."
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]
