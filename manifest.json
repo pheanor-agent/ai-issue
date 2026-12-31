@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T15:12:52Z",
- "rev": "9eec8d95eba5",
+ "updated_at": "2026-12-31T15:31:17Z",
+ "rev": "729b90bc9689",
  "count": 421,
  "latest": [
   {
@@ -156,20 +156,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-italy-finance-cyber-year-end",
-   "title": "이탈리아 금융권 연말 사이버 공격 잇따라 보도",
-   "summary": "로이터는 금융사 수십 곳의 피해를 보도했고, 약 30곳이라는 집계는 미확인이다.",
-   "updated_at": "2026-12-31T18:26+09:00",
-   "verdict": {
-    "at": "2026-12-31T18:20+09:00",
-    "label": "핵심 미확인",
-    "line": "로이터는 금융사 수십 곳의 피해를 보도했고, 약 30곳이라는 집계는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
@@ -422,6 +408,20 @@
    },
    "status": "paused",
    "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261231-opus-56-enterprise-retention-change",
+   "title": "Opus 5.6 기업 무보존 계약의 보관 조건 변경",
+   "summary": "디지털포커스는 30일 기본 보관을 보도했고, 원문이 주장한 고객 이탈은 확인되지 않았다.",
+   "updated_at": "2026-12-31T12:37+09:00",
+   "verdict": {
+    "at": "2026-12-31T12:37+09:00",
+    "label": "부풀려짐",
+    "line": "디지털포커스는 30일 기본 보관을 보도했고, 원문이 주장한 고객 이탈은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
    "events_count": 0
   }
  ]
