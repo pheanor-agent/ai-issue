@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T12:08:06Z",
- "rev": "a615bc8947aa",
+ "updated_at": "2026-12-31T12:37:59Z",
+ "rev": "2d1708414719",
  "count": 418,
  "latest": [
+  {
+   "id": "20261231-italy-ai-cyberattack-surge",
+   "title": "이탈리아 정부, AI 활용 사이버 공격 급증 발표",
+   "summary": "이탈리아 정부는 사고 1,422건을 발표했으며 AI가 증가분에 기여한 규모는 공개하지 않았다.",
+   "updated_at": "2026-12-31T21:35+09:00",
+   "verdict": {
+    "at": "2026-12-31T15:26+09:00",
+    "label": "미확인",
+    "line": "이탈리아 정부는 사고 1,422건을 발표했으며 AI가 증가분에 기여한 규모는 공개하지 않았다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261223-brin-google-remaking-article",
    "title": "브린의 구글 재편을 다룬 기사",
@@ -198,20 +212,6 @@
    },
    "status": "closed",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-italy-ai-cyberattack-surge",
-   "title": "이탈리아 정부, AI 활용 사이버 공격 급증 발표",
-   "summary": "이탈리아 정부는 사고 1,422건을 발표했으며 AI가 증가분에 기여한 규모는 공개하지 않았다.",
-   "updated_at": "2026-12-31T15:35+09:00",
-   "verdict": {
-    "at": "2026-12-31T15:26+09:00",
-    "label": "미확인",
-    "line": "이탈리아 정부는 사고 1,422건을 발표했으며 AI가 증가분에 기여한 규모는 공개하지 않았다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
