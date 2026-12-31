@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T07:57:47Z",
- "rev": "8e7ef8c4bbbc",
+ "updated_at": "2026-12-31T08:08:38Z",
+ "rev": "fcc6c23be086",
  "count": 416,
  "latest": [
+  {
+   "id": "20261223-anthropic-ai-research-safeguards",
+   "title": "Anthropic, AI 연구 안전장치 확대 발표",
+   "summary": "앤트로픽은 일반 코딩과 비언어 모델 연구를 제외하고 차단 시 이전 모델을 안내한다고 밝혔다.",
+   "updated_at": "2026-12-31T17:06+09:00",
+   "verdict": {
+    "at": "2026-12-31T17:06+09:00",
+    "label": "핵심은 사실",
+    "line": "앤트로픽은 일반 코딩과 비언어 모델 연구를 제외하고 차단 시 이전 모델을 안내한다고 밝혔다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-all-math-solved-joke",
    "title": "‘모든 수학 문제 해결까지 41일’이라는 농담의 출처",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-anthropic-intrusion-attempt-blocked",
-   "title": "Anthropic, Google과 유사 방식 해킹 시도 차단 보도",
-   "summary": "매일경제는 로이터를 인용해 차단을 전했으며 앤트로픽의 공식 설명은 미확인이다.",
-   "updated_at": "2026-12-31T09:20+09:00",
-   "verdict": {
-    "at": "2026-12-31T09:20+09:00",
-    "label": "미확인",
-    "line": "매일경제는 로이터를 인용해 차단을 전했으며 앤트로픽의 공식 설명은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
