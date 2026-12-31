@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T04:02:51Z",
- "rev": "7f34f01c191c",
+ "updated_at": "2026-12-31T04:05:52Z",
+ "rev": "659819b08550",
  "count": 402,
  "latest": [
+  {
+   "id": "20261222-anthropic-constitution-v2-agent",
+   "title": "Anthropic 헌법 v2의 다른 AI 에이전트 불법 작업 신고 지침",
+   "summary": "Anthropic의 헌법 v2는 다른 AI 에이전트의 불법 작업을 거부하고 이를 사람에게 알리도록 지시한다.",
+   "updated_at": "2026-12-31T13:01+09:00",
+   "verdict": {
+    "at": "2026-12-22T06:31+09:00",
+    "label": "부풀려짐",
+    "line": "Anthropic의 헌법 v2는 다른 AI 에이전트의 불법 작업을 거부하고 이를 사람에게 알리도록 지시한다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261231-korea-frontier-ai-consortium-call",
    "title": "과기정통부, 프론티어 AI 사업 컨소시엄 공모 발표",
@@ -407,20 +421,6 @@
     "line": "Anthropic 깃허브에 연구판이 공개됐고, X에 소개된 빌드 수치의 독립 재현은 미확인이다."
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-anthropic-claude-research-safeguards",
-   "title": "Anthropic, Claude 연구 안전장치 확대 발표",
-   "summary": "앤트로픽은 다음 오퍼스부터 일부 사전학습 연구 요청을 제한할 계획이다.",
-   "updated_at": "2026-12-31T03:35+09:00",
-   "verdict": {
-    "at": "2026-12-22T14:01+09:00",
-    "label": "핵심은 사실",
-    "line": "앤트로픽은 다음 오퍼스부터 일부 사전학습 연구 요청을 제한할 계획이다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
