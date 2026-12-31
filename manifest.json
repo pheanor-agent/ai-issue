@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T10:07:40Z",
- "rev": "d198ddc01f53",
+ "updated_at": "2026-12-31T10:37:55Z",
+ "rev": "19e370403b66",
  "count": 418,
  "latest": [
+  {
+   "id": "20261223-astra-keystroke-inference-broadcast",
+   "title": "아스트라 타건음 입력 추론 시연과 방송 보안 우려",
+   "summary": "게시물은 아스트라가 키보드 소리로 가린 입력 문장을 알아냈다고 전한다.",
+   "updated_at": "2026-12-31T19:36+09:00",
+   "verdict": {
+    "at": "2026-12-23T04:52+09:00",
+    "label": "미확인",
+    "line": "게시물은 아스트라가 키보드 소리로 가린 입력 문장을 알아냈다고 전한다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-asic-portal-holiday-shutdown",
    "title": "호주 증권투자위원회, 연말 온라인 등기부와 포털 일시 중단",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261222-neel-nanda-google-departure-ai-safety",
-   "title": "Neel Nanda, Google 퇴사와 AI 안전 경고",
-   "summary": "난다는 가디언에 사임을 밝혔고, 제미나이 4 아르곤의 컴파일러 사례는 미확인이다.",
-   "updated_at": "2026-12-31T09:55+09:00",
-   "verdict": {
-    "at": "2026-12-22T05:01+09:00",
-    "label": "핵심은 사실",
-    "line": "난다는 가디언에 사임을 밝혔고, 제미나이 4 아르곤의 컴파일러 사례는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
