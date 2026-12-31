@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T09:24:44Z",
- "rev": "58baeb9b43a4",
+ "updated_at": "2026-12-31T09:28:04Z",
+ "rev": "6316cc453918",
  "count": 418,
  "latest": [
   {
    "id": "20261231-italy-finance-cyber-year-end",
    "title": "이탈리아 금융권 연말 사이버 공격 잇따라 보도",
    "summary": "로이터는 금융사 수십 곳의 피해를 보도했고, 약 30곳이라는 집계는 미확인이다.",
-   "updated_at": "2026-12-31T18:20+09:00",
+   "updated_at": "2026-12-31T18:26+09:00",
    "verdict": {
     "at": "2026-12-31T18:20+09:00",
     "label": "핵심 미확인",
