@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T00:04:39Z",
- "rev": "408a8863f93a",
+ "updated_at": "2026-12-31T00:07:54Z",
+ "rev": "4d1c4c64525c",
  "count": 389,
  "latest": [
+  {
+   "id": "20261222-moonshot-kimi-k3-2-flash-launch",
+   "title": "Moonshot AI, Kimi K3.2 Flash 공개",
+   "summary": "아레나가 1,245점과 부문 1위를 예고했고 순위표 반영 시점은 미정이다.",
+   "updated_at": "2026-12-31T09:05+09:00",
+   "verdict": {
+    "at": "2026-12-22T16:54+09:00",
+    "label": "핵심은 사실",
+    "line": "아레나가 1,245점과 부문 1위를 예고했고 순위표 반영 시점은 미정이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261231-us-agencies-encryption-retirement",
    "title": "미국 정부 기관 5곳의 암호 폐기 권고 보도",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-biology-breakthroughs-year-roundup",
-   "title": "지난 1년 생명과학 성과 10가지 소개",
-   "summary": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다.",
-   "updated_at": "2026-12-30T21:25+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:46+09:00",
-    "label": "미확인",
-    "line": "USA투데이는 갤러리 승인을 보도했고, X가 제시한 미국 처방 800만 건은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   }
  ]
