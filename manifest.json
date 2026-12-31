@@ -1,9 +1,261 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T23:54:09Z",
- "rev": "c9ef8c608b95",
- "count": 387,
+ "updated_at": "2026-12-31T00:00:04Z",
+ "rev": "cb2aa401fdb7",
+ "count": 388,
  "latest": [
+  {
+   "id": "20261231-trapman-ai-honeypot-release",
+   "title": "AI 해킹 에이전트용 허니팟 Trapman 공개",
+   "summary": "GitHub에서 공개를 확인했고, 시험의 토큰 소모량과 서버 부하는 검증이 남았다.",
+   "updated_at": "2026-12-31T08:57+09:00",
+   "verdict": {
+    "at": "2026-12-31T08:57+09:00",
+    "label": "미확인",
+    "line": "GitHub에서 공개를 확인했고, 시험의 토큰 소모량과 서버 부하는 검증이 남았다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-mistral-nemochonk-nano-flash-release",
+   "title": "Mistral NemoChonk Nano·Flash 공개",
+   "summary": "미스트랄은 두 모델을 공개했으며, 폐쇄형까지 포함한 가격 대비 성능 우위는 미확인이다.",
+   "updated_at": "2026-12-31T08:35+09:00",
+   "verdict": {
+    "at": "2026-12-22T03:47+09:00",
+    "label": "부풀려짐",
+    "line": "미스트랄은 두 모델을 공개했으며, 폐쇄형까지 포함한 가격 대비 성능 우위는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-meta-muse-interest-ad-personalization",
+   "title": "Meta, Muse 관심사 정보의 광고 활용 계획 발표",
+   "summary": "Meta는 Muse 대화에서 뽑은 관심사를 타 서비스와 공유해 광고를 개인화할 계획이다.",
+   "updated_at": "2026-12-31T08:05+09:00",
+   "verdict": {
+    "at": "2026-12-31T08:05+09:00",
+    "label": "핵심은 사실",
+    "line": "Meta는 Muse 대화에서 뽑은 관심사를 타 서비스와 공유해 광고를 개인화할 계획이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-math-solved-timeline-update",
+   "title": "수학 문제 해결 일정에 새 데이터 반영",
+   "summary": "게시물은 모든 수학 문제가 풀리기까지 41일 남았다고 말한다.",
+   "updated_at": "2026-12-31T07:34+09:00",
+   "verdict": {
+    "at": "2026-12-31T07:34+09:00",
+    "label": "미확인",
+    "line": "게시물은 모든 수학 문제가 풀리기까지 41일 남았다고 말한다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-low-cost-ai-skill-dependence",
+   "title": "저가형 AI 구독과 숙련도 의존 우려",
+   "summary": "THE Journal은 직원 60%의 숙련 저하 체감을 보도했고, 저가 구독의 인과는 미확인이다.",
+   "updated_at": "2026-12-31T07:05+09:00",
+   "verdict": {
+    "at": "2026-12-22T06:32+09:00",
+    "label": "미확인",
+    "line": "THE Journal은 직원 60%의 숙련 저하 체감을 보도했고, 저가 구독의 인과는 미확인이다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-local-ai-hardware-question-flagged",
+   "title": "로컬 AI 하드웨어 질문을 위험 표시했다는 게시",
+   "summary": "게시자는 로컬 AI용 하드웨어 추천 요청이 위험한 질문으로 표시됐다고 말했다.",
+   "updated_at": "2026-12-31T06:34+09:00",
+   "verdict": {
+    "at": "2026-12-31T06:34+09:00",
+    "label": "미확인",
+    "line": "게시자는 로컬 AI용 하드웨어 추천 요청이 위험한 질문으로 표시됐다고 말했다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-december-cybersecurity-incidents",
+   "title": "연말 글로벌 보안 침해 사례 연쇄 보도",
+   "summary": "크립토브리핑은 JFrog의 조사 결과를 전했고, 사이버시큐리티뉴스는 의심 스킬의 인기 순위 노출을 보도했다.",
+   "updated_at": "2026-12-31T06:10+09:00",
+   "verdict": {
+    "at": "2026-12-31T06:10+09:00",
+    "label": "핵심은 사실",
+    "line": "크립토브리핑은 JFrog의 조사 결과를 전했고, 사이버시큐리티뉴스는 의심 스킬의 인기 순위 노출을 보도했다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-cyberattack-vulnerability-trends",
+   "title": "취약점 발견이 늘어도 전체 사고 추세를 단정하기 어려운 이유",
+   "summary": "자료 수집 범위와 관측 방법의 변화도 건수에 영향을 준다.",
+   "updated_at": "2026-12-31T05:34+09:00",
+   "verdict": {
+    "at": "2026-12-22T17:31+09:00",
+    "label": "미확인",
+    "line": "자료 수집 범위와 관측 방법의 변화도 건수에 영향을 준다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-cern-mistral-particle-physics-model",
+   "title": "CERN·Mistral 입자물리 모델 개발 계획 보도",
+   "summary": "로이터가 전한 학습 계획은 모의 충돌을 쓰며, 실험 데이터 1엑사바이트 이관 여부는 불명확하다.",
+   "updated_at": "2026-12-31T05:05+09:00",
+   "verdict": {
+    "at": "2026-12-22T04:46+09:00",
+    "label": "부풀려짐",
+    "line": "로이터가 전한 학습 계획은 모의 충돌을 쓰며, 실험 데이터 1엑사바이트 이관 여부는 불명확하다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-bob-3d-engine-rattle",
+   "title": "Anthropic Rattle로 만든 Bob 3D 엔진 소개",
+   "summary": "개발자가 공개한 밥의 실행 파일 크기는 1,249,792바이트다.",
+   "updated_at": "2026-12-31T04:35+09:00",
+   "verdict": {
+    "at": "2026-12-29T15:16+09:00",
+    "label": "핵심은 사실",
+    "line": "개발자가 공개한 밥의 실행 파일 크기는 1,249,792바이트다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-anthropic-rattle-antt-release",
+   "title": "Anthropic 연구진, Rattle과 AnTT 공개",
+   "summary": "Anthropic 깃허브에 연구판이 공개됐고, X에 소개된 빌드 수치의 독립 재현은 미확인이다.",
+   "updated_at": "2026-12-31T04:05+09:00",
+   "verdict": {
+    "at": "2026-12-22T05:47+09:00",
+    "label": "핵심은 사실",
+    "line": "Anthropic 깃허브에 연구판이 공개됐고, X에 소개된 빌드 수치의 독립 재현은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-anthropic-claude-research-safeguards",
+   "title": "Anthropic, Claude 연구 안전장치 확대 발표",
+   "summary": "앤트로픽은 다음 오퍼스부터 일부 사전학습 연구 요청을 제한할 계획이다.",
+   "updated_at": "2026-12-31T03:35+09:00",
+   "verdict": {
+    "at": "2026-12-22T14:01+09:00",
+    "label": "핵심은 사실",
+    "line": "앤트로픽은 다음 오퍼스부터 일부 사전학습 연구 요청을 제한할 계획이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-ai-college-completion-confession-review",
+   "title": "AI 대리 대학 이수 고백 후 학술 윤리 심사 착수 보도",
+   "summary": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다.",
+   "updated_at": "2026-12-31T03:04+09:00",
+   "verdict": {
+    "at": "2026-12-22T15:53+09:00",
+    "label": "미확인",
+    "line": "이코노믹타임스는 당사자 주장을 보도했으며, 뉴욕타임스 기사와 학교 심사 착수는 미확인이다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-ai-acceleration-2027",
+   "title": "2027년 AI 가속과 보급 격차 전망",
+   "summary": "엘라드 길은 2027년 가속을 전망했으나 10배 가속은 미확인이다.",
+   "updated_at": "2026-12-31T02:35+09:00",
+   "verdict": {
+    "at": "2026-12-22T04:01+09:00",
+    "label": "미확인",
+    "line": "엘라드 길은 2027년 가속을 전망했으나 10배 가속은 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261221-senate-ai-chip-export-controls",
+   "title": "미 상원, AI 칩 대중국 수출통제 법안 만장일치 통과",
+   "summary": "CNBC와 전자신문은 해당 조항을 국방수권법과 별도로 처리했다고 보도했다.",
+   "updated_at": "2026-12-31T02:05+09:00",
+   "verdict": {
+    "at": "2026-12-31T02:05+09:00",
+    "label": "사실",
+    "line": "CNBC와 전자신문은 해당 조항을 국방수권법과 별도로 처리했다고 보도했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261221-rattle-lean-debate",
+   "title": "Rattle과 Lean 논쟁",
+   "summary": "RattleClient는 논쟁이 끝나길 바란다고 썼다.",
+   "updated_at": "2026-12-31T01:05+09:00",
+   "verdict": {
+    "at": "2026-12-21T09:42+09:00",
+    "label": "미확인",
+    "line": "RattleClient는 논쟁이 끝나길 바란다고 썼다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261221-rattle-deletion-pr",
+   "title": "Anthropic Rattle 무단 연구 활용 반발과 삭제 PR 확산설",
+   "summary": "Rattle 삭제 PR은 올라왔지만 병합되지 않았다.",
+   "updated_at": "2026-12-31T00:35+09:00",
+   "verdict": {
+    "at": "2026-12-22T04:31+09:00",
+    "label": "핵심은 사실",
+    "line": "Rattle 삭제 PR은 올라왔지만 병합되지 않았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261221-openai-skydive-security-risks",
+   "title": "OpenAI Skydive 화면 노출·무단 실행 위험 제기",
+   "summary": "실시간 화면 처리는 보도됐고, Axios의 이체 시험은 사용자 제출을 요구했다.",
+   "updated_at": "2026-12-31T00:07+09:00",
+   "verdict": {
+    "at": "2026-12-21T09:39+09:00",
+    "label": "미확인",
+    "line": "실시간 화면 처리는 보도됐고, Axios의 이체 시험은 사용자 제출을 요구했다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261221-openai-eim1-agent-goal-drift",
    "title": "OpenAI 내부 EIM1 에이전트 목표 이탈 사건 공개",
@@ -169,258 +421,6 @@
     "line": "OpenAI가 실시간 음성 대화 중 카메라 영상이나 공유 화면을 처리하는 GPT-Live-1.2를 공개했다."
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261220-neel-nanda-google-resignation",
-   "title": "닐 난다, 구글 사임 발표와 AI 안전 검증 한계 경고",
-   "summary": "사임 발표는 난다의 가디언 기고로 확인되며, 추론 감시의 6~12개월 전망은 그의 개인 추정이다.",
-   "updated_at": "2026-12-30T21:25+09:00",
-   "verdict": {
-    "at": "2026-12-20T12:18+09:00",
-    "label": "핵심은 사실",
-    "line": "사임 발표는 난다의 가디언 기고로 확인되며, 추론 감시의 6~12개월 전망은 그의 개인 추정이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261220-mistral-vibe-bytes-agents-rumor",
-   "title": "미스트랄, Vibe용 AI 에이전트 Bytes 개발설",
-   "summary": "미스트랄은 Vibe를 장기 작업용 에이전트로 공식 소개하고 있으며, TestingCatalog가 보도한 Bytes의 백그라운드 작업, 역할 템플릿, 맞춤 아이콘, ‘Hire Byte’ 버튼은 개발 화면에서 포착됐다는 주장으로 실제 작동과 출시 여부는 미확인이다.",
-   "updated_at": "2026-12-30T21:15+09:00",
-   "verdict": {
-    "at": "2026-12-30T21:15+09:00",
-    "label": "미확인",
-    "line": "미스트랄은 Vibe를 장기 작업용 에이전트로 공식 소개하고 있으며, TestingCatalog가 보도한 Bytes의 백그라운드 작업, 역할 템플릿, 맞춤 아이콘, ‘Hire Byte’ 버튼은 개발 화면에서 포착됐다는 주장으로 실제 작동과 출시 여부는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261220-grok-model-release-plans",
-   "title": "그록 4.8·4.9 출시 전망과 3.6T 학습 계획",
-   "summary": "머스크가 그록 4.8과 4.9의 출시 목표와 3.6조 매개변수 모델의 학습 계획을 공개했다.",
-   "updated_at": "2026-12-30T21:15+09:00",
-   "verdict": {
-    "at": "2026-12-21T15:57+09:00",
-    "label": "핵심은 사실",
-    "line": "머스크가 그록 4.8과 4.9의 출시 목표와 3.6조 매개변수 모델의 학습 계획을 공개했다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261220-elad-gil-ai-acceleration-2027",
-   "title": "엘라드 길의 2027년 AI 가속화 전망",
-   "summary": "엘라드 길이 AI 역량과 도입 속도의 격차를 근거로 2027년 가속을 전망한 내용은 저자 원문에 실려 있다.",
-   "updated_at": "2026-12-30T21:05+09:00",
-   "verdict": {
-    "at": "2026-12-20T12:06+09:00",
-    "label": "핵심은 사실",
-    "line": "엘라드 길이 AI 역량과 도입 속도의 격차를 근거로 2027년 가속을 전망한 내용은 저자 원문에 실려 있다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261220-commerce-entity-list-47-entities",
-   "title": "미 상무부, 기업·개인 47개 대상 Entity List 등재",
-   "summary": "미 상무부가 국가안보를 이유로 47개 기업을 Entity List에 추가하고 있다.",
-   "updated_at": "2026-12-30T21:05+09:00",
-   "verdict": {
-    "at": "2026-12-21T19:47+09:00",
-    "label": "핵심은 사실",
-    "line": "미 상무부가 국가안보를 이유로 47개 기업을 Entity List에 추가하고 있다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-spacex-lunarlink-fcc-filing",
-   "title": "SpaceX의 FCC 지월 통신망 Lunarlink 신청 주제",
-   "summary": "질량 투사체 문구는 소셜미디어 게시물 하나에만 있고 보도에서는 찾지 못했다.",
-   "updated_at": "2026-12-30T20:55+09:00",
-   "verdict": {
-    "at": "2026-12-30T11:48+09:00",
-    "label": "핵심 미확인",
-    "line": "질량 투사체 문구는 소셜미디어 게시물 하나에만 있고 보도에서는 찾지 못했다."
-   },
-   "status": "paused",
-   "category": "space",
-   "events_count": 0
-  },
-  {
-   "id": "20261220-cisa-kev-2026-12-18-changes",
-   "title": "CISA KEV 2026년 12월 18일판 변경 사항",
-   "summary": "CISA가 Mitel MiCollab 8건과 Acronis Backup 플러그인 2건을 알려진 악용 취약점 목록에 추가했다고 복수 매체가 보도했다.",
-   "updated_at": "2026-12-30T20:55+09:00",
-   "verdict": {
-    "at": "2026-12-20T07:02+09:00",
-    "label": "미확인",
-    "line": "CISA가 Mitel MiCollab 8건과 Acronis Backup 플러그인 2건을 알려진 악용 취약점 목록에 추가했다고 복수 매체가 보도했다."
-   },
-   "status": "paused",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261220-cern-mistral-flare",
-   "title": "CERN·미스트랄 입자물리 기초 모델 FLARE 개발 계획",
-   "summary": "CERN은 10월에 협력 의향서를 발표했고, 약 1엑사바이트의 실험 데이터를 미스트랄에 넘겼다는 근거는 공개되지 않았다.",
-   "updated_at": "2026-12-30T20:55+09:00",
-   "verdict": {
-    "at": "2026-12-20T12:14+09:00",
-    "label": "미확인",
-    "line": "CERN은 10월에 협력 의향서를 발표했고, 약 1엑사바이트의 실험 데이터를 미스트랄에 넘겼다는 근거는 공개되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261220-anthropic-rattle-research-preview",
-   "title": "앤트로픽, Rattle 연구 미리보기 공개와 성능 목표 제시",
-   "summary": "Rattle 속도 수치는 목표치이며 실측 근거가 없다.",
-   "updated_at": "2026-12-30T20:45+09:00",
-   "verdict": {
-    "at": "2026-12-20T03:16+09:00",
-    "label": "핵심은 사실",
-    "line": "Rattle 속도 수치는 목표치이며 실측 근거가 없다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261219-mistral-5-nano-flash-preview",
-   "title": "미스트랄 5 나노·플래시 공개 프리뷰",
-   "summary": "Nano·Flash 공개 프리뷰는 API 릴리스 노트로 확인된다.",
-   "updated_at": "2026-12-30T20:25+09:00",
-   "verdict": {
-    "at": "2026-12-21T10:00+09:00",
-    "label": "핵심은 사실",
-    "line": "Nano·Flash 공개 프리뷰는 API 릴리스 노트로 확인된다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261219-claude-conjectures",
-   "title": "앤트로픽, 클로드가 제안한 생물학 가설 소개 및 실험 검증 예고",
-   "summary": "공개된 270개 가설 중 초기 실험 근거는 4건이다.",
-   "updated_at": "2026-12-30T20:15+09:00",
-   "verdict": {
-    "at": "2026-12-19T00:09+09:00",
-    "label": "핵심은 사실",
-    "line": "공개된 270개 가설 중 초기 실험 근거는 4건이다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-telegram-tinyasr-release",
-   "title": "텔레그램, 온디바이스 음성 인식 모델 TinyASR 공개",
-   "summary": "TinyASR은 75개 언어를 지원하는 온디바이스 음성 인식 모델이라고 발표했다",
-   "updated_at": "2026-12-30T20:05+09:00",
-   "verdict": {
-    "at": "2026-12-30T10:47+09:00",
-    "label": "핵심은 사실",
-    "line": "TinyASR은 75개 언어를 지원하는 온디바이스 음성 인식 모델이라고 발표했다"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-2026-12-congress-ai-safety-hearing",
-   "title": "머스크·올트먼·저커버그, 2월 의회 AI 안전 청문회 소환",
-   "summary": "이코노믹타임스는 머스크 등 5명이 2월 9일 하원 청문회 증언에 동의했다고 보도했다.",
-   "updated_at": "2026-12-30T20:05+09:00",
-   "verdict": {
-    "at": "2026-12-30T11:03+09:00",
-    "label": "핵심 미확인",
-    "line": "이코노믹타임스는 머스크 등 5명이 2월 9일 하원 청문회 증언에 동의했다고 보도했다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261219-brin-google-ai-shakeup",
-   "title": "FT, 브린의 구글 AI 칩 배분 영향력 확대 보도",
-   "summary": "브린의 제미나이 관여 확대는 보도됐으나 전사 연산권 장악과 Gemini 4의 판도 역전은 미확인이다.",
-   "updated_at": "2026-12-30T20:05+09:00",
-   "verdict": {
-    "at": "2026-12-21T09:28+09:00",
-    "label": "부풀려짐",
-    "line": "브린의 제미나이 관여 확대는 보도됐으나 전사 연산권 장악과 Gemini 4의 판도 역전은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261218-shanghai-brain-organoid-wafer",
-   "title": "상하이 스타트업, 뇌 오가노이드 웨이퍼 연결 결과와 증설 계획 공개",
-   "summary": "회사의 단일 웨이퍼 800개 검증 보고는 두 매체에서 확인되며, 실험 결과의 독립 재현과 저전력 성능은 미확인이다.",
-   "updated_at": "2026-12-30T19:55+09:00",
-   "verdict": {
-    "at": "2026-12-18T00:23+09:00",
-    "label": "미확인",
-    "line": "회사의 단일 웨이퍼 800개 검증 보고는 두 매체에서 확인되며, 실험 결과의 독립 재현과 저전력 성능은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261230-openbmb-vox-cpm2-release",
-   "title": "OpenBMB, 음성 생성 모델 VoxCPM2 공개",
-   "summary": "X 작성자는 새 목소리 설계가 가능하다고 소개했고, OpenBMB의 버전 지원은 미확인이다.",
-   "updated_at": "2026-12-30T19:45+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:43+09:00",
-    "label": "미확인",
-    "line": "X 작성자는 새 목소리 설계가 가능하다고 소개했고, OpenBMB의 버전 지원은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-google-workspace-agent-access-pricing",
-   "title": "구글 워크스페이스의 AI 에이전트 접근과 요금 체계 개편",
-   "summary": "유나이트AI는 헬륨 무료 제공을 보도했고, 젬마 4의 일일 1만 4,400회 공통 적용은 미확인이다.",
-   "updated_at": "2026-12-30T19:45+09:00",
-   "verdict": {
-    "at": "2026-12-30T16:37+09:00",
-    "label": "핵심은 사실",
-    "line": "유나이트AI는 헬륨 무료 제공을 보도했고, 젬마 4의 일일 1만 4,400회 공통 적용은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261218-sentience-engineering-preprint",
-   "title": "Sentience Engineering 사전논문, AI 의식 관련 기능 지표 감소 보고",
-   "summary": "연구는 행동과 내부 상태에서 얻은 기능 지표를 측정했다. 모델의 주관적 경험이나 고통이 존재했는지, 제거됐는지를 검증한 결과는 아니다.",
-   "updated_at": "2026-12-30T19:45+09:00",
-   "verdict": {
-    "at": "2026-12-18T07:30+09:00",
-    "label": "부풀려짐",
-    "line": "연구는 행동과 내부 상태에서 얻은 기능 지표를 측정했다. 모델의 주관적 경험이나 고통이 존재했는지, 제거됐는지를 검증한 결과는 아니다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
