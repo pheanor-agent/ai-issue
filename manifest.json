@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T09:10:06Z",
- "rev": "75f2728ff768",
+ "updated_at": "2026-12-31T09:12:42Z",
+ "rev": "4268c5fe861c",
  "count": 417,
  "latest": [
+  {
+   "id": "20261223-anthropic-claude-rd-leadership-metrics",
+   "title": "Anthropic, Claude의 연구개발 주도 수치 공개",
+   "summary": "게시물은 Claude가 Anthropic AI 연구개발의 51%를 주도한다고 설명한다.",
+   "updated_at": "2026-12-31T18:09+09:00",
+   "verdict": {
+    "at": "2026-12-31T18:09+09:00",
+    "label": "사실",
+    "line": "게시물은 Claude가 Anthropic AI 연구개발의 51%를 주도한다고 설명한다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261231-gpt-63-astra-vinyl-audio-reconstruction",
    "title": "GPT 6.3 Astra의 레코드 소리 복원 활용 사례",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-bell-short-term-insurance-breach",
-   "title": "벨소액단기보험 웹 취약점 침해로 약 9만6천 명 정보 유출 우려",
-   "summary": "보안대책Lab은 회사의 유출 가능성 발표와 웹 신청 중단을 보도했으며, 회사 공지 원문과 실제 유출 규모는 확인이 남아 있다.",
-   "updated_at": "2026-12-31T09:37+09:00",
-   "verdict": {
-    "at": "2026-12-31T09:37+09:00",
-    "label": "미확인",
-    "line": "보안대책Lab은 회사의 유출 가능성 발표와 웹 신청 중단을 보도했으며, 회사 공지 원문과 실제 유출 규모는 확인이 남아 있다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
