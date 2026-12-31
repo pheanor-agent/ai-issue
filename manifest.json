@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T01:09:07Z",
- "rev": "222d9711b6a0",
+ "updated_at": "2026-12-31T01:38:19Z",
+ "rev": "53f31fa9b4b4",
  "count": 391,
  "latest": [
+  {
+   "id": "20261222-openai-bsd-proof-report",
+   "title": "OpenAI의 BSD 추측 증명 발표 보도",
+   "summary": "퀀타 매거진과 민심뉴스는 896쪽 원고를, 조선비즈는 원고와 코드 공개를 보도했다.",
+   "updated_at": "2026-12-31T10:36+09:00",
+   "verdict": {
+    "at": "2026-12-31T10:36+09:00",
+    "label": "핵심은 사실",
+    "line": "퀀타 매거진과 민심뉴스는 896쪽 원고를, 조선비즈는 원고와 코드 공개를 보도했다."
+   },
+   "status": "paused",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261222-openai-anthropic-eth-refutation-report",
    "title": "OpenAI·앤스로픽 AI의 ETH 반증 보도",
@@ -407,20 +421,6 @@
     "line": "그록은 가상 맥과 리눅스 에뮬레이터 지원을 발표했다."
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261221-grok-bot-training-usage-limits",
-   "title": "머스크, Grok Bot 사용 한도와 데이터 학습 조건 밝혀",
-   "summary": "손익분기 또는 학습 동의 원칙은 보도됐지만 상시 한도는 불명이다.",
-   "updated_at": "2026-12-30T21:55+09:00",
-   "verdict": {
-    "at": "2026-12-21T14:32+09:00",
-    "label": "핵심은 사실",
-    "line": "손익분기 또는 학습 동의 원칙은 보도됐지만 상시 한도는 불명이다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
