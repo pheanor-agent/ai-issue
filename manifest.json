@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T06:29:43Z",
- "rev": "80131f5f9970",
+ "updated_at": "2026-12-31T06:37:52Z",
+ "rev": "32f7459a4332",
  "count": 416,
  "latest": [
   {
    "id": "20261231-italy-ai-cyberattack-surge",
    "title": "이탈리아 정부, AI 활용 사이버 공격 급증 발표",
    "summary": "이탈리아 정부는 사고 1,422건을 발표했으며 AI가 증가분에 기여한 규모는 공개하지 않았다.",
-   "updated_at": "2026-12-31T15:26+09:00",
+   "updated_at": "2026-12-31T15:35+09:00",
    "verdict": {
     "at": "2026-12-31T15:26+09:00",
     "label": "미확인",
