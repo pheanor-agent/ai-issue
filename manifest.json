@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T03:43:47Z",
- "rev": "217af601a0a3",
- "count": 393,
+ "updated_at": "2026-12-31T03:49:05Z",
+ "rev": "b0897bfb3515",
+ "count": 394,
  "latest": [
+  {
+   "id": "20261231-openai-math-results-cancellation",
+   "title": "OpenAI 수학 결과 722건의 고차항 상쇄 해석",
+   "summary": "동아사이언스가 원고 722편 공개를 보도했으나 고차항 상쇄 빈도는 확인되지 않았다.",
+   "updated_at": "2026-12-31T12:43+09:00",
+   "verdict": {
+    "at": "2026-12-31T12:43+09:00",
+    "label": "미확인",
+    "line": "동아사이언스가 원고 722편 공개를 보도했으나 고차항 상쇄 빈도는 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261231-musk-opens-grok-5-beta",
    "title": "머스크, Grok 5 베타 제한 공개",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261221-openai-skydive-security-risks",
-   "title": "OpenAI Skydive 화면 노출·무단 실행 위험 제기",
-   "summary": "실시간 화면 처리는 보도됐고, Axios의 이체 시험은 사용자 제출을 요구했다.",
-   "updated_at": "2026-12-31T00:07+09:00",
-   "verdict": {
-    "at": "2026-12-21T09:39+09:00",
-    "label": "미확인",
-    "line": "실시간 화면 처리는 보도됐고, Axios의 이체 시험은 사용자 제출을 요구했다."
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]
