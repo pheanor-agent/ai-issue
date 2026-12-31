@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T14:28:51Z",
- "rev": "95c2259613a5",
+ "updated_at": "2026-12-31T14:39:30Z",
+ "rev": "b5ce26597e90",
  "count": 418,
  "latest": [
+  {
+   "id": "20261223-kimi-k3-2-flash-launch",
+   "title": "Kimi K3.2 Flash 발표",
+   "summary": "키미 공식 제품 페이지는 100만 토큰 문맥과 이미지·영상 직접 입력을 명시했다.",
+   "updated_at": "2026-12-31T23:35+09:00",
+   "verdict": {
+    "at": "2026-12-23T08:01+09:00",
+    "label": "핵심은 사실",
+    "line": "키미 공식 제품 페이지는 100만 토큰 문맥과 이미지·영상 직접 입력을 명시했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-claude-opus-sonnet-56-launch",
    "title": "Claude Opus·Sonnet 5.6 출시 발표",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-opus-56-enterprise-retention-change",
-   "title": "Opus 5.6 기업 무보존 계약의 보관 조건 변경",
-   "summary": "디지털포커스는 30일 기본 보관을 보도했고, 원문이 주장한 고객 이탈은 확인되지 않았다.",
-   "updated_at": "2026-12-31T12:37+09:00",
-   "verdict": {
-    "at": "2026-12-31T12:37+09:00",
-    "label": "부풀려짐",
-    "line": "디지털포커스는 30일 기본 보관을 보도했고, 원문이 주장한 고객 이탈은 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
