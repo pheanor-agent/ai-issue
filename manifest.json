@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T09:28:04Z",
- "rev": "6316cc453918",
+ "updated_at": "2026-12-31T09:38:33Z",
+ "rev": "837bfe947674",
  "count": 418,
  "latest": [
+  {
+   "id": "20261223-anthropic-rattle-language",
+   "title": "Anthropic, 증명 기반 언어 Rattle 공개",
+   "summary": "연구용 공개는 보도됐고, 약 1.5배를 기록한 작업은 전체 파일 압축 해제였다.",
+   "updated_at": "2026-12-31T18:35+09:00",
+   "verdict": {
+    "at": "2026-12-23T04:58+09:00",
+    "label": "부풀려짐",
+    "line": "연구용 공개는 보도됐고, 약 1.5배를 기록한 작업은 전체 파일 압축 해제였다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261231-italy-finance-cyber-year-end",
    "title": "이탈리아 금융권 연말 사이버 공격 잇따라 보도",
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-openai-accelerators-ohio-data-center",
-   "title": "OpenAI의 자체 가속기와 오하이오 데이터센터 계획",
-   "summary": "Semafor가 전한 2028년은 개장 목표이며 8GW의 적용 범위는 미확인이다.",
-   "updated_at": "2026-12-31T09:41+09:00",
-   "verdict": {
-    "at": "2026-12-31T09:41+09:00",
-    "label": "미확인",
-    "line": "Semafor가 전한 2028년은 개장 목표이며 8GW의 적용 범위는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
