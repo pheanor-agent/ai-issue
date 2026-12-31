@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T00:00:04Z",
- "rev": "cb2aa401fdb7",
- "count": 388,
+ "updated_at": "2026-12-31T00:04:39Z",
+ "rev": "408a8863f93a",
+ "count": 389,
  "latest": [
+  {
+   "id": "20261231-us-agencies-encryption-retirement",
+   "title": "미국 정부 기관 5곳의 암호 폐기 권고 보도",
+   "summary": "실리콘앵글은 위험 대상 지목을 보도했으며, 모든 사용자에 대한 즉시 폐기 권고는 미확인이다.",
+   "updated_at": "2026-12-31T09:01+09:00",
+   "verdict": {
+    "at": "2026-12-31T09:01+09:00",
+    "label": "미확인",
+    "line": "실리콘앵글은 위험 대상 지목을 보도했으며, 모든 사용자에 대한 즉시 폐기 권고는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261231-trapman-ai-honeypot-release",
    "title": "AI 해킹 에이전트용 허니팟 Trapman 공개",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261220-openai-gpt-live-1-2-launch",
-   "title": "OpenAI GPT-Live-1.2 공개와 실시간 영상 음성 기능 출시",
-   "summary": "OpenAI가 실시간 음성 대화 중 카메라 영상이나 공유 화면을 처리하는 GPT-Live-1.2를 공개했다.",
-   "updated_at": "2026-12-30T21:25+09:00",
-   "verdict": {
-    "at": "2026-12-20T04:16+09:00",
-    "label": "사실",
-    "line": "OpenAI가 실시간 음성 대화 중 카메라 영상이나 공유 화면을 처리하는 GPT-Live-1.2를 공개했다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
