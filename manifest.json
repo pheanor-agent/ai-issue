@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T08:08:38Z",
- "rev": "fcc6c23be086",
+ "updated_at": "2026-12-31T08:38:00Z",
+ "rev": "a91f22a9d02e",
  "count": 416,
  "latest": [
+  {
+   "id": "20261223-anthropic-claude-5-6-launch",
+   "title": "Anthropic, Claude 5.6 모델 출시 발표",
+   "summary": "앤트로픽은 오퍼스 5.6과 소넷 5.6을 공개하고 소넷 5.6을 무료 요금제의 기본 모델로 지정했다.",
+   "updated_at": "2026-12-31T17:35+09:00",
+   "verdict": {
+    "at": "2026-12-29T15:16+09:00",
+    "label": "핵심은 사실",
+    "line": "앤트로픽은 오퍼스 5.6과 소넷 5.6을 공개하고 소넷 5.6을 무료 요금제의 기본 모델로 지정했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-anthropic-ai-research-safeguards",
    "title": "Anthropic, AI 연구 안전장치 확대 발표",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-california-ab1709-injunction-denied",
-   "title": "미 연방법원, 캘리포니아 AB 1709 효력정지 신청 기각과 플랫폼 항소",
-   "summary": "CNA와 데일리 저널이 효력정지 신청 기각을 전했으며, 명령 원문과 구글의 항소 입장은 확인이 남아 있다.",
-   "updated_at": "2026-12-31T09:32+09:00",
-   "verdict": {
-    "at": "2026-12-31T09:32+09:00",
-    "label": "미확인",
-    "line": "CNA와 데일리 저널이 효력정지 신청 기각을 전했으며, 명령 원문과 구글의 항소 입장은 확인이 남아 있다."
-   },
-   "status": "monitoring",
-   "category": "other",
    "events_count": 0
   }
  ]
