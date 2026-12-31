@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T22:47:59Z",
- "rev": "abd641ca7944",
+ "updated_at": "2026-12-31T22:57:45Z",
+ "rev": "f796bfd8cf4c",
  "count": 432,
  "latest": [
   {
@@ -355,20 +355,6 @@
    "events_count": 0
   },
   {
-   "id": "20261231-openai-math-results-cancellation",
-   "title": "OpenAI 수학 결과 722건의 고차항 상쇄 해석",
-   "summary": "동아사이언스가 원고 722편 공개를 보도했으나 고차항 상쇄 빈도는 확인되지 않았다.",
-   "updated_at": "2026-12-31T12:43+09:00",
-   "verdict": {
-    "at": "2026-12-31T12:43+09:00",
-    "label": "미확인",
-    "line": "동아사이언스가 원고 722편 공개를 보도했으나 고차항 상쇄 빈도는 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
    "id": "20261222-xerox-stock-surge-wsj-printing",
    "title": "WSJ 보도 뒤 제록스 주가 급등",
    "summary": "코인뷰로는 한 거래일 42% 상승을 주장하며 거래일과 종가는 제시하지 않았다.",
@@ -421,6 +407,20 @@
     "line": "더 타임스 오브 인디아는 피차이 개입 요청을 보도했으며, 규정 개정일과 적용 범위는 미확인이다."
    },
    "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261222-rattle-lean-debate-reaction",
+   "title": "래틀 계정이 린과의 논쟁을 끝내고 싶다고 쓴 이유는 불분명",
+   "summary": "계정이 남긴 한 문장은 비교 방법을 설명하지 않는다.",
+   "updated_at": "2026-12-31T11:35+09:00",
+   "verdict": {
+    "at": "2026-12-31T11:35+09:00",
+    "label": "미확인",
+    "line": "계정이 남긴 한 문장은 비교 방법을 설명하지 않는다."
+   },
+   "status": "closed",
    "category": "other",
    "events_count": 0
   }
