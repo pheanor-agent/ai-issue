@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T07:07:36Z",
- "rev": "476cd05002ed",
+ "updated_at": "2026-12-31T07:17:27Z",
+ "rev": "d1348d8ca092",
  "count": 416,
  "latest": [
+  {
+   "id": "20261223-claude-local-ai-question-blocking",
+   "title": "Claude의 로컬 AI 질문 차단 정황",
+   "summary": "X 이용자는 로컬 AI 장비 질문에 경고가 떴다고 했지만, 일괄 차단 정책은 확인되지 않았다.",
+   "updated_at": "2026-12-31T16:15+09:00",
+   "verdict": {
+    "at": "2026-12-28T21:17+09:00",
+    "label": "미확인",
+    "line": "X 이용자는 로컬 AI 장비 질문에 경고가 떴다고 했지만, 일괄 차단 정책은 확인되지 않았다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-ai-subscription-skill-concentration",
    "title": "저가 AI 구독의 숙련 저하와 지능 집중 우려",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-us-agencies-encryption-retirement",
-   "title": "미국 정부 기관 5곳의 암호 폐기 권고 보도",
-   "summary": "실리콘앵글은 위험 대상 지목을 보도했으며, 모든 사용자에 대한 즉시 폐기 권고는 미확인이다.",
-   "updated_at": "2026-12-31T09:01+09:00",
-   "verdict": {
-    "at": "2026-12-31T09:01+09:00",
-    "label": "미확인",
-    "line": "실리콘앵글은 위험 대상 지목을 보도했으며, 모든 사용자에 대한 즉시 폐기 권고는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
