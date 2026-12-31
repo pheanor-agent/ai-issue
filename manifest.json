@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T03:32:50Z",
- "rev": "5927de8e3fef",
- "count": 392,
+ "updated_at": "2026-12-31T03:41:37Z",
+ "rev": "79c184f16dd3",
+ "count": 393,
  "latest": [
+  {
+   "id": "20261231-opus-56-enterprise-retention-change",
+   "title": "Opus 5.6 기업 무보존 계약의 보관 조건 변경",
+   "summary": "디지털포커스는 30일 기본 보관을 보도했고, 원문이 주장한 고객 이탈은 확인되지 않았다.",
+   "updated_at": "2026-12-31T12:37+09:00",
+   "verdict": {
+    "at": "2026-12-31T12:37+09:00",
+    "label": "부풀려짐",
+    "line": "디지털포커스는 30일 기본 보관을 보도했고, 원문이 주장한 고객 이탈은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261231-musk-opens-grok-5-beta",
    "title": "머스크, Grok 5 베타 제한 공개",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261221-math-solved-countdown",
-   "title": "수학 문제 해결 41일 남았다는 풍자",
-   "summary": "X 게시물은 인용 글의 70일을 41일로 줄여 모든 수학 문제가 풀린다는 풍자를 이어갔다.",
-   "updated_at": "2026-12-30T23:05+09:00",
-   "verdict": {
-    "at": "2026-12-30T23:05+09:00",
-    "label": "미확인",
-    "line": "X 게시물은 인용 글의 70일을 41일로 줄여 모든 수학 문제가 풀린다는 풍자를 이어갔다."
-   },
-   "status": "closed",
-   "category": "other",
    "events_count": 0
   }
  ]
