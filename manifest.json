@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T11:29:39Z",
- "rev": "c5cc28c6f756",
+ "updated_at": "2027-01-01T11:39:09Z",
+ "rev": "65abbed13b34",
  "count": 451,
  "latest": [
+  {
+   "id": "20261223-skydive-desktop-agent-security-concerns",
+   "title": "스카이다이브 데스크톱 에이전트 보안 우려 보도",
+   "summary": "보도에 따르면 Skydive는 화면을 활용하며 일부 민감한 동작 전에 이용자 검토를 요구한다.",
+   "updated_at": "2027-01-01T20:36+09:00",
+   "verdict": {
+    "at": "2026-12-23T16:22+09:00",
+    "label": "미확인",
+    "line": "보도에 따르면 Skydive는 화면을 활용하며 일부 민감한 동작 전에 이용자 검토를 요구한다."
+   },
+   "status": "closed",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20270101-virginia-cyber-emergency-declaration",
    "title": "버지니아 사이버 위협 대응 비상사태 선포",
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-vertex-gemini-4-neon-2-id",
-   "title": "버텍스 AI에서 제미나이 네온 2로 추정되는 식별자 발견 제보",
-   "summary": "OfficeChai는 할당량 페이지의 식별자를 전했으며, 네 항목은 기존 X 제보에 나온 개수다.",
-   "updated_at": "2027-01-01T10:35+09:00",
-   "verdict": {
-    "at": "2027-01-01T10:35+09:00",
-    "label": "미확인",
-    "line": "OfficeChai는 할당량 페이지의 식별자를 전했으며, 네 항목은 기존 X 제보에 나온 개수다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
