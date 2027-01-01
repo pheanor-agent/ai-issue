@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T05:09:41Z",
- "rev": "d088c5900064",
+ "updated_at": "2027-01-01T05:18:11Z",
+ "rev": "45c0e6ec5cdc",
  "count": 447,
  "latest": [
+  {
+   "id": "20270101-virginia-cyber-emergency-declaration",
+   "title": "버지니아 사이버 위협 대응 비상사태 선포",
+   "summary": "버지니아 주지사실이 비상사태 선포를 발표했으며, 3,000%의 집계 범위는 불명확하다.",
+   "updated_at": "2027-01-01T14:15+09:00",
+   "verdict": {
+    "at": "2027-01-01T06:29+09:00",
+    "label": "미확인",
+    "line": "버지니아 주지사실이 비상사태 선포를 발표했으며, 3,000%의 집계 범위는 불명확하다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261223-anthropic-rattle-language-repository",
    "title": "Anthropic 검증형 언어 Rattle 저장소 공개",
@@ -307,20 +321,6 @@
     "at": "2026-12-31T18:20+09:00",
     "label": "핵심 미확인",
     "line": "로이터는 금융사 수십 곳의 피해를 보도했고, 약 30곳이라는 집계는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-virginia-cyber-emergency-declaration",
-   "title": "버지니아 사이버 위협 대응 비상사태 선포",
-   "summary": "버지니아 주지사실이 비상사태 선포를 발표했으며, 3,000%의 집계 범위는 불명확하다.",
-   "updated_at": "2027-01-01T08:15+09:00",
-   "verdict": {
-    "at": "2027-01-01T06:29+09:00",
-    "label": "미확인",
-    "line": "버지니아 주지사실이 비상사태 선포를 발표했으며, 3,000%의 집계 범위는 불명확하다."
    },
    "status": "monitoring",
    "category": "security",
