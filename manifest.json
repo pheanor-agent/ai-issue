@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T06:26:23Z",
- "rev": "40058601b343",
+ "updated_at": "2027-01-01T06:29:36Z",
+ "rev": "600a73840580",
  "count": 450,
  "latest": [
   {
    "id": "20270101-zapier-looker-unauthorized-access",
    "title": "Zapier 직원 계정 탈취로 Looker 경유 고객 데이터 조회",
    "summary": "Zapier는 고객 기록 조회를 공개했으며, 개별 자격 증명의 보관·사용 여부는 조사 중이다.",
-   "updated_at": "2027-01-01T15:22+09:00",
+   "updated_at": "2027-01-01T15:27+09:00",
    "verdict": {
     "at": "2027-01-01T15:22+09:00",
     "label": "미확인",
