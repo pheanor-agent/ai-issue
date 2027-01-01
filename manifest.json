@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T02:40:30Z",
- "rev": "d5dbfeaf4f28",
- "count": 434,
+ "updated_at": "2027-01-01T02:53:40Z",
+ "rev": "2f30d0f74e7e",
+ "count": 437,
  "latest": [
+  {
+   "id": "20270101-automation-repression-paper-viral",
+   "title": "MIT 자동화·정치 억압 논문 소개 글 확산",
+   "summary": "X 게시물 소개만 있으며 원논문과 모델 내용은 미확인이다.",
+   "updated_at": "2027-01-01T11:48+09:00",
+   "verdict": {
+    "at": "2027-01-01T11:48+09:00",
+    "label": "미확인",
+    "line": "X 게시물 소개만 있으며 원논문과 모델 내용은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20270101-colgate-ssr-purchase-intent",
+   "title": "Colgate 연구진의 SSR 구매 의향 예측 결과",
+   "summary": "X 게시자가 전한 재검사 신뢰도 90%와 실제 구매 예측 성능은 미확인이다.",
+   "updated_at": "2027-01-01T11:46+09:00",
+   "verdict": {
+    "at": "2027-01-01T11:46+09:00",
+    "label": "미확인",
+    "line": "X 게시자가 전한 재검사 신뢰도 90%와 실제 구매 예측 성능은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20270101-anthropic-tao-lin-unemployment-interview",
+   "title": "Anthropic 연구원 대량 실업 발언 인터뷰 논란 보도",
+   "summary": "11월 인터뷰의 영구 실업 전망은 보도됐으나, 미소·버블 발언은 미확인",
+   "updated_at": "2027-01-01T11:42+09:00",
+   "verdict": {
+    "at": "2027-01-01T11:42+09:00",
+    "label": "핵심은 사실",
+    "line": "11월 인터뷰의 영구 실업 전망은 보도됐으나, 미소·버블 발언은 미확인"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270101-openai-math-singularity-update",
    "title": "OpenAI 수학 저장소의 특이점·수학 결과 업데이트",
@@ -380,48 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-openai-accelerators-ohio-data-center",
-   "title": "OpenAI의 자체 가속기와 오하이오 데이터센터 계획",
-   "summary": "Semafor가 전한 2028년은 개장 목표이며 8GW의 적용 범위는 미확인이다.",
-   "updated_at": "2027-01-01T05:35+09:00",
-   "verdict": {
-    "at": "2026-12-31T09:41+09:00",
-    "label": "미확인",
-    "line": "Semafor가 전한 2028년은 개장 목표이며 8GW의 적용 범위는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-california-ab1709-injunction-denied",
-   "title": "미 연방법원, 캘리포니아 AB 1709 효력정지 신청 기각과 플랫폼 항소",
-   "summary": "CNA와 데일리 저널이 효력정지 신청 기각을 전했으며, 명령 원문과 구글의 항소 입장은 확인이 남아 있다.",
-   "updated_at": "2027-01-01T05:15+09:00",
-   "verdict": {
-    "at": "2026-12-31T09:32+09:00",
-    "label": "미확인",
-    "line": "CNA와 데일리 저널이 효력정지 신청 기각을 전했으며, 명령 원문과 구글의 항소 입장은 확인이 남아 있다."
-   },
-   "status": "monitoring",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-baylor-scott-white-breach",
-   "title": "베일러 스콧 앤 화이트 헬스 대규모 개인정보 유출",
-   "summary": "CBS 텍사스는 주 신고 기록을 인용해 텍사스 주민 790만 명 이상이 영향을 받았다고 보도했다.",
-   "updated_at": "2027-01-01T05:05+09:00",
-   "verdict": {
-    "at": "2026-12-31T09:34+09:00",
-    "label": "미확인",
-    "line": "CBS 텍사스는 주 신고 기록을 인용해 텍사스 주민 790만 명 이상이 영향을 받았다고 보도했다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
