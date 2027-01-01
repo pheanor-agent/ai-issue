@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T06:38:09Z",
- "rev": "ace2858e78ba",
+ "updated_at": "2027-01-01T07:09:02Z",
+ "rev": "48d1d2adfec5",
  "count": 450,
  "latest": [
+  {
+   "id": "20261223-credit-mutuel-arkea-cyber-heist",
+   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
+   "summary": "민심뉴스는 약 2억3500만 달러로 환산했고, 로이터는 2억2000만 유로가 잠정치라고 전했다.",
+   "updated_at": "2027-01-01T16:06+09:00",
+   "verdict": {
+    "at": "2027-01-01T16:06+09:00",
+    "label": "미확인",
+    "line": "민심뉴스는 약 2억3500만 달러로 환산했고, 로이터는 2억2000만 유로가 잠정치라고 전했다."
+   },
+   "status": "paused",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20261227-florida-military-aircraft-cuba-warning",
    "title": "플로리다 군용기 이동과 쿠바 공역 보도",
@@ -405,20 +419,6 @@
     "at": "2026-12-31T18:20+09:00",
     "label": "핵심 미확인",
     "line": "로이터는 금융사 수십 곳의 피해를 보도했고, 약 30곳이라는 집계는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-italy-ai-cyberattack-surge",
-   "title": "이탈리아 정부, AI 활용 사이버 공격 급증 발표",
-   "summary": "이탈리아 정부는 사고 1,422건을 발표했으며 AI가 증가분에 기여한 규모는 공개하지 않았다.",
-   "updated_at": "2027-01-01T08:15+09:00",
-   "verdict": {
-    "at": "2026-12-31T15:26+09:00",
-    "label": "미확인",
-    "line": "이탈리아 정부는 사고 1,422건을 발표했으며 AI가 증가분에 기여한 규모는 공개하지 않았다."
    },
    "status": "monitoring",
    "category": "security",
