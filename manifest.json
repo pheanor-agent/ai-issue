@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T03:48:40Z",
- "rev": "8a5de748684a",
+ "updated_at": "2027-01-01T04:08:20Z",
+ "rev": "ea27b4656165",
  "count": 442,
  "latest": [
+  {
+   "id": "20261223-openai-bsd-proof-announcement-2",
+   "title": "OpenAI의 BSD 추측 증명 발표",
+   "summary": "오픈AI가 저장소에 공개한 원고에 대해 전문가 검토가 진행 중이다.",
+   "updated_at": "2027-01-01T13:05+09:00",
+   "verdict": {
+    "at": "2026-12-29T15:16+09:00",
+    "label": "핵심은 사실",
+    "line": "오픈AI가 저장소에 공개한 원고에 대해 전문가 검토가 진행 중이다."
+   },
+   "status": "closed",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20270101-plaud-aws-breach",
    "title": "Plaud 클라우드 저장소 보안 사고로 고객 파일 열람 피해",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-trapman-ai-honeypot-release",
-   "title": "AI 해킹 에이전트용 허니팟 Trapman 공개",
-   "summary": "GitHub에서 공개를 확인했고, 시험의 토큰 소모량과 서버 부하는 검증이 남았다.",
-   "updated_at": "2027-01-01T06:25+09:00",
-   "verdict": {
-    "at": "2026-12-31T08:57+09:00",
-    "label": "미확인",
-    "line": "GitHub에서 공개를 확인했고, 시험의 토큰 소모량과 서버 부하는 검증이 남았다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
