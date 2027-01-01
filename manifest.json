@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T08:38:39Z",
- "rev": "c30d869acf95",
+ "updated_at": "2027-01-01T09:08:26Z",
+ "rev": "409ba42b3942",
  "count": 451,
  "latest": [
+  {
+   "id": "20261224-claude-goldreich-public-key-proof",
+   "title": "클로드의 연구 성과를 주장한 개인 게시물, 검증 주체는 불명확",
+   "summary": "두 회사의 공동 발표는 개인이 올린 글의 검증 여부를 밝히지 않았다.",
+   "updated_at": "2027-01-01T18:06+09:00",
+   "verdict": {
+    "at": "2027-01-01T18:06+09:00",
+    "label": "미확인",
+    "line": "두 회사의 공동 발표는 개인이 올린 글의 검증 여부를 밝히지 않았다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270101-multiple-ai-model-weight-leak-rumor",
    "title": "여러 AI 모델 가중치와 내부 설정 유출설",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-nvidia-server-smuggling-korea-fire",
-   "title": "엔비디아 서버 중국 밀수와 한국 데이터센터 방화 제안 보도",
-   "summary": "디인포메이션이 방화 제안 증언을 보도했으며 실제 방화와 대전 화재의 연관성은 미확인이다.",
-   "updated_at": "2027-01-01T10:05+09:00",
-   "verdict": {
-    "at": "2026-12-31T12:34+09:00",
-    "label": "미확인",
-    "line": "디인포메이션이 방화 제안 증언을 보도했으며 실제 방화와 대전 화재의 연관성은 미확인이다."
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]
