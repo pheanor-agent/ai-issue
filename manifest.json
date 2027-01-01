@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T03:10:14Z",
- "rev": "1644f504b624",
- "count": 439,
+ "updated_at": "2027-01-01T03:22:53Z",
+ "rev": "91e1a236b854",
+ "count": 441,
  "latest": [
+  {
+   "id": "20270101-pairing-crypto-mitigation-warning",
+   "title": "미국 연방 기관의 페어링 기반 암호 완화 촉구 보도",
+   "summary": "유럽세이즈는 미 연방기관의 경고를 전했으며, 그린의 프로젝트 6곳 지목은 미확인이다.",
+   "updated_at": "2027-01-01T12:18+09:00",
+   "verdict": {
+    "at": "2027-01-01T12:18+09:00",
+    "label": "미확인",
+    "line": "유럽세이즈는 미 연방기관의 경고를 전했으며, 그린의 프로젝트 6곳 지목은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20270101-vice-giant-ring-space-structure",
+   "title": "Vice, 우주 거대 고리 구조 발견 보도",
+   "summary": "404 Media가 고리 연구를 보도했으나 정확한 지름과 우주론적 함의는 미확인이다.",
+   "updated_at": "2027-01-01T12:17+09:00",
+   "verdict": {
+    "at": "2027-01-01T12:17+09:00",
+    "label": "미확인",
+    "line": "404 Media가 고리 연구를 보도했으나 정확한 지름과 우주론적 함의는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20270101-openai-codex-git-diff-upload-bug",
    "title": "OpenAI Codex 앱의 Git 변경 전송 오류 공개",
@@ -394,34 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-the-loop-robot-rl-facility",
-   "title": "The Loop 실세계 로봇 강화학습 시설 공개",
-   "summary": "피규어AI는 F.03 로봇 400대의 자율 작업을 발표했고, 기즈모도는 영상 속 식기 적재 작업을 보도했다.",
-   "updated_at": "2027-01-01T06:15+09:00",
-   "verdict": {
-    "at": "2027-01-01T06:15+09:00",
-    "label": "사실",
-    "line": "피규어AI는 F.03 로봇 400대의 자율 작업을 발표했고, 기즈모도는 영상 속 식기 적재 작업을 보도했다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-silicon-valley-tech-spiritual-advisors",
-   "title": "실리콘밸리 기술업계의 점술가·점성술사 상담 보도",
-   "summary": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다.",
-   "updated_at": "2027-01-01T06:09+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:41+09:00",
-    "label": "미확인",
-    "line": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다."
-   },
-   "status": "closed",
-   "category": "other",
    "events_count": 0
   }
  ]
