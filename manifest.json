@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T12:09:01Z",
- "rev": "7d1b8abd37c3",
- "count": 451,
+ "updated_at": "2027-01-01T12:30:05Z",
+ "rev": "ac766fabaceb",
+ "count": 453,
  "latest": [
+  {
+   "id": "20270101-projectdiscovery-ci-token-compromise",
+   "title": "ProjectDiscovery 레드팀 토큰 유출과 CI 변조",
+   "summary": "StepSecurity가 작업 변조를 보도했으며 외부인의 자격증명 사용 여부는 미확인이다.",
+   "updated_at": "2027-01-01T21:26+09:00",
+   "verdict": {
+    "at": "2027-01-01T21:26+09:00",
+    "label": "미확인",
+    "line": "StepSecurity가 작업 변조를 보도했으며 외부인의 자격증명 사용 여부는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20270101-new-york-raise-act-reporting",
+   "title": "뉴욕 RAISE법 AI 안전사고 신고 규정 발효",
+   "summary": "CNBC는 1월 1일 시행을 보도했으며, 뉴욕주의 시행 안내와 등록 원문은 확인되지 않았다.",
+   "updated_at": "2027-01-01T21:24+09:00",
+   "verdict": {
+    "at": "2027-01-01T21:24+09:00",
+    "label": "미확인",
+    "line": "CNBC는 1월 1일 시행을 보도했으며, 뉴욕주의 시행 안내와 등록 원문은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-skydive-desktop-agent-security-concerns",
    "title": "스카이다이브 데스크톱 에이전트 보안 우려 보도",
@@ -394,34 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-openai-math-singularity-update",
-   "title": "OpenAI 수학 저장소의 특이점·수학 결과 업데이트",
-   "summary": "OpenAI 기록 게시는 확인, 해석과 증명 타당성은 심사 전",
-   "updated_at": "2027-01-01T11:19+09:00",
-   "verdict": {
-    "at": "2027-01-01T11:19+09:00",
-    "label": "미확인",
-    "line": "OpenAI 기록 게시는 확인, 해석과 증명 타당성은 심사 전"
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-xerox-cyberattack-printing-stock-surge",
-   "title": "사이버 대비 인쇄 수요 보도 뒤 제록스 주가 급등",
-   "summary": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다.",
-   "updated_at": "2027-01-01T11:05+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:56+09:00",
-    "label": "미확인",
-    "line": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다."
-   },
-   "status": "closed",
-   "category": "other",
    "events_count": 0
   }
  ]
