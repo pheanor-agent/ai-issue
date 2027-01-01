@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T10:08:43Z",
- "rev": "8b11174c7c51",
+ "updated_at": "2027-01-01T10:38:41Z",
+ "rev": "98c50ea93a22",
  "count": 451,
  "latest": [
+  {
+   "id": "20261225-ai-intellectual-life-debate",
+   "title": "AI와 지적 활동의 관계를 다룬 칼럼",
+   "summary": "Aporia 칼럼은 AI가 지적 활동의 직접 참여를 줄일 수 있다는 전망을 제시했다.",
+   "updated_at": "2027-01-01T19:36+09:00",
+   "verdict": {
+    "at": "2026-12-29T04:02+09:00",
+    "label": "미확인",
+    "line": "Aporia 칼럼은 AI가 지적 활동의 직접 참여를 줄일 수 있다는 전망을 제시했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270101-plaud-aws-breach",
    "title": "Plaud 클라우드 저장소 보안 사고로 고객 파일 열람 피해",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-foxit-admin-console-credential-incident",
-   "title": "Foxit 관리자 콘솔 자격 증명 무단 접근 사고",
-   "summary": "Foxit이 긴급 수정 배포와 비밀키 폐기 요청을 공식 발표했고, 피해 범위 조사는 아직 진행 중이다.",
-   "updated_at": "2027-01-01T10:05+09:00",
-   "verdict": {
-    "at": "2027-01-01T10:05+09:00",
-    "label": "미확인",
-    "line": "Foxit이 긴급 수정 배포와 비밀키 폐기 요청을 공식 발표했고, 피해 범위 조사는 아직 진행 중이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   }
  ]
