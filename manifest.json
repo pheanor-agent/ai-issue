@@ -1,21 +1,35 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T00:58:26Z",
- "rev": "64406838214c",
+ "updated_at": "2027-01-01T01:08:14Z",
+ "rev": "86744b6a5e22",
  "count": 433,
  "latest": [
   {
    "id": "20270101-foxit-admin-console-credential-incident",
    "title": "Foxit 관리자 콘솔 자격 증명 무단 접근 사고",
-   "summary": "Foxit은 무단 접근과 긴급 수정을 공지했으며, 영향받은 고객과 앱의 범위를 조사 중이다.",
-   "updated_at": "2027-01-01T09:56+09:00",
+   "summary": "Foxit이 긴급 수정 배포와 비밀키 폐기 요청을 공식 발표했고, 피해 범위 조사는 아직 진행 중이다.",
+   "updated_at": "2027-01-01T10:05+09:00",
    "verdict": {
-    "at": "2027-01-01T09:37+09:00",
+    "at": "2027-01-01T10:05+09:00",
     "label": "미확인",
-    "line": "Foxit은 무단 접근과 긴급 수정을 공지했으며, 영향받은 고객과 앱의 범위를 조사 중이다."
+    "line": "Foxit이 긴급 수정 배포와 비밀키 폐기 요청을 공식 발표했고, 피해 범위 조사는 아직 진행 중이다."
    },
    "status": "monitoring",
    "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20261231-nvidia-server-smuggling-korea-fire",
+   "title": "엔비디아 서버 중국 밀수와 한국 데이터센터 방화 제안 보도",
+   "summary": "디인포메이션이 방화 제안 증언을 보도했으며 실제 방화와 대전 화재의 연관성은 미확인이다.",
+   "updated_at": "2027-01-01T10:05+09:00",
+   "verdict": {
+    "at": "2026-12-31T12:34+09:00",
+    "label": "미확인",
+    "line": "디인포메이션이 방화 제안 증언을 보도했으며 실제 방화와 대전 화재의 연관성은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
    "events_count": 0
   },
   {
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-us-agencies-encryption-retirement",
-   "title": "미국 정부 기관 5곳의 암호 폐기 권고 보도",
-   "summary": "실리콘앵글은 위험 대상 지목을 보도했으며, 모든 사용자에 대한 즉시 폐기 권고는 미확인이다.",
-   "updated_at": "2027-01-01T04:45+09:00",
-   "verdict": {
-    "at": "2026-12-31T09:01+09:00",
-    "label": "미확인",
-    "line": "실리콘앵글은 위험 대상 지목을 보도했으며, 모든 사용자에 대한 즉시 폐기 권고는 미확인이다."
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]
