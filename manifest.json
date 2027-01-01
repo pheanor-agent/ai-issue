@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T05:39:16Z",
- "rev": "37934c9283e3",
+ "updated_at": "2027-01-01T06:09:05Z",
+ "rev": "5fe9f9f088f8",
  "count": 447,
  "latest": [
+  {
+   "id": "20261228-china-universities-ai-majors-restructure",
+   "title": "중국 대학의 전공 개편과 인문·예술 계열 축소 보도",
+   "summary": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다.",
+   "updated_at": "2027-01-01T15:06+09:00",
+   "verdict": {
+    "at": "2026-12-28T08:06+09:00",
+    "label": "미확인",
+    "line": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-anthropic-claude-rd-work-share",
    "title": "Anthropic 내부 Claude 주도 업무 비중 발표",
@@ -407,20 +421,6 @@
     "line": "머스크는 데이터와 반복 구조를 바꾼 1조8000억 모델을 다음 주 강화학습에 넘긴다고 밝혔다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-meta-muse-interests-ads",
-   "title": "Meta, Muse 관심사 공유와 광고 활용 계획 발표",
-   "summary": "Meta는 Muse 대화 관심사를 타 서비스와 공유하고 맞춤 광고에 쓸 계획을 발표했다.",
-   "updated_at": "2027-01-01T07:45+09:00",
-   "verdict": {
-    "at": "2027-01-01T07:45+09:00",
-    "label": "핵심은 사실",
-    "line": "Meta는 Muse 대화 관심사를 타 서비스와 공유하고 맞춤 광고에 쓸 계획을 발표했다."
-   },
-   "status": "closed",
    "category": "ai",
    "events_count": 0
   }
