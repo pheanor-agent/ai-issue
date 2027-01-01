@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T04:25:58Z",
- "rev": "677071ef8f2e",
- "count": 444,
+ "updated_at": "2027-01-01T04:34:58Z",
+ "rev": "efedfc564919",
+ "count": 445,
  "latest": [
+  {
+   "id": "20270101-mois-aicctv-portal",
+   "title": "행안부 AICCTV포털 개설, CCTV 데이터·탐지 모델 공개",
+   "summary": "보안뉴스와 정보통신신문이 9만4천장 1차 공개와 모델 개방을 보도했으나 공식 원문은 미확인이다.",
+   "updated_at": "2027-01-01T13:26+09:00",
+   "verdict": {
+    "at": "2027-01-01T13:26+09:00",
+    "label": "핵심은 사실",
+    "line": "보안뉴스와 정보통신신문이 9만4천장 1차 공개와 모델 개방을 보도했으나 공식 원문은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270101-alibaba-skycua-computer-agent",
    "title": "알리바바, 컴퓨터 조작 에이전트 SkyCUA 공개 발표",
@@ -405,20 +419,6 @@
     "at": "2026-12-31T09:38+09:00",
     "label": "미확인",
     "line": "MSN은 슈머의 AI 안전 입법 촉구를 보도했으며 구체 법안은 제시하지 않았다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-palantir-karp-closed-model-token",
-   "title": "Palantir CEO 카프의 폐쇄형 모델 데이터 수집 고발 발언",
-   "summary": "카프의 토큰 과금·데이터 비판과 고객 소송 전망은 언론 보도로 확인됐다.",
-   "updated_at": "2027-01-01T07:05+09:00",
-   "verdict": {
-    "at": "2027-01-01T07:05+09:00",
-    "label": "미확인",
-    "line": "카프의 토큰 과금·데이터 비판과 고객 소송 전망은 언론 보도로 확인됐다."
    },
    "status": "paused",
    "category": "ai",
