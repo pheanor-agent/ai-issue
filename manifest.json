@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T04:34:58Z",
- "rev": "efedfc564919",
- "count": 445,
+ "updated_at": "2027-01-01T04:37:25Z",
+ "rev": "67fc6f5cf8d3",
+ "count": 446,
  "latest": [
+  {
+   "id": "20270101-ai-agent-strudel-daft-punk-recreation",
+   "title": "AI 에이전트가 Strudel 코드로 Daft Punk 곡 재현 발표",
+   "summary": "mathigatti가 2.9KB 코드 재현을 주장했으나 재현 범위와 원곡 유사도는 미확인이다.",
+   "updated_at": "2027-01-01T13:34+09:00",
+   "verdict": {
+    "at": "2027-01-01T13:34+09:00",
+    "label": "미확인",
+    "line": "mathigatti가 2.9KB 코드 재현을 주장했으나 재현 범위와 원곡 유사도는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270101-mois-aicctv-portal",
    "title": "행안부 AICCTV포털 개설, CCTV 데이터·탐지 모델 공개",
@@ -405,20 +419,6 @@
     "at": "2027-01-01T07:25+09:00",
     "label": "미확인",
     "line": "X 작성자는 기존 제한이 캐릭터 그림에 적용됐고 새 제한은 영상화와 게임 재현까지 포함한다고 설명했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-schumer-ai-guardrails-google-leak",
-   "title": "슈머, 구글 정보 유출 뒤 AI 안전 입법 촉구 보도",
-   "summary": "MSN은 슈머의 AI 안전 입법 촉구를 보도했으며 구체 법안은 제시하지 않았다.",
-   "updated_at": "2027-01-01T07:15+09:00",
-   "verdict": {
-    "at": "2026-12-31T09:38+09:00",
-    "label": "미확인",
-    "line": "MSN은 슈머의 AI 안전 입법 촉구를 보도했으며 구체 법안은 제시하지 않았다."
    },
    "status": "paused",
    "category": "ai",
