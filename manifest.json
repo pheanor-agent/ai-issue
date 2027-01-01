@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T04:08:20Z",
- "rev": "ea27b4656165",
- "count": 442,
+ "updated_at": "2027-01-01T04:25:58Z",
+ "rev": "677071ef8f2e",
+ "count": 444,
  "latest": [
+  {
+   "id": "20270101-alibaba-skycua-computer-agent",
+   "title": "알리바바, 컴퓨터 조작 에이전트 SkyCUA 공개 발표",
+   "summary": "AI Weekly는 기존 추론 대비 단축을 보도했고, OpenAI 대비 8.7배의 측정 근거는 미확인이다.",
+   "updated_at": "2027-01-01T13:22+09:00",
+   "verdict": {
+    "at": "2027-01-01T13:22+09:00",
+    "label": "미확인",
+    "line": "AI Weekly는 기존 추론 대비 단축을 보도했고, OpenAI 대비 8.7배의 측정 근거는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20270101-bytedance-dreamlite2-release",
+   "title": "ByteDance, DreamLite2 이미지 모델 공개",
+   "summary": "Hugging Face에 모델 카드가 공개됐고, 가중치 공개 시점과 실행 성능은 미확인이다.",
+   "updated_at": "2027-01-01T13:20+09:00",
+   "verdict": {
+    "at": "2027-01-01T13:20+09:00",
+    "label": "미확인",
+    "line": "Hugging Face에 모델 카드가 공개됐고, 가중치 공개 시점과 실행 성능은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-openai-bsd-proof-announcement-2",
    "title": "OpenAI의 BSD 추측 증명 발표",
@@ -391,34 +419,6 @@
     "at": "2027-01-01T07:05+09:00",
     "label": "미확인",
     "line": "카프의 토큰 과금·데이터 비판과 고객 소송 전망은 언론 보도로 확인됐다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-anthropic-ai-chip-design",
-   "title": "앤트로픽의 AMD 칩 활용과 자체 설계 관련 보도",
-   "summary": "AMD 3일 적응은 DeepTech·EET-China 보도 확인, NVIDIA 재설계설은 미확인",
-   "updated_at": "2027-01-01T06:45+09:00",
-   "verdict": {
-    "at": "2026-12-27T13:15+09:00",
-    "label": "핵심은 사실",
-    "line": "AMD 3일 적응은 DeepTech·EET-China 보도 확인, NVIDIA 재설계설은 미확인"
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-ai-research-safeguards-2",
-   "title": "Anthropic의 AI 연구 안전장치 확대 발표",
-   "summary": "앤트로픽은 차기 Opus에서 사전학습 연구 요청을 제한한다고 발표했다.",
-   "updated_at": "2027-01-01T06:35+09:00",
-   "verdict": {
-    "at": "2026-12-23T15:39+09:00",
-    "label": "사실",
-    "line": "앤트로픽은 차기 Opus에서 사전학습 연구 요청을 제한한다고 발표했다."
    },
    "status": "paused",
    "category": "ai",
