@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T03:39:50Z",
- "rev": "61d122c6e084",
+ "updated_at": "2027-01-01T03:48:40Z",
+ "rev": "8a5de748684a",
  "count": 442,
  "latest": [
   {
@@ -280,7 +280,7 @@
     "label": "미확인",
     "line": "동아사이언스가 원고 722편 공개를 보도했으나 고차항 상쇄 빈도는 확인되지 않았다."
    },
-   "status": "monitoring",
+   "status": "paused",
    "category": "ai",
    "events_count": 0
   },
