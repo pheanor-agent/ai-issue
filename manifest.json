@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T07:09:02Z",
- "rev": "48d1d2adfec5",
+ "updated_at": "2027-01-01T07:38:45Z",
+ "rev": "2851e283ec91",
  "count": 450,
  "latest": [
+  {
+   "id": "20261228-officials-revolving-door-openai",
+   "title": "오픈AI와 앤트로픽이 영입한 미국 정부 출신 인사들",
+   "summary": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다.",
+   "updated_at": "2027-01-01T16:36+09:00",
+   "verdict": {
+    "at": "2026-12-28T07:56+09:00",
+    "label": "미확인",
+    "line": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-credit-mutuel-arkea-cyber-heist",
    "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-italy-finance-cyber-year-end",
-   "title": "이탈리아 금융권 연말 사이버 공격 잇따라 보도",
-   "summary": "로이터는 금융사 수십 곳의 피해를 보도했고, 약 30곳이라는 집계는 미확인이다.",
-   "updated_at": "2027-01-01T08:25+09:00",
-   "verdict": {
-    "at": "2026-12-31T18:20+09:00",
-    "label": "핵심 미확인",
-    "line": "로이터는 금융사 수십 곳의 피해를 보도했고, 약 30곳이라는 집계는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
