@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T09:08:26Z",
- "rev": "409ba42b3942",
+ "updated_at": "2027-01-01T09:38:48Z",
+ "rev": "8d78da17b476",
  "count": 451,
  "latest": [
+  {
+   "id": "20270101-plaud-aws-breach",
+   "title": "Plaud 클라우드 저장소 보안 사고로 고객 파일 열람 피해",
+   "summary": "Plaud는 일부 파일의 무단 열람을 발표했으며, 피해 고객 수와 파일 반출 여부는 미확인이다.",
+   "updated_at": "2027-01-01T18:36+09:00",
+   "verdict": {
+    "at": "2027-01-01T12:25+09:00",
+    "label": "미확인",
+    "line": "Plaud는 일부 파일의 무단 열람을 발표했으며, 피해 고객 수와 파일 반출 여부는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261224-claude-goldreich-public-key-proof",
    "title": "클로드의 연구 성과를 주장한 개인 게시물, 검증 주체는 불명확",
@@ -254,20 +268,6 @@
    },
    "status": "closed",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-plaud-aws-breach",
-   "title": "Plaud 클라우드 저장소 보안 사고로 고객 파일 열람 피해",
-   "summary": "Plaud는 일부 파일의 무단 열람을 발표했으며, 피해 고객 수와 파일 반출 여부는 미확인이다.",
-   "updated_at": "2027-01-01T12:36+09:00",
-   "verdict": {
-    "at": "2027-01-01T12:25+09:00",
-    "label": "미확인",
-    "line": "Plaud는 일부 파일의 무단 열람을 발표했으며, 피해 고객 수와 파일 반출 여부는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
