@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T03:22:53Z",
- "rev": "91e1a236b854",
- "count": 441,
+ "updated_at": "2027-01-01T03:30:49Z",
+ "rev": "bc97f12b232c",
+ "count": 442,
  "latest": [
+  {
+   "id": "20270101-plaud-aws-breach",
+   "title": "Plaud 클라우드 저장소 보안 사고로 고객 파일 열람 피해",
+   "summary": "Plaud는 일부 파일의 무단 열람을 발표했으며, 피해 고객 수와 파일 반출 여부는 미확인이다.",
+   "updated_at": "2027-01-01T12:25+09:00",
+   "verdict": {
+    "at": "2027-01-01T12:25+09:00",
+    "label": "미확인",
+    "line": "Plaud는 일부 파일의 무단 열람을 발표했으며, 피해 고객 수와 파일 반출 여부는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20270101-pairing-crypto-mitigation-warning",
    "title": "미국 연방 기관의 페어링 기반 암호 완화 촉구 보도",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-glm-5-4-license-cap-change",
-   "title": "Zhipu GLM-5.4 라이선스 상업 상한 공개 뒤 축소 의혹",
-   "summary": "이코노미블록은 100억→10억 달러, 민심뉴스 본문은 1000억→100억 달러로 보도했다.",
-   "updated_at": "2027-01-01T06:25+09:00",
-   "verdict": {
-    "at": "2027-01-01T06:25+09:00",
-    "label": "핵심 미확인",
-    "line": "이코노미블록은 100억→10억 달러, 민심뉴스 본문은 1000억→100억 달러로 보도했다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
