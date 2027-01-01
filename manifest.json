@@ -1,18 +1,32 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T12:30:05Z",
- "rev": "ac766fabaceb",
+ "updated_at": "2027-01-01T12:33:40Z",
+ "rev": "14c59ddc52d2",
  "count": 453,
  "latest": [
   {
+   "id": "20270101-zapier-looker-unauthorized-access",
+   "title": "Zapier 직원 계정 탈취로 Looker 경유 고객 데이터 조회",
+   "summary": "Zapier는 고객 기록 조회를 공개했으며, 개별 자격 증명의 보관·사용 여부는 조사 중이다.",
+   "updated_at": "2027-01-01T21:29+09:00",
+   "verdict": {
+    "at": "2027-01-01T15:22+09:00",
+    "label": "미확인",
+    "line": "Zapier는 고객 기록 조회를 공개했으며, 개별 자격 증명의 보관·사용 여부는 조사 중이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
    "id": "20270101-projectdiscovery-ci-token-compromise",
    "title": "ProjectDiscovery 레드팀 토큰 유출과 CI 변조",
-   "summary": "StepSecurity가 작업 변조를 보도했으며 외부인의 자격증명 사용 여부는 미확인이다.",
-   "updated_at": "2027-01-01T21:26+09:00",
+   "summary": "StepSecurity는 유출 토큰에 의한 작업 변조와 서명된 v10.5.6 템플릿 배포를 보도했다.",
+   "updated_at": "2027-01-01T21:29+09:00",
    "verdict": {
-    "at": "2027-01-01T21:26+09:00",
+    "at": "2027-01-01T21:29+09:00",
     "label": "미확인",
-    "line": "StepSecurity가 작업 변조를 보도했으며 외부인의 자격증명 사용 여부는 미확인이다."
+    "line": "StepSecurity는 유출 토큰에 의한 작업 변조와 서명된 v10.5.6 템플릿 배포를 보도했다."
    },
    "status": "monitoring",
    "category": "security",
@@ -22,7 +36,7 @@
    "id": "20270101-new-york-raise-act-reporting",
    "title": "뉴욕 RAISE법 AI 안전사고 신고 규정 발효",
    "summary": "CNBC는 1월 1일 시행을 보도했으며, 뉴욕주의 시행 안내와 등록 원문은 확인되지 않았다.",
-   "updated_at": "2027-01-01T21:24+09:00",
+   "updated_at": "2027-01-01T21:29+09:00",
    "verdict": {
     "at": "2027-01-01T21:24+09:00",
     "label": "미확인",
@@ -156,20 +170,6 @@
    },
    "status": "paused",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-zapier-looker-unauthorized-access",
-   "title": "Zapier 직원 계정 탈취로 Looker 경유 고객 데이터 조회",
-   "summary": "Zapier는 고객 기록 조회를 공개했으며, 개별 자격 증명의 보관·사용 여부는 조사 중이다.",
-   "updated_at": "2027-01-01T15:27+09:00",
-   "verdict": {
-    "at": "2027-01-01T15:22+09:00",
-    "label": "미확인",
-    "line": "Zapier는 고객 기록 조회를 공개했으며, 개별 자격 증명의 보관·사용 여부는 조사 중이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
