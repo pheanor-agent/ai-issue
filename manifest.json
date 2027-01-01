@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T04:37:25Z",
- "rev": "67fc6f5cf8d3",
- "count": 446,
+ "updated_at": "2027-01-01T04:44:45Z",
+ "rev": "4d2878eef5e3",
+ "count": 447,
  "latest": [
+  {
+   "id": "20270101-harvard-ai-inequality-future-study",
+   "title": "하버드 연구진, AI 격차 전망과 제도 설계 역할 보도",
+   "summary": "X 계정이 하버드 연구를 인용해 AI 양극화를 주장했으나 원 논문과 공식 발표는 미확인이다.",
+   "updated_at": "2027-01-01T13:39+09:00",
+   "verdict": {
+    "at": "2027-01-01T13:39+09:00",
+    "label": "미확인",
+    "line": "X 계정이 하버드 연구를 인용해 AI 양극화를 주장했으나 원 논문과 공식 발표는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270101-ai-agent-strudel-daft-punk-recreation",
    "title": "AI 에이전트가 Strudel 코드로 Daft Punk 곡 재현 발표",
@@ -405,20 +419,6 @@
     "at": "2026-12-29T15:16+09:00",
     "label": "핵심은 사실",
     "line": "METR은 12월 22일 앤트로픽의 내부 에이전트 감독 체계에 관한 평가를 공개했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-claude-copyright-prompt-game-refusal",
-   "title": "클로드의 저작권 지침이 바뀌었다는 게시물과 게임 복제 제한",
-   "summary": "X 작성자는 기존 제한이 캐릭터 그림에 적용됐고 새 제한은 영상화와 게임 재현까지 포함한다고 설명했다.",
-   "updated_at": "2027-01-01T07:25+09:00",
-   "verdict": {
-    "at": "2027-01-01T07:25+09:00",
-    "label": "미확인",
-    "line": "X 작성자는 기존 제한이 캐릭터 그림에 적용됐고 새 제한은 영상화와 게임 재현까지 포함한다고 설명했다."
    },
    "status": "paused",
    "category": "ai",
