@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T01:38:10Z",
- "rev": "fc13f3b1acd4",
+ "updated_at": "2027-01-01T02:07:39Z",
+ "rev": "75a8f61ffedc",
  "count": 433,
  "latest": [
+  {
+   "id": "20261223-xerox-cyberattack-printing-stock-surge",
+   "title": "사이버 대비 인쇄 수요 보도 뒤 제록스 주가 급등",
+   "summary": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다.",
+   "updated_at": "2027-01-01T11:05+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:56+09:00",
+    "label": "미확인",
+    "line": "야후 파이낸스에 42% 상승이 보도됐으나 거래일과 상승 원인은 미확인이다."
+   },
+   "status": "closed",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261223-vertex-gemini-4-neon-2-id",
    "title": "버텍스 AI에서 제미나이 네온 2로 추정되는 식별자 발견 제보",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-bell-short-term-insurance-breach",
-   "title": "벨소액단기보험 웹 취약점 침해로 약 9만6천 명 정보 유출 우려",
-   "summary": "보안대책Lab은 회사의 유출 가능성 발표와 웹 신청 중단을 보도했으며, 회사 공지 원문과 실제 유출 규모는 확인이 남아 있다.",
-   "updated_at": "2027-01-01T04:55+09:00",
-   "verdict": {
-    "at": "2026-12-31T09:37+09:00",
-    "label": "미확인",
-    "line": "보안대책Lab은 회사의 유출 가능성 발표와 웹 신청 중단을 보도했으며, 회사 공지 원문과 실제 유출 규모는 확인이 남아 있다."
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]
