@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T06:14:50Z",
- "rev": "8adfcb28e4f1",
- "count": 448,
+ "updated_at": "2027-01-01T06:20:03Z",
+ "rev": "95df7d29f5ec",
+ "count": 449,
  "latest": [
+  {
+   "id": "20270101-anthropic-privacy-incidents-response",
+   "title": "Anthropic 개인정보 사고 사과와 개선책 예고",
+   "summary": "Anthropic은 사과와 감사 착수를 밝혔고, 감사 결과는 아직 나오지 않았다.",
+   "updated_at": "2027-01-01T15:16+09:00",
+   "verdict": {
+    "at": "2027-01-01T15:16+09:00",
+    "label": "미확인",
+    "line": "Anthropic은 사과와 감사 착수를 밝혔고, 감사 결과는 아직 나오지 않았다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20270101-pure-software-competition-opinion",
    "title": "순수 소프트웨어 시장 경쟁 심화에 대한 의견",
@@ -405,20 +419,6 @@
     "at": "2026-12-29T15:16+09:00",
     "label": "핵심은 사실",
     "line": "앤트그룹이 공개한 링 3.3 플래시의 입력 요금은 100만 토큰당 2.20위안이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-openai-math-results-cancellation",
-   "title": "OpenAI 수학 결과 722건의 고차항 상쇄 해석",
-   "summary": "동아사이언스가 원고 722편 공개를 보도했으나 고차항 상쇄 빈도는 확인되지 않았다.",
-   "updated_at": "2027-01-01T07:55+09:00",
-   "verdict": {
-    "at": "2026-12-31T12:43+09:00",
-    "label": "미확인",
-    "line": "동아사이언스가 원고 722편 공개를 보도했으나 고차항 상쇄 빈도는 확인되지 않았다."
    },
    "status": "paused",
    "category": "ai",
