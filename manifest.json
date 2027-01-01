@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T14:09:00Z",
- "rev": "ac0fd8736264",
+ "updated_at": "2027-01-01T14:39:16Z",
+ "rev": "62c08b5c16c4",
  "count": 453,
  "latest": [
+  {
+   "id": "20261223-moonshot-kimi-k3-2-flash-launch",
+   "title": "문샷AI Kimi K3.2 Flash 공개",
+   "summary": "아레나 발표에 따르면 문샷AI 신모델이 주력보다 88점 높고 작업당 비용은 78% 낮았다.",
+   "updated_at": "2027-01-01T23:36+09:00",
+   "verdict": {
+    "at": "2027-01-01T23:36+09:00",
+    "label": "핵심은 사실",
+    "line": "아레나 발표에 따르면 문샷AI 신모델이 주력보다 88점 높고 작업당 비용은 78% 낮았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261228-economist-2027-predictions-list",
    "title": "이코노미스트 명의 2027년 재앙 예측 목록 유포",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-colgate-ssr-purchase-intent",
-   "title": "Colgate 연구진의 SSR 구매 의향 예측 결과",
-   "summary": "X 게시자가 전한 재검사 신뢰도 90%와 실제 구매 예측 성능은 미확인이다.",
-   "updated_at": "2027-01-01T11:46+09:00",
-   "verdict": {
-    "at": "2027-01-01T11:46+09:00",
-    "label": "미확인",
-    "line": "X 게시자가 전한 재검사 신뢰도 90%와 실제 구매 예측 성능은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   }
  ]
