@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T13:38:50Z",
- "rev": "1b7a9442b52c",
+ "updated_at": "2027-01-01T14:09:00Z",
+ "rev": "ac0fd8736264",
  "count": 453,
  "latest": [
+  {
+   "id": "20261228-economist-2027-predictions-list",
+   "title": "이코노미스트 명의 2027년 재앙 예측 목록 유포",
+   "summary": "이코노미스트 특별호는 AI 버블과 부채·지정학 위험을 다뤘고, 소셜미디어의 24개 종말 목록은 각색이다.",
+   "updated_at": "2027-01-01T23:06+09:00",
+   "verdict": {
+    "at": "2027-01-01T23:06+09:00",
+    "label": "핵심은 사실",
+    "line": "이코노미스트 특별호는 AI 버블과 부채·지정학 위험을 다뤘고, 소셜미디어의 24개 종말 목록은 각색이다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20270101-zapier-looker-unauthorized-access",
    "title": "Zapier 직원 계정 탈취로 Looker 경유 고객 데이터 조회",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-anthropic-tao-lin-unemployment-interview",
-   "title": "Anthropic 연구원 대량 실업 발언 인터뷰 논란 보도",
-   "summary": "11월 인터뷰의 영구 실업 전망은 보도됐으나, 미소·버블 발언은 미확인",
-   "updated_at": "2027-01-01T11:42+09:00",
-   "verdict": {
-    "at": "2027-01-01T11:42+09:00",
-    "label": "핵심은 사실",
-    "line": "11월 인터뷰의 영구 실업 전망은 보도됐으나, 미소·버블 발언은 미확인"
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
