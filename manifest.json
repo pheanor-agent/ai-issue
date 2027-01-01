@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T11:08:09Z",
- "rev": "40cb3cae6f2c",
+ "updated_at": "2027-01-01T11:18:07Z",
+ "rev": "5cc3dcf59d59",
  "count": 451,
  "latest": [
+  {
+   "id": "20270101-virginia-cyber-emergency-declaration",
+   "title": "버지니아 사이버 위협 대응 비상사태 선포",
+   "summary": "버지니아 주지사실이 비상사태 선포를 발표했으며, 3,000%의 집계 범위는 불명확하다.",
+   "updated_at": "2027-01-01T20:16+09:00",
+   "verdict": {
+    "at": "2027-01-01T06:29+09:00",
+    "label": "미확인",
+    "line": "버지니아 주지사실이 비상사태 선포를 발표했으며, 3,000%의 집계 범위는 불명확하다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261225-ai-intellectual-life-debate",
    "title": "AI와 지적 활동의 관계를 다룬 칼럼",
@@ -170,20 +184,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-virginia-cyber-emergency-declaration",
-   "title": "버지니아 사이버 위협 대응 비상사태 선포",
-   "summary": "버지니아 주지사실이 비상사태 선포를 발표했으며, 3,000%의 집계 범위는 불명확하다.",
-   "updated_at": "2027-01-01T14:15+09:00",
-   "verdict": {
-    "at": "2027-01-01T06:29+09:00",
-    "label": "미확인",
-    "line": "버지니아 주지사실이 비상사태 선포를 발표했으며, 3,000%의 집계 범위는 불명확하다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
