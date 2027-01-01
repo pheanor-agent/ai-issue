@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T02:57:18Z",
- "rev": "83459f6590b8",
- "count": 438,
+ "updated_at": "2027-01-01T03:05:53Z",
+ "rev": "737bcc7fe721",
+ "count": 439,
  "latest": [
+  {
+   "id": "20270101-openai-codex-git-diff-upload-bug",
+   "title": "OpenAI Codex 앱의 Git 변경 전송 오류 공개",
+   "summary": "Codex Git 변경 전송 오류와 기능 중단은 보도됐으나 비밀키 유출과 삭제 여부는 미확인이다.",
+   "updated_at": "2027-01-01T11:56+09:00",
+   "verdict": {
+    "at": "2027-01-01T11:56+09:00",
+    "label": "미확인",
+    "line": "Codex Git 변경 전송 오류와 기능 중단은 보도됐으나 비밀키 유출과 삭제 여부는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20270101-china-ai-law-draft-comment",
    "title": "중국 인공지능법 초안 공개 의견수렴",
@@ -405,20 +419,6 @@
     "at": "2026-12-23T15:41+09:00",
     "label": "미확인",
     "line": "비즈니스인사이더가 팀 단위 사례를 보도했으며 업계 확산과 경영 반영은 미확인이다."
-   },
-   "status": "closed",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-wired-most-dangerous-people-internet",
-   "title": "WIRED, 2026년 인터넷 위험 인물 목록 보도",
-   "summary": "WIRED는 두 사람을 목록에 올렸으며, 당사자 반응은 확인되지 않았다.",
-   "updated_at": "2027-01-01T06:05+09:00",
-   "verdict": {
-    "at": "2027-01-01T06:05+09:00",
-    "label": "미확인",
-    "line": "WIRED는 두 사람을 목록에 올렸으며, 당사자 반응은 확인되지 않았다."
    },
    "status": "closed",
    "category": "other",
