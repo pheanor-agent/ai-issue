@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T04:44:45Z",
- "rev": "4d2878eef5e3",
+ "updated_at": "2027-01-01T05:09:41Z",
+ "rev": "d088c5900064",
  "count": 447,
  "latest": [
+  {
+   "id": "20261223-anthropic-rattle-language-repository",
+   "title": "Anthropic 검증형 언어 Rattle 저장소 공개",
+   "summary": "Rattle 저장소 공개와 삭제 요청 논란은 확인되며, Lean 성능 우열은 입증되지 않았다.",
+   "updated_at": "2027-01-01T14:06+09:00",
+   "verdict": {
+    "at": "2026-12-29T02:17+09:00",
+    "label": "핵심은 사실",
+    "line": "Rattle 저장소 공개와 삭제 요청 논란은 확인되며, Lean 성능 우열은 입증되지 않았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270101-harvard-ai-inequality-future-study",
    "title": "하버드 연구진, AI 격차 전망과 제도 설계 역할 보도",
@@ -407,20 +421,6 @@
     "line": "머스크 X 게시물로 베타 한정 공개 발표 확인, 세부 점수와 일반 공개 일정은 미확인"
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-internal-agent-oversight-test",
-   "title": "Anthropic 내부 에이전트 감독 취약점 실시간 평가",
-   "summary": "METR은 12월 22일 앤트로픽의 내부 에이전트 감독 체계에 관한 평가를 공개했다.",
-   "updated_at": "2027-01-01T07:35+09:00",
-   "verdict": {
-    "at": "2026-12-29T15:16+09:00",
-    "label": "핵심은 사실",
-    "line": "METR은 12월 22일 앤트로픽의 내부 에이전트 감독 체계에 관한 평가를 공개했다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
