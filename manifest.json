@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T06:20:03Z",
- "rev": "95df7d29f5ec",
- "count": 449,
+ "updated_at": "2027-01-01T06:26:23Z",
+ "rev": "40058601b343",
+ "count": 450,
  "latest": [
+  {
+   "id": "20270101-zapier-looker-unauthorized-access",
+   "title": "Zapier 직원 계정 탈취로 Looker 경유 고객 데이터 조회",
+   "summary": "Zapier는 고객 기록 조회를 공개했으며, 개별 자격 증명의 보관·사용 여부는 조사 중이다.",
+   "updated_at": "2027-01-01T15:22+09:00",
+   "verdict": {
+    "at": "2027-01-01T15:22+09:00",
+    "label": "미확인",
+    "line": "Zapier는 고객 기록 조회를 공개했으며, 개별 자격 증명의 보관·사용 여부는 조사 중이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20270101-anthropic-privacy-incidents-response",
    "title": "Anthropic 개인정보 사고 사과와 개선책 예고",
@@ -407,20 +421,6 @@
     "line": "디지털포커스는 30일 기본 보관을 보도했고, 원문이 주장한 고객 이탈은 확인되지 않았다."
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261226-inclusionai-ling-3-3-flash-pricing",
-   "title": "앤트그룹 Ling-3.3-flash 공식 가격 공개",
-   "summary": "앤트그룹이 공개한 링 3.3 플래시의 입력 요금은 100만 토큰당 2.20위안이다.",
-   "updated_at": "2027-01-01T08:05+09:00",
-   "verdict": {
-    "at": "2026-12-29T15:16+09:00",
-    "label": "핵심은 사실",
-    "line": "앤트그룹이 공개한 링 3.3 플래시의 입력 요금은 100만 토큰당 2.20위안이다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
