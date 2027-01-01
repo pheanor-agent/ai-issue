@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T00:07:34Z",
- "rev": "0c56cd40c75e",
- "count": 432,
+ "updated_at": "2027-01-01T00:41:56Z",
+ "rev": "7e7c5f016eba",
+ "count": 433,
  "latest": [
+  {
+   "id": "20270101-foxit-admin-console-credential-incident",
+   "title": "Foxit 관리자 콘솔 자격 증명 무단 접근 사고",
+   "summary": "Foxit은 무단 접근과 긴급 수정을 공지했으며, 영향받은 고객과 앱의 범위를 조사 중이다.",
+   "updated_at": "2027-01-01T09:37+09:00",
+   "verdict": {
+    "at": "2027-01-01T09:37+09:00",
+    "label": "미확인",
+    "line": "Foxit은 무단 접근과 긴급 수정을 공지했으며, 영향받은 고객과 앱의 범위를 조사 중이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20270101-river-1-base-release",
    "title": "River, River-1-Base 공개 발표",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-nagoya-nnt-architecture",
-   "title": "나고야대 연구진 NNT 아키텍처 성능 발표",
-   "summary": "X 게시물에 덧셈 점수가 실렸고, 나고야대 연구진의 논문과 실험 결과표는 확인되지 않았다.",
-   "updated_at": "2027-01-01T04:45+09:00",
-   "verdict": {
-    "at": "2026-12-28T18:26+09:00",
-    "label": "미확인",
-    "line": "X 게시물에 덧셈 점수가 실렸고, 나고야대 연구진의 논문과 실험 결과표는 확인되지 않았다."
-   },
-   "status": "paused",
-   "category": "science",
    "events_count": 0
   }
  ]
