@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T02:53:40Z",
- "rev": "2f30d0f74e7e",
- "count": 437,
+ "updated_at": "2027-01-01T02:57:18Z",
+ "rev": "83459f6590b8",
+ "count": 438,
  "latest": [
+  {
+   "id": "20270101-china-ai-law-draft-comment",
+   "title": "중국 인공지능법 초안 공개 의견수렴",
+   "summary": "초안 첫 심의 착수는 보도됐으나, 2027년 1월 29일 의견수렴 공고는 공식 미확인.",
+   "updated_at": "2027-01-01T11:51+09:00",
+   "verdict": {
+    "at": "2027-01-01T11:51+09:00",
+    "label": "미확인",
+    "line": "초안 첫 심의 착수는 보도됐으나, 2027년 1월 29일 의견수렴 공고는 공식 미확인."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270101-automation-repression-paper-viral",
    "title": "MIT 자동화·정치 억압 논문 소개 글 확산",
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-sacks-anthropic-risk-claims",
-   "title": "데이비드 색스의 Anthropic 위험성 비판 확산",
-   "summary": "데이비드 색스는 Anthropic을 객관적으로 가장 위험한 초지능 기업이라 주장했다.",
-   "updated_at": "2027-01-01T05:55+09:00",
-   "verdict": {
-    "at": "2027-01-01T05:55+09:00",
-    "label": "미확인",
-    "line": "데이비드 색스는 Anthropic을 객관적으로 가장 위험한 초지능 기업이라 주장했다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
