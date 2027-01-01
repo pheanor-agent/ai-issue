@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T05:28:22Z",
- "rev": "7018680ffcd9",
+ "updated_at": "2027-01-01T05:39:16Z",
+ "rev": "37934c9283e3",
  "count": 447,
  "latest": [
+  {
+   "id": "20261223-anthropic-claude-rd-work-share",
+   "title": "Anthropic 내부 Claude 주도 업무 비중 발표",
+   "summary": "Crypto Briefing과 OfficeChai는 8월 26%에서 11월 말 51%로 늘었다고 보도했다.",
+   "updated_at": "2027-01-01T14:36+09:00",
+   "verdict": {
+    "at": "2027-01-01T14:36+09:00",
+    "label": "사실",
+    "line": "Crypto Briefing과 OfficeChai는 8월 26%에서 11월 말 51%로 늘었다고 보도했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270101-virginia-cyber-emergency-declaration",
    "title": "버지니아 사이버 위협 대응 비상사태 선포",
@@ -407,20 +421,6 @@
     "line": "Meta는 Muse 대화 관심사를 타 서비스와 공유하고 맞춤 광고에 쓸 계획을 발표했다."
    },
    "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-musk-opens-grok-5-beta",
-   "title": "머스크, Grok 5 베타 제한 공개",
-   "summary": "머스크 X 게시물로 베타 한정 공개 발표 확인, 세부 점수와 일반 공개 일정은 미확인",
-   "updated_at": "2027-01-01T07:35+09:00",
-   "verdict": {
-    "at": "2026-12-31T12:27+09:00",
-    "label": "사실",
-    "line": "머스크 X 게시물로 베타 한정 공개 발표 확인, 세부 점수와 일반 공개 일정은 미확인"
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }
