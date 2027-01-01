@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T15:47:37Z",
- "rev": "d0631c2cb6d5",
+ "updated_at": "2027-01-01T16:00:44Z",
+ "rev": "8dee9f940f2d",
  "count": 462,
  "latest": [
   {
@@ -114,20 +114,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-plaud-aws-breach",
-   "title": "Plaud 클라우드 저장소 보안 사고로 고객 파일 열람 피해",
-   "summary": "Plaud는 일부 파일의 무단 열람을 발표했으며, 피해 고객 수와 파일 반출 여부는 미확인이다.",
-   "updated_at": "2027-01-01T18:36+09:00",
-   "verdict": {
-    "at": "2027-01-01T12:25+09:00",
-    "label": "미확인",
-    "line": "Plaud는 일부 파일의 무단 열람을 발표했으며, 피해 고객 수와 파일 반출 여부는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
@@ -422,6 +408,20 @@
    },
    "status": "monitoring",
    "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20270101-colgate-ssr-purchase-intent",
+   "title": "Colgate 연구진의 SSR 구매 의향 예측 결과",
+   "summary": "X 게시자가 전한 재검사 신뢰도 90%와 실제 구매 예측 성능은 미확인이다.",
+   "updated_at": "2027-01-01T11:46+09:00",
+   "verdict": {
+    "at": "2027-01-01T11:46+09:00",
+    "label": "미확인",
+    "line": "X 게시자가 전한 재검사 신뢰도 90%와 실제 구매 예측 성능은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
    "events_count": 0
   }
  ]
