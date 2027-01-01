@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T18:08:30Z",
- "rev": "0e263dfbbafe",
+ "updated_at": "2027-01-01T18:38:40Z",
+ "rev": "ce80bfa7841d",
  "count": 462,
  "latest": [
   {
@@ -30,34 +30,6 @@
    },
    "status": "paused",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-zapier-looker-unauthorized-access",
-   "title": "Zapier 직원 계정 탈취로 Looker 경유 고객 데이터 조회",
-   "summary": "Zapier는 고객 기록 조회를 공개했으며, 개별 자격 증명의 보관·사용 여부는 조사 중이다.",
-   "updated_at": "2027-01-01T21:46+09:00",
-   "verdict": {
-    "at": "2027-01-01T15:22+09:00",
-    "label": "미확인",
-    "line": "Zapier는 고객 기록 조회를 공개했으며, 개별 자격 증명의 보관·사용 여부는 조사 중이다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-new-york-raise-act-reporting",
-   "title": "뉴욕 RAISE법 AI 안전사고 신고 규정 발효",
-   "summary": "CNBC는 1월 1일 시행을 보도했으며, 뉴욕주의 시행 안내와 등록 원문은 확인되지 않았다.",
-   "updated_at": "2027-01-01T21:46+09:00",
-   "verdict": {
-    "at": "2027-01-01T21:24+09:00",
-    "label": "미확인",
-    "line": "CNBC는 1월 1일 시행을 보도했으며, 뉴욕주의 시행 안내와 등록 원문은 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   },
   {
@@ -419,6 +391,34 @@
     "at": "2027-01-01T11:46+09:00",
     "label": "미확인",
     "line": "X 게시자가 전한 재검사 신뢰도 90%와 실제 구매 예측 성능은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20270101-anthropic-tao-lin-unemployment-interview",
+   "title": "Anthropic 연구원 대량 실업 발언 인터뷰 논란 보도",
+   "summary": "11월 인터뷰의 영구 실업 전망은 보도됐으나, 미소·버블 발언은 미확인",
+   "updated_at": "2027-01-01T11:42+09:00",
+   "verdict": {
+    "at": "2027-01-01T11:42+09:00",
+    "label": "핵심은 사실",
+    "line": "11월 인터뷰의 영구 실업 전망은 보도됐으나, 미소·버블 발언은 미확인"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20270101-openai-math-singularity-update",
+   "title": "OpenAI 수학 저장소의 특이점·수학 결과 업데이트",
+   "summary": "OpenAI 기록 게시는 확인, 해석과 증명 타당성은 심사 전",
+   "updated_at": "2027-01-01T11:19+09:00",
+   "verdict": {
+    "at": "2027-01-01T11:19+09:00",
+    "label": "미확인",
+    "line": "OpenAI 기록 게시는 확인, 해석과 증명 타당성은 심사 전"
    },
    "status": "monitoring",
    "category": "science",
