@@ -1,9 +1,415 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-01T23:38:08Z",
- "rev": "7f1836c8d291",
+ "updated_at": "2027-01-02T00:08:20Z",
+ "rev": "b3ddf793cda4",
  "count": 466,
  "latest": [
+  {
+   "id": "20261225-frontier-ai-rumors-and-safety",
+   "title": "세 회사 차세대 AI와 안전성 관련 소문",
+   "summary": "X 게시물은 1월 훈련을 범용인공지능 달성과 암 치료 전망에 연결했다.",
+   "updated_at": "2027-01-02T08:36+09:00",
+   "verdict": {
+    "at": "2026-12-29T20:47+09:00",
+    "label": "미확인",
+    "line": "X 게시물은 1월 훈련을 범용인공지능 달성과 암 치료 전망에 연결했다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-sergey-brin-remaking-google",
+   "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
+   "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
+   "updated_at": "2027-01-02T08:36+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:10+09:00",
+    "label": "사실",
+    "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
+   },
+   "status": "closed",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-ai-cyberattack-security-industry-strain",
+   "title": "국내외 금융사에 접수된 AI 관련 침해 신고",
+   "summary": "FT 보도는 전해졌으나 예산·인력 수치는 원문 미확인",
+   "updated_at": "2027-01-02T08:06+09:00",
+   "verdict": {
+    "at": "2026-12-27T22:08+09:00",
+    "label": "미확인",
+    "line": "FT 보도는 전해졌으나 예산·인력 수치는 원문 미확인"
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261225-sinclair-ai-aging-screening",
+   "title": "Sinclair, AI로 노화 역전 후보물질 가상 선별 완료 발표",
+   "summary": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다.",
+   "updated_at": "2027-01-02T07:36+09:00",
+   "verdict": {
+    "at": "2026-12-25T08:11+09:00",
+    "label": "미확인",
+    "line": "아나돌루통신은 강연 발언을 전했으며 선별 실적과 비용 비교의 산정 근거는 미확인이다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-dgaln-data-breach-0xruby",
+   "title": "프랑스 주택부 DGALN 데이터 유출 판매 의혹",
+   "summary": "Cyberattaque.org와 FrenchBreaches가 주장을 보도했으나 실제 유출은 미확인.",
+   "updated_at": "2027-01-02T06:38+09:00",
+   "verdict": {
+    "at": "2027-01-02T06:24+09:00",
+    "label": "사실",
+    "line": "Cyberattaque.org와 FrenchBreaches가 주장을 보도했으나 실제 유출은 미확인."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-glomas-landtag-cyberattack",
+   "title": "독일 주의회 공급사 Glomas 사이버 공격 의혹 보도",
+   "summary": "슈피겔·하이제가 Glomas 공격 의혹과 서비스 차단을 보도했으나 실제 침해 여부는 미확인이다.",
+   "updated_at": "2027-01-02T06:31+09:00",
+   "verdict": {
+    "at": "2027-01-02T06:31+09:00",
+    "label": "사실",
+    "line": "슈피겔·하이제가 Glomas 공격 의혹과 서비스 차단을 보도했으나 실제 침해 여부는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-anthropic-safety-policy-backlash",
+   "title": "Anthropic 안전 정책에 대한 학계·오픈소스 반발",
+   "summary": "OfficeChai와 Free Press Journal은 디클로드 구독 취소 운동을 보도했다.",
+   "updated_at": "2027-01-02T06:15+09:00",
+   "verdict": {
+    "at": "2026-12-29T15:32+09:00",
+    "label": "핵심은 사실",
+    "line": "OfficeChai와 Free Press Journal은 디클로드 구독 취소 운동을 보도했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-geeking-ai-open-source-tools-2027",
+   "title": "Geeking AI의 2027년 오픈소스 AI 도구 목록 소개",
+   "summary": "Geeking AI는 224개를 명시했으며 최초 공개일과 도구별 총비용은 미확인이다.",
+   "updated_at": "2027-01-02T06:10+09:00",
+   "verdict": {
+    "at": "2027-01-02T06:10+09:00",
+    "label": "미확인",
+    "line": "Geeking AI는 224개를 명시했으며 최초 공개일과 도구별 총비용은 미확인이다."
+   },
+   "status": "closed",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-building-energy-ml-reproducibility",
+   "title": "건물 에너지 시스템 ML 연구의 낮은 재현성 조사 발표",
+   "summary": "arXiv 초록은 코드 공개율을 4%로 보고했고, 학술지의 권고 채택은 미확인이다.",
+   "updated_at": "2027-01-02T06:06+09:00",
+   "verdict": {
+    "at": "2027-01-02T06:06+09:00",
+    "label": "미확인",
+    "line": "arXiv 초록은 코드 공개율을 4%로 보고했고, 학술지의 권고 채택은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261229-github-agent-protein-folding-benchmark",
+   "title": "GitHub AI 에이전트 단백질 접힘 성능 경쟁",
+   "summary": "X 게시물은 3.25배 기록 돌파와 두 번째 모델의 37% 우위를 각각 제시했다.",
+   "updated_at": "2027-01-02T05:36+09:00",
+   "verdict": {
+    "at": "2027-01-02T05:36+09:00",
+    "label": "미확인",
+    "line": "X 게시물은 3.25배 기록 돌파와 두 번째 모델의 37% 우위를 각각 제시했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261228-windows-31-source-code-leak",
+   "title": "IBM OS/2용 윈도우 3.1 소스 코드 유출 보도",
+   "summary": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다.",
+   "updated_at": "2027-01-02T04:36+09:00",
+   "verdict": {
+    "at": "2026-12-28T12:06+09:00",
+    "label": "핵심은 사실",
+    "line": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다."
+   },
+   "status": "paused",
+   "category": "other",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-neel-nanda-google-deepmind-resignation",
+   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
+   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
+   "updated_at": "2027-01-02T04:06+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:32+09:00",
+    "label": "핵심은 사실",
+    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20270101-zapier-looker-unauthorized-access",
+   "title": "Zapier 직원 계정 탈취로 Looker 경유 고객 데이터 조회",
+   "summary": "Zapier는 고객 기록 조회를 공개했으며, 개별 자격 증명의 보관·사용 여부는 조사 중이다.",
+   "updated_at": "2027-01-02T03:46+09:00",
+   "verdict": {
+    "at": "2027-01-01T15:22+09:00",
+    "label": "미확인",
+    "line": "Zapier는 고객 기록 조회를 공개했으며, 개별 자격 증명의 보관·사용 여부는 조사 중이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20270101-new-york-raise-act-reporting",
+   "title": "뉴욕 RAISE법 AI 안전사고 신고 규정 발효",
+   "summary": "CNBC는 1월 1일 시행을 보도했으며, 뉴욕주의 시행 안내와 등록 원문은 확인되지 않았다.",
+   "updated_at": "2027-01-02T03:46+09:00",
+   "verdict": {
+    "at": "2027-01-01T21:24+09:00",
+    "label": "미확인",
+    "line": "CNBC는 1월 1일 시행을 보도했으며, 뉴욕주의 시행 안내와 등록 원문은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20270101-deepseek-v4-1-flash-1017-release",
+   "title": "DeepSeek V4.1-Flash-1017 공개",
+   "summary": "딥시크가 1017 공개를 발표했으며 성능 향상 폭은 독립 시험이 필요하다.",
+   "updated_at": "2027-01-02T03:36+09:00",
+   "verdict": {
+    "at": "2027-01-01T00:05+09:00",
+    "label": "미확인",
+    "line": "딥시크가 1017 공개를 발표했으며 성능 향상 폭은 독립 시험이 필요하다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-owid-cyberattack-data-analysis",
+   "title": "아워 월드 인 데이터가 공개 건수와 실제 피해를 따로 집계한 이유",
+   "summary": "자료는 공개된 취약점과 실제 사용이 보고된 취약점을 따로 센다.",
+   "updated_at": "2027-01-02T03:06+09:00",
+   "verdict": {
+    "at": "2026-12-23T14:08+09:00",
+    "label": "미확인",
+    "line": "자료는 공개된 취약점과 실제 사용이 보고된 취약점을 따로 센다."
+   },
+   "status": "closed",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261223-rattle-bob-3d-engine",
+   "title": "Rattle 기반 3D 엔진 Bob 소개",
+   "summary": "작성자는 Bob이 Blender와 Sculptа보다 스크립트 모델링이 빠르다고 주장했다.",
+   "updated_at": "2027-01-02T02:36+09:00",
+   "verdict": {
+    "at": "2027-01-02T02:36+09:00",
+    "label": "핵심 미확인",
+    "line": "작성자는 Bob이 Blender와 Sculptа보다 스크립트 모델링이 빠르다고 주장했다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20261224-meta-book-piracy-lawsuit",
+   "title": "메타 저작권 소송에서 도서 재배포가 쟁점에 오른 이유",
+   "summary": "크립토 브리핑은 기존 소송의 재배포 주장을 보도했으며 법원 판단은 미정이다.",
+   "updated_at": "2027-01-02T02:06+09:00",
+   "verdict": {
+    "at": "2026-12-24T10:09+09:00",
+    "label": "부풀려짐",
+    "line": "크립토 브리핑은 기존 소송의 재배포 주장을 보도했으며 법원 판단은 미정이다."
+   },
+   "status": "paused",
+   "category": "kr_controversy",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-orca-claude-subscription-ban-risk",
+   "title": "엑스 이용자가 제기한 오르카 구독 연동 위험",
+   "summary": "Orca는 Claude Code 구독 연동을 안내했고, 계정 정지 우려는 X 이용자의 제보다.",
+   "updated_at": "2027-01-02T01:36+09:00",
+   "verdict": {
+    "at": "2026-12-28T19:47+09:00",
+    "label": "미확인",
+    "line": "Orca는 Claude Code 구독 연동을 안내했고, 계정 정지 우려는 X 이용자의 제보다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-lg-cns-g-css-data-breach",
+   "title": "LG CNS 기술지원 시스템 침해로 고객사 임직원 정보 유출",
+   "summary": "디지털투데이는 주민등록번호와 급여·상여 내역이 유출됐으며 항목은 개인마다 다르다고 전했다.",
+   "updated_at": "2027-01-02T01:16+09:00",
+   "verdict": {
+    "at": "2027-01-02T01:16+09:00",
+    "label": "미확인",
+    "line": "디지털투데이는 주민등록번호와 급여·상여 내역이 유출됐으며 항목은 개인마다 다르다고 전했다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-ubeeo-recruitment-platform-breach",
+   "title": "Ubeeo 채용 플랫폼 해킹으로 지원자 정보 노출 우려",
+   "summary": "NOS는 NS 지원자 수만 명의 정보가 열람됐을 가능성을 전했다.",
+   "updated_at": "2027-01-02T01:06+09:00",
+   "verdict": {
+    "at": "2027-01-02T01:06+09:00",
+    "label": "핵심 미확인",
+    "line": "NOS는 NS 지원자 수만 명의 정보가 열람됐을 가능성을 전했다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20270101-plaud-aws-breach",
+   "title": "Plaud 클라우드 저장소 보안 사고로 고객 파일 열람 피해",
+   "summary": "Plaud는 일부 파일의 무단 열람을 발표했으며, 피해 고객 수와 파일 반출 여부는 미확인이다.",
+   "updated_at": "2027-01-02T00:56+09:00",
+   "verdict": {
+    "at": "2027-01-01T12:25+09:00",
+    "label": "미확인",
+    "line": "Plaud는 일부 파일의 무단 열람을 발표했으며, 피해 고객 수와 파일 반출 여부는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-snu-email-breach-and-record-exposure",
+   "title": "서울대 이메일 해킹과 학적정보 장기 공개 보도",
+   "summary": "한국경제와 서울신문은 서울대 메일 명단 유출을 보도했으며, 피해 인원은 미확인이다.",
+   "updated_at": "2027-01-02T00:44+09:00",
+   "verdict": {
+    "at": "2027-01-02T00:38+09:00",
+    "label": "미확인",
+    "line": "한국경제와 서울신문은 서울대 메일 명단 유출을 보도했으며, 피해 인원은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-a2a-ai-assisted-cyberattack",
+   "title": "A2A 고객 데이터 탈취 사이버공격 보도",
+   "summary": "로이터는 A2A의 고객정보 유출 발표를 전했으며, 피해 인원과 AI의 역할은 공개되지 않았다.",
+   "updated_at": "2027-01-02T00:44+09:00",
+   "verdict": {
+    "at": "2027-01-02T00:29+09:00",
+    "label": "미확인",
+    "line": "로이터는 A2A의 고객정보 유출 발표를 전했으며, 피해 인원과 AI의 역할은 공개되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-michelin-cyber-incident-disclosure",
+   "title": "미슐랭 사이버 사고 공시",
+   "summary": "마켓스크리너는 미슐랭의 사고 대응을 보도했으며 회사 발표 원문은 확인되지 않았다.",
+   "updated_at": "2027-01-02T00:33+09:00",
+   "verdict": {
+    "at": "2027-01-02T00:33+09:00",
+    "label": "미확인",
+    "line": "마켓스크리너는 미슐랭의 사고 대응을 보도했으며 회사 발표 원문은 확인되지 않았다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-fcc-starcloud-orbital-data-center",
+   "title": "FCC의 Starcloud 궤도 데이터센터 승인 보도",
+   "summary": "연합뉴스는 최대 8만8천 기 승인을 보도했고 FCC 명령 원문 확인이 남았다.",
+   "updated_at": "2027-01-02T00:21+09:00",
+   "verdict": {
+    "at": "2027-01-02T00:21+09:00",
+    "label": "미확인",
+    "line": "연합뉴스는 최대 8만8천 기 승인을 보도했고 FCC 명령 원문 확인이 남았다."
+   },
+   "status": "monitoring",
+   "category": "space",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-ai-pentesting-proof-of-exploit",
+   "title": "AI 침투 테스트에서 악용 증거 중시",
+   "summary": "The Hacker News는 악용 증거를 우선하자고 제안했으며, 운영 환경에서의 효과는 미확인이다.",
+   "updated_at": "2027-01-02T00:15+09:00",
+   "verdict": {
+    "at": "2027-01-02T00:15+09:00",
+    "label": "미확인",
+    "line": "The Hacker News는 악용 증거를 우선하자고 제안했으며, 운영 환경에서의 효과는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-microsoft-mai-cyber-2-flash-launch",
+   "title": "마이크로소프트 MAI Cyber 2 Flash 공식 발표",
+   "summary": "공식 출시와 내부 수치는 확인됐으나 외부 검증과 총비용은 미확인이다.",
+   "updated_at": "2027-01-02T00:08+09:00",
+   "verdict": {
+    "at": "2027-01-02T00:08+09:00",
+    "label": "핵심은 사실",
+    "line": "공식 출시와 내부 수치는 확인됐으나 외부 검증과 총비용은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-brasil-bitcoin-security-breach",
+   "title": "Brasil Bitcoin 보안 침해와 플랫폼 중단 보도",
+   "summary": "crypto.news는 거래소의 고객 손실 방지 약속을 보도했고 실제 손실 여부는 미확인이다.",
+   "updated_at": "2027-01-02T00:06+09:00",
+   "verdict": {
+    "at": "2027-01-02T00:06+09:00",
+    "label": "핵심 미확인",
+    "line": "crypto.news는 거래소의 고객 손실 방지 약속을 보도했고 실제 손실 여부는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261223-moonshot-kimi-k3-2-flash-launch",
    "title": "문샷AI Kimi K3.2 Flash 공개",
@@ -16,412 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-economist-2027-predictions-list",
-   "title": "이코노미스트 명의 2027년 재앙 예측 목록 유포",
-   "summary": "이코노미스트 특별호는 AI 버블과 부채·지정학 위험을 다뤘고, 소셜미디어의 24개 종말 목록은 각색이다.",
-   "updated_at": "2027-01-01T23:06+09:00",
-   "verdict": {
-    "at": "2027-01-01T23:06+09:00",
-    "label": "핵심은 사실",
-    "line": "이코노미스트 특별호는 AI 버블과 부채·지정학 위험을 다뤘고, 소셜미디어의 24개 종말 목록은 각색이다."
-   },
-   "status": "paused",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-projectdiscovery-ci-token-compromise",
-   "title": "ProjectDiscovery 레드팀 토큰 유출과 CI 변조",
-   "summary": "StepSecurity는 유출 토큰에 의한 작업 변조와 서명된 v10.5.6 템플릿 배포를 보도했다.",
-   "updated_at": "2027-01-01T21:29+09:00",
-   "verdict": {
-    "at": "2027-01-01T21:29+09:00",
-    "label": "미확인",
-    "line": "StepSecurity는 유출 토큰에 의한 작업 변조와 서명된 v10.5.6 템플릿 배포를 보도했다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-skydive-desktop-agent-security-concerns",
-   "title": "스카이다이브 데스크톱 에이전트 보안 우려 보도",
-   "summary": "보도에 따르면 Skydive는 화면을 활용하며 일부 민감한 동작 전에 이용자 검토를 요구한다.",
-   "updated_at": "2027-01-01T20:36+09:00",
-   "verdict": {
-    "at": "2026-12-23T16:22+09:00",
-    "label": "미확인",
-    "line": "보도에 따르면 Skydive는 화면을 활용하며 일부 민감한 동작 전에 이용자 검토를 요구한다."
-   },
-   "status": "closed",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-virginia-cyber-emergency-declaration",
-   "title": "버지니아 사이버 위협 대응 비상사태 선포",
-   "summary": "버지니아 주지사실이 비상사태 선포를 발표했으며, 3,000%의 집계 범위는 불명확하다.",
-   "updated_at": "2027-01-01T20:16+09:00",
-   "verdict": {
-    "at": "2027-01-01T06:29+09:00",
-    "label": "미확인",
-    "line": "버지니아 주지사실이 비상사태 선포를 발표했으며, 3,000%의 집계 범위는 불명확하다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-ai-intellectual-life-debate",
-   "title": "AI와 지적 활동의 관계를 다룬 칼럼",
-   "summary": "Aporia 칼럼은 AI가 지적 활동의 직접 참여를 줄일 수 있다는 전망을 제시했다.",
-   "updated_at": "2027-01-01T19:36+09:00",
-   "verdict": {
-    "at": "2026-12-29T04:02+09:00",
-    "label": "미확인",
-    "line": "Aporia 칼럼은 AI가 지적 활동의 직접 참여를 줄일 수 있다는 전망을 제시했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-claude-goldreich-public-key-proof",
-   "title": "클로드의 연구 성과를 주장한 개인 게시물, 검증 주체는 불명확",
-   "summary": "두 회사의 공동 발표는 개인이 올린 글의 검증 여부를 밝히지 않았다.",
-   "updated_at": "2027-01-01T18:06+09:00",
-   "verdict": {
-    "at": "2027-01-01T18:06+09:00",
-    "label": "미확인",
-    "line": "두 회사의 공동 발표는 개인이 올린 글의 검증 여부를 밝히지 않았다."
-   },
-   "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-multiple-ai-model-weight-leak-rumor",
-   "title": "여러 AI 모델 가중치와 내부 설정 유출설",
-   "summary": "구글 Gemini 4 코드 유출은 보도됐으나 가중치 실행과 타사 유출은 미확인",
-   "updated_at": "2027-01-01T17:30+09:00",
-   "verdict": {
-    "at": "2027-01-01T17:25+09:00",
-    "label": "미확인",
-    "line": "구글 Gemini 4 코드 유출은 보도됐으나 가중치 실행과 타사 유출은 미확인"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-officials-revolving-door-openai",
-   "title": "오픈AI와 앤트로픽이 영입한 미국 정부 출신 인사들",
-   "summary": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다.",
-   "updated_at": "2027-01-01T16:36+09:00",
-   "verdict": {
-    "at": "2026-12-28T07:56+09:00",
-    "label": "미확인",
-    "line": "Crypto Briefing 단일 보도는 있으나 공식 발표와 개별 인사 명단은 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-credit-mutuel-arkea-cyber-heist",
-   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
-   "summary": "민심뉴스는 약 2억3500만 달러로 환산했고, 로이터는 2억2000만 유로가 잠정치라고 전했다.",
-   "updated_at": "2027-01-01T16:06+09:00",
-   "verdict": {
-    "at": "2027-01-01T16:06+09:00",
-    "label": "미확인",
-    "line": "민심뉴스는 약 2억3500만 달러로 환산했고, 로이터는 2억2000만 유로가 잠정치라고 전했다."
-   },
-   "status": "paused",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-florida-military-aircraft-cuba-warning",
-   "title": "플로리다 군용기 이동과 쿠바 공역 보도",
-   "summary": "보도된 플로리다 공중급유기 집결은 확인되나 쿠바 작전·공역 경고와의 연결은 확인되지 않았다.",
-   "updated_at": "2027-01-01T15:36+09:00",
-   "verdict": {
-    "at": "2026-12-29T08:48+09:00",
-    "label": "핵심은 사실",
-    "line": "보도된 플로리다 공중급유기 집결은 확인되나 쿠바 작전·공역 경고와의 연결은 확인되지 않았다."
-   },
-   "status": "paused",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-anthropic-privacy-incidents-response",
-   "title": "Anthropic 개인정보 사고 사과와 개선책 예고",
-   "summary": "Anthropic은 사과와 감사 착수를 밝혔고, 감사 결과는 아직 나오지 않았다.",
-   "updated_at": "2027-01-01T15:16+09:00",
-   "verdict": {
-    "at": "2027-01-01T15:16+09:00",
-    "label": "미확인",
-    "line": "Anthropic은 사과와 감사 착수를 밝혔고, 감사 결과는 아직 나오지 않았다."
-   },
-   "status": "monitoring",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-pure-software-competition-opinion",
-   "title": "순수 소프트웨어 시장 경쟁 심화에 대한 의견",
-   "summary": "오로스는 차트를 인용했으며, 1인 개발 성공 감소와 그 원인은 미확인이다.",
-   "updated_at": "2027-01-01T15:11+09:00",
-   "verdict": {
-    "at": "2027-01-01T15:11+09:00",
-    "label": "미확인",
-    "line": "오로스는 차트를 인용했으며, 1인 개발 성공 감소와 그 원인은 미확인이다."
-   },
-   "status": "closed",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-china-universities-ai-majors-restructure",
-   "title": "중국 대학의 전공 개편과 인문·예술 계열 축소 보도",
-   "summary": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다.",
-   "updated_at": "2027-01-01T15:06+09:00",
-   "verdict": {
-    "at": "2026-12-28T08:06+09:00",
-    "label": "미확인",
-    "line": "이데일리는 폐지·모집 중단을 합쳐 1만2000건 이상으로 전했으며, 일대일 교체는 미확인이다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-claude-rd-work-share",
-   "title": "Anthropic 내부 Claude 주도 업무 비중 발표",
-   "summary": "Crypto Briefing과 OfficeChai는 8월 26%에서 11월 말 51%로 늘었다고 보도했다.",
-   "updated_at": "2027-01-01T14:36+09:00",
-   "verdict": {
-    "at": "2027-01-01T14:36+09:00",
-    "label": "사실",
-    "line": "Crypto Briefing과 OfficeChai는 8월 26%에서 11월 말 51%로 늘었다고 보도했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-anthropic-rattle-language-repository",
-   "title": "Anthropic 검증형 언어 Rattle 저장소 공개",
-   "summary": "Rattle 저장소 공개와 삭제 요청 논란은 확인되며, Lean 성능 우열은 입증되지 않았다.",
-   "updated_at": "2027-01-01T14:06+09:00",
-   "verdict": {
-    "at": "2026-12-29T02:17+09:00",
-    "label": "핵심은 사실",
-    "line": "Rattle 저장소 공개와 삭제 요청 논란은 확인되며, Lean 성능 우열은 입증되지 않았다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-harvard-ai-inequality-future-study",
-   "title": "하버드 연구진, AI 격차 전망과 제도 설계 역할 보도",
-   "summary": "X 계정이 하버드 연구를 인용해 AI 양극화를 주장했으나 원 논문과 공식 발표는 미확인이다.",
-   "updated_at": "2027-01-01T13:39+09:00",
-   "verdict": {
-    "at": "2027-01-01T13:39+09:00",
-    "label": "미확인",
-    "line": "X 계정이 하버드 연구를 인용해 AI 양극화를 주장했으나 원 논문과 공식 발표는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-ai-agent-strudel-daft-punk-recreation",
-   "title": "AI 에이전트가 Strudel 코드로 Daft Punk 곡 재현 발표",
-   "summary": "mathigatti가 2.9KB 코드 재현을 주장했으나 재현 범위와 원곡 유사도는 미확인이다.",
-   "updated_at": "2027-01-01T13:34+09:00",
-   "verdict": {
-    "at": "2027-01-01T13:34+09:00",
-    "label": "미확인",
-    "line": "mathigatti가 2.9KB 코드 재현을 주장했으나 재현 범위와 원곡 유사도는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-mois-aicctv-portal",
-   "title": "행안부 AICCTV포털 개설, CCTV 데이터·탐지 모델 공개",
-   "summary": "보안뉴스와 정보통신신문이 9만4천장 1차 공개와 모델 개방을 보도했으나 공식 원문은 미확인이다.",
-   "updated_at": "2027-01-01T13:26+09:00",
-   "verdict": {
-    "at": "2027-01-01T13:26+09:00",
-    "label": "핵심은 사실",
-    "line": "보안뉴스와 정보통신신문이 9만4천장 1차 공개와 모델 개방을 보도했으나 공식 원문은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-alibaba-skycua-computer-agent",
-   "title": "알리바바, 컴퓨터 조작 에이전트 SkyCUA 공개 발표",
-   "summary": "AI Weekly는 기존 추론 대비 단축을 보도했고, OpenAI 대비 8.7배의 측정 근거는 미확인이다.",
-   "updated_at": "2027-01-01T13:22+09:00",
-   "verdict": {
-    "at": "2027-01-01T13:22+09:00",
-    "label": "미확인",
-    "line": "AI Weekly는 기존 추론 대비 단축을 보도했고, OpenAI 대비 8.7배의 측정 근거는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-bytedance-dreamlite2-release",
-   "title": "ByteDance, DreamLite2 이미지 모델 공개",
-   "summary": "Hugging Face에 모델 카드가 공개됐고, 가중치 공개 시점과 실행 성능은 미확인이다.",
-   "updated_at": "2027-01-01T13:20+09:00",
-   "verdict": {
-    "at": "2027-01-01T13:20+09:00",
-    "label": "미확인",
-    "line": "Hugging Face에 모델 카드가 공개됐고, 가중치 공개 시점과 실행 성능은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-openai-bsd-proof-announcement-2",
-   "title": "OpenAI의 BSD 추측 증명 발표",
-   "summary": "오픈AI가 저장소에 공개한 원고에 대해 전문가 검토가 진행 중이다.",
-   "updated_at": "2027-01-01T13:05+09:00",
-   "verdict": {
-    "at": "2026-12-29T15:16+09:00",
-    "label": "핵심은 사실",
-    "line": "오픈AI가 저장소에 공개한 원고에 대해 전문가 검토가 진행 중이다."
-   },
-   "status": "closed",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-pairing-crypto-mitigation-warning",
-   "title": "미국 연방 기관의 페어링 기반 암호 완화 촉구 보도",
-   "summary": "유럽세이즈는 미 연방기관의 경고를 전했으며, 그린의 프로젝트 6곳 지목은 미확인이다.",
-   "updated_at": "2027-01-01T12:18+09:00",
-   "verdict": {
-    "at": "2027-01-01T12:18+09:00",
-    "label": "미확인",
-    "line": "유럽세이즈는 미 연방기관의 경고를 전했으며, 그린의 프로젝트 6곳 지목은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-vice-giant-ring-space-structure",
-   "title": "Vice, 우주 거대 고리 구조 발견 보도",
-   "summary": "404 Media가 고리 연구를 보도했으나 정확한 지름과 우주론적 함의는 미확인이다.",
-   "updated_at": "2027-01-01T12:17+09:00",
-   "verdict": {
-    "at": "2027-01-01T12:17+09:00",
-    "label": "미확인",
-    "line": "404 Media가 고리 연구를 보도했으나 정확한 지름과 우주론적 함의는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-openai-codex-git-diff-upload-bug",
-   "title": "OpenAI Codex 앱의 Git 변경 전송 오류 공개",
-   "summary": "Codex Git 변경 전송 오류와 기능 중단은 보도됐으나 비밀키 유출과 삭제 여부는 미확인이다.",
-   "updated_at": "2027-01-01T11:56+09:00",
-   "verdict": {
-    "at": "2027-01-01T11:56+09:00",
-    "label": "미확인",
-    "line": "Codex Git 변경 전송 오류와 기능 중단은 보도됐으나 비밀키 유출과 삭제 여부는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-china-ai-law-draft-comment",
-   "title": "중국 인공지능법 초안 공개 의견수렴",
-   "summary": "초안 첫 심의 착수는 보도됐으나, 2027년 1월 29일 의견수렴 공고는 공식 미확인.",
-   "updated_at": "2027-01-01T11:51+09:00",
-   "verdict": {
-    "at": "2027-01-01T11:51+09:00",
-    "label": "미확인",
-    "line": "초안 첫 심의 착수는 보도됐으나, 2027년 1월 29일 의견수렴 공고는 공식 미확인."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-automation-repression-paper-viral",
-   "title": "MIT 자동화·정치 억압 논문 소개 글 확산",
-   "summary": "X 게시물 소개만 있으며 원논문과 모델 내용은 미확인이다.",
-   "updated_at": "2027-01-01T11:48+09:00",
-   "verdict": {
-    "at": "2027-01-01T11:48+09:00",
-    "label": "미확인",
-    "line": "X 게시물 소개만 있으며 원논문과 모델 내용은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-colgate-ssr-purchase-intent",
-   "title": "Colgate 연구진의 SSR 구매 의향 예측 결과",
-   "summary": "X 게시자가 전한 재검사 신뢰도 90%와 실제 구매 예측 성능은 미확인이다.",
-   "updated_at": "2027-01-01T11:46+09:00",
-   "verdict": {
-    "at": "2027-01-01T11:46+09:00",
-    "label": "미확인",
-    "line": "X 게시자가 전한 재검사 신뢰도 90%와 실제 구매 예측 성능은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-anthropic-tao-lin-unemployment-interview",
-   "title": "Anthropic 연구원 대량 실업 발언 인터뷰 논란 보도",
-   "summary": "11월 인터뷰의 영구 실업 전망은 보도됐으나, 미소·버블 발언은 미확인",
-   "updated_at": "2027-01-01T11:42+09:00",
-   "verdict": {
-    "at": "2027-01-01T11:42+09:00",
-    "label": "핵심은 사실",
-    "line": "11월 인터뷰의 영구 실업 전망은 보도됐으나, 미소·버블 발언은 미확인"
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-openai-math-singularity-update",
-   "title": "OpenAI 수학 저장소의 특이점·수학 결과 업데이트",
-   "summary": "OpenAI 기록 게시는 확인, 해석과 증명 타당성은 심사 전",
-   "updated_at": "2027-01-01T11:19+09:00",
-   "verdict": {
-    "at": "2027-01-01T11:19+09:00",
-    "label": "미확인",
-    "line": "OpenAI 기록 게시는 확인, 해석과 증명 타당성은 심사 전"
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   }
  ]
