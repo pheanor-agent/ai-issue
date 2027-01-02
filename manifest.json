@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T11:41:07Z",
- "rev": "5fa30d73b109",
+ "updated_at": "2027-01-02T12:11:44Z",
+ "rev": "f73929c021fd",
  "count": 490,
  "latest": [
+  {
+   "id": "20261228-gpt-6-3-sol-leak-rumor",
+   "title": "GPT-6.3 솔 가격과 성능 평가표 유출설",
+   "summary": "게시자가 적은 100만 토큰당 요금은 입력 1.75달러, 출력 8.75달러다.",
+   "updated_at": "2027-01-02T21:07+09:00",
+   "verdict": {
+    "at": "2027-01-02T21:07+09:00",
+    "label": "미확인",
+    "line": "게시자가 적은 100만 토큰당 요금은 입력 1.75달러, 출력 8.75달러다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261223-brin-google-management-intervention",
    "title": "파이낸셜타임스, 브린의 구글 경영 개입 보도",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-simple-okr-mcp-agent",
-   "title": "Simple OKR의 AI 에이전트 연결 기능 소개",
-   "summary": "Simple OKR은 MCP 기능을 공식 안내했으며, 최초 제공일과 LobeHub 발표는 미확인이다.",
-   "updated_at": "2027-01-02T12:09+09:00",
-   "verdict": {
-    "at": "2027-01-02T12:09+09:00",
-    "label": "미확인",
-    "line": "Simple OKR은 MCP 기능을 공식 안내했으며, 최초 제공일과 LobeHub 발표는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
