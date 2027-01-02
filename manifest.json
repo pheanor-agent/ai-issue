@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T02:58:45Z",
- "rev": "46e83efef9ff",
- "count": 474,
+ "updated_at": "2027-01-02T03:13:17Z",
+ "rev": "92f0c8db3482",
+ "count": 477,
  "latest": [
+  {
+   "id": "20270102-plaud-data-breach",
+   "title": "Plaud AI 음성 녹음기 데이터 유출 발표",
+   "summary": "The Verge는 Plaud의 일부 녹음 무단 접근 공개를 보도했고, 피해 고객 수는 미확인이다.",
+   "updated_at": "2027-01-02T12:10+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:10+09:00",
+    "label": "사실",
+    "line": "The Verge는 Plaud의 일부 녹음 무단 접근 공개를 보도했고, 피해 고객 수는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-simple-okr-mcp-agent",
+   "title": "Simple OKR의 AI 에이전트 연결 기능 소개",
+   "summary": "Simple OKR은 MCP 기능을 공식 안내했으며, 최초 제공일과 LobeHub 발표는 미확인이다.",
+   "updated_at": "2027-01-02T12:09+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:09+09:00",
+    "label": "미확인",
+    "line": "Simple OKR은 MCP 기능을 공식 안내했으며, 최초 제공일과 LobeHub 발표는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-rosenblatt-perceptron-history",
+   "title": "Frank Rosenblatt의 퍼셉트론 개발 소개",
+   "summary": "Abort Retry Fail이 IBM 704 실험을 소개했으나 당시 실행 기록은 미확인이다.",
+   "updated_at": "2027-01-02T12:08+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:08+09:00",
+    "label": "미확인",
+    "line": "Abort Retry Fail이 IBM 704 실험을 소개했으나 당시 실행 기록은 미확인이다."
+   },
+   "status": "closed",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20270102-schneier-ai-cryptography-interview",
    "title": "Bruce Schneier 인터뷰에서 AI 암호학 위험 경고",
@@ -380,48 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-lg-cns-g-css-data-breach",
-   "title": "LG CNS 기술지원 시스템 침해로 고객사 임직원 정보 유출",
-   "summary": "디지털투데이는 주민등록번호와 급여·상여 내역이 유출됐으며 항목은 개인마다 다르다고 전했다.",
-   "updated_at": "2027-01-02T01:16+09:00",
-   "verdict": {
-    "at": "2027-01-02T01:16+09:00",
-    "label": "미확인",
-    "line": "디지털투데이는 주민등록번호와 급여·상여 내역이 유출됐으며 항목은 개인마다 다르다고 전했다."
-   },
-   "status": "monitoring",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-ubeeo-recruitment-platform-breach",
-   "title": "Ubeeo 채용 플랫폼 해킹으로 지원자 정보 노출 우려",
-   "summary": "NOS는 NS 지원자 수만 명의 정보가 열람됐을 가능성을 전했다.",
-   "updated_at": "2027-01-02T01:06+09:00",
-   "verdict": {
-    "at": "2027-01-02T01:06+09:00",
-    "label": "핵심 미확인",
-    "line": "NOS는 NS 지원자 수만 명의 정보가 열람됐을 가능성을 전했다."
-   },
-   "status": "monitoring",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-plaud-aws-breach",
-   "title": "Plaud 클라우드 저장소 보안 사고로 고객 파일 열람 피해",
-   "summary": "Plaud는 일부 파일의 무단 열람을 발표했으며, 피해 고객 수와 파일 반출 여부는 미확인이다.",
-   "updated_at": "2027-01-02T00:56+09:00",
-   "verdict": {
-    "at": "2027-01-01T12:25+09:00",
-    "label": "미확인",
-    "line": "Plaud는 일부 파일의 무단 열람을 발표했으며, 피해 고객 수와 파일 반출 여부는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
