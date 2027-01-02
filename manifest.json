@@ -1,9 +1,51 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T03:50:59Z",
- "rev": "efcb69b7de48",
- "count": 481,
+ "updated_at": "2027-01-02T04:00:35Z",
+ "rev": "156a034a3948",
+ "count": 484,
  "latest": [
+  {
+   "id": "20270102-ai-audit-paper-data-inconsistencies",
+   "title": "AI 감사 표본 논문 16%에서 데이터 불일치 발견",
+   "summary": "잭 위안이 X에 16%를 보고했으며 표본 편수와 독립 재검토 결과는 미확인이다.",
+   "updated_at": "2027-01-02T12:57+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:57+09:00",
+    "label": "미확인",
+    "line": "잭 위안이 X에 16%를 보고했으며 표본 편수와 독립 재검토 결과는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-ai-productivity-2027-prediction",
+   "title": "AI가 생산성을 크게 바꿀 것이라는 2027년 전망",
+   "summary": "니키타 비어의 개인 전망이며 45배 GDP 성장률 수치의 출처는 미확인이다.",
+   "updated_at": "2027-01-02T12:55+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:55+09:00",
+    "label": "미확인",
+    "line": "니키타 비어의 개인 전망이며 45배 GDP 성장률 수치의 출처는 미확인이다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-claude-sift-data-sharing",
+   "title": "Claude 대화 제목의 Sift 전달과 데이터 활용 의혹",
+   "summary": "Claude 대화 제목 Sift 전송은 XDA·Shattered 보도로 확인, Sift 주장은 미확인",
+   "updated_at": "2027-01-02T12:50+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:50+09:00",
+    "label": "핵심은 사실",
+    "line": "Claude 대화 제목 Sift 전송은 XDA·Shattered 보도로 확인, Sift 주장은 미확인"
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20270102-openai-n-body-gravity-explosion",
    "title": "OpenAI N체 중력 폭발 임계값 논문 발표",
@@ -379,48 +421,6 @@
     "line": "arXiv 초록은 코드 공개율을 4%로 보고했고, 학술지의 권고 채택은 미확인이다."
    },
    "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261229-github-agent-protein-folding-benchmark",
-   "title": "GitHub AI 에이전트 단백질 접힘 성능 경쟁",
-   "summary": "X 게시물은 3.25배 기록 돌파와 두 번째 모델의 37% 우위를 각각 제시했다.",
-   "updated_at": "2027-01-02T05:36+09:00",
-   "verdict": {
-    "at": "2027-01-02T05:36+09:00",
-    "label": "미확인",
-    "line": "X 게시물은 3.25배 기록 돌파와 두 번째 모델의 37% 우위를 각각 제시했다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261228-windows-31-source-code-leak",
-   "title": "IBM OS/2용 윈도우 3.1 소스 코드 유출 보도",
-   "summary": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다.",
-   "updated_at": "2027-01-02T04:36+09:00",
-   "verdict": {
-    "at": "2026-12-28T12:06+09:00",
-    "label": "핵심은 사실",
-    "line": "OS뉴스가 IBM OS/2용 윈도우 3.1 소스 코드의 유출설을 보도했다."
-   },
-   "status": "paused",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-neel-nanda-google-deepmind-resignation",
-   "title": "Neel Nanda Google DeepMind 퇴사·AI안전 우려 발표",
-   "summary": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다.",
-   "updated_at": "2027-01-02T04:06+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:32+09:00",
-    "label": "핵심은 사실",
-    "line": "난다는 X에서 사임을 밝혔으며 Gemini 사례는 안전 보고서 원문 확인이 남았다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
