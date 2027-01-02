@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T11:17:24Z",
- "rev": "ec4364de1b6f",
+ "updated_at": "2027-01-02T11:41:07Z",
+ "rev": "5fa30d73b109",
  "count": 490,
  "latest": [
+  {
+   "id": "20261223-brin-google-management-intervention",
+   "title": "파이낸셜타임스, 브린의 구글 경영 개입 보도",
+   "summary": "이데일리는 브린이 제미나이 개발에 연산 자원을 집중하려 했다고 보도했다.",
+   "updated_at": "2027-01-02T20:36+09:00",
+   "verdict": {
+    "at": "2026-12-23T18:32+09:00",
+    "label": "미확인",
+    "line": "이데일리는 브린이 제미나이 개발에 연산 자원을 집중하려 했다고 보도했다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270102-openai-vacuum-gravitational-collapse",
    "title": "OpenAI 진공 중력 붕괴 논문과 중력파 계산기 해석",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-rosenblatt-perceptron-history",
-   "title": "Frank Rosenblatt의 퍼셉트론 개발 소개",
-   "summary": "Abort Retry Fail이 IBM 704 실험을 소개했으나 당시 실행 기록은 미확인이다.",
-   "updated_at": "2027-01-02T12:08+09:00",
-   "verdict": {
-    "at": "2027-01-02T12:08+09:00",
-    "label": "미확인",
-    "line": "Abort Retry Fail이 IBM 704 실험을 소개했으나 당시 실행 기록은 미확인이다."
-   },
-   "status": "closed",
-   "category": "science",
    "events_count": 0
   }
  ]
