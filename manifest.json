@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T01:39:11Z",
- "rev": "d5e55d1f0d76",
- "count": 469,
+ "updated_at": "2027-01-02T01:45:10Z",
+ "rev": "0ba2527c1310",
+ "count": 470,
  "latest": [
+  {
+   "id": "20270102-grok-5-personal-code-license-terms",
+   "title": "Grok 5 개인판 약관의 코드 사용권 논란",
+   "summary": "머스크의 Claude 소유권 반박은 보도됐으나 Grok 5 약관 4조 원문은 미확인이다.",
+   "updated_at": "2027-01-02T10:39+09:00",
+   "verdict": {
+    "at": "2027-01-02T10:39+09:00",
+    "label": "미확인",
+    "line": "머스크의 Claude 소유권 반박은 보도됐으나 Grok 5 약관 4조 원문은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270102-metricool-data-breach",
    "title": "Metricool 해킹으로 고객 개인정보와 결제 정보 유출",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "space",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-ai-pentesting-proof-of-exploit",
-   "title": "AI 침투 테스트에서 악용 증거 중시",
-   "summary": "The Hacker News는 악용 증거를 우선하자고 제안했으며, 운영 환경에서의 효과는 미확인이다.",
-   "updated_at": "2027-01-02T00:15+09:00",
-   "verdict": {
-    "at": "2027-01-02T00:15+09:00",
-    "label": "미확인",
-    "line": "The Hacker News는 악용 증거를 우선하자고 제안했으며, 운영 환경에서의 효과는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
