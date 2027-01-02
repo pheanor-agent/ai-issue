@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T03:38:02Z",
- "rev": "e6252bb5662c",
+ "updated_at": "2027-01-02T03:42:09Z",
+ "rev": "d27c89e44f5a",
  "count": 479,
  "latest": [
+  {
+   "id": "20261231-korea-frontier-ai-consortium-call",
+   "title": "과기정통부, 프론티어 AI 사업 컨소시엄 공모 발표",
+   "summary": "연합뉴스 보도로 배경훈 부총리의 독자 AI 경쟁력 강화와 피지컬 AI 세계 1강 목표가 공식 확인됐다.",
+   "updated_at": "2027-01-02T12:38+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:38+09:00",
+    "label": "핵심은 사실",
+    "line": "연합뉴스 보도로 배경훈 부총리의 독자 AI 경쟁력 강화와 피지컬 AI 세계 1강 목표가 공식 확인됐다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270102-grok-5-terms-boycott",
    "title": "약관 변경 전까지 Grok 5 이용 거부",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-owid-cyberattack-data-analysis",
-   "title": "아워 월드 인 데이터가 공개 건수와 실제 피해를 따로 집계한 이유",
-   "summary": "자료는 공개된 취약점과 실제 사용이 보고된 취약점을 따로 센다.",
-   "updated_at": "2027-01-02T03:06+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:08+09:00",
-    "label": "미확인",
-    "line": "자료는 공개된 취약점과 실제 사용이 보고된 취약점을 따로 센다."
-   },
-   "status": "closed",
-   "category": "security",
    "events_count": 0
   }
  ]
