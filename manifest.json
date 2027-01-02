@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T15:56:08Z",
- "rev": "492ec20ea3d4",
+ "updated_at": "2027-01-02T15:58:52Z",
+ "rev": "de8bdc8427d7",
  "count": 499,
  "latest": [
   {
@@ -201,34 +201,6 @@
    "events_count": 0
   },
   {
-   "id": "20270102-wetu-december-2026-data-breach",
-   "title": "여행 플랫폼 Wetu 데이터 유출 사고와 대응 발표",
-   "summary": "Wetu가 예비 보고서와 점검 가이드를 공개했으며, 여행객별 노출 범위는 조사 중이다.",
-   "updated_at": "2027-01-02T18:28+09:00",
-   "verdict": {
-    "at": "2027-01-02T12:24+09:00",
-    "label": "미확인",
-    "line": "Wetu가 예비 보고서와 점검 가이드를 공개했으며, 여행객별 노출 범위는 조사 중이다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-chhattisgarh-government-cyberattack",
-   "title": "차티스가르 정부 서버 20여 개 사이버 공격으로 마비",
-   "summary": "더호크 단독 보도이고 당국 발표와 다른 매체 확인은 없다",
-   "updated_at": "2027-01-02T18:28+09:00",
-   "verdict": {
-    "at": "2027-01-02T18:24+09:00",
-    "label": "미확인",
-    "line": "더호크 단독 보도이고 당국 발표와 다른 매체 확인은 없다"
-   },
-   "status": "monitoring",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
    "id": "20261203-pickle-privacy-law-security-controversy",
    "title": "피클의 개인정보 보관 기간과 이용자 삭제 요청을 둘러싼 논란",
    "summary": "피클은 50일 만에 70만 사용자를 확보했다.",
@@ -422,6 +394,34 @@
    },
    "status": "monitoring",
    "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-openai-n-body-gravity-explosion",
+   "title": "OpenAI N체 중력 폭발 임계값 논문 발표",
+   "summary": "OpenAI 공식 N체 프리프린트 공개는 확인됐으나, 증명의 독립 검증과 양자·정지 문제 주장은 미확인이다.",
+   "updated_at": "2027-01-02T12:45+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:45+09:00",
+    "label": "미확인",
+    "line": "OpenAI 공식 N체 프리프린트 공개는 확인됐으나, 증명의 독립 검증과 양자·정지 문제 주장은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-orhan-j-space-brain-llm-alignment",
+   "title": "Orhan 등의 언어모델 내부 표현과 뇌 활동 대응 preprint 발표",
+   "summary": "AI Weekly는 뇌 활동과의 대응을 보도했고, 정보처리 구조의 수렴은 미확인이다.",
+   "updated_at": "2027-01-02T12:40+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:40+09:00",
+    "label": "핵심은 사실",
+    "line": "AI Weekly는 뇌 활동과의 대응을 보도했고, 정보처리 구조의 수렴은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
    "events_count": 0
   }
  ]
