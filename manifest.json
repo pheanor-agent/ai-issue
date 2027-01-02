@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T10:53:02Z",
- "rev": "e191e76e2a40",
- "count": 487,
+ "updated_at": "2027-01-02T11:05:40Z",
+ "rev": "65fa26f65ad4",
+ "count": 489,
  "latest": [
+  {
+   "id": "20270102-grok-5-consumer-code-license-terms",
+   "title": "Grok 5 개인판 약관의 코드 사용권 논란",
+   "summary": "소비자 약관 4조 영구 사용권은 OfficeChai 등이 보도했고 원문과 타사 비교는 미확인이다.",
+   "updated_at": "2027-01-02T19:58+09:00",
+   "verdict": {
+    "at": "2027-01-02T19:58+09:00",
+    "label": "핵심은 사실",
+    "line": "소비자 약관 4조 영구 사용권은 OfficeChai 등이 보도했고 원문과 타사 비교는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-claude-persona-age-verification",
+   "title": "Claude 성인 확인에 Persona 도입",
+   "summary": "연령 확인 도입 보도는 있으나 Persona 보관과 환불 주장은 미확인이다.",
+   "updated_at": "2027-01-02T19:55+09:00",
+   "verdict": {
+    "at": "2027-01-02T19:55+09:00",
+    "label": "미확인",
+    "line": "연령 확인 도입 보도는 있으나 Persona 보관과 환불 주장은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270102-modeldial-grok-47-tier-usage-estimates",
    "title": "ModelDial의 Grok 4.7 요금제별 사용량 환산",
@@ -394,34 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-bmj-ai-paper-mill-cancer-papers",
-   "title": "BMJ, AI로 암 논문 260만 편 페이퍼밀 의심 분석 발표",
-   "summary": "The BMJ 연구는 문체 유사성을 선별했으며, 실제 조작 비율은 미확인이다.",
-   "updated_at": "2027-01-02T11:15+09:00",
-   "verdict": {
-    "at": "2027-01-02T11:15+09:00",
-    "label": "미확인",
-    "line": "The BMJ 연구는 문체 유사성을 선별했으며, 실제 조작 비율은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-ai-assisted-math-solutions-december-2026",
-   "title": "AI 보조 수학 연구의 여러 난제 풀이안 소개",
-   "summary": "보스트롬 발언 인용은 X 영상 게시물로 파악됐으나 전체 맥락은 미확인",
-   "updated_at": "2027-01-02T11:07+09:00",
-   "verdict": {
-    "at": "2027-01-02T11:07+09:00",
-    "label": "미확인",
-    "line": "보스트롬 발언 인용은 X 영상 게시물로 파악됐으나 전체 맥락은 미확인"
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   }
  ]
