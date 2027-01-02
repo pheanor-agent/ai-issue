@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T07:19:15Z",
- "rev": "743daeae6fa6",
+ "updated_at": "2027-01-02T07:38:28Z",
+ "rev": "14da332d0475",
  "count": 487,
  "latest": [
+  {
+   "id": "20261129-snu-2028-admissions-reform",
+   "title": "서울대 2028학년도 수시 수능 최저 폐지와 정시 교과평가 확대",
+   "summary": "수시 수능 최저학력기준 폐지는 서울대 전형 계획에 담겼다.",
+   "updated_at": "2027-01-02T16:36+09:00",
+   "verdict": {
+    "at": "2026-11-29T23:56+09:00",
+    "label": "핵심은 사실",
+    "line": "수시 수능 최저학력기준 폐지는 서울대 전형 계획에 담겼다."
+   },
+   "status": "closed",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20261223-credit-mutuel-arkea-cyber-heist",
    "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-anthropic-sift-chat-titles",
-   "title": "앤트로픽 대화 제목의 Sift 공유 논란",
-   "summary": "시큐리티어페어스는 제목 전송을 보도했으며, 영향 계정과 재공유 여부는 미확인이다.",
-   "updated_at": "2027-01-02T09:30+09:00",
-   "verdict": {
-    "at": "2027-01-02T09:30+09:00",
-    "label": "미확인",
-    "line": "시큐리티어페어스는 제목 전송을 보도했으며, 영향 계정과 재공유 여부는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
