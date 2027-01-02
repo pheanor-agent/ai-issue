@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T04:48:23Z",
- "rev": "c2128c54e0ac",
+ "updated_at": "2027-01-02T05:08:31Z",
+ "rev": "abf5d4cd1277",
  "count": 486,
  "latest": [
+  {
+   "id": "20261117-third-party-js-host-breach",
+   "title": "옵티마이즐리 경유 침해로 웹사이트 178곳 영향 보도",
+   "summary": "엑스 게시물과 여러 커뮤니티, aviatrix.ai가 침해와 추적 및 감염을 보도했다.",
+   "updated_at": "2027-01-02T14:06+09:00",
+   "verdict": {
+    "at": "2026-12-30T00:18+09:00",
+    "label": "사실",
+    "line": "엑스 게시물과 여러 커뮤니티, aviatrix.ai가 침해와 추적 및 감염을 보도했다."
+   },
+   "status": "closed",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261117-germany-greiz-hospital-cyberattack",
    "title": "독일 그라이츠 병원, 전산망 중단 뒤 응급환자 수용 재개",
@@ -405,20 +419,6 @@
     "at": "2027-01-02T06:24+09:00",
     "label": "사실",
     "line": "Cyberattaque.org와 FrenchBreaches가 주장을 보도했으나 실제 유출은 미확인."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-glomas-landtag-cyberattack",
-   "title": "독일 주의회 공급사 Glomas 사이버 공격 의혹 보도",
-   "summary": "슈피겔·하이제가 Glomas 공격 의혹과 서비스 차단을 보도했으나 실제 침해 여부는 미확인이다.",
-   "updated_at": "2027-01-02T06:31+09:00",
-   "verdict": {
-    "at": "2027-01-02T06:31+09:00",
-    "label": "사실",
-    "line": "슈피겔·하이제가 Glomas 공격 의혹과 서비스 차단을 보도했으나 실제 침해 여부는 미확인이다."
    },
    "status": "monitoring",
    "category": "security",
