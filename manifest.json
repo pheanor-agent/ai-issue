@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T06:48:27Z",
- "rev": "f84798848193",
+ "updated_at": "2027-01-02T07:09:41Z",
+ "rev": "5698a915b419",
  "count": 487,
  "latest": [
+  {
+   "id": "20261224-mistral-discovery-launch",
+   "title": "미스트랄 디스커버리 연구팀 출범 발표",
+   "summary": "미스트랄 AI가 연구 재현을 위한 디스커버리팀 출범을 발표했고 실행 가능한 모델 공개는 남았다.",
+   "updated_at": "2027-01-02T16:06+09:00",
+   "verdict": {
+    "at": "2027-01-02T16:06+09:00",
+    "label": "사실",
+    "line": "미스트랄 AI가 연구 재현을 위한 디스커버리팀 출범을 발표했고 실행 가능한 모델 공개는 남았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270102-lithuania-sodra-cyberattack-data-leak",
    "title": "리투아니아 Sodra 사이버공격으로 개인정보 유출",
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-sergey-brin-remaking-google",
-   "title": "파이낸셜타임스의 세르게이 브린 구글 재편 보도",
-   "summary": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다.",
-   "updated_at": "2027-01-02T08:36+09:00",
-   "verdict": {
-    "at": "2026-12-23T14:10+09:00",
-    "label": "사실",
-    "line": "파이낸셜타임스가 구글 재편을 다뤘으며 실제 자원 배분 규모는 미확인이다."
-   },
-   "status": "closed",
-   "category": "other",
    "events_count": 0
   }
  ]
