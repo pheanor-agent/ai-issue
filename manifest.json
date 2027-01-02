@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T03:42:09Z",
- "rev": "d27c89e44f5a",
- "count": 479,
+ "updated_at": "2027-01-02T03:44:33Z",
+ "rev": "e8c8fbbda8c2",
+ "count": 480,
  "latest": [
+  {
+   "id": "20270102-orhan-j-space-brain-llm-alignment",
+   "title": "Orhan 등의 언어모델 내부 표현과 뇌 활동 대응 preprint 발표",
+   "summary": "AI Weekly는 뇌 활동과의 대응을 보도했고, 정보처리 구조의 수렴은 미확인이다.",
+   "updated_at": "2027-01-02T12:40+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:40+09:00",
+    "label": "핵심은 사실",
+    "line": "AI Weekly는 뇌 활동과의 대응을 보도했고, 정보처리 구조의 수렴은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20261231-korea-frontier-ai-consortium-call",
    "title": "과기정통부, 프론티어 AI 사업 컨소시엄 공모 발표",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-deepseek-v4-1-flash-1017-release",
-   "title": "DeepSeek V4.1-Flash-1017 공개",
-   "summary": "딥시크가 1017 공개를 발표했으며 성능 향상 폭은 독립 시험이 필요하다.",
-   "updated_at": "2027-01-02T03:36+09:00",
-   "verdict": {
-    "at": "2027-01-01T00:05+09:00",
-    "label": "미확인",
-    "line": "딥시크가 1017 공개를 발표했으며 성능 향상 폭은 독립 시험이 필요하다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
