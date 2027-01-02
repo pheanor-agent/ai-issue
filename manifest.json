@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T18:09:53Z",
- "rev": "56fb9a3dc0e6",
+ "updated_at": "2027-01-02T18:29:23Z",
+ "rev": "e60b4e4217f2",
  "count": 504,
  "latest": [
   {
@@ -58,20 +58,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-tuscany-cyberattack-digital-services",
-   "title": "토스카나주 사이버공격으로 디지털 서비스 복구 지연",
-   "summary": "토스카나주가 사이버공격 피해 서비스 복구 중이며 ANSA에 따르면 1월 4~5일 재가동은 미정이다.",
-   "updated_at": "2027-01-02T21:26+09:00",
-   "verdict": {
-    "at": "2027-01-02T21:26+09:00",
-    "label": "미확인",
-    "line": "토스카나주가 사이버공격 피해 서비스 복구 중이며 ANSA에 따르면 1월 4~5일 재가동은 미정이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   },
   {
@@ -422,6 +408,20 @@
    },
    "status": "monitoring",
    "category": "science",
+   "events_count": 0
+  },
+  {
+   "id": "20261231-korea-frontier-ai-consortium-call",
+   "title": "과기정통부, 프론티어 AI 사업 컨소시엄 공모 발표",
+   "summary": "연합뉴스 보도로 배경훈 부총리의 독자 AI 경쟁력 강화와 피지컬 AI 세계 1강 목표가 공식 확인됐다.",
+   "updated_at": "2027-01-02T12:38+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:38+09:00",
+    "label": "핵심은 사실",
+    "line": "연합뉴스 보도로 배경훈 부총리의 독자 AI 경쟁력 강화와 피지컬 AI 세계 1강 목표가 공식 확인됐다."
+   },
+   "status": "monitoring",
+   "category": "ai",
    "events_count": 0
   }
  ]
