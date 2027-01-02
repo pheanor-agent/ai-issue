@@ -1,14 +1,14 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T06:30:07Z",
- "rev": "2354df05df06",
+ "updated_at": "2027-01-02T06:32:52Z",
+ "rev": "d041c585f6df",
  "count": 487,
  "latest": [
   {
    "id": "20270102-lithuania-sodra-cyberattack-data-leak",
    "title": "리투아니아 Sodra 사이버공격으로 개인정보 유출",
    "summary": "LRT가 Sodra의 초기 침해 집계를 보도했으며, 최종 피해 인원은 집계 중이다.",
-   "updated_at": "2027-01-02T15:27+09:00",
+   "updated_at": "2027-01-02T15:29+09:00",
    "verdict": {
     "at": "2027-01-02T15:27+09:00",
     "label": "미확인",
