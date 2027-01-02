@@ -1,0 +1,267 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AlmaLinux 버그 추적기 제로데이 침해 사고 | AI 소식 이슈</title><meta name="description" content="AlmaLinux는 2027년 1월 초 MantisBT로 운영하던 공개 버그 추적기가 침해됐다고 알리고, 해당 서비스에 로그인한 적 있는 모든 계정의 비밀번호를 초기화했다. 이 비밀번호는 프로젝트 공용 계정에 쓰이므로 대상 이용자는 새 비밀번호를 설정해야 다시 로그인할 수 있다. 프로젝트는 Anthropic의 제보를 받고 공개 시스템 4곳의 접근을 일시 차단했으며, 조사 결과 침해 범위를 버그 추적기 서버로 판단해 Git 서버를 다시 열었다. 버그 추적기는 재구축할 때까지 닫고 개발 채팅 채널에서 버그 신고를 받는다."><link rel="icon" href="../favicon.svg?v=6feb46da" type="image/svg+xml"><link rel="icon" href="../favicon.ico?v=6feb46da" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=6feb46da"><link rel="alternate" type="application/rss+xml" title="AI 이슈" href="../feed.xml"><link rel="preload" href="../fonts/PretendardSubset.woff2" as="font" type="font/woff2" crossorigin><script>(function(){try{var t=localStorage.getItem("ai-news-theme")||localStorage.getItem("ai-issue-theme");if(t==="dark"||t==="light"){document.documentElement.setAttribute("data-theme",t);return;}}catch(e){}if(window.matchMedia&&window.matchMedia("(prefers-color-scheme:dark)").matches)document.documentElement.setAttribute("data-theme","dark");else document.documentElement.setAttribute("data-theme","light");})();</script><link rel="stylesheet" href="../ai-base.css?v=9bc63754"><link rel="stylesheet" href="../ai.css?v=9bc63754"><link rel="stylesheet" href="../insight-mast.css?v=9bc63754"><link rel="stylesheet" href="../issue_cards.css?v=9bc63754"></head><body><a class="skip" href="#main">본문으로</a><header class="top u-bar"><div class="wrap"><div class="u-left"><a class="brand u-brand" href="https://ai.pheanor.com/insight/"><i></i>AI 소식</a><nav class="svc u-svc" aria-label="서비스"><a href="https://ai.pheanor.com/insight/">인사이트</a><a href="../index.html" aria-current="page">이슈</a></nav></div><div class="u-right"><a class="u-link" href="../find.html">원문으로 찾기</a><a class="u-link" href="../feed.xml">RSS</a><button type="button" class="u-theme" id="ai-theme-btn" title="테마 전환">테마</button></div></div></header><nav class="insight-nav issue-nav" data-issue-nav="true" aria-label="이슈 탐색"><a href="../index.html" data-issue-section="map">이슈 지도</a><a href="../index.html?view=threads" data-issue-section="threads">타임라인</a><a href="../archive.html" data-issue-section="archive">전체 이슈</a></nav><main id="main" class="wrap"><article class="read issue-detail"><nav class="crumb issue-location" aria-label="위치"><span>보안</span><a href="../index.html#focus=20270102-almalinux-mantisbt-bug-tracker-breach">지도에서 이 이슈 보기</a></nav><h1>AlmaLinux 버그 추적기 제로데이 침해 사고</h1><div class="reader-detail"><p class="reader-intro">AlmaLinux는 2027년 1월 초 MantisBT로 운영하던 공개 버그 추적기가 침해됐다고 알리고, 해당 서비스에 로그인한 적 있는 모든 계정의 비밀번호를 초기화했다. 이 비밀번호는 프로젝트 공용 계정에 쓰이므로 대상 이용자는 새 비밀번호를 설정해야 다시 로그인할 수 있다. 프로젝트는 Anthropic의 제보를 받고 공개 시스템 4곳의 접근을 일시 차단했으며, 조사 결과 침해 범위를 버그 추적기 서버로 판단해 Git 서버를 다시 열었다. 버그 추적기는 재구축할 때까지 닫고 개발 채팅 채널에서 버그 신고를 받는다.</p><section class="reader-stakes"><h2>왜 중요한가</h2><p>AlmaLinux 버그 추적기 로그인 이력 계정은 공용 비밀번호를 다시 설정해야 한다.</p></section><section class="reader-checks"><h2>핵심 확인 사항</h2><div class="reader-check-grid"><div><h3>확인된 내용</h3><ul><li>AlmaLinux는 MantisBT 결함으로 공개 버그 추적기가 침해됐다고 발표했다.</li><li>AlmaLinux는 추적기에 로그인한 적 있는 계정의 공용 비밀번호를 초기화했으며, 대상 이용자는 다시 로그인하기 전에 새 비밀번호를 설정해야 한다고 밝혔다.</li></ul></div><div><h3>아직 단정하면 안 되는 것</h3><ul><li>공격 당시 MantisBT 유지보수팀이 결함을 몰랐는지와 어느 버전이 영향을 받는지는 단정할 수 없다.</li><li>추적기 데이터의 열람·복제 여부나 운영체제·배포 패키지 피해를 단정할 수 없다.</li></ul></div></div></section><section class="reader-cautions"><h3>읽을 때 주의할 점</h3><ul><li>비밀번호 초기화 범위는 버그 추적기에 로그인한 적 있는 계정이다. AlmaLinux는 대상 계정 수를 공개하지 않았다.</li><li>제로데이는 AlmaLinux의 초기 판단이다. MantisBT 보안 권고 목록의 최신 공개 항목은 2026년 11월 22일자이며, AlmaLinux는 수정판이 나올 때까지 공격 경위를 공개하지 않겠다고 밝혔다.</li></ul></section><section class="reader-turns"><h2>주요 보도와 발표</h2><ol><li><a class="reader-date" href="#ev=2027-01-01&amp;event=152b73c88636d3edb5a42936"><time datetime="2027-01-01">2027-01-01</time></a><div><p>확인 중인 정황 · AlmaLinux는 Anthropic의 침해 제보를 받고 공개 시스템 4곳의 접근을 차단했다.</p><div class="reader-sources"><a href="https://status.almalinux.org/incidents/3e179f55-579c-4ff1-88aa-f2ade2ab038d" rel="noopener">status.almalinux.org 공식 자료</a></div></div></li><li><a class="reader-date" href="#ev=2027-01-01&amp;event=869b4dc6c20630c6569ed6c2"><time datetime="2027-01-01">2027-01-01</time></a><div><p>확인 중인 정황 · AlmaLinux는 Git 서버를 다시 열고 빌드 시스템의 월요일 최종 점검을 예고했다.</p><div class="reader-sources"><a href="https://status.almalinux.org/incidents/3e179f55-579c-4ff1-88aa-f2ade2ab038d" rel="noopener">status.almalinux.org 공식 자료</a></div></div></li><li><a class="reader-date" href="#ev=2027-01-01&amp;event=fbcc0f2d26438ca15084bc88"><time datetime="2027-01-01">2027-01-01</time></a><div><p>확인 중인 정황 · AlmaLinux는 버그 추적기 로그인 이력 계정의 공용 비밀번호를 초기화했다.</p><div class="reader-sources"><a href="https://status.almalinux.org/incidents/3e179f55-579c-4ff1-88aa-f2ade2ab038d" rel="noopener">status.almalinux.org 공식 자료</a></div></div></li></ol></section><section class="reader-now"><h2>현재 상황</h2><p class="reader-status">현재 판정 <strong>미확인</strong></p><p>AlmaLinux는 추적기 침해를 발표했고, 초기화는 추적기 로그인 이력 계정에 한정했다.</p><h3>남은 쟁점</h3><ul><li>AlmaLinux 상태 페이지에서 월요일로 예고한 빌드 시스템 최종 점검 결과와 접근 재개 공지를 확인한다.</li><li>AlmaLinux가 예고한 다음 주 상태 공지에서 버그 추적기 재구축 완료와 접근 재개 여부를 확인한다.</li></ul></section></div><section class="issue-background"><h2>이슈 배경</h2><p>AlmaLinux는 공개 버그 추적기를 운영했고, 이용자는 프로젝트 인프라에서 공용 계정 비밀번호를 사용했다.</p><small><a href="https://status.almalinux.org/incidents/3e179f55-579c-4ff1-88aa-f2ade2ab038d" target="_blank" rel="noopener noreferrer">status.almalinux.org ↗</a> <a href="https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html" target="_blank" rel="noopener noreferrer">thehackernews.com ↗</a></small><p>Anthropic은 버그 추적기 침해 증거와 해당 서버에서 다른 시스템에 접근하려 한 정황을 AlmaLinux 보안팀에 전달했다.</p><small><a href="https://status.almalinux.org/incidents/3e179f55-579c-4ff1-88aa-f2ade2ab038d" target="_blank" rel="noopener noreferrer">status.almalinux.org ↗</a></small><p>AlmaLinux는 Git 서버를 다시 열었고, 빌드 시스템은 알려진 취약점을 보완한 뒤 월요일에 최종 점검할 계획이라고 밝혔다.</p><small><a href="https://status.almalinux.org/incidents/3e179f55-579c-4ff1-88aa-f2ade2ab038d" target="_blank" rel="noopener noreferrer">status.almalinux.org ↗</a></small></section><section class="issue-follow"><h2>남은 쟁점</h2><p>AlmaLinux 상태 페이지의 월요일 빌드 시스템 최종 점검 결과와 접근 재개 여부</p></section><div class="issue-detail-folds"><details class="issue-detail-fold"><summary>판정 근거와 평가</summary><section class="issue-verdict" aria-labelledby="h-current-verdict"><h2 id="h-current-verdict">이슈 전체 판정</h2><p class="issue-verdict-status">미확인</p><p>AlmaLinux는 추적기 침해를 발표했고, 초기화는 추적기 로그인 이력 계정에 한정했다.</p></section><p class="obs">출처 2건</p><div class="meta"><b>이슈 상태 · 확인 중</b><span>최초 등록 2027-01-02 21:20 KST</span><span>마지막 새 정보 2027-01-02 21:20 KST</span><span>마지막 기록 갱신 2027-01-02 21:20 KST</span><span>대표 주장 근거 단계 · 정황</span><span>다음 확인 2027-01-02 21:50 KST</span></div><section class="vg-sec" aria-labelledby="h-eval-viz"><h2 id="h-eval-viz" class="vg-detail-heading">이슈 평가</h2>
+    <div class="vg-metrics">
+      <div class="vg-mcard"><div class="vg-mlab"><span>이슈 근거 단계</span><span>누적 4건</span></div><div class="vg-mval"><b>정황</b> 단계</div><div class="vg-steps4"><span class="on">소문</span><span class="cur">정황</span><span class="">보도</span><span class="">공식</span></div></div>
+      <div class="vg-mcard"><div class="vg-mlab"><span>파급력 등급</span></div><div class="vg-mval"><b>보통</b></div></div>
+      <div class="vg-mcard"><div class="vg-mlab"><span>개연성 등급</span></div><div class="vg-mval"><b>높음</b></div></div>
+    </div></section><section><h2>얼마나 번지고, 얼마나 그럴듯한가</h2><dl class="kv"><div><dt>파급</dt><dd><b>보통 (세계·산업)</b>AlmaLinux 버그 추적기 로그인 이력 계정은 공용 비밀번호를 다시 설정해야 한다.</dd></div><div><dt>개연성</dt><dd><b>높음</b>AlmaLinux는 추적기 재구축과 빌드 시스템 최종 점검을 예고했다. 서비스별 복구 상태는 운영 공지에서 구체화될 가능성이 높다.</dd></div></dl></section></details><details class="issue-detail-fold"><summary>개별 주장 근거 단계 5개</summary><ol class="claims"><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">공격자가 MantisBT 취약점으로 AlmaLinux 버그 추적기를 침해했다.<span class=core>핵심</span></div><p class="claim-stage">개별 주장 근거 · 정황</p><p>AlmaLinux는 공개 버그 추적기 침해 원인으로 MantisBT 결함을 지목했다.</p><p>추가 확인에 필요한 근거: AlmaLinux 사후보고서에 침해 경위가 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">AlmaLinux는 전체 계정 비밀번호를 초기화했다.</div><p class="claim-stage">개별 주장 근거 · 정황</p><p>AlmaLinux는 추적기 로그인 이력 계정의 공용 비밀번호를 초기화하고 대상자에게 알렸다.</p><p>추가 확인에 필요한 근거: AlmaLinux 사후보고서에 초기화 대상 수가 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">Anthropic이 침해 증거를 담아 AlmaLinux 보안팀에 제보했다.</div><p class="claim-stage">개별 주장 근거 · 정황</p><p>AlmaLinux는 Anthropic이 보안팀에 공개 버그 추적기의 침해 증거를 전달했다고 밝혔다.</p><p>추가 확인에 필요한 근거: Anthropic 사고 보고서에 제보 경위가 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">AlmaLinux가 결함을 MantisBT 팀에 비공개 보고했고 제로데이 이용을 추정했다.</div><p class="claim-stage">개별 주장 근거 · 정황</p><p>AlmaLinux는 MantisBT 팀에 결함을 알렸고, 이 팀에 앞선 신고가 없었을 것으로 봤다.</p><p>추가 확인에 필요한 근거: MantisBT 권고문에 최초 접수일과 수정판이 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">트래커 계정 침해 흔적과 서버 외 확산은 아직 확인되지 않았다.</div><p class="claim-stage">개별 주장 근거 · 정황</p><p>AlmaLinux는 계정 침해 징후를 발견하지 못해 침해 범위를 추적기 서버로 판단했다.</p><p>추가 확인에 필요한 근거: AlmaLinux 사후보고서에 최종 피해 범위가 나오면</p></div></li></ol></details><details class="issue-detail-fold"><summary>전망과 확인할 것</summary><section class="vg-sec" aria-labelledby="h-outlook-tree"><h2 id="h-outlook-tree" class="vg-detail-heading">앞으로의 전망 갈래</h2><div class="vg-tree"><div class="vg-root"><span class="vg-tag">현재 근거 단계</span><strong>정황</strong></div><div class="vg-trunk" aria-hidden="true"></div><div class="vg-branches"><div class="vg-brcard"><h3>버그 신고 재개</h3><p><b>확인 계기</b>AlmaLinux가 재구축한 버그 추적기를 다시 열면</p><p><b>예상 결과</b>이용자는 채팅 대신 버그 추적기에 결함을 신고한다.</p></div></div></div></section><section><h2>확인할 것</h2><p class="h2note">아래 자료가 나오면 다시 검토합니다.</p><ul class="watch"><li><span class=d>1월 4일</span>AlmaLinux 상태 페이지에서 월요일로 예고한 빌드 시스템 최종 점검 결과와 접근 재개 공지를 확인한다.</li><li>AlmaLinux가 예고한 다음 주 상태 공지에서 버그 추적기 재구축 완료와 접근 재개 여부를 확인한다.</li><li>MantisBT 보안 권고가 게시되면 이번 침해와의 연결, 영향 버전, 수정판을 확인한다.</li><li>AlmaLinux 상태 페이지의 월요일 빌드 시스템 최종 점검 결과와 접근 재개 여부</li><li>AlmaLinux 상태 페이지의 버그 추적기 재구축 완료 공지와 버그 신고 경로</li><li>MantisBT 보안 권고에 이번 사건과 연결되는 영향 버전과 수정판이 명시되는지 여부</li></ul></section></details></div><section class="related-issues"><h2>함께 볼 관련 이슈</h2><ul><li><a href="20270102-wetu-december-2026-data-breach.html">여행 플랫폼 Wetu 데이터 유출 사고와 대응 발표</a><small>보안 · 미확인</small></li><li><a href="20270102-brasil-bitcoin-security-breach.html">Brasil Bitcoin 보안 침해와 플랫폼 중단 보도</a><small>보안 · 주요 내용 미확인</small></li><li><a href="20270101-zerotier-suspected-zero-day-breach.html">ZeroTier, 의심되는 제로데이 침해 공개</a><small>보안 · 미확인</small></li><li><a href="20261220-quest-diagnostics-patient-data-breach.html">Quest Diagnostics 환자 데이터 침해 사고</a><small>보안 · 주요 내용 확인, 일부 세부 사항 미확인</small></li></ul></section><p class="h2note">이슈 업데이트 2027-01-02 21:20 KST</p><section><h2>이야기가 쌓인 과정</h2><p class="h2note">시각은 한국시간입니다.</p><div data-event-history><ol class="tl"><li data-event-id="b2a765329643cb98cbd5f594" data-event-day="" data-report-day=""><div class="timeline-dates"><span>발생일 미상</span><span>기록 2027-01-02 21:20</span><span>보도·발표일 미상</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><div>공격자가 MantisBT 취약점으로 AlmaLinux 버그 추적기를 침해했고 프로젝트는 전체 계정 비밀번호를 초기화했다.<details class="event-sources"><summary>출처 1건</summary><ul><li><a href="https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html">thehackernews.com 보도</a></li></ul></details></div></li><li id="ev=2027-01-01" data-event-id="152b73c88636d3edb5a42936" data-event-day="2027-01-01" data-report-day="2027-01-01"><div class="timeline-dates" id="ev=2027-01-01&amp;event=152b73c88636d3edb5a42936"><span>발생일 미상</span><span>보도·발표 2027-01-01 16:11</span><span>기록 2027-01-02 21:20</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><div>AlmaLinux는 Anthropic의 침해 제보를 받고 공개 시스템 4곳의 접근을 차단했다.<details class="event-sources"><summary>출처 1건</summary><ul><li><a href="https://status.almalinux.org/incidents/3e179f55-579c-4ff1-88aa-f2ade2ab038d">status.almalinux.org 공식 자료</a><time>2027-01-01</time></li></ul></details></div></li><li data-event-id="fbcc0f2d26438ca15084bc88" data-event-day="2027-01-01" data-report-day="2027-01-01"><div class="timeline-dates" id="ev=2027-01-01&amp;event=fbcc0f2d26438ca15084bc88"><span>발생일 미상</span><span>보도·발표 2027-01-01 16:11</span><span>기록 2027-01-02 21:20</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><div>AlmaLinux는 버그 추적기 로그인 이력 계정의 공용 비밀번호를 초기화했다.<details class="event-sources"><summary>출처 1건</summary><ul><li><a href="https://status.almalinux.org/incidents/3e179f55-579c-4ff1-88aa-f2ade2ab038d">status.almalinux.org 공식 자료</a><time>2027-01-01</time></li></ul></details></div></li><li data-event-id="869b4dc6c20630c6569ed6c2" data-event-day="2027-01-01" data-report-day="2027-01-01"><div class="timeline-dates" id="ev=2027-01-01&amp;event=869b4dc6c20630c6569ed6c2"><span>발생일 미상</span><span>보도·발표 2027-01-01 16:11</span><span>기록 2027-01-02 21:20</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><div>AlmaLinux는 Git 서버를 다시 열고 빌드 시스템의 월요일 최종 점검을 예고했다.<details class="event-sources"><summary>출처 1건</summary><ul><li><a href="https://status.almalinux.org/incidents/3e179f55-579c-4ff1-88aa-f2ade2ab038d">status.almalinux.org 공식 자료</a><time>2027-01-01</time></li></ul></details></div></li></ol></div></section><section><h2>출처</h2><details class="more"><summary>모든 출처 2건</summary><ol class="src"><li><a href="https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html" rel="noopener">Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software</a> <small>2차 출처</small></li><li><a href="https://status.almalinux.org/incidents/3e179f55-579c-4ff1-88aa-f2ade2ab038d" rel="noopener">Systems offline for investigation - Cachet</a> <small>2차 출처</small></li></ol></details></section></article></main><footer><div class="wrap">이슈는 확인 전 주장을 함께 다룹니다. 판정과 근거 단계는 마지막 확인 시각 기준이며 바뀔 수 있습니다. 투자 판단의 근거로 쓰지 마십시오. <a href="../feed.xml">RSS</a></div></footer><script src="../issue_cards.js?v=9bc63754"></script><script>
+(function(){
+  var NS = 'http://www.w3.org/2000/svg';
+  function ensureTip(c){
+    var t = c.querySelector('.vg-tip');
+    if(!t){ t = document.createElement('div'); t.className = 'vg-tip'; t.setAttribute('aria-hidden','true'); c.appendChild(t); }
+    return t;
+  }
+  function showTip(c, target, text){
+    var t = ensureTip(c), cr = c.getBoundingClientRect(), tr = target.getBoundingClientRect();
+    t.textContent = text;
+    t.style.left = Math.max(70, Math.min(cr.width - 70, tr.left - cr.left + tr.width/2)) + 'px';
+    t.style.top = Math.max(20, tr.top - cr.top) + 'px';
+    t.classList.add('on');
+  }
+  function hideTip(c){ var t = c.querySelector('.vg-tip'); if(t) t.classList.remove('on'); }
+
+  // 1. 관심 분야 칩 필터
+  document.querySelectorAll('.vg-chips').forEach(function(bar){
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('button[data-topic]');
+      if(!btn) return;
+      var topic = btn.getAttribute('data-topic');
+      bar.querySelectorAll('button').forEach(function(b){ b.classList.toggle('on', b === btn); });
+      document.querySelectorAll('.vg-pt').forEach(function(pt){
+        pt.classList.toggle('is-dim', !(topic === 'all' || pt.getAttribute('data-topic') === topic));
+      });
+      document.querySelectorAll('.cards .card[data-topic]').forEach(function(card){
+        card.classList.toggle('is-hidden', !(topic === 'all' || card.getAttribute('data-topic') === topic));
+      });
+    });
+  });
+
+  // 2. 2컬럼 스플릿 플로팅 지도 ↔ 우측 인스펙터 카드 실시간 연동
+  document.querySelectorAll('[data-scatter]').forEach(function(box){
+    var insp = box.querySelector('.vg-insp');
+    var deskSvg = box.querySelector('svg.vg-desk');
+    var cxL = deskSvg ? deskSvg.querySelector('.vg-cx') : null;
+    var cyL = deskSvg ? deskSvg.querySelector('.vg-cy') : null;
+    var cGrp = deskSvg ? deskSvg.querySelector('.vg-constellation') : null;
+    var pinned = null;
+
+    function drawLinks(pt){
+      if(!cGrp || !deskSvg) return;
+      cGrp.innerHTML = '';
+      var th = pt ? pt.getAttribute('data-thread') : '';
+      if(!th) return;
+      var x1 = parseFloat(pt.getAttribute('data-x')||'0'), y1 = parseFloat(pt.getAttribute('data-y')||'0');
+      deskSvg.querySelectorAll('.vg-pt[data-thread="' + th + '"]').forEach(function(o){
+        if(o === pt) return;
+        var x2 = parseFloat(o.getAttribute('data-x')||'0'), y2 = parseFloat(o.getAttribute('data-y')||'0');
+        var p = document.createElementNS(NS, 'path');
+        p.setAttribute('d', 'M'+x1+' '+y1+' Q'+((x1+x2)/2)+' '+((y1+y2)/2-14)+' '+x2+' '+y2);
+        cGrp.appendChild(p);
+      });
+    }
+    function setCross(pt){
+      if(!cxL || !cyL) return;
+      if(!pt){ cxL.classList.remove('on'); cyL.classList.remove('on'); return; }
+      var x = pt.getAttribute('data-x'), y = pt.getAttribute('data-y');
+      if(!x || !y) return;
+      cxL.setAttribute('x1',x); cxL.setAttribute('x2',x); cxL.classList.add('on');
+      cyL.setAttribute('y1',y); cyL.setAttribute('y2',y); cyL.classList.add('on');
+    }
+    function renderInsp(pt){
+      if(!insp || !pt) return;
+      var st = pt.getAttribute('data-st') || 'R';
+      var stName = pt.getAttribute('data-stname') || '';
+      var impW = pt.getAttribute('data-impw') || '보통', impP = pt.getAttribute('data-impp') || '60';
+      var plW = pt.getAttribute('data-plw') || '보통', plP = pt.getAttribute('data-plp') || '60';
+      var verdict = pt.getAttribute('data-verdict') || '';
+      insp.innerHTML =
+        '<div><div class="vg-insp-top"><span class="vg-pill ' + st + '">' + stName + '</span><span>' + verdict + '</span></div>' +
+        '<h3>' + (pt.getAttribute('data-title')||'') + '</h3>' +
+        '<p>' + (pt.getAttribute('data-line')||'') + '</p></div>' +
+        '<div><div class="vg-insp-bars">' +
+        '<div class="vg-ib"><label><span>파급력</span><b>' + impW + '</b></label><div class="bar"><i style="width:' + impP + '%"></i></div></div>' +
+        '<div class="vg-ib"><label><span>개연성</span><b>' + plW + '</b></label><div class="bar"><i style="width:' + plP + '%"></i></div></div>' +
+        '</div><div class="vg-insp-foot"><small>' + (pt.getAttribute('data-thname')||'독립 이슈') + '</small>' +
+        '<a class="vg-btn" href="' + (pt.getAttribute('data-url')||'#') + '">이슈 열기</a></div></div>';
+    }
+
+    box.addEventListener('mouseover', function(ev){
+      var pt = ev.target.closest('.vg-pt');
+      if(pt){
+        setCross(pt); drawLinks(pt);
+        if(!pinned) renderInsp(pt);
+        showTip(box.querySelector('.vg-canvas-wrap') || box, pt, pt.getAttribute('data-short') || '');
+      }
+    });
+    box.addEventListener('mouseout', function(ev){
+      if(ev.target.closest('.vg-pt')){
+        hideTip(box.querySelector('.vg-canvas-wrap') || box);
+        setCross(pinned); drawLinks(pinned);
+      }
+    });
+    box.addEventListener('click', function(ev){
+      var pt = ev.target.closest('.vg-pt');
+      if(pt){
+        pinned = pt;
+        var th = pt.getAttribute('data-thread') || '';
+        box.querySelectorAll('.vg-pt').forEach(function(p){
+          var same = (p === pt) || (th && p.getAttribute('data-thread') === th);
+          p.classList.toggle('is-sel', p === pt);
+          p.classList.toggle('is-dim', !same);
+        });
+        setCross(pt); drawLinks(pt); renderInsp(pt);
+        return;
+      }
+      if(ev.target.closest('svg')){
+        pinned = null;
+        box.querySelectorAll('.vg-pt').forEach(function(p){ p.classList.remove('is-sel','is-dim'); });
+        setCross(null); drawLinks(null);
+      }
+    });
+  });
+
+  // 3. 줄기 지도: 점 클릭 시에만 하단 1줄 요약 바 열림 / 줄기 클릭 시 연결 강조
+  document.querySelectorAll('[data-thread-viz]').forEach(function(box){
+    IssueCards.threadHover(box);
+    var readout = box.querySelector('.vg-readout');
+    var cards = JSON.parse(document.getElementById("thread-cards")?.textContent || "{}");
+    var activeLane = null;
+    function focusLane(lid, toggle = true){
+      activeLane = toggle && activeLane === lid ? null : lid;
+      var linked = new Set(activeLane ? [activeLane] : []);
+      if(activeLane){
+        box.querySelectorAll('[data-link-a]').forEach(function(lk){
+          var a = lk.getAttribute('data-link-a'), b = lk.getAttribute('data-link-b');
+          if(a === activeLane) linked.add(b);
+          if(b === activeLane) linked.add(a);
+        });
+      }
+      box.querySelectorAll('.vg-lane').forEach(function(el){
+        const id = el.getAttribute("data-lane-id");
+        el.classList.toggle("is-focused", activeLane === id);
+        el.classList.toggle("is-dim", Boolean(activeLane && !linked.has(id)));
+      });
+    }
+    box.addEventListener('mouseover', function(ev){
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n) return;
+      var h = ev.target.closest('[data-lane-hit]');
+      if(h){ showTip(box, h, (h.textContent||'') + ' · 연결 강조'); }
+    });
+    box.addEventListener('mouseout', function(ev){
+      if(ev.target.closest('.vg-node[data-ev]') || ev.target.closest('[data-lane-hit]')) hideTip(box);
+    });
+    function showNode(n){
+      box.querySelectorAll(".vg-node.is-sel").forEach(x => x.classList.remove("is-sel"));
+      n.classList.add("is-sel");
+      const id = n.closest(".vg-lane")?.dataset.laneId;
+      const url = n.dataset.url;
+      const card = cards[id];
+      if (card) {
+        IssueCards.threadCard(readout, card, url, n.dataset.ev, n.dataset.meta, n.dataset.sources);
+        const home = document.querySelector(".u-svc [aria-current=page]");
+        if (home) home.href = "../index.html#focus=" + encodeURIComponent(id);
+      } else {
+        readout.textContent = n.dataset.meta + " " + n.dataset.ev;
+      }
+      readout.classList.add("on");
+    }
+    box.addEventListener("click", function(ev){
+      const point = ev.target.closest(".vg-node[data-ev]");
+      if (point && readout) {
+        showNode(point);
+        if (cards[point.closest(".vg-lane")?.dataset.laneId]) readout.scrollIntoView({block: "nearest"});
+        return;
+      }
+      const label = ev.target.closest("[data-lane-hit]");
+      if (label) focusLane(label.dataset.laneHit);
+    });
+    box.addEventListener("keydown", function(ev){
+      const point = ev.target.closest(".vg-node[data-ev]");
+      if (!point || (ev.key !== "Enter" && ev.key !== " ")) return;
+      ev.preventDefault();
+      showNode(point);
+      readout.querySelector("summary")?.focus();
+    });
+    function applyFocus(){
+      const rawId = IssueCards.hashValue("focus");
+      const aliasData = document.getElementById("thread-aliases");
+      const aliases = aliasData ? JSON.parse(aliasData.textContent) : {};
+      const id = Object.prototype.hasOwnProperty.call(aliases, rawId) ? aliases[rawId] : rawId;
+      const lane = Array.from(box.querySelectorAll(".vg-lane")).find(
+        el => el.dataset.laneId === id && el.closest("svg").getClientRects().length
+      );
+      if (!lane) {
+        if (activeLane) focusLane(activeLane);
+        const entry = document.getElementById("focus=" + id);
+        if (entry) entry.scrollIntoView({block: "nearest"});
+        return;
+      }
+      focusLane(id, false);
+      const points = lane.querySelectorAll(".vg-node[data-ev]");
+      if (points.length) showNode(points[points.length - 1]);
+      lane.scrollIntoView({block: "nearest", inline: "nearest"});
+    }
+    if (document.getElementById("thread-cards")) {
+      applyFocus();
+      window.addEventListener("hashchange", applyFocus);
+    }
+  });
+  IssueCards.detailHash();
+
+  // 4. 이슈 상세 궤적 노드 클릭
+  document.querySelectorAll('[data-traj-viz]').forEach(function(box){
+    var readout = box.querySelector('.vg-readout');
+    var meta = readout.querySelector('.vr-meta');
+    var text = readout.querySelector('.vr-text');
+    var status = box.querySelector('[role=status]');
+    var link = readout.querySelector('.vr-link');
+    function select(node){
+      box.querySelectorAll('.vg-node.is-sel').forEach(function(previous){
+        previous.classList.remove('is-sel');
+        previous.setAttribute('aria-pressed', 'false');
+      });
+      node.classList.add('is-sel');
+      node.setAttribute('aria-pressed', 'true');
+      meta.textContent = node.dataset.meta;
+      text.textContent = node.dataset.ev;
+      link.href = node.dataset.url;
+      readout.classList.add('on');
+      status.textContent = node.dataset.meta + '. ' + node.dataset.ev;
+    }
+    box.addEventListener('mouseover', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(node) showTip(box, node, node.dataset.kw || '');
+    });
+    box.addEventListener('mouseout', function(ev){
+      if(ev.target.closest('.vg-node[data-ev]')) hideTip(box);
+    });
+    box.addEventListener('click', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(node) select(node);
+    });
+    box.addEventListener('keydown', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(!node || (ev.key !== 'Enter' && ev.key !== ' ')) return;
+      ev.preventDefault();
+      select(node);
+    });
+  });
+
+  // 5. 카드 미니 타임라인 점 클릭 → 인라인 요약
+  document.querySelectorAll('.card .strip').forEach(function(st){
+    var card = st.closest('.card');
+    if(!card) return;
+    st.addEventListener('click', function(ev){
+      var dot = ev.target.closest('i[data-ev]');
+      if(!dot) return;
+      st.querySelectorAll('i.is-sel').forEach(function(d){ d.classList.remove('is-sel'); });
+      dot.classList.add('is-sel');
+      var out = card.querySelector('.strip-readout');
+      if(!out){ out = document.createElement('div'); out.className = 'strip-readout'; out.setAttribute('aria-live','polite'); card.appendChild(out); }
+      out.innerHTML = '<b>' + (dot.getAttribute('data-meta')||'') + '</b>' + (dot.getAttribute('data-ev')||'');
+      out.classList.add('on');
+    });
+  });
+})();
+</script><script>(function(){var b=document.getElementById("ai-theme-btn");if(!b)return;function s(){b.textContent=(document.documentElement.getAttribute("data-theme")==="dark")?"라이트":"다크";}s();b.addEventListener("click",function(){var n=(document.documentElement.getAttribute("data-theme")==="dark")?"light":"dark";document.documentElement.setAttribute("data-theme",n);try{localStorage.setItem("ai-news-theme",n);localStorage.setItem("ai-issue-theme",n);}catch(e){}s();});})();</script></body></html>
