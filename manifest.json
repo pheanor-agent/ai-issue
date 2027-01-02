@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T08:38:58Z",
- "rev": "c88a2a9cd1fc",
+ "updated_at": "2027-01-02T09:09:03Z",
+ "rev": "2e7cd1705746",
  "count": 487,
  "latest": [
+  {
+   "id": "20261203-pickle-privacy-law-security-controversy",
+   "title": "피클의 개인정보 보관 기간과 이용자 삭제 요청을 둘러싼 논란",
+   "summary": "피클은 50일 만에 70만 사용자를 확보했다.",
+   "updated_at": "2027-01-02T18:06+09:00",
+   "verdict": {
+    "at": "2026-12-30T00:47+09:00",
+    "label": "핵심은 사실",
+    "line": "피클은 50일 만에 70만 사용자를 확보했다."
+   },
+   "status": "closed",
+   "category": "kr_controversy",
+   "events_count": 0
+  },
   {
    "id": "20261129-snu-2028-admissions-reform",
    "title": "서울대 2028학년도 수시 수능 최저 폐지와 정시 교과평가 확대",
@@ -405,20 +419,6 @@
     "at": "2027-01-01T21:24+09:00",
     "label": "미확인",
     "line": "CNBC는 1월 1일 시행을 보도했으며, 뉴욕주의 시행 안내와 등록 원문은 확인되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-ai-output-cap-proposal-yale",
-   "title": "예일대 연구자들, AI 시대 발표 수 상한 규제 제안",
-   "summary": "AI Database가 발표 상한 제안을 소개했으나 연구 원문과 실제 효과는 미확인이다.",
-   "updated_at": "2027-01-02T09:32+09:00",
-   "verdict": {
-    "at": "2027-01-02T09:32+09:00",
-    "label": "미확인",
-    "line": "AI Database가 발표 상한 제안을 소개했으나 연구 원문과 실제 효과는 미확인이다."
    },
    "status": "monitoring",
    "category": "ai",
