@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T02:08:44Z",
- "rev": "432410dc8c5d",
- "count": 471,
+ "updated_at": "2027-01-02T02:12:57Z",
+ "rev": "ce8ab676f36a",
+ "count": 472,
  "latest": [
+  {
+   "id": "20270102-ai-assisted-math-solutions-december-2026",
+   "title": "AI 보조 수학 연구의 여러 난제 풀이안 소개",
+   "summary": "보스트롬 발언 인용은 X 영상 게시물로 파악됐으나 전체 맥락은 미확인",
+   "updated_at": "2027-01-02T11:07+09:00",
+   "verdict": {
+    "at": "2027-01-02T11:07+09:00",
+    "label": "미확인",
+    "line": "보스트롬 발언 인용은 X 영상 게시물로 파악됐으나 전체 맥락은 미확인"
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20270102-harvard-lse-ai-wealth-gap",
    "title": "하버드와 LSE의 AI 부 격차 영향 분석 보도",
@@ -405,20 +419,6 @@
     "at": "2027-01-02T00:29+09:00",
     "label": "미확인",
     "line": "로이터는 A2A의 고객정보 유출 발표를 전했으며, 피해 인원과 AI의 역할은 공개되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-michelin-cyber-incident-disclosure",
-   "title": "미슐랭 사이버 사고 공시",
-   "summary": "마켓스크리너는 미슐랭의 사고 대응을 보도했으며 회사 발표 원문은 확인되지 않았다.",
-   "updated_at": "2027-01-02T00:33+09:00",
-   "verdict": {
-    "at": "2027-01-02T00:33+09:00",
-    "label": "미확인",
-    "line": "마켓스크리너는 미슐랭의 사고 대응을 보도했으며 회사 발표 원문은 확인되지 않았다."
    },
    "status": "monitoring",
    "category": "incident",
