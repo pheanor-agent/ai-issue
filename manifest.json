@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T02:12:57Z",
- "rev": "ce8ab676f36a",
- "count": 472,
+ "updated_at": "2027-01-02T02:20:50Z",
+ "rev": "2d122f70fa2f",
+ "count": 474,
  "latest": [
+  {
+   "id": "20270102-schneier-ai-cryptography-interview",
+   "title": "Bruce Schneier 인터뷰에서 AI 암호학 위험 경고",
+   "summary": "렉스 프리드먼은 인터뷰를 공개했고, 슈나이어가 100%라고 말했는지는 미확인이다.",
+   "updated_at": "2027-01-02T11:17+09:00",
+   "verdict": {
+    "at": "2027-01-02T11:17+09:00",
+    "label": "미확인",
+    "line": "렉스 프리드먼은 인터뷰를 공개했고, 슈나이어가 100%라고 말했는지는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-bmj-ai-paper-mill-cancer-papers",
+   "title": "BMJ, AI로 암 논문 260만 편 페이퍼밀 의심 분석 발표",
+   "summary": "The BMJ 연구는 문체 유사성을 선별했으며, 실제 조작 비율은 미확인이다.",
+   "updated_at": "2027-01-02T11:15+09:00",
+   "verdict": {
+    "at": "2027-01-02T11:15+09:00",
+    "label": "미확인",
+    "line": "The BMJ 연구는 문체 유사성을 선별했으며, 실제 조작 비율은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20270102-ai-assisted-math-solutions-december-2026",
    "title": "AI 보조 수학 연구의 여러 난제 풀이안 소개",
@@ -394,34 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-snu-email-breach-and-record-exposure",
-   "title": "서울대 이메일 해킹과 학적정보 장기 공개 보도",
-   "summary": "한국경제와 서울신문은 서울대 메일 명단 유출을 보도했으며, 피해 인원은 미확인이다.",
-   "updated_at": "2027-01-02T00:44+09:00",
-   "verdict": {
-    "at": "2027-01-02T00:38+09:00",
-    "label": "미확인",
-    "line": "한국경제와 서울신문은 서울대 메일 명단 유출을 보도했으며, 피해 인원은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-a2a-ai-assisted-cyberattack",
-   "title": "A2A 고객 데이터 탈취 사이버공격 보도",
-   "summary": "로이터는 A2A의 고객정보 유출 발표를 전했으며, 피해 인원과 AI의 역할은 공개되지 않았다.",
-   "updated_at": "2027-01-02T00:44+09:00",
-   "verdict": {
-    "at": "2027-01-02T00:29+09:00",
-    "label": "미확인",
-    "line": "로이터는 A2A의 고객정보 유출 발표를 전했으며, 피해 인원과 AI의 역할은 공개되지 않았다."
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   }
  ]
