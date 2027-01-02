@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T03:44:33Z",
- "rev": "e8c8fbbda8c2",
- "count": 480,
+ "updated_at": "2027-01-02T03:50:59Z",
+ "rev": "efcb69b7de48",
+ "count": 481,
  "latest": [
+  {
+   "id": "20270102-openai-n-body-gravity-explosion",
+   "title": "OpenAI N체 중력 폭발 임계값 논문 발표",
+   "summary": "OpenAI 공식 N체 프리프린트 공개는 확인됐으나, 증명의 독립 검증과 양자·정지 문제 주장은 미확인이다.",
+   "updated_at": "2027-01-02T12:45+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:45+09:00",
+    "label": "미확인",
+    "line": "OpenAI 공식 N체 프리프린트 공개는 확인됐으나, 증명의 독립 검증과 양자·정지 문제 주장은 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20270102-orhan-j-space-brain-llm-alignment",
    "title": "Orhan 등의 언어모델 내부 표현과 뇌 활동 대응 preprint 발표",
@@ -408,20 +422,6 @@
    },
    "status": "paused",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-zapier-looker-unauthorized-access",
-   "title": "Zapier 직원 계정 탈취로 Looker 경유 고객 데이터 조회",
-   "summary": "Zapier는 고객 기록 조회를 공개했으며, 개별 자격 증명의 보관·사용 여부는 조사 중이다.",
-   "updated_at": "2027-01-02T03:46+09:00",
-   "verdict": {
-    "at": "2027-01-01T15:22+09:00",
-    "label": "미확인",
-    "line": "Zapier는 고객 기록 조회를 공개했으며, 개별 자격 증명의 보관·사용 여부는 조사 중이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
