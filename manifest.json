@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T13:09:29Z",
- "rev": "127f5fbb884d",
+ "updated_at": "2027-01-02T13:20:11Z",
+ "rev": "6bdf2b9cdb3e",
  "count": 492,
  "latest": [
+  {
+   "id": "20261225-ai-task-timing-mathematical-analysis",
+   "title": "AI 발전을 고려한 작업 착수 시점 수학 분석",
+   "summary": "X 계정 ai_database가 장기 작업 지연 완료 연구를 소개했고 원 논문 출처는 쟁점으로 남았다.",
+   "updated_at": "2027-01-02T22:16+09:00",
+   "verdict": {
+    "at": "2027-01-01T02:25+09:00",
+    "label": "핵심은 사실",
+    "line": "X 계정 ai_database가 장기 작업 지연 완료 연구를 소개했고 원 논문 출처는 쟁점으로 남았다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261203-post-quantum-crypto-joint-statement",
    "title": "아마존·앤트로픽 등 9개사가 양자내성암호 전환을 촉구했다",
@@ -405,20 +419,6 @@
     "at": "2027-01-02T12:45+09:00",
     "label": "미확인",
     "line": "OpenAI 공식 N체 프리프린트 공개는 확인됐으나, 증명의 독립 검증과 양자·정지 문제 주장은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-orhan-j-space-brain-llm-alignment",
-   "title": "Orhan 등의 언어모델 내부 표현과 뇌 활동 대응 preprint 발표",
-   "summary": "AI Weekly는 뇌 활동과의 대응을 보도했고, 정보처리 구조의 수렴은 미확인이다.",
-   "updated_at": "2027-01-02T12:40+09:00",
-   "verdict": {
-    "at": "2027-01-02T12:40+09:00",
-    "label": "핵심은 사실",
-    "line": "AI Weekly는 뇌 활동과의 대응을 보도했고, 정보처리 구조의 수렴은 미확인이다."
    },
    "status": "monitoring",
    "category": "science",
