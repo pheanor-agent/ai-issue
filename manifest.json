@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T06:08:27Z",
- "rev": "39b7b5c3ed7b",
- "count": 486,
+ "updated_at": "2027-01-02T06:30:07Z",
+ "rev": "2354df05df06",
+ "count": 487,
  "latest": [
+  {
+   "id": "20270102-lithuania-sodra-cyberattack-data-leak",
+   "title": "리투아니아 Sodra 사이버공격으로 개인정보 유출",
+   "summary": "LRT가 Sodra의 초기 침해 집계를 보도했으며, 최종 피해 인원은 집계 중이다.",
+   "updated_at": "2027-01-02T15:27+09:00",
+   "verdict": {
+    "at": "2027-01-02T15:27+09:00",
+    "label": "미확인",
+    "line": "LRT가 Sodra의 초기 침해 집계를 보도했으며, 최종 피해 인원은 집계 중이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20261228-naver-cloud-public-nks-breach",
    "title": "네이버클라우드 공공기관용 NKS 침해 및 관리자 정보 유출",
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-ai-cyberattack-security-industry-strain",
-   "title": "국내외 금융사에 접수된 AI 관련 침해 신고",
-   "summary": "FT 보도는 전해졌으나 예산·인력 수치는 원문 미확인",
-   "updated_at": "2027-01-02T08:06+09:00",
-   "verdict": {
-    "at": "2026-12-27T22:08+09:00",
-    "label": "미확인",
-    "line": "FT 보도는 전해졌으나 예산·인력 수치는 원문 미확인"
-   },
-   "status": "paused",
-   "category": "security",
    "events_count": 0
   }
  ]
