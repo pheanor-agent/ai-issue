@@ -1,14 +1,28 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T03:29:37Z",
- "rev": "0310b8ea6672",
- "count": 478,
+ "updated_at": "2027-01-02T03:38:02Z",
+ "rev": "e6252bb5662c",
+ "count": 479,
  "latest": [
+  {
+   "id": "20270102-grok-5-terms-boycott",
+   "title": "약관 변경 전까지 Grok 5 이용 거부",
+   "summary": "게시자의 미사용 선언은 X 원문으로 확인되나 SpaceXSI 약관 변경 여부는 미확인",
+   "updated_at": "2027-01-02T12:31+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:31+09:00",
+    "label": "미확인",
+    "line": "게시자의 미사용 선언은 X 원문으로 확인되나 SpaceXSI 약관 변경 여부는 미확인"
+   },
+   "status": "closed",
+   "category": "other",
+   "events_count": 0
+  },
   {
    "id": "20270102-wetu-december-2026-data-breach",
    "title": "여행 플랫폼 Wetu 데이터 유출 사고와 대응 발표",
    "summary": "Wetu가 예비 보고서와 점검 가이드를 공개했으며, 여행객별 노출 범위는 조사 중이다.",
-   "updated_at": "2027-01-02T12:24+09:00",
+   "updated_at": "2027-01-02T12:27+09:00",
    "verdict": {
     "at": "2027-01-02T12:24+09:00",
     "label": "미확인",
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-rattle-bob-3d-engine",
-   "title": "Rattle 기반 3D 엔진 Bob 소개",
-   "summary": "작성자는 Bob이 Blender와 Sculptа보다 스크립트 모델링이 빠르다고 주장했다.",
-   "updated_at": "2027-01-02T02:36+09:00",
-   "verdict": {
-    "at": "2027-01-02T02:36+09:00",
-    "label": "핵심 미확인",
-    "line": "작성자는 Bob이 Blender와 Sculptа보다 스크립트 모델링이 빠르다고 주장했다."
-   },
-   "status": "closed",
-   "category": "ai",
    "events_count": 0
   }
  ]
