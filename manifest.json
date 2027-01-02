@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T12:29:24Z",
- "rev": "265ad4822fff",
+ "updated_at": "2027-01-02T12:39:55Z",
+ "rev": "8fe721758448",
  "count": 492,
  "latest": [
+  {
+   "id": "20270101-huggingface-ard-banyan-release",
+   "title": "Hugging Face, ARD 1.0과 Banyan 공개",
+   "summary": "Hugging Face가 ARD 1.0과 Banyan 연동을 발표했으며 독립 사용 사례는 미확인이다.",
+   "updated_at": "2027-01-02T21:36+09:00",
+   "verdict": {
+    "at": "2027-01-01T04:05+09:00",
+    "label": "미확인",
+    "line": "Hugging Face가 ARD 1.0과 Banyan 연동을 발표했으며 독립 사용 사례는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270102-tuscany-cyberattack-digital-services",
    "title": "토스카나주 사이버공격으로 디지털 서비스 복구 지연",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-grok-5-terms-boycott",
-   "title": "약관 변경 전까지 Grok 5 이용 거부",
-   "summary": "게시자의 미사용 선언은 X 원문으로 확인되나 SpaceXSI 약관 변경 여부는 미확인",
-   "updated_at": "2027-01-02T12:31+09:00",
-   "verdict": {
-    "at": "2027-01-02T12:31+09:00",
-    "label": "미확인",
-    "line": "게시자의 미사용 선언은 X 원문으로 확인되나 SpaceXSI 약관 변경 여부는 미확인"
-   },
-   "status": "closed",
-   "category": "other",
    "events_count": 0
   }
  ]
