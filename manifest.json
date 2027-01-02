@@ -1,14 +1,28 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T12:24:51Z",
- "rev": "54685ede9606",
+ "updated_at": "2027-01-02T12:29:24Z",
+ "rev": "265ad4822fff",
  "count": 492,
  "latest": [
+  {
+   "id": "20270102-tuscany-cyberattack-digital-services",
+   "title": "토스카나주 사이버공격으로 디지털 서비스 복구 지연",
+   "summary": "토스카나주가 사이버공격 피해 서비스 복구 중이며 ANSA에 따르면 1월 4~5일 재가동은 미정이다.",
+   "updated_at": "2027-01-02T21:26+09:00",
+   "verdict": {
+    "at": "2027-01-02T21:26+09:00",
+    "label": "미확인",
+    "line": "토스카나주가 사이버공격 피해 서비스 복구 중이며 ANSA에 따르면 1월 4~5일 재가동은 미정이다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20270102-almalinux-mantisbt-bug-tracker-breach",
    "title": "AlmaLinux 버그 추적기 제로데이 침해 사고",
    "summary": "AlmaLinux는 추적기 침해를 발표했고, 초기화는 추적기 로그인 이력 계정에 한정했다.",
-   "updated_at": "2027-01-02T21:20+09:00",
+   "updated_at": "2027-01-02T21:26+09:00",
    "verdict": {
     "at": "2027-01-02T21:20+09:00",
     "label": "미확인",
@@ -16,20 +30,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-tuscany-cyberattack-digital-services",
-   "title": "토스카나주 사이버공격으로 디지털 서비스 복구 지연",
-   "summary": "ANSA와 La Nazione은 복구 작업이 이어지며 재개 시점이 미정이라고 보도했다.",
-   "updated_at": "2027-01-02T21:18+09:00",
-   "verdict": {
-    "at": "2027-01-02T21:18+09:00",
-    "label": "미확인",
-    "line": "ANSA와 La Nazione은 복구 작업이 이어지며 재개 시점이 미정이라고 보도했다."
-   },
-   "status": "monitoring",
-   "category": "incident",
    "events_count": 0
   },
   {
