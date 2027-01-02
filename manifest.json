@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T12:11:44Z",
- "rev": "f73929c021fd",
- "count": 490,
+ "updated_at": "2027-01-02T12:24:51Z",
+ "rev": "54685ede9606",
+ "count": 492,
  "latest": [
+  {
+   "id": "20270102-almalinux-mantisbt-bug-tracker-breach",
+   "title": "AlmaLinux 버그 추적기 제로데이 침해 사고",
+   "summary": "AlmaLinux는 추적기 침해를 발표했고, 초기화는 추적기 로그인 이력 계정에 한정했다.",
+   "updated_at": "2027-01-02T21:20+09:00",
+   "verdict": {
+    "at": "2027-01-02T21:20+09:00",
+    "label": "미확인",
+    "line": "AlmaLinux는 추적기 침해를 발표했고, 초기화는 추적기 로그인 이력 계정에 한정했다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-tuscany-cyberattack-digital-services",
+   "title": "토스카나주 사이버공격으로 디지털 서비스 복구 지연",
+   "summary": "ANSA와 La Nazione은 복구 작업이 이어지며 재개 시점이 미정이라고 보도했다.",
+   "updated_at": "2027-01-02T21:18+09:00",
+   "verdict": {
+    "at": "2027-01-02T21:18+09:00",
+    "label": "미확인",
+    "line": "ANSA와 La Nazione은 복구 작업이 이어지며 재개 시점이 미정이라고 보도했다."
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20261228-gpt-6-3-sol-leak-rumor",
    "title": "GPT-6.3 솔 가격과 성능 평가표 유출설",
@@ -394,34 +422,6 @@
    },
    "status": "closed",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-opencode-bloodshot-release",
-   "title": "애노멀리코, 영화 제작 도구 블러드샷의 소스 코드 공개",
-   "summary": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다.",
-   "updated_at": "2027-01-02T12:12+09:00",
-   "verdict": {
-    "at": "2026-12-27T22:12+09:00",
-    "label": "미확인",
-    "line": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다."
-   },
-   "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-plaud-data-breach",
-   "title": "Plaud AI 음성 녹음기 데이터 유출 발표",
-   "summary": "The Verge는 Plaud의 일부 녹음 무단 접근 공개를 보도했고, 피해 고객 수는 미확인이다.",
-   "updated_at": "2027-01-02T12:10+09:00",
-   "verdict": {
-    "at": "2027-01-02T12:10+09:00",
-    "label": "핵심은 사실",
-    "line": "The Verge는 Plaud의 일부 녹음 무단 접근 공개를 보도했고, 피해 고객 수는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
