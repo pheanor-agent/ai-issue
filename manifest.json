@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T00:22:14Z",
- "rev": "2682a01cb851",
- "count": 466,
+ "updated_at": "2027-01-02T00:34:07Z",
+ "rev": "88b6193d0911",
+ "count": 467,
  "latest": [
+  {
+   "id": "20270102-anthropic-sift-chat-titles",
+   "title": "앤트로픽 대화 제목의 Sift 공유 논란",
+   "summary": "시큐리티어페어스는 제목 전송을 보도했으며, 영향 계정과 재공유 여부는 미확인이다.",
+   "updated_at": "2027-01-02T09:30+09:00",
+   "verdict": {
+    "at": "2027-01-02T09:30+09:00",
+    "label": "미확인",
+    "line": "시큐리티어페어스는 제목 전송을 보도했으며, 영향 계정과 재공유 여부는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261225-frontier-ai-rumors-and-safety",
    "title": "세 회사 차세대 AI와 안전성 관련 소문",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261223-moonshot-kimi-k3-2-flash-launch",
-   "title": "문샷AI Kimi K3.2 Flash 공개",
-   "summary": "아레나 발표에 따르면 문샷AI 신모델이 주력보다 88점 높고 작업당 비용은 78% 낮았다.",
-   "updated_at": "2027-01-01T23:36+09:00",
-   "verdict": {
-    "at": "2027-01-01T23:36+09:00",
-    "label": "핵심은 사실",
-    "line": "아레나 발표에 따르면 문샷AI 신모델이 주력보다 88점 높고 작업당 비용은 78% 낮았다."
-   },
-   "status": "paused",
-   "category": "ai",
    "events_count": 0
   }
  ]
