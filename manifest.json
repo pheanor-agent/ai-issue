@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T07:09:41Z",
- "rev": "5698a915b419",
+ "updated_at": "2027-01-02T07:19:15Z",
+ "rev": "743daeae6fa6",
  "count": 487,
  "latest": [
+  {
+   "id": "20261223-credit-mutuel-arkea-cyber-heist",
+   "title": "크레디 뮈튀엘 아르케아 해킹 피해액 보도",
+   "summary": "민심뉴스는 약 2억3500만 달러로 환산했고, 로이터는 2억2000만 유로가 잠정치라고 전했다.",
+   "updated_at": "2027-01-02T16:17+09:00",
+   "verdict": {
+    "at": "2027-01-01T16:06+09:00",
+    "label": "미확인",
+    "line": "민심뉴스는 약 2억3500만 달러로 환산했고, 로이터는 2억2000만 유로가 잠정치라고 전했다."
+   },
+   "status": "closed",
+   "category": "incident",
+   "events_count": 0
+  },
   {
    "id": "20261224-mistral-discovery-launch",
    "title": "미스트랄 디스커버리 연구팀 출범 발표",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20261225-frontier-ai-rumors-and-safety",
-   "title": "세 회사 차세대 AI와 안전성 관련 소문",
-   "summary": "X 게시물은 1월 훈련을 범용인공지능 달성과 암 치료 전망에 연결했다.",
-   "updated_at": "2027-01-02T08:36+09:00",
-   "verdict": {
-    "at": "2026-12-29T20:47+09:00",
-    "label": "미확인",
-    "line": "X 게시물은 1월 훈련을 범용인공지능 달성과 암 치료 전망에 연결했다."
-   },
-   "status": "closed",
-   "category": "ai",
    "events_count": 0
   }
  ]
