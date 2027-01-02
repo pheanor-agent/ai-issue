@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T04:00:35Z",
- "rev": "156a034a3948",
- "count": 484,
+ "updated_at": "2027-01-02T04:09:12Z",
+ "rev": "7fd5d1194d90",
+ "count": 486,
  "latest": [
+  {
+   "id": "20270102-musk-lecun-optimus-gen3-architecture",
+   "title": "머스크와 르쿤의 옵티머스 Gen 3 구조 논의",
+   "summary": "드라이브 테슬라 등이 머스크 발언과 르쿤 합의를 보도했으나 당사자 X 원문은 미확인 상태다.",
+   "updated_at": "2027-01-02T13:03+09:00",
+   "verdict": {
+    "at": "2027-01-02T13:03+09:00",
+    "label": "미확인",
+    "line": "드라이브 테슬라 등이 머스크 발언과 르쿤 합의를 보도했으나 당사자 X 원문은 미확인 상태다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-harvard-repository-takedown-conspiracy",
+   "title": "Harvard 저장소 중단과 연구데이터 파괴 의혹 확산",
+   "summary": "Harvard와 Springer Nature 중단은 보안 조치이며 AI 은폐와 데이터 파괴는 근거 없다.",
+   "updated_at": "2027-01-02T12:59+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:59+09:00",
+    "label": "사실 아님",
+    "line": "Harvard와 Springer Nature 중단은 보안 조치이며 AI 은폐와 데이터 파괴는 근거 없다."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20270102-ai-audit-paper-data-inconsistencies",
    "title": "AI 감사 표본 논문 16%에서 데이터 불일치 발견",
@@ -393,34 +421,6 @@
     "line": "OfficeChai와 Free Press Journal은 디클로드 구독 취소 운동을 보도했다."
    },
    "status": "paused",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-geeking-ai-open-source-tools-2027",
-   "title": "Geeking AI의 2027년 오픈소스 AI 도구 목록 소개",
-   "summary": "Geeking AI는 224개를 명시했으며 최초 공개일과 도구별 총비용은 미확인이다.",
-   "updated_at": "2027-01-02T06:10+09:00",
-   "verdict": {
-    "at": "2027-01-02T06:10+09:00",
-    "label": "미확인",
-    "line": "Geeking AI는 224개를 명시했으며 최초 공개일과 도구별 총비용은 미확인이다."
-   },
-   "status": "closed",
-   "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-building-energy-ml-reproducibility",
-   "title": "건물 에너지 시스템 ML 연구의 낮은 재현성 조사 발표",
-   "summary": "arXiv 초록은 코드 공개율을 4%로 보고했고, 학술지의 권고 채택은 미확인이다.",
-   "updated_at": "2027-01-02T06:06+09:00",
-   "verdict": {
-    "at": "2027-01-02T06:06+09:00",
-    "label": "미확인",
-    "line": "arXiv 초록은 코드 공개율을 4%로 보고했고, 학술지의 권고 채택은 미확인이다."
-   },
-   "status": "monitoring",
    "category": "ai",
    "events_count": 0
   }
