@@ -1,0 +1,267 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 보조 수학 연구의 여러 난제 풀이안 소개 | AI 소식 이슈</title><meta name="description" content="2026년 12월 31일 진행자 존 에르난데스가 철학자 닉 보스트롬의 인터뷰 영상을 X에 올렸고, 2027년 1월 1일 X 계정 stocktrader가 이를 인용한 논평을 게시했다. 영상 게시물에서 보스트롬은 인간이 기술 문명을 이룰 수 있는 최소 수준의 지능을 가진 종일 수 있다고 말하며 체스처럼 다른 분야에서도 AI가 인간을 앞설 것으로 전망했다. 논평 글은 2026년 12월 OpenAI의 BSD 추측 원고 공개 등 AI 보조 수학 연구 사례를 언급하면서도, 특정 영역의 성취와 미지의 환경에서 스스로 오류를 고치는 범용 초지능은 구분해야 한다고 지적했다."><link rel="icon" href="../favicon.svg?v=6feb46da" type="image/svg+xml"><link rel="icon" href="../favicon.ico?v=6feb46da" sizes="any"><link rel="apple-touch-icon" href="../apple-touch-icon.png?v=6feb46da"><link rel="alternate" type="application/rss+xml" title="AI 이슈" href="../feed.xml"><link rel="preload" href="../fonts/PretendardSubset.woff2" as="font" type="font/woff2" crossorigin><script>(function(){try{var t=localStorage.getItem("ai-news-theme")||localStorage.getItem("ai-issue-theme");if(t==="dark"||t==="light"){document.documentElement.setAttribute("data-theme",t);return;}}catch(e){}if(window.matchMedia&&window.matchMedia("(prefers-color-scheme:dark)").matches)document.documentElement.setAttribute("data-theme","dark");else document.documentElement.setAttribute("data-theme","light");})();</script><link rel="stylesheet" href="../ai-base.css?v=16df2d73"><link rel="stylesheet" href="../ai.css?v=16df2d73"><link rel="stylesheet" href="../insight-mast.css?v=16df2d73"><link rel="stylesheet" href="../issue_cards.css?v=16df2d73"></head><body><a class="skip" href="#main">본문으로</a><header class="top u-bar"><div class="wrap"><div class="u-left"><a class="brand u-brand" href="https://ai.pheanor.com/insight/"><i></i>AI 소식</a><nav class="svc u-svc" aria-label="서비스"><a href="https://ai.pheanor.com/insight/">인사이트</a><a href="../index.html" aria-current="page">이슈</a></nav></div><div class="u-right"><a class="u-link" href="../find.html">원문으로 찾기</a><a class="u-link" href="../feed.xml">RSS</a><button type="button" class="u-theme" id="ai-theme-btn" title="테마 전환">테마</button></div></div></header><nav class="insight-nav issue-nav" data-issue-nav="true" aria-label="이슈 탐색"><a href="../index.html" data-issue-section="map">이슈 지도</a><a href="../index.html?view=threads" data-issue-section="threads">타임라인</a><a href="../archive.html" data-issue-section="archive">전체 이슈</a></nav><main id="main" class="wrap"><article class="read issue-detail"><nav class="crumb issue-location" aria-label="위치"><span>과학</span><a href="../index.html#focus=20270102-ai-assisted-math-solutions-december-2026">지도에서 이 이슈 보기</a></nav><h1>AI 보조 수학 연구의 여러 난제 풀이안 소개</h1><div class="reader-detail"><p class="reader-intro">2026년 12월 31일 진행자 존 에르난데스가 철학자 닉 보스트롬의 인터뷰 영상을 X에 올렸고, 2027년 1월 1일 X 계정 stocktrader가 이를 인용한 논평을 게시했다. 영상 게시물에서 보스트롬은 인간이 기술 문명을 이룰 수 있는 최소 수준의 지능을 가진 종일 수 있다고 말하며 체스처럼 다른 분야에서도 AI가 인간을 앞설 것으로 전망했다. 논평 글은 2026년 12월 OpenAI의 BSD 추측 원고 공개 등 AI 보조 수학 연구 사례를 언급하면서도, 특정 영역의 성취와 미지의 환경에서 스스로 오류를 고치는 범용 초지능은 구분해야 한다고 지적했다.</p><section class="reader-checks"><h2>핵심 확인 사항</h2><div class="reader-check-grid"><div><h3>확인된 내용</h3><ul><li>존 에르난데스가 2026년 12월 31일 X에 올린 영상 게시물에서 닉 보스트롬은 인간이 기술 문명을 만들 수 있는 최소 수준의 지능일 수 있다고 발언한 것으로 인용됐다.</li><li>X 계정 stocktrader는 이 발언을 소개하며 특정 분야의 초인적 AI 성능과 범용 초지능은 구분해야 한다는 의견을 게시했다.</li></ul></div><div><h3>아직 단정하면 안 되는 것</h3><ul><li>닉 보스트롬의 전체 인터뷰 취지나 AI 발전 시점에 대한 세부 단정</li><li>2026년 12월 제기된 리만 가설, BSD 추측, 나비에-스토크스 방정식, 랭글랜즈 프로그램의 AI 풀이안이 학계에서 최종 증명됐다는 표현</li></ul></div></div></section><section class="reader-cautions"><h3>읽을 때 주의할 점</h3><ul><li>존 에르난데스 X 게시물은 짧은 발췌 영상과 인용문만 담고 있어 닉 보스트롬의 전체 인터뷰 맥락은 별도 확인이 필요하다.</li><li>원문 글이 함께 언급한 나비에-스토크스 방정식과 랭글랜즈 프로그램 관련 2026년 12월 AI 풀이안 주장은 별도 보도로 뒷받침되지 않았다.</li></ul></section><section class="reader-now"><h2>현재 상황</h2><p class="reader-status">현재 판정 <strong>미확인</strong></p><h3>남은 쟁점</h3><ul><li>리만 가설과 나비에-스토크스 방정식 등 2026년 12월 AI 보조 수학 풀이안의 학술지 심사 진행 여부</li></ul></section></div><section class="issue-background"><h2>이슈 배경</h2><p>2027년 1월 1일 X 계정 stocktrader는 이 발언을 소개하며 1997년 Deep Blue와 AlphaZero 사례, 2026년 12월 AI 보조 수학 난제 풀이 시도를 함께 거론했다.</p><small><a href="https://x.com/stocktrader/status/2138819353382408668" target="_blank" rel="noopener noreferrer">x.com ↗</a></small><p>OfficeChai와 ChainCatcher 보도에 따르면 OpenAI는 2026년 12월 25일 공개 저장소에 BSD 추측 전체 증명을 주장하는 원고 8편을 올렸으나, 동료 심사를 거치지 않은 원시 연구 자료 단계다.</p><small><a href="https://officechai.com/ai/openai-now-claims-the-full-birch-and-swinnerton-dyer-conjecture-days-after-claiming-the-1-million-rank-version/" target="_blank" rel="noopener noreferrer">officechai.com ↗</a> <a href="https://www.chaincatcher.com/en/article/2315721" target="_blank" rel="noopener noreferrer">www.chaincatcher.com ↗</a></small><p>stocktrader 글은 체스 같은 폐쇄 환경의 성과와 달리 과학 발견이나 현실 의사결정에서는 AI의 범용성과 자기 교정 능력이 별도 과제라는 관점을 덧붙였다.</p><small><a href="https://x.com/stocktrader/status/2138819353382408668" target="_blank" rel="noopener noreferrer">x.com ↗</a></small></section><section class="issue-follow"><h2>남은 쟁점</h2><p>존 에르난데스 팟캐스트 전체 영상이나 공식 녹취록에서 닉 보스트롬 발언의 전후 맥락 공개 여부</p></section><section><h2>반응</h2><div class="react"><div><h3>우세한 시각</h3><p>인간 지능은 상한이 아니며 AI의 범용성과 자기 교정이 핵심 과제다.</p></div><div><h3>반대 시각</h3><p>특정 분야 초인적 성능만으로 범용 초지능 도달을 단정하기 어렵다.</p></div></div></section><div class="issue-detail-folds"><details class="issue-detail-fold"><summary>판정 근거와 평가</summary><section class="issue-verdict" aria-labelledby="h-current-verdict"><h2 id="h-current-verdict">이슈 전체 판정</h2><p class="issue-verdict-status">미확인</p><p>보스트롬 발언 인용은 X 영상 게시물로 파악됐으나 전체 맥락은 미확인</p></section><p class="obs">출처 5건</p><div class="meta"><b>이슈 상태 · 확인 중</b><span>최초 등록 2027-01-02 11:07 KST</span><span>마지막 새 정보 2027-01-02 11:07 KST</span><span>마지막 기록 갱신 2027-01-02 11:07 KST</span><span>대표 주장 근거 단계 · 정황</span><span>다음 확인 2027-01-02 14:07 KST</span></div><section class="vg-sec" aria-labelledby="h-eval-viz"><h2 id="h-eval-viz" class="vg-detail-heading">이슈 평가</h2>
+    <div class="vg-metrics">
+      <div class="vg-mcard"><div class="vg-mlab"><span>이슈 근거 단계</span><span>누적 3건</span></div><div class="vg-mval"><b>정황</b> 단계</div><div class="vg-steps4"><span class="on">소문</span><span class="cur">정황</span><span class="">보도</span><span class="">공식</span></div></div>
+      <div class="vg-mcard"><div class="vg-mlab"><span>파급력 등급</span></div><div class="vg-mval"><b>작음</b></div></div>
+      <div class="vg-mcard"><div class="vg-mlab"><span>개연성 등급</span></div><div class="vg-mval"><b>보통</b></div></div>
+    </div></section><section><h2>얼마나 번지고, 얼마나 그럴듯한가</h2><dl class="kv"><div><dt>파급</dt><dd><b>작음 (세계·산업)</b>AI 범용성과 인간 역할 논의에 참고 자료로 쓰이며 정책이나 제품 변화는 없다.</dd></div><div><dt>개연성</dt><dd><b>보통</b>원 출처인 존 에르난데스의 X 게시물에 닉 보스트롬의 직접 인용과 영상이 포함돼 발언 자체의 정황은 확인된다. 다만 개별 X 논평 글이 독립적인 산업 사건으로 확대될 계기는 뚜렷하지 않다.</dd></div></dl></section></details><details class="issue-detail-fold"><summary>개별 주장 근거 단계 3개</summary><ol class="claims"><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">닉 보스트롬은 인간 지능이 기술 문명에 필요한 최소 수준일 수 있다고 말했다.<span class=core>핵심</span></div><p class="claim-stage">개별 주장 근거 · 정황</p><p>존 에르난데스 X 게시물이 닉 보스트롬의 기술 문명 최소 지능 발언을 직접 인용했다.</p><p>추가 확인에 필요한 근거: 존 에르난데스 인터뷰 전체 영상이나 공식 녹취록이 공개되면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">2026년 12월 AI 보조 수학 연구가 여러 난제의 풀이안을 제시했지만 검토가 남았다.</div><p class="claim-stage">개별 주장 근거 · 정황</p><p>OfficeChai와 ChainCatcher는 OpenAI의 BSD 원고 공개와 심사 전 상태를 전했다.</p><p>추가 확인에 필요한 근거: 각 수학 난제 풀이 원고의 동료 심사 결과나 학계 공식 검증이 나오면</p></div></li><li><span class="origin">추가로 확인할 내용</span><div><div class="txt">특정 분야의 초인적 성능만으로 범용 초지능을 입증할 수 없다는 관점을 제시한다.</div><p class="claim-stage">개별 주장 근거 · 소문</p><p>X 게시물 작성자가 프랑수아 숄레 연구를 인용해 제시한 개인 논평이다.</p><p>추가 확인에 필요한 근거: 프랑수아 숄레 원논문과 독립 연구자의 범용성 평가 자료가 나오면</p></div></li></ol></details><details class="issue-detail-fold"><summary>전망과 확인할 것</summary><section><h2>확인할 것</h2><p class="h2note">아래 자료가 나오면 다시 검토합니다.</p><ul class="watch"><li>존 에르난데스 유튜브 및 팟캐스트 채널에서 닉 보스트롬 인터뷰 전체 녹취록 확인</li><li>OpenAI 수학 저장소 BSD 추측 원고에 대한 외부 수학자 검증 보고서 발표 여부 확인</li><li>존 에르난데스 팟캐스트 전체 영상이나 공식 녹취록에서 닉 보스트롬 발언의 전후 맥락 공개 여부</li><li>OpenAI가 2026년 12월 공개한 BSD 추측 원고 8편에 대한 수학계 동료 심사 및 오류 검증 결과</li><li>리만 가설과 나비에-스토크스 방정식 등 2026년 12월 AI 보조 수학 풀이안의 학술지 심사 진행 여부</li></ul></section></details></div><section class="issue-trajectory" aria-labelledby="h-issue-trajectory"><h2 id="h-issue-trajectory">날짜별 소식과 근거 단계</h2><p class="vg-thdesc">보도·발표일(한국시간) 기준입니다. 선은 그날의 가장 높은 근거 단계, 막대는 출처가 있는 보도 기록 수입니다. 점을 선택하면 대표 기록을 볼 수 있습니다.</p><div class="vg-panel vg-stage" data-traj-viz="1"><svg class="vg-desk" viewBox="0 0 920 220" role="group" aria-label="날짜별 소식과 근거 단계"><line x1="64" y1="188.0" x2="892" y2="188.0" stroke="var(--vg-grid)" stroke-width="1"/><text x="51" y="192.0" text-anchor="end" font-size="18" font-weight="650" fill="var(--muted)">소문</text><line x1="64" y1="132.7" x2="892" y2="132.7" stroke="var(--vg-grid)" stroke-width="1"/><text x="51" y="136.7" text-anchor="end" font-size="18" font-weight="650" fill="var(--muted)">정황</text><line x1="64" y1="77.3" x2="892" y2="77.3" stroke="var(--vg-grid)" stroke-width="1"/><text x="51" y="81.3" text-anchor="end" font-size="18" font-weight="650" fill="var(--muted)">보도</text><line x1="64" y1="22.0" x2="892" y2="22.0" stroke="var(--vg-grid)" stroke-width="1"/><text x="51" y="26.0" text-anchor="end" font-size="18" font-weight="650" fill="var(--muted)">공식</text><rect x="58.0" y="167.2" width="12" height="20.8" rx="2" fill="var(--vg-bar)" opacity="0.65"/><rect x="886.0" y="146.5" width="12" height="41.5" rx="2" fill="var(--vg-bar)" opacity="0.65"/><path d="M64.0 188.0 L64.0 132.7 L892.0 132.7 L892.0 188.0 L892.0 188.0 Z" fill="var(--vg-acc-soft)" opacity="0.45"/><path d="M64.0 132.7 L892.0 132.7 L892.0 188.0" fill="none" stroke="var(--vg-acc)" stroke-width="2.2"/><g class="vg-node" role="button" tabindex="0" aria-label="12/31 · 최고 정황 · 소식 1건" aria-pressed="false" data-kw="에르난데스가 보스트롬" data-meta="12/31 · 최고 정황 · 소식 1건" data-ev="존 에르난데스가 닉 보스트롬의 기술 문명 최소 지능 발언 영상을 X에 게시했다." data-event-id="6a55274cca1d0d739deef786" data-url="20270102-ai-assisted-math-solutions-december-2026.html#ev=2026-12-31&amp;event=6a55274cca1d0d739deef786"><circle class="vg-halo" cx="64.0" cy="132.7" r="10.5" fill="var(--vg-c-rumor)"/><circle class="vg-core" cx="64.0" cy="132.7" r="5.0" fill="var(--vg-c-rumor)" fill-opacity="0.82" stroke="var(--surface)" stroke-width="1.3"/></g><text x="64.0" y="212" text-anchor="middle" font-size="17" fill="var(--muted)">12/31</text><g class="vg-node" role="button" tabindex="0" aria-label="1/1 · 최고 소문 · 소식 2건" aria-pressed="false" data-kw="보스트롬 인터뷰" data-meta="1/1 · 최고 소문 · 소식 2건" data-ev="닉 보스트롬 인터뷰에서 인간 지능은 기술 문명을 만드는 최소 수준일 수 있다고 설명한다." data-event-id="85e15016ba227a2b44be155e" data-url="20270102-ai-assisted-math-solutions-december-2026.html#ev=2027-01-01&amp;event=85e15016ba227a2b44be155e"><circle class="vg-halo" cx="892.0" cy="188.0" r="10.5" fill="var(--vg-c-rumor)"/><circle class="vg-core" cx="892.0" cy="188.0" r="5.0" fill="var(--vg-c-rumor)" fill-opacity="0.82" stroke="var(--surface)" stroke-width="1.3"/></g><text x="892.0" y="212" text-anchor="middle" font-size="17" fill="var(--muted)">1/1</text></svg><svg class="vg-mob" viewBox="0 0 350 195" role="group" aria-label="날짜별 소식과 근거 단계"><line x1="49" y1="167.0" x2="328" y2="167.0" stroke="var(--vg-grid)" stroke-width="1"/><text x="36" y="171.0" text-anchor="end" font-size="15" font-weight="650" fill="var(--muted)">소문</text><line x1="49" y1="118.0" x2="328" y2="118.0" stroke="var(--vg-grid)" stroke-width="1"/><text x="36" y="122.0" text-anchor="end" font-size="15" font-weight="650" fill="var(--muted)">정황</text><line x1="49" y1="69.0" x2="328" y2="69.0" stroke="var(--vg-grid)" stroke-width="1"/><text x="36" y="73.0" text-anchor="end" font-size="15" font-weight="650" fill="var(--muted)">보도</text><line x1="49" y1="20.0" x2="328" y2="20.0" stroke="var(--vg-grid)" stroke-width="1"/><text x="36" y="24.0" text-anchor="end" font-size="15" font-weight="650" fill="var(--muted)">공식</text><rect x="45.0" y="148.6" width="8" height="18.4" rx="2" fill="var(--vg-bar)" opacity="0.65"/><rect x="324.0" y="130.2" width="8" height="36.8" rx="2" fill="var(--vg-bar)" opacity="0.65"/><path d="M49.0 167.0 L49.0 118.0 L328.0 118.0 L328.0 167.0 L328.0 167.0 Z" fill="var(--vg-acc-soft)" opacity="0.45"/><path d="M49.0 118.0 L328.0 118.0 L328.0 167.0" fill="none" stroke="var(--vg-acc)" stroke-width="2.2"/><g class="vg-node" role="button" tabindex="0" aria-label="12/31 · 최고 정황 · 소식 1건" aria-pressed="false" data-kw="에르난데스가 보스트롬" data-meta="12/31 · 최고 정황 · 소식 1건" data-ev="존 에르난데스가 닉 보스트롬의 기술 문명 최소 지능 발언 영상을 X에 게시했다." data-event-id="6a55274cca1d0d739deef786" data-url="20270102-ai-assisted-math-solutions-december-2026.html#ev=2026-12-31&amp;event=6a55274cca1d0d739deef786"><circle class="vg-halo" cx="49.0" cy="118.0" r="10.5" fill="var(--vg-c-rumor)"/><circle class="vg-core" cx="49.0" cy="118.0" r="5.0" fill="var(--vg-c-rumor)" fill-opacity="0.82" stroke="var(--surface)" stroke-width="1.3"/></g><text x="49.0" y="187" text-anchor="middle" font-size="14" fill="var(--muted)">12/31</text><g class="vg-node" role="button" tabindex="0" aria-label="1/1 · 최고 소문 · 소식 2건" aria-pressed="false" data-kw="보스트롬 인터뷰" data-meta="1/1 · 최고 소문 · 소식 2건" data-ev="닉 보스트롬 인터뷰에서 인간 지능은 기술 문명을 만드는 최소 수준일 수 있다고 설명한다." data-event-id="85e15016ba227a2b44be155e" data-url="20270102-ai-assisted-math-solutions-december-2026.html#ev=2027-01-01&amp;event=85e15016ba227a2b44be155e"><circle class="vg-halo" cx="328.0" cy="167.0" r="10.5" fill="var(--vg-c-rumor)"/><circle class="vg-core" cx="328.0" cy="167.0" r="5.0" fill="var(--vg-c-rumor)" fill-opacity="0.82" stroke="var(--surface)" stroke-width="1.3"/></g><text x="328.0" y="187" text-anchor="middle" font-size="14" fill="var(--muted)">1/1</text></svg><div class="sr" role="status"></div><div class="vg-readout"><span class="vr-meta"></span><span class="vr-text"></span><a class="vr-link">같은 보도 기록 보기</a></div></div></section><div class="thread"><p><b>오픈AI 수학 증명 검증</b> 줄기에 속한 이야기입니다. <a href="../threads/sl-926d51e3.html#focus=20270102-ai-assisted-math-solutions-december-2026">줄기 흐름 보기</a></p><details><summary>같은 줄기의 다른 이야기 5건</summary><ul><li>오픈AI, BSD 랭크 추측 증명 원고 공개 보도</li><li><a href="20261223-openai-bsd-proof-announcement-2.html">OpenAI의 BSD 추측 증명 발표</a></li><li><a href="20261227-bsd-proof-claim.html">BSD 추측 전면 증명 발표설</a></li><li><a href="20261231-openai-math-results-cancellation.html">OpenAI 수학 결과 722건의 고차항 상쇄 해석</a></li><li><a href="20270101-openai-math-singularity-update.html">OpenAI 수학 저장소의 특이점·수학 결과 업데이트</a></li></ul></details></div><p class="h2note">이슈 업데이트 2027-01-02 11:07 KST</p><section><h2>이야기가 쌓인 과정</h2><p class="h2note">시각은 한국시간입니다.</p><div data-event-history><ol class="tl"><li id="ev=2026-12-31" data-event-id="6a55274cca1d0d739deef786" data-event-day="2026-12-31" data-report-day="2026-12-31"><div class="timeline-dates" id="ev=2026-12-31&amp;event=6a55274cca1d0d739deef786"><span>발생일 미상</span><span>보도·발표 2026-12-31 22:21</span><span>기록 2027-01-02 11:07</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><div>존 에르난데스가 닉 보스트롬의 기술 문명 최소 지능 발언 영상을 X에 게시했다.<details class="event-sources"><summary>출처 1건</summary><ul><li><a href="https://x.com/JonhernandezIA/status/2138626527491162454">x.com 게시물</a></li></ul></details></div></li><li id="ev=2027-01-01" data-event-id="85e15016ba227a2b44be155e" data-event-day="2027-01-01" data-report-day="2027-01-01"><div class="timeline-dates" id="ev=2027-01-01&amp;event=85e15016ba227a2b44be155e"><span>발생일 미상</span><span>보도·발표 2027-01-01 11:07</span><span>기록 2027-01-02 11:07</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><div>닉 보스트롬 인터뷰에서 인간 지능은 기술 문명을 만드는 최소 수준일 수 있다고 설명한다.<details class="event-sources"><summary>출처 1건</summary><ul><li><a href="https://x.com/stocktrader/status/2138819353382408668">@stocktrader 게시물</a><time>2027-01-01</time></li></ul></details></div></li><li data-event-id="289302c855b629375c1e3e08" data-event-day="2027-01-01" data-report-day="2027-01-01"><div class="timeline-dates" id="ev=2027-01-01&amp;event=289302c855b629375c1e3e08"><span>발생일 미상</span><span>보도·발표 2027-01-01 11:07</span><span>기록 2027-01-02 11:07</span></div><span class="st" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><div>X 계정 stocktrader가 보스트롬 인터뷰와 AI 범용성 한계를 다룬 글을 올렸다.<details class="event-sources"><summary>출처 1건</summary><ul><li><a href="https://x.com/stocktrader/status/2138819353382408668">@stocktrader 게시물</a><time>2027-01-01</time></li></ul></details></div></li></ol></div></section><section><h2>출처</h2><details class="more"><summary>모든 출처 5건</summary><ol class="src"><li><a href="https://x.com/stocktrader/status/2138819353382408668" rel="noopener">@stocktrader 원문(X)</a> <small>2차 출처</small></li><li><a href="https://x.com/JonhernandezIA/status/2138626527491162454" rel="noopener">Jon Hernandez on X: &quot;&quot;We&#x27;re sort of the dumbest human species capable of having a technological civilization.&quot; Nick Bostr…&quot;</a> <small>2차 출처</small></li><li><a href="https://officechai.com/ai/openai-now-claims-the-full-birch-and-swinnerton-dyer-conjecture-days-after-claiming-the-1-million-rank-version/" rel="noopener">OpenAI Now Claims The Full Birch And Swinnerton-Dyer Conjecture, Days After Claiming The $1 Million Rank Version</a> <small>2차 출처</small></li><li><a href="https://www.chaincatcher.com/en/article/2315721" rel="noopener">OpenAI Mathematics Repository adds 8... - ChainCatcher</a> <small>2차 출처</small></li><li><a href="https://smartscience.tistory.com/entry/ai-riemann-hypothesis-proof-verification" rel="noopener">AI 리만 가설 증명, 어디까지 사실일까? 2026년 수학 난제 검증 현황</a> <small>2차 출처</small></li></ol></details></section></article></main><footer><div class="wrap">이슈는 확인 전 주장을 함께 다룹니다. 판정과 근거 단계는 마지막 확인 시각 기준이며 바뀔 수 있습니다. 투자 판단의 근거로 쓰지 마십시오. <a href="../feed.xml">RSS</a></div></footer><script src="../issue_cards.js?v=16df2d73"></script><script>
+(function(){
+  var NS = 'http://www.w3.org/2000/svg';
+  function ensureTip(c){
+    var t = c.querySelector('.vg-tip');
+    if(!t){ t = document.createElement('div'); t.className = 'vg-tip'; t.setAttribute('aria-hidden','true'); c.appendChild(t); }
+    return t;
+  }
+  function showTip(c, target, text){
+    var t = ensureTip(c), cr = c.getBoundingClientRect(), tr = target.getBoundingClientRect();
+    t.textContent = text;
+    t.style.left = Math.max(70, Math.min(cr.width - 70, tr.left - cr.left + tr.width/2)) + 'px';
+    t.style.top = Math.max(20, tr.top - cr.top) + 'px';
+    t.classList.add('on');
+  }
+  function hideTip(c){ var t = c.querySelector('.vg-tip'); if(t) t.classList.remove('on'); }
+
+  // 1. 관심 분야 칩 필터
+  document.querySelectorAll('.vg-chips').forEach(function(bar){
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('button[data-topic]');
+      if(!btn) return;
+      var topic = btn.getAttribute('data-topic');
+      bar.querySelectorAll('button').forEach(function(b){ b.classList.toggle('on', b === btn); });
+      document.querySelectorAll('.vg-pt').forEach(function(pt){
+        pt.classList.toggle('is-dim', !(topic === 'all' || pt.getAttribute('data-topic') === topic));
+      });
+      document.querySelectorAll('.cards .card[data-topic]').forEach(function(card){
+        card.classList.toggle('is-hidden', !(topic === 'all' || card.getAttribute('data-topic') === topic));
+      });
+    });
+  });
+
+  // 2. 2컬럼 스플릿 플로팅 지도 ↔ 우측 인스펙터 카드 실시간 연동
+  document.querySelectorAll('[data-scatter]').forEach(function(box){
+    var insp = box.querySelector('.vg-insp');
+    var deskSvg = box.querySelector('svg.vg-desk');
+    var cxL = deskSvg ? deskSvg.querySelector('.vg-cx') : null;
+    var cyL = deskSvg ? deskSvg.querySelector('.vg-cy') : null;
+    var cGrp = deskSvg ? deskSvg.querySelector('.vg-constellation') : null;
+    var pinned = null;
+
+    function drawLinks(pt){
+      if(!cGrp || !deskSvg) return;
+      cGrp.innerHTML = '';
+      var th = pt ? pt.getAttribute('data-thread') : '';
+      if(!th) return;
+      var x1 = parseFloat(pt.getAttribute('data-x')||'0'), y1 = parseFloat(pt.getAttribute('data-y')||'0');
+      deskSvg.querySelectorAll('.vg-pt[data-thread="' + th + '"]').forEach(function(o){
+        if(o === pt) return;
+        var x2 = parseFloat(o.getAttribute('data-x')||'0'), y2 = parseFloat(o.getAttribute('data-y')||'0');
+        var p = document.createElementNS(NS, 'path');
+        p.setAttribute('d', 'M'+x1+' '+y1+' Q'+((x1+x2)/2)+' '+((y1+y2)/2-14)+' '+x2+' '+y2);
+        cGrp.appendChild(p);
+      });
+    }
+    function setCross(pt){
+      if(!cxL || !cyL) return;
+      if(!pt){ cxL.classList.remove('on'); cyL.classList.remove('on'); return; }
+      var x = pt.getAttribute('data-x'), y = pt.getAttribute('data-y');
+      if(!x || !y) return;
+      cxL.setAttribute('x1',x); cxL.setAttribute('x2',x); cxL.classList.add('on');
+      cyL.setAttribute('y1',y); cyL.setAttribute('y2',y); cyL.classList.add('on');
+    }
+    function renderInsp(pt){
+      if(!insp || !pt) return;
+      var st = pt.getAttribute('data-st') || 'R';
+      var stName = pt.getAttribute('data-stname') || '';
+      var impW = pt.getAttribute('data-impw') || '보통', impP = pt.getAttribute('data-impp') || '60';
+      var plW = pt.getAttribute('data-plw') || '보통', plP = pt.getAttribute('data-plp') || '60';
+      var verdict = pt.getAttribute('data-verdict') || '';
+      insp.innerHTML =
+        '<div><div class="vg-insp-top"><span class="vg-pill ' + st + '">' + stName + '</span><span>' + verdict + '</span></div>' +
+        '<h3>' + (pt.getAttribute('data-title')||'') + '</h3>' +
+        '<p>' + (pt.getAttribute('data-line')||'') + '</p></div>' +
+        '<div><div class="vg-insp-bars">' +
+        '<div class="vg-ib"><label><span>파급력</span><b>' + impW + '</b></label><div class="bar"><i style="width:' + impP + '%"></i></div></div>' +
+        '<div class="vg-ib"><label><span>개연성</span><b>' + plW + '</b></label><div class="bar"><i style="width:' + plP + '%"></i></div></div>' +
+        '</div><div class="vg-insp-foot"><small>' + (pt.getAttribute('data-thname')||'독립 이슈') + '</small>' +
+        '<a class="vg-btn" href="' + (pt.getAttribute('data-url')||'#') + '">이슈 열기</a></div></div>';
+    }
+
+    box.addEventListener('mouseover', function(ev){
+      var pt = ev.target.closest('.vg-pt');
+      if(pt){
+        setCross(pt); drawLinks(pt);
+        if(!pinned) renderInsp(pt);
+        showTip(box.querySelector('.vg-canvas-wrap') || box, pt, pt.getAttribute('data-short') || '');
+      }
+    });
+    box.addEventListener('mouseout', function(ev){
+      if(ev.target.closest('.vg-pt')){
+        hideTip(box.querySelector('.vg-canvas-wrap') || box);
+        setCross(pinned); drawLinks(pinned);
+      }
+    });
+    box.addEventListener('click', function(ev){
+      var pt = ev.target.closest('.vg-pt');
+      if(pt){
+        pinned = pt;
+        var th = pt.getAttribute('data-thread') || '';
+        box.querySelectorAll('.vg-pt').forEach(function(p){
+          var same = (p === pt) || (th && p.getAttribute('data-thread') === th);
+          p.classList.toggle('is-sel', p === pt);
+          p.classList.toggle('is-dim', !same);
+        });
+        setCross(pt); drawLinks(pt); renderInsp(pt);
+        return;
+      }
+      if(ev.target.closest('svg')){
+        pinned = null;
+        box.querySelectorAll('.vg-pt').forEach(function(p){ p.classList.remove('is-sel','is-dim'); });
+        setCross(null); drawLinks(null);
+      }
+    });
+  });
+
+  // 3. 줄기 지도: 점 클릭 시에만 하단 1줄 요약 바 열림 / 줄기 클릭 시 연결 강조
+  document.querySelectorAll('[data-thread-viz]').forEach(function(box){
+    IssueCards.threadHover(box);
+    var readout = box.querySelector('.vg-readout');
+    var cards = JSON.parse(document.getElementById("thread-cards")?.textContent || "{}");
+    var activeLane = null;
+    function focusLane(lid, toggle = true){
+      activeLane = toggle && activeLane === lid ? null : lid;
+      var linked = new Set(activeLane ? [activeLane] : []);
+      if(activeLane){
+        box.querySelectorAll('[data-link-a]').forEach(function(lk){
+          var a = lk.getAttribute('data-link-a'), b = lk.getAttribute('data-link-b');
+          if(a === activeLane) linked.add(b);
+          if(b === activeLane) linked.add(a);
+        });
+      }
+      box.querySelectorAll('.vg-lane').forEach(function(el){
+        const id = el.getAttribute("data-lane-id");
+        el.classList.toggle("is-focused", activeLane === id);
+        el.classList.toggle("is-dim", Boolean(activeLane && !linked.has(id)));
+      });
+    }
+    box.addEventListener('mouseover', function(ev){
+      var n = ev.target.closest('.vg-node[data-ev]');
+      if(n) return;
+      var h = ev.target.closest('[data-lane-hit]');
+      if(h){ showTip(box, h, (h.textContent||'') + ' · 연결 강조'); }
+    });
+    box.addEventListener('mouseout', function(ev){
+      if(ev.target.closest('.vg-node[data-ev]') || ev.target.closest('[data-lane-hit]')) hideTip(box);
+    });
+    function showNode(n){
+      box.querySelectorAll(".vg-node.is-sel").forEach(x => x.classList.remove("is-sel"));
+      n.classList.add("is-sel");
+      const id = n.closest(".vg-lane")?.dataset.laneId;
+      const url = n.dataset.url;
+      const card = cards[id];
+      if (card) {
+        IssueCards.threadCard(readout, card, url, n.dataset.ev, n.dataset.meta, n.dataset.sources);
+        const home = document.querySelector(".u-svc [aria-current=page]");
+        if (home) home.href = "../index.html#focus=" + encodeURIComponent(id);
+      } else {
+        readout.textContent = n.dataset.meta + " " + n.dataset.ev;
+      }
+      readout.classList.add("on");
+    }
+    box.addEventListener("click", function(ev){
+      const point = ev.target.closest(".vg-node[data-ev]");
+      if (point && readout) {
+        showNode(point);
+        if (cards[point.closest(".vg-lane")?.dataset.laneId]) readout.scrollIntoView({block: "nearest"});
+        return;
+      }
+      const label = ev.target.closest("[data-lane-hit]");
+      if (label) focusLane(label.dataset.laneHit);
+    });
+    box.addEventListener("keydown", function(ev){
+      const point = ev.target.closest(".vg-node[data-ev]");
+      if (!point || (ev.key !== "Enter" && ev.key !== " ")) return;
+      ev.preventDefault();
+      showNode(point);
+      readout.querySelector("summary")?.focus();
+    });
+    function applyFocus(){
+      const rawId = IssueCards.hashValue("focus");
+      const aliasData = document.getElementById("thread-aliases");
+      const aliases = aliasData ? JSON.parse(aliasData.textContent) : {};
+      const id = Object.prototype.hasOwnProperty.call(aliases, rawId) ? aliases[rawId] : rawId;
+      const lane = Array.from(box.querySelectorAll(".vg-lane")).find(
+        el => el.dataset.laneId === id && el.closest("svg").getClientRects().length
+      );
+      if (!lane) {
+        if (activeLane) focusLane(activeLane);
+        const entry = document.getElementById("focus=" + id);
+        if (entry) entry.scrollIntoView({block: "nearest"});
+        return;
+      }
+      focusLane(id, false);
+      const points = lane.querySelectorAll(".vg-node[data-ev]");
+      if (points.length) showNode(points[points.length - 1]);
+      lane.scrollIntoView({block: "nearest", inline: "nearest"});
+    }
+    if (document.getElementById("thread-cards")) {
+      applyFocus();
+      window.addEventListener("hashchange", applyFocus);
+    }
+  });
+  IssueCards.detailHash();
+
+  // 4. 이슈 상세 궤적 노드 클릭
+  document.querySelectorAll('[data-traj-viz]').forEach(function(box){
+    var readout = box.querySelector('.vg-readout');
+    var meta = readout.querySelector('.vr-meta');
+    var text = readout.querySelector('.vr-text');
+    var status = box.querySelector('[role=status]');
+    var link = readout.querySelector('.vr-link');
+    function select(node){
+      box.querySelectorAll('.vg-node.is-sel').forEach(function(previous){
+        previous.classList.remove('is-sel');
+        previous.setAttribute('aria-pressed', 'false');
+      });
+      node.classList.add('is-sel');
+      node.setAttribute('aria-pressed', 'true');
+      meta.textContent = node.dataset.meta;
+      text.textContent = node.dataset.ev;
+      link.href = node.dataset.url;
+      readout.classList.add('on');
+      status.textContent = node.dataset.meta + '. ' + node.dataset.ev;
+    }
+    box.addEventListener('mouseover', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(node) showTip(box, node, node.dataset.kw || '');
+    });
+    box.addEventListener('mouseout', function(ev){
+      if(ev.target.closest('.vg-node[data-ev]')) hideTip(box);
+    });
+    box.addEventListener('click', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(node) select(node);
+    });
+    box.addEventListener('keydown', function(ev){
+      var node = ev.target.closest('.vg-node[data-ev]');
+      if(!node || (ev.key !== 'Enter' && ev.key !== ' ')) return;
+      ev.preventDefault();
+      select(node);
+    });
+  });
+
+  // 5. 카드 미니 타임라인 점 클릭 → 인라인 요약
+  document.querySelectorAll('.card .strip').forEach(function(st){
+    var card = st.closest('.card');
+    if(!card) return;
+    st.addEventListener('click', function(ev){
+      var dot = ev.target.closest('i[data-ev]');
+      if(!dot) return;
+      st.querySelectorAll('i.is-sel').forEach(function(d){ d.classList.remove('is-sel'); });
+      dot.classList.add('is-sel');
+      var out = card.querySelector('.strip-readout');
+      if(!out){ out = document.createElement('div'); out.className = 'strip-readout'; out.setAttribute('aria-live','polite'); card.appendChild(out); }
+      out.innerHTML = '<b>' + (dot.getAttribute('data-meta')||'') + '</b>' + (dot.getAttribute('data-ev')||'');
+      out.classList.add('on');
+    });
+  });
+})();
+</script><script>(function(){var b=document.getElementById("ai-theme-btn");if(!b)return;function s(){b.textContent=(document.documentElement.getAttribute("data-theme")==="dark")?"라이트":"다크";}s();b.addEventListener("click",function(){var n=(document.documentElement.getAttribute("data-theme")==="dark")?"light":"dark";document.documentElement.setAttribute("data-theme",n);try{localStorage.setItem("ai-news-theme",n);localStorage.setItem("ai-issue-theme",n);}catch(e){}s();});})();</script></body></html>
