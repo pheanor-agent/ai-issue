@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T12:39:55Z",
- "rev": "8fe721758448",
+ "updated_at": "2027-01-02T13:09:29Z",
+ "rev": "127f5fbb884d",
  "count": 492,
  "latest": [
+  {
+   "id": "20261203-post-quantum-crypto-joint-statement",
+   "title": "아마존·앤트로픽 등 9개사가 양자내성암호 전환을 촉구했다",
+   "summary": "두 회사가 각각 공개한 성명 전문의 명단이 일치한다.",
+   "updated_at": "2027-01-02T22:06+09:00",
+   "verdict": {
+    "at": "2027-01-02T22:06+09:00",
+    "label": "핵심 미확인",
+    "line": "두 회사가 각각 공개한 성명 전문의 명단이 일치한다."
+   },
+   "status": "closed",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20270101-huggingface-ard-banyan-release",
    "title": "Hugging Face, ARD 1.0과 Banyan 공개",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20261231-korea-frontier-ai-consortium-call",
-   "title": "과기정통부, 프론티어 AI 사업 컨소시엄 공모 발표",
-   "summary": "연합뉴스 보도로 배경훈 부총리의 독자 AI 경쟁력 강화와 피지컬 AI 세계 1강 목표가 공식 확인됐다.",
-   "updated_at": "2027-01-02T12:38+09:00",
-   "verdict": {
-    "at": "2027-01-02T12:38+09:00",
-    "label": "핵심은 사실",
-    "line": "연합뉴스 보도로 배경훈 부총리의 독자 AI 경쟁력 강화와 피지컬 AI 세계 1강 목표가 공식 확인됐다."
-   },
-   "status": "monitoring",
-   "category": "ai",
    "events_count": 0
   }
  ]
