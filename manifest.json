@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T03:13:17Z",
- "rev": "92f0c8db3482",
- "count": 477,
+ "updated_at": "2027-01-02T03:29:37Z",
+ "rev": "0310b8ea6672",
+ "count": 478,
  "latest": [
+  {
+   "id": "20270102-wetu-december-2026-data-breach",
+   "title": "여행 플랫폼 Wetu 데이터 유출 사고와 대응 발표",
+   "summary": "Wetu가 예비 보고서와 점검 가이드를 공개했으며, 여행객별 노출 범위는 조사 중이다.",
+   "updated_at": "2027-01-02T12:24+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:24+09:00",
+    "label": "미확인",
+    "line": "Wetu가 예비 보고서와 점검 가이드를 공개했으며, 여행객별 노출 범위는 조사 중이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20261227-opencode-bloodshot-release",
+   "title": "애노멀리코, 영화 제작 도구 블러드샷의 소스 코드 공개",
+   "summary": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다.",
+   "updated_at": "2027-01-02T12:12+09:00",
+   "verdict": {
+    "at": "2026-12-27T22:12+09:00",
+    "label": "미확인",
+    "line": "Anomalyco의 GitHub에 Bloodshot 소스가 공개됐으며 최초 공개일은 확인되지 않았다."
+   },
+   "status": "paused",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270102-plaud-data-breach",
    "title": "Plaud AI 음성 녹음기 데이터 유출 발표",
@@ -393,34 +421,6 @@
     "line": "작성자는 Bob이 Blender와 Sculptа보다 스크립트 모델링이 빠르다고 주장했다."
    },
    "status": "closed",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20261224-meta-book-piracy-lawsuit",
-   "title": "메타 저작권 소송에서 도서 재배포가 쟁점에 오른 이유",
-   "summary": "크립토 브리핑은 기존 소송의 재배포 주장을 보도했으며 법원 판단은 미정이다.",
-   "updated_at": "2027-01-02T02:06+09:00",
-   "verdict": {
-    "at": "2026-12-24T10:09+09:00",
-    "label": "부풀려짐",
-    "line": "크립토 브리핑은 기존 소송의 재배포 주장을 보도했으며 법원 판단은 미정이다."
-   },
-   "status": "paused",
-   "category": "kr_controversy",
-   "events_count": 0
-  },
-  {
-   "id": "20261227-orca-claude-subscription-ban-risk",
-   "title": "엑스 이용자가 제기한 오르카 구독 연동 위험",
-   "summary": "Orca는 Claude Code 구독 연동을 안내했고, 계정 정지 우려는 X 이용자의 제보다.",
-   "updated_at": "2027-01-02T01:36+09:00",
-   "verdict": {
-    "at": "2026-12-28T19:47+09:00",
-    "label": "미확인",
-    "line": "Orca는 Claude Code 구독 연동을 안내했고, 계정 정지 우려는 X 이용자의 제보다."
-   },
-   "status": "paused",
    "category": "ai",
    "events_count": 0
   }
