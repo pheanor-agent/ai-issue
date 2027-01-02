@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T11:05:40Z",
- "rev": "65fa26f65ad4",
- "count": 489,
+ "updated_at": "2027-01-02T11:12:37Z",
+ "rev": "109860512a34",
+ "count": 490,
  "latest": [
+  {
+   "id": "20270102-openai-vacuum-gravitational-collapse",
+   "title": "OpenAI 진공 중력 붕괴 논문과 중력파 계산기 해석",
+   "summary": "우주 검열 반례 원고 공개는 사실이나 중력파 계산기와 동료 심사는 미확인.",
+   "updated_at": "2027-01-02T20:06+09:00",
+   "verdict": {
+    "at": "2027-01-02T20:06+09:00",
+    "label": "미확인",
+    "line": "우주 검열 반례 원고 공개는 사실이나 중력파 계산기와 동료 심사는 미확인."
+   },
+   "status": "monitoring",
+   "category": "science",
+   "events_count": 0
+  },
   {
    "id": "20270102-grok-5-consumer-code-license-terms",
    "title": "Grok 5 개인판 약관의 코드 사용권 논란",
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "science",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-schneier-ai-cryptography-interview",
-   "title": "Bruce Schneier 인터뷰에서 AI 암호학 위험 경고",
-   "summary": "렉스 프리드먼은 인터뷰를 공개했고, 슈나이어가 100%라고 말했는지는 미확인이다.",
-   "updated_at": "2027-01-02T11:17+09:00",
-   "verdict": {
-    "at": "2027-01-02T11:17+09:00",
-    "label": "미확인",
-    "line": "렉스 프리드먼은 인터뷰를 공개했고, 슈나이어가 100%라고 말했는지는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
