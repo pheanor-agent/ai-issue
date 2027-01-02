@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T10:09:34Z",
- "rev": "1ab844aa145e",
- "count": 489,
+ "updated_at": "2027-01-02T10:38:02Z",
+ "rev": "53eff2a9d65b",
+ "count": 486,
  "latest": [
   {
    "id": "20261224-anthropic-crypto-math-proofs-repository",
@@ -333,7 +333,7 @@
    "updated_at": "2027-01-02T12:10+09:00",
    "verdict": {
     "at": "2027-01-02T12:10+09:00",
-    "label": "사실",
+    "label": "핵심은 사실",
     "line": "The Verge는 Plaud의 일부 녹음 무단 접근 공개를 보도했고, 피해 고객 수는 미확인이다."
    },
    "status": "monitoring",
