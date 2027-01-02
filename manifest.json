@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T13:48:53Z",
- "rev": "4533260ff818",
+ "updated_at": "2027-01-02T14:09:27Z",
+ "rev": "44070d375e5e",
  "count": 492,
  "latest": [
+  {
+   "id": "20261204-nsa-ai-crypto-halt-minimax-aradi-locker",
+   "title": "미 국가안보국의 중단 요청 보도와 두 회사가 확인한 범위",
+   "summary": "정부와 공개 범위를 논의했다는 두 회사의 발표에는 중단 기한이 없다.",
+   "updated_at": "2027-01-02T23:06+09:00",
+   "verdict": {
+    "at": "2026-12-16T23:32+09:00",
+    "label": "핵심은 사실",
+    "line": "정부와 공개 범위를 논의했다는 두 회사의 발표에는 중단 기한이 없다."
+   },
+   "status": "paused",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261225-ai-task-timing-mathematical-analysis",
    "title": "AI 발전을 고려한 작업 착수 시점 수학 분석",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-openai-n-body-gravity-explosion",
-   "title": "OpenAI N체 중력 폭발 임계값 논문 발표",
-   "summary": "OpenAI 공식 N체 프리프린트 공개는 확인됐으나, 증명의 독립 검증과 양자·정지 문제 주장은 미확인이다.",
-   "updated_at": "2027-01-02T12:45+09:00",
-   "verdict": {
-    "at": "2027-01-02T12:45+09:00",
-    "label": "미확인",
-    "line": "OpenAI 공식 N체 프리프린트 공개는 확인됐으나, 증명의 독립 검증과 양자·정지 문제 주장은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "science",
    "events_count": 0
   }
  ]
