@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T00:49:23Z",
- "rev": "968d800d0d43",
+ "updated_at": "2027-01-02T01:08:42Z",
+ "rev": "3ce052d394e6",
  "count": 469,
  "latest": [
   {
    "id": "20270102-metricool-data-breach",
    "title": "Metricool 해킹으로 고객 개인정보와 결제 정보 유출",
-   "summary": "FrenchBreaches가 유출 통지를 보도했으며, 회사 통지 원문과 피해 규모는 미확인이다.",
-   "updated_at": "2027-01-02T09:45+09:00",
+   "summary": "FrenchBreaches는 교육 사이트 자료 복제일을 12월 15일, 결제 정보 반출일을 19일로 전했다.",
+   "updated_at": "2027-01-02T09:48+09:00",
    "verdict": {
-    "at": "2027-01-02T09:45+09:00",
+    "at": "2027-01-02T09:48+09:00",
     "label": "미확인",
-    "line": "FrenchBreaches가 유출 통지를 보도했으며, 회사 통지 원문과 피해 규모는 미확인이다."
+    "line": "FrenchBreaches는 교육 사이트 자료 복제일을 12월 15일, 결제 정보 반출일을 19일로 전했다."
    },
    "status": "monitoring",
    "category": "security",
@@ -22,7 +22,7 @@
    "id": "20270101-new-york-raise-act-reporting",
    "title": "뉴욕 RAISE법 AI 안전사고 신고 규정 발효",
    "summary": "CNBC는 1월 1일 시행을 보도했으며, 뉴욕주의 시행 안내와 등록 원문은 확인되지 않았다.",
-   "updated_at": "2027-01-02T09:36+09:00",
+   "updated_at": "2027-01-02T09:48+09:00",
    "verdict": {
     "at": "2027-01-01T21:24+09:00",
     "label": "미확인",
