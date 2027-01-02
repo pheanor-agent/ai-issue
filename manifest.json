@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T00:34:07Z",
- "rev": "88b6193d0911",
- "count": 467,
+ "updated_at": "2027-01-02T00:37:13Z",
+ "rev": "6564bbd256ac",
+ "count": 468,
  "latest": [
+  {
+   "id": "20270102-ai-output-cap-proposal-yale",
+   "title": "예일대 연구자들, AI 시대 발표 수 상한 규제 제안",
+   "summary": "AI Database가 발표 상한 제안을 소개했으나 연구 원문과 실제 효과는 미확인이다.",
+   "updated_at": "2027-01-02T09:32+09:00",
+   "verdict": {
+    "at": "2027-01-02T09:32+09:00",
+    "label": "미확인",
+    "line": "AI Database가 발표 상한 제안을 소개했으나 연구 원문과 실제 효과는 미확인이다."
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270102-anthropic-sift-chat-titles",
    "title": "앤트로픽 대화 제목의 Sift 공유 논란",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-brasil-bitcoin-security-breach",
-   "title": "Brasil Bitcoin 보안 침해와 플랫폼 중단 보도",
-   "summary": "crypto.news는 거래소의 고객 손실 방지 약속을 보도했고 실제 손실 여부는 미확인이다.",
-   "updated_at": "2027-01-02T00:06+09:00",
-   "verdict": {
-    "at": "2027-01-02T00:06+09:00",
-    "label": "핵심 미확인",
-    "line": "crypto.news는 거래소의 고객 손실 방지 약속을 보도했고 실제 손실 여부는 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
