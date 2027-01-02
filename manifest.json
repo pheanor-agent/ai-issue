@@ -1,28 +1,14 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T09:29:43Z",
- "rev": "1b9e071c32a4",
+ "updated_at": "2027-01-02T09:39:41Z",
+ "rev": "9a6f000a7e97",
  "count": 489,
  "latest": [
-  {
-   "id": "20270102-chhattisgarh-government-cyberattack",
-   "title": "차티스가르 정부 서버 20여 개 사이버 공격으로 마비",
-   "summary": "더호크 단독 보도이고 당국 발표와 다른 매체 확인은 없다",
-   "updated_at": "2027-01-02T18:24+09:00",
-   "verdict": {
-    "at": "2027-01-02T18:24+09:00",
-    "label": "미확인",
-    "line": "더호크 단독 보도이고 당국 발표와 다른 매체 확인은 없다"
-   },
-   "status": "monitoring",
-   "category": "incident",
-   "events_count": 0
-  },
   {
    "id": "20270102-zendesk-ai-assisted-hack-support-data",
    "title": "Zendesk AI 활용 사이버 공격으로 지원 데이터 노출",
    "summary": "통지문 내용은 FrenchBreaches 보도뿐이고 Zendesk 게시물은 없다",
-   "updated_at": "2027-01-02T18:21+09:00",
+   "updated_at": "2027-01-02T18:36+09:00",
    "verdict": {
     "at": "2027-01-02T18:21+09:00",
     "label": "미확인",
@@ -30,6 +16,34 @@
    },
    "status": "monitoring",
    "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-wetu-december-2026-data-breach",
+   "title": "여행 플랫폼 Wetu 데이터 유출 사고와 대응 발표",
+   "summary": "Wetu가 예비 보고서와 점검 가이드를 공개했으며, 여행객별 노출 범위는 조사 중이다.",
+   "updated_at": "2027-01-02T18:28+09:00",
+   "verdict": {
+    "at": "2027-01-02T12:24+09:00",
+    "label": "미확인",
+    "line": "Wetu가 예비 보고서와 점검 가이드를 공개했으며, 여행객별 노출 범위는 조사 중이다."
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-chhattisgarh-government-cyberattack",
+   "title": "차티스가르 정부 서버 20여 개 사이버 공격으로 마비",
+   "summary": "더호크 단독 보도이고 당국 발표와 다른 매체 확인은 없다",
+   "updated_at": "2027-01-02T18:28+09:00",
+   "verdict": {
+    "at": "2027-01-02T18:24+09:00",
+    "label": "미확인",
+    "line": "더호크 단독 보도이고 당국 발표와 다른 매체 확인은 없다"
+   },
+   "status": "monitoring",
+   "category": "incident",
    "events_count": 0
   },
   {
@@ -282,20 +296,6 @@
    },
    "status": "closed",
    "category": "other",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-wetu-december-2026-data-breach",
-   "title": "여행 플랫폼 Wetu 데이터 유출 사고와 대응 발표",
-   "summary": "Wetu가 예비 보고서와 점검 가이드를 공개했으며, 여행객별 노출 범위는 조사 중이다.",
-   "updated_at": "2027-01-02T12:27+09:00",
-   "verdict": {
-    "at": "2027-01-02T12:24+09:00",
-    "label": "미확인",
-    "line": "Wetu가 예비 보고서와 점검 가이드를 공개했으며, 여행객별 노출 범위는 조사 중이다."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   },
   {
