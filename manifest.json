@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T05:08:31Z",
- "rev": "abf5d4cd1277",
+ "updated_at": "2027-01-02T05:39:03Z",
+ "rev": "3d12d5969356",
  "count": 486,
  "latest": [
+  {
+   "id": "20261223-qwen-neuron-pruning",
+   "title": "Qwen 모델 뉴런 97% 제거 실험 소개",
+   "summary": "X 게시자가 35B Qwen MoE에서 기여 뉴런 약 97%를 재학습 없이 제거했다고 밝혔다.",
+   "updated_at": "2027-01-02T14:36+09:00",
+   "verdict": {
+    "at": "2027-01-02T14:36+09:00",
+    "label": "미확인",
+    "line": "X 게시자가 35B Qwen MoE에서 기여 뉴런 약 97%를 재학습 없이 제거했다고 밝혔다."
+   },
+   "status": "closed",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20261117-third-party-js-host-breach",
    "title": "옵티마이즐리 경유 침해로 웹사이트 178곳 영향 보도",
@@ -408,20 +422,6 @@
    },
    "status": "closed",
    "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-dgaln-data-breach-0xruby",
-   "title": "프랑스 주택부 DGALN 데이터 유출 판매 의혹",
-   "summary": "Cyberattaque.org와 FrenchBreaches가 주장을 보도했으나 실제 유출은 미확인.",
-   "updated_at": "2027-01-02T06:38+09:00",
-   "verdict": {
-    "at": "2027-01-02T06:24+09:00",
-    "label": "사실",
-    "line": "Cyberattaque.org와 FrenchBreaches가 주장을 보도했으나 실제 유출은 미확인."
-   },
-   "status": "monitoring",
-   "category": "security",
    "events_count": 0
   }
  ]
