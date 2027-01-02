@@ -343,3 +343,33 @@ body:has(.studio:is([data-view="news"], [data-view="threads"])) .reader-home {di
 .claim-stage{display:block;margin-top:3px;color:var(--muted);font-size:.8125rem;font-weight:550}
 .vd{display:inline-block;margin-left:8px}
 @media(max-width:480px){.daily-summary ul{gap:8px}.daily-summary li{padding-left:7px}.daily-summary li a{display:block}.daily-summary li b{display:block;font-size:1.125rem}.daily-summary li span{font-size:.8125rem}.daily-summary-total span{display:block;margin:3px 0 0}}
+
+/* Thread relation list, merge tags, and wide mobile graph scroll (JOB-7200) */
+.vg-mob-scroll {display: none;}
+@media (max-width: 760px) {
+  .vg-mob-scroll {display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 4px;}
+  .vg-mob-scroll .vg-mob {display: block; height: auto;}
+}
+.th-rels {list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink);}
+.th-rels li {
+  padding: 12px 0; border-bottom: 1px solid var(--line);
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; line-height: 1.55;
+}
+.th-rels .rel-badge {
+  font-size: .78rem; font-weight: 750; padding: 2px 9px; border-radius: 999px;
+  border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--ink); white-space: nowrap;
+}
+.th-rels .rel-badge.rel-merge {
+  border-color: var(--vg-acc, #C84B27); color: var(--vg-acc-ink, #9E381B); background: var(--vg-acc-soft, #FBF0EC);
+}
+.th-rels .rel-badge.rel-branch {border-color: var(--link); color: var(--link);}
+.th-rels .rel-pair {font-weight: 680;}
+.th-rels .rel-pair a {color: var(--ink); text-decoration: none;}
+.th-rels .rel-pair a:hover {text-decoration: underline;}
+.th-rels .rel-arrow {color: var(--muted); margin: 0 6px;}
+.th-rels .rel-note {width: 100%; margin: 2px 0 0; font-size: .875rem; color: var(--muted);}
+.th-index .lane-rel-tag {
+  display: inline-block; margin-left: 8px; font-size: .75rem; font-weight: 700;
+  padding: 2px 8px; border-radius: 999px; background: var(--vg-acc-soft, #FBF0EC);
+  color: var(--vg-acc-ink, #9E381B); vertical-align: middle;
+}
