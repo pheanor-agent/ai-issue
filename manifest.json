@@ -1,9 +1,23 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T01:45:10Z",
- "rev": "0ba2527c1310",
- "count": 470,
+ "updated_at": "2027-01-02T01:51:20Z",
+ "rev": "5217020f4165",
+ "count": 471,
  "latest": [
+  {
+   "id": "20270102-harvard-lse-ai-wealth-gap",
+   "title": "하버드와 LSE의 AI 부 격차 영향 분석 보도",
+   "summary": "하버드대·시카고대·LSE의 AI 소득 분배 논문 공개는 확인, 실제 승자·패자 귀결은 미확인",
+   "updated_at": "2027-01-02T10:45+09:00",
+   "verdict": {
+    "at": "2027-01-02T10:45+09:00",
+    "label": "미확인",
+    "line": "하버드대·시카고대·LSE의 AI 소득 분배 논문 공개는 확인, 실제 승자·패자 귀결은 미확인"
+   },
+   "status": "monitoring",
+   "category": "ai",
+   "events_count": 0
+  },
   {
    "id": "20270102-grok-5-personal-code-license-terms",
    "title": "Grok 5 개인판 약관의 코드 사용권 논란",
@@ -408,20 +422,6 @@
    },
    "status": "monitoring",
    "category": "incident",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-fcc-starcloud-orbital-data-center",
-   "title": "FCC의 Starcloud 궤도 데이터센터 승인 보도",
-   "summary": "연합뉴스는 최대 8만8천 기 승인을 보도했고 FCC 명령 원문 확인이 남았다.",
-   "updated_at": "2027-01-02T00:21+09:00",
-   "verdict": {
-    "at": "2027-01-02T00:21+09:00",
-    "label": "미확인",
-    "line": "연합뉴스는 최대 8만8천 기 승인을 보도했고 FCC 명령 원문 확인이 남았다."
-   },
-   "status": "monitoring",
-   "category": "space",
    "events_count": 0
   }
  ]
