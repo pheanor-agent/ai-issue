@@ -1,9 +1,37 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T09:09:03Z",
- "rev": "2e7cd1705746",
- "count": 487,
+ "updated_at": "2027-01-02T09:29:43Z",
+ "rev": "1b9e071c32a4",
+ "count": 489,
  "latest": [
+  {
+   "id": "20270102-chhattisgarh-government-cyberattack",
+   "title": "차티스가르 정부 서버 20여 개 사이버 공격으로 마비",
+   "summary": "더호크 단독 보도이고 당국 발표와 다른 매체 확인은 없다",
+   "updated_at": "2027-01-02T18:24+09:00",
+   "verdict": {
+    "at": "2027-01-02T18:24+09:00",
+    "label": "미확인",
+    "line": "더호크 단독 보도이고 당국 발표와 다른 매체 확인은 없다"
+   },
+   "status": "monitoring",
+   "category": "incident",
+   "events_count": 0
+  },
+  {
+   "id": "20270102-zendesk-ai-assisted-hack-support-data",
+   "title": "Zendesk AI 활용 사이버 공격으로 지원 데이터 노출",
+   "summary": "통지문 내용은 FrenchBreaches 보도뿐이고 Zendesk 게시물은 없다",
+   "updated_at": "2027-01-02T18:21+09:00",
+   "verdict": {
+    "at": "2027-01-02T18:21+09:00",
+    "label": "미확인",
+    "line": "통지문 내용은 FrenchBreaches 보도뿐이고 Zendesk 게시물은 없다"
+   },
+   "status": "monitoring",
+   "category": "security",
+   "events_count": 0
+  },
   {
    "id": "20261203-pickle-privacy-law-security-controversy",
    "title": "피클의 개인정보 보관 기간과 이용자 삭제 요청을 둘러싼 논란",
@@ -391,34 +419,6 @@
     "at": "2027-01-02T10:39+09:00",
     "label": "미확인",
     "line": "머스크의 Claude 소유권 반박은 보도됐으나 Grok 5 약관 4조 원문은 미확인이다."
-   },
-   "status": "monitoring",
-   "category": "ai",
-   "events_count": 0
-  },
-  {
-   "id": "20270102-metricool-data-breach",
-   "title": "Metricool 해킹으로 고객 개인정보와 결제 정보 유출",
-   "summary": "FrenchBreaches는 교육 사이트 자료 복제일을 12월 15일, 결제 정보 반출일을 19일로 전했다.",
-   "updated_at": "2027-01-02T09:48+09:00",
-   "verdict": {
-    "at": "2027-01-02T09:48+09:00",
-    "label": "미확인",
-    "line": "FrenchBreaches는 교육 사이트 자료 복제일을 12월 15일, 결제 정보 반출일을 19일로 전했다."
-   },
-   "status": "monitoring",
-   "category": "security",
-   "events_count": 0
-  },
-  {
-   "id": "20270101-new-york-raise-act-reporting",
-   "title": "뉴욕 RAISE법 AI 안전사고 신고 규정 발효",
-   "summary": "CNBC는 1월 1일 시행을 보도했으며, 뉴욕주의 시행 안내와 등록 원문은 확인되지 않았다.",
-   "updated_at": "2027-01-02T09:48+09:00",
-   "verdict": {
-    "at": "2027-01-01T21:24+09:00",
-    "label": "미확인",
-    "line": "CNBC는 1월 1일 시행을 보도했으며, 뉴욕주의 시행 안내와 등록 원문은 확인되지 않았다."
    },
    "status": "monitoring",
    "category": "ai",
